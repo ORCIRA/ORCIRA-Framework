@@ -51,7 +51,7 @@ with tarfile.open(fileobj=archive_buffer, mode='w', format=tarfile.PAX_FORMAT) a
         tar.addfile(info,io.BytesIO(raw))
 archive = gzip.compress(archive_buffer.getvalue(),mtime=0)
 manifest = {'format':'tensor-current-review-package','manifestVersion':1,
-    'sourceRepository':'https://github.com/TENSOR-Standards-Consortium/TENSOR-Framework','sourceCommit':commit,
+    'sourceRepository':'https://github.com/ORCIRA/ORCIRA-Framework','sourceCommit':commit,
     'dataset':{'id':dataset['id'],'graphVersion':dataset['graphVersion'],'counts':dataset['counts'],'path':'dataset/current.json'},
     'scope':'The current public dataset, identical for implementers, visitors and reviewers. Generated review/current packaging is excluded from its own source archive.',
     'archive':{'path':'source.tar.gz','bytes':len(archive),'sha256':sha(archive)},'files':pins}

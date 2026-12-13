@@ -32,7 +32,7 @@ Deliverables: revised candidate; public objection/response register; reproducibl
 | --- | --- | --- |
 | Independent implementation pairs | Authorship/dependency disclosure and bidirectional exchange report | Tests portability beyond one codebase |
 | Substantive external reviews | Public review with version, findings, and affiliation | Tests meaning and credibility |
-| Published references | Stable URL/DOI and exact reference to TENSOR | Establishes attributable recognition |
+| Published references | Stable URL/DOI and exact reference to ORCIRA | Establishes attributable recognition |
 | Partnerships | Consented written scope and agreed public wording | Establishes a real relationship |
 | Successful handoffs | Case, required meaning, import/export evidence, declared loss | Tests practical utility |
 | Review responsiveness | Issue dates, dispositions, and unresolved objections | Tests sustainable stewardship |
