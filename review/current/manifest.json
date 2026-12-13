@@ -2,9 +2,9 @@
   "format": "tensor-current-review-package",
   "manifestVersion": 1,
   "sourceRepository": "https://github.com/TENSOR-Standards-Consortium/TENSOR-Framework",
-  "sourceCommit": "07c147f701e5d367c541e7c5945dbc9b67c6dde5",
+  "sourceCommit": "1c0b541cc552527e4e0c5ea58a5c168dc84351d2",
   "dataset": {
-    "id": "urn:tensor:dataset:sha256:5ab55d40b29361412c4d73f2e1da3b8a2d024d1a57d724851ddc6ff422b44e52",
+    "id": "urn:tensor:dataset:sha256:b70e55f518abdbbe922dd51c9cf5e198780aedf5f6a0ab07a665aa897c719a10",
     "graphVersion": "0.20261016a",
     "counts": {
       "questions": 609,
@@ -19,8 +19,8 @@
   "scope": "The current public dataset, identical for implementers, visitors and reviewers. Generated review/current packaging is excluded from its own source archive.",
   "archive": {
     "path": "source.tar.gz",
-    "bytes": 3582416,
-    "sha256": "89179d6349c98d8f083ab1ce714f596fbd8413c355baf4f8ccaebba2b4cd0001"
+    "bytes": 3582665,
+    "sha256": "ffb20086fc6d2f8d44c70feeea75d2c21db9c5905fb3741ba4d4e0376e10cb39"
   },
   "files": [
     {
@@ -221,7 +221,7 @@
     {
       "path": "dataset/current.json",
       "bytes": 9985,
-      "sha256": "04900f2d4d53d4c98811df5627f122e1404967042df07f9ffa6e74eee550d209"
+      "sha256": "ecc735ec9b2c2e33fbd4158b241416afb34e0eeb1450dcff551b77a23f618717"
     },
     {
       "path": "docs/adoption-plan.md",
@@ -865,8 +865,8 @@
     },
     {
       "path": "examples/investigations/v1/build.mjs",
-      "bytes": 14071,
-      "sha256": "b0e6abf561a64474913d9c4b9ccfa18cf30a1fc45b4f53eaf909f14216fd791c"
+      "bytes": 14384,
+      "sha256": "d4d8c8bb9fd8a768fd3e745e4ce544b5d034e737a7ecef9090a33bec1f1e006a"
     },
     {
       "path": "examples/investigations/v1/catalog.json",
@@ -875,18 +875,18 @@
     },
     {
       "path": "examples/investigations/v1/cloud-review.bundle.json",
-      "bytes": 36573,
-      "sha256": "0bea6407da6af8e4e819da6a02dffe622a046a8125263aa762e167a6c8c9623d"
+      "bytes": 36357,
+      "sha256": "e92f40b20c266d604fa4c683cac7c70732e5dc1d3756ff53212caabaf70ddd94"
     },
     {
       "path": "examples/investigations/v1/cloud-review.definition.json",
-      "bytes": 11170,
-      "sha256": "750ed332319feb0043cfd36823bced6f8c74a8e1dd21f51c67ac8867599f8283"
+      "bytes": 10792,
+      "sha256": "15807fc188de143f4737765cc8853fb5c77e8e73bd272564aaef3f60e915424d"
     },
     {
       "path": "examples/investigations/v1/manifest.json",
       "bytes": 1608,
-      "sha256": "c991321db3aef4da240a58e3cbf4e4097853ce6bd1c204ce258b8d0a2fc17a26"
+      "sha256": "246275b09f1c130ab640bebd4facf2958f0e734344b873166bfbe9c42fa86345"
     },
     {
       "path": "examples/investigations/v1/parallel-followup.bundle.json",
@@ -920,8 +920,8 @@
     },
     {
       "path": "examples/investigations/v1/sources.mjs",
-      "bytes": 9115,
-      "sha256": "dff0fbdcc3efd74ee033b284c48bae487d713e0737d3c0d025a8fc5485313d1b"
+      "bytes": 9247,
+      "sha256": "dd7e80a54ff23599df266b0434792059d96960e83e200e5519d3d7fdc9b6d9d9"
     },
     {
       "path": "examples/investigations/v1/workload-cloud-egress.bundle.json",
@@ -1480,8 +1480,8 @@
     },
     {
       "path": "tests/core/cross-domain-investigations.test.mjs",
-      "bytes": 10887,
-      "sha256": "edb56c03926ef6e8e1ef5409b4f17bc68f073f56d519f24536406a57f68cb2b7"
+      "bytes": 10925,
+      "sha256": "e00cf6b4fe57424120177ea97875c7d2d66b25e580a94be3a7a0249dbb97b544"
     },
     {
       "path": "tests/core/fixture-integrity.test.mjs",

@@ -2,7 +2,7 @@
 
 This package contains the **same current public reference dataset** used by the website, graph, profiles and Lab examples. There is no reviewer-only graph. The public graph has 609 questions and 1743 routes across 7 domains, with 16 event profiles, 567 qualified definitions and 5 reference cases.
 
-Graph: **0.20261016a**. Dataset: **urn:tensor:dataset:sha256:5ab55d40b29361412c4d73f2e1da3b8a2d024d1a57d724851ddc6ff422b44e52**. Exact source: **07c147f701e5d367c541e7c5945dbc9b67c6dde5**. `dataset.json` identifies every active artifact and its SHA-256. Graph and Core schema versions describe their respective formats; case records and vendor/company layers are contexts and additions, not alternate public datasets.
+Graph: **0.20261016a**. Dataset: **urn:tensor:dataset:sha256:b70e55f518abdbbe922dd51c9cf5e198780aedf5f6a0ab07a665aa897c719a10**. Exact source: **1c0b541cc552527e4e0c5ea58a5c168dc84351d2**. `dataset.json` identifies every active artifact and its SHA-256. Graph and Core schema versions describe their respective formats; case records and vendor/company layers are contexts and additions, not alternate public datasets.
 
 Download [the ZIP](review-package.zip). Extract it into an empty directory. Verify the source archive before extracting it with `python3 verify-snapshot.py`, then verify an extracted source directory with `python3 verify-snapshot.py /absolute/path/to/source`. The archive contains committed source at the identified commit, excluding generated `review/current` packaging to avoid recursion. Historical releases and the earlier review snapshot remain archives.
 
@@ -34,7 +34,7 @@ The Python regression suite and coverage-lineage audit read earlier committed ar
 
 ```sh
 git clone https://github.com/TENSOR-Standards-Consortium/TENSOR-Framework.git TENSOR-review
-git -C TENSOR-review checkout --detach 07c147f701e5d367c541e7c5945dbc9b67c6dde5
+git -C TENSOR-review checkout --detach 1c0b541cc552527e4e0c5ea58a5c168dc84351d2
 python3 verify-snapshot.py TENSOR-review
 cd TENSOR-review
 npm ci
