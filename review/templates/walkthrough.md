@@ -10,3 +10,15 @@ Review the current public dataset at source **{{SOURCE_COMMIT}}**, graph **{{GRA
 6. Return one bounded finding using `review-form.md`: exact dataset, question/profile/requirement, minimal reproduction, observed and expected behavior, and untested scope. Preserve disagreement after maintainer disposition.
 
 The reference cases use fictional observations. No graph position, route, validator result or actor type authenticates evidence, supplies a finding or grants authority.
+
+## Reuse exercise
+
+Open `cloud-review`. Use the dataset to resolve Q4 and the two layer files. Compare question text and answer criteria. Q4 records the resource change. Q9001 records whether the export documents its origin and gaps. Q9002 stays open because the reviewer lacks a resource classification. A documented gap still counts as a gap.
+
+Keep a copy of the original record. In separate trials change one policy version, one vendor mapping, then one public predicate. Record which source digest and version changed and whether a second reviewer can reconstruct the earlier assessment. A changed definition requires new pins. Retain old evidence and decisions. Report a discrepancy if a policy change silently alters the original technical finding.
+
+## Optional team comparison
+
+Choose two equivalent fictional incidents and have teams alternate between their usual procedure and the TENSOR example. Agree on required steps and expected outcomes before starting. Include contradictory evidence, an unavailable source and a change of subject. Use separate reviewers and disclose shared tools or authors.
+
+For each trial record the procedure and versions, actor type, time from intake through independent review, minutes of reviewer work, rework, unresolved backlog and final disposition. For each required step record the evidence reference or the reason and reviewer for an omission. Flag missing work, unsupported completion, incorrect dismissal and missed escalation separately. Compare totals and denominators with the usual procedure, including unfinished cases. Report results separately from record validation. No field comparison has been completed here.

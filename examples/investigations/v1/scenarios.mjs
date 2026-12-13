@@ -6,6 +6,7 @@ export const scenarios = [
     id: 'soc-signin', title: 'Suspicious sign-in and mailbox forwarding',
     description: 'The five-minute SOC case: an unfamiliar sign-in, unresolved controller, a forwarding rule, and a scoped response.',
     domains: ['Identity', 'Email'], purpose: 'Investigate Morgan’s account, sign-in session, external mailbox forwarding rule, approval, delivery, and the scoped response.',
+    policyCode: 'MAIL-04', policyVersion: '1', vendorVersion: '1.0', businessVersion: '1.0',
     policy: 'MAIL-04 v1. External forwarding requires approval in the authoritative register. The on-duty responder may approve revoking the sign-in session and removing the forwarding rule. Other accounts and broader containment need separate review.',
     operation: 'Approve revocation of the sign-in session and removal of the forwarding rule; request a separate delivery check',
     steps: [
@@ -23,6 +24,7 @@ export const scenarios = [
     id: 'workload-cloud-egress', title: 'Workload identity, cloud read, and network egress',
     description: 'A workload token, an object read, and an outbound connection are tested separately before a company response.',
     domains: ['Identity', 'Cloud', 'Network'], purpose: 'Investigate the reporting workload, the issued workload token, the restricted report object, and the outbound connection during the bound interval.',
+    policyCode: 'CLOUD-12', policyVersion: '1', vendorVersion: '1.0', businessVersion: '1.0',
     policy: 'CLOUD-12 v1. A read outside the declared object set needs a ticket covering the exact job and object. The on-duty responder may suspend the reporting workload pending investigation; tenant-wide key rotation needs separate approval.',
     operation: 'Approve a scoped suspension of the reporting workload and request independent destination evidence',
     steps: [
@@ -40,6 +42,7 @@ export const scenarios = [
     id: 'attachment-host-tool', title: 'Email attachment, host execution, and an application tool',
     description: 'An attachment is traced across mail, file, endpoint, and application records, with a later evidence-driven revision.',
     domains: ['Email', 'File', 'Host', 'Application'], purpose: 'Investigate the invoice email, its attachment, the attachment’s process on the finance workstation, and the report-upload request.',
+    policyCode: 'IR-07', policyVersion: '1', vendorVersion: '1.0', businessVersion: '1.0',
     policy: 'IR-07 v1. An unapproved external upload requires an incident review. The on-duty responder may approve isolation of the finance workstation and pausing the report-upload request; execution and successful containment require separate evidence.',
     operation: 'Approve scoped isolation of the finance workstation and pausing the report-upload request, pending delivery verification',
     steps: [
@@ -60,7 +63,8 @@ export const scenarios = [
     domains:['Identity','Email','Cloud','Host','File','Network','Application'],
     subjectLabels:{'signin-morgan':'Morgan’s morning sign-in','mail-rule':'Morgan’s forwarding rule','cloud-read':'Reporting bucket read','host-process':'Finance workstation process','attachment':'Attachment on the finance workstation','network-flow':'Outbound workstation flow','app-request':'Report gateway request','signin-workload':'Reporting workload’s later sign-in','case-review':'Seven-domain investigation record'},
     purpose:'Follow independently assessed SOC leads without merging subjects, time intervals, policy or unanswered questions.',
-    policy:'APP-09 requires an exception for an external report request. The register covers this exact request and interval. Technical findings do not grant response authority.',
+    policyCode: 'APP-09', policyVersion: '1', vendorVersion: '1.0', businessVersion: '1.0',
+    policy:'APP-09 v1 requires an exception for an external report request. The register covers this exact request and interval. Technical findings do not grant response authority.',
     operation:'Retain the investigation for review; no containment action is selected',
     steps:[
       step('Open two independent leads','Identity','public','analyst','signin-morgan','Was a successful sign-in recorded for the bound principal and interval?','yes','P1 · A validated identity audit records Morgan’s successful sign-in at 08:42 UTC. Independently acquired mailbox and cloud records identify two leads with separate subjects.','A validated success record matches the exact principal and interval.','Complete authoritative coverage contradicts this exact success proposition.','Identity, event meaning, provenance or coverage is unresolved.','The mailbox and cloud leads need their own assessments.',{questionTitle:'Assess the bound sign-in'}),

@@ -1,6 +1,6 @@
 # TENSOR current technical review
 
-This package contains the **same current public reference dataset** used by the website, graph, profiles and Lab examples. There is no reviewer-only graph. The public graph has {{QUESTIONS}} questions and {{ROUTES}} routes across {{DOMAINS}} domains, with {{PROFILES}} event profiles, {{QUALIFIED}} qualified definitions and {{REFERENCE_CASES}} cross-domain reference cases.
+This package contains the **same current public reference dataset** used by the website, graph, profiles and Lab examples. There is no reviewer-only graph. The public graph has {{QUESTIONS}} questions and {{ROUTES}} routes across {{DOMAINS}} domains, with {{PROFILES}} event profiles, {{QUALIFIED}} qualified definitions and {{REFERENCE_CASES}} reference cases.
 
 Graph: **{{GRAPH_VERSION}}**. Dataset: **{{DATASET_ID}}**. Exact source: **{{SOURCE_COMMIT}}**. `dataset.json` identifies every active artifact and its SHA-256. Graph and Core schema versions describe their respective formats; case records and vendor/company layers are contexts and additions, not alternate public datasets.
 
@@ -26,7 +26,7 @@ npm ci
 npm run check
 ```
 
-These checks cover schemas, 176 Core tests, binding examples, cross-domain cases and the current dataset inventory. They do not run the historical-preservation Python regressions.
+These checks cover schemas, Core tests listed in `validation.json`, binding examples, cross-domain cases and the current dataset inventory. They do not run the historical-preservation Python regressions.
 
 ### Full reproduction: verified checkout with history
 
