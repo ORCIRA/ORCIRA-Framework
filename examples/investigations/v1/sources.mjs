@@ -75,8 +75,10 @@ const pack = load('examples/layers/cloud-investigation.layers.json');
 const vendor = load('examples/layers/vendor-cloud.layer.json');
 const organization = load('examples/layers/organization-cloud.layer.json');
 assert.deepEqual(pack.data.layers, [vendor.data.layer, organization.data.layer]);
-assert.equal(pack.data.metadata.baseGraphVersion, graph.data.version);
-assert.equal(pack.data.metadata.baseGraphSha256, graph.pin.sha256);
+for (const file of [pack, vendor, organization]) {
+  assert.equal(file.data.metadata.baseGraphVersion, graph.data.version);
+  assert.equal(file.data.metadata.baseGraphSha256, graph.pin.sha256);
+}
 const [product, business] = pack.data.layers;
 const policy = business.nodes.find(n => n.id === 'Q4').extensions['example.organization:policy'];
 const mapping = product.nodes.find(n => n.id === 'Q4').extensions['example.vendor:collection'];
@@ -108,7 +110,8 @@ export const cloudScenario = {
   id: 'cloud-review', title: 'A cloud change under local review', domains: ['Cloud'],
   description: 'Trace Q4 through the vendor export check and the organization’s review policy. The change is recorded while the review obligation stays open.',
   purpose: 'Determine whether a recorded cloud change requires review.', policy: policy.purpose + ' Scope: ' + policy.resourceScope + '. Review owner: ' + policy.reviewOwner + '.',
-  subjectLabels: { 'archive-bucket': 'Archive bucket', 'audit-export': 'Cloud audit export' },
+  subjectLabels: { 'archive-bucket': 'Archive bucket', 'audit-export': 'Cloud audit export',
+    'example-tenant': 'Example tenant', 'change-17': 'Settings change 17' },
   steps, sources: { questions, layers, sources: { ...foundation, layerPack: pack.pin, policy: { id: policy.id, version: policy.version } } },
 };
 const position = id => nodes.findIndex(n => n.id === id) + 1;

@@ -35,11 +35,11 @@
     },
     {
       "path": "cloud-review.definition.json",
-      "sha256": "750ed332319feb0043cfd36823bced6f8c74a8e1dd21f51c67ac8867599f8283"
+      "sha256": "15807fc188de143f4737765cc8853fb5c77e8e73bd272564aaef3f60e915424d"
     },
     {
       "path": "cloud-review.bundle.json",
-      "sha256": "0bea6407da6af8e4e819da6a02dffe622a046a8125263aa762e167a6c8c9623d"
+      "sha256": "e92f40b20c266d604fa4c683cac7c70732e5dc1d3756ff53212caabaf70ddd94"
     },
     {
       "path": "catalog.json",

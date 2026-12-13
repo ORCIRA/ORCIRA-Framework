@@ -34,7 +34,9 @@ for (const scenario of [...scenarios, cloudScenario]) {
       subject: { type: 'URI', required: true, bindsTo: 'subject:subject' }, window: { type: 'timeContext', required: true, bindsTo: 'timeContext' } },
     applicabilityCriteria: 'Applies only to the declared subject and interval with resolved parameters and the named evidence and policy context.',
     assessmentCriteria: s.criteria,
-    evidenceRequirements: ['Retained source provenance and interpretation basis; exact subject and interval; falsifiable discriminators and alternatives.', 'Negative findings require authoritative observation or register coverage. Unknowns and separate policy, intent, execution, and delivery propositions remain explicit.'],
+    evidenceRequirements: scenario === cloudScenario
+      ? ['Identify the examined material, subject and interval. Apply the source criteria for this question. A missing record in the examined material cannot by itself exclude the event.']
+      : ['Retained source provenance and interpretation basis; exact subject and interval; falsifiable discriminators and alternatives.', 'Negative findings require authoritative observation or register coverage. Unknowns and separate policy, intent, execution, and delivery propositions remain explicit.'],
     metadata: { title: s.questionTitle||s.title, displayId: `S${i + 1}`, domain: s.domain, layerId: s.layer, layerVersion: layers.find(l => l.id === s.layer).version, source: links[i], archetype: s.archetype || (i === 0 ? 'detect' : i === scenario.steps.length - 1 ? 'terminal' : s.policyBound ? 'classify' : 'correlate') },
   }));
   for (const [i,s] of scenario.steps.entries()) if(s.revisit) questions[i]=questions[s.revisit-1];
@@ -67,7 +69,8 @@ for (const scenario of [...scenarios, cloudScenario]) {
     const boundWindow=s.window||window;
     const subjectBindings = { subject: id(s.subject), ...Object.fromEntries(Object.entries(s.bindings || {}).map(([k,v]) => [k,id(v)])) };
     const instance=entry('QuestionInstance', `instance-${n}`, s.actor, {definitionRef:pin,questionId:questions[n-1].id,
-      metadata:{subjectLabels:{[id(s.subject)]:scenario.subjectLabels[s.subject]}},
+      metadata:{subjectLabels: Object.fromEntries([s.subject, ...Object.values(s.bindings || {})]
+        .map(subject => [id(subject), scenario.subjectLabels[subject]]))},
       subjectBindings,timeContext:boundWindow,parameterBindings:{...subjectBindings,window:boundWindow},
       origin: originDecisionId?{kind:'transition',rationale:'Explicitly selected investigative lead; target evidence and subject remain separate.',originDecisionId}:
         n===1?{kind:'entry',rationale:'Open the bounded example investigation.'}:{kind:'newLead',rationale:'A separately documented review lead; timeline adjacency supplies no route.'}});

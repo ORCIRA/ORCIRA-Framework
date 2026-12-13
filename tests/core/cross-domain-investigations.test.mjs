@@ -90,7 +90,7 @@ test('example subjects have declared readable properties while stable IDs remain
     for (const e of bundle.record.entries) {
       if (e.type === 'QuestionInstance') {
         assert.match(e.subjectBindings.subject, /^urn:tensor:example:/);
-        assert.ok(e.metadata.subjectLabels[e.subjectBindings.subject]);
+        for (const subject of Object.values(e.subjectBindings)) assert.ok(e.metadata.subjectLabels[subject]);
         assert.doesNotMatch(e.metadata.subjectLabels[e.subjectBindings.subject], opaque);
       }
       for (const key of ['statement', 'description', 'rationale', 'operationDescription']) {

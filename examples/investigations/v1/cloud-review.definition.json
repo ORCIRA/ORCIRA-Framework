@@ -47,8 +47,7 @@
         "unknown": "Material cannot be examined or searched completely, required bindings or time are unresolved, or conflicting records prevent a determinate match."
       },
       "evidenceRequirements": [
-        "Retained source provenance and interpretation basis; exact subject and interval; falsifiable discriminators and alternatives.",
-        "Negative findings require authoritative observation or register coverage. Unknowns and separate policy, intent, execution, and delivery propositions remain explicit."
+        "Identify the examined material, subject and interval. Apply the source criteria for this question. A missing record in the examined material cannot by itself exclude the event."
       ],
       "metadata": {
         "title": "Find the resource change",
@@ -98,8 +97,7 @@
         "unknown": "The export or its collection basis is unavailable or unresolved."
       },
       "evidenceRequirements": [
-        "Retained source provenance and interpretation basis; exact subject and interval; falsifiable discriminators and alternatives.",
-        "Negative findings require authoritative observation or register coverage. Unknowns and separate policy, intent, execution, and delivery propositions remain explicit."
+        "Identify the examined material, subject and interval. Apply the source criteria for this question. A missing record in the examined material cannot by itself exclude the event."
       ],
       "metadata": {
         "title": "Check the vendor export",
@@ -144,8 +142,7 @@
         "unknown": "The applicable policy, resource scope, or required parameters are unresolved."
       },
       "evidenceRequirements": [
-        "Retained source provenance and interpretation basis; exact subject and interval; falsifiable discriminators and alternatives.",
-        "Negative findings require authoritative observation or register coverage. Unknowns and separate policy, intent, execution, and delivery propositions remain explicit."
+        "Identify the examined material, subject and interval. Apply the source criteria for this question. A missing record in the examined material cannot by itself exclude the event."
       ],
       "metadata": {
         "title": "Determine whether review is required",
