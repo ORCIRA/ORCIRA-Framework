@@ -1,6 +1,12 @@
-# TENSOR Framework
+# ORCIRA Framework
 
-TENSOR is being developed as a public standard for **all cyber investigations**, with one shared investigative layer for humans and agents. Public domain profiles, vendor integrations, and business policies build on that layer without silently changing its meaning.
+**Open Reference for Cyber Investigations and Reproducible Analysis**
+
+Say **or-SEER-uh**. Spell it **O-R-C-I-R-A**. The middle letters **R-C-I** stand for **Reference for Cyber Investigations**.
+
+ORCIRA was previously called TENSOR. The repositories have moved to [ORCIRA](https://github.com/ORCIRA). Published artifacts and technical identifiers retain their original names so integrations and citations keep working.
+
+ORCIRA is being developed as a public standard for **all cyber investigations**, with one shared investigative layer for humans and agents. Public domain profiles, vendor integrations, and business policies build on that layer without silently changing its meaning.
 
 The project preserves its existing question graphs and introduces a **Core investigation-record candidate, `0.1.0-draft.1`**, for public review. The candidate connects questions, evidence references, observations, assessments, decisions, and revisions in a portable record. It is not a ratified standard or a certification program.
 
@@ -14,9 +20,9 @@ The project preserves its existing question graphs and introduces a **Core inves
 - **Implementers:** use the [candidate binding and API](core/v0.1.0-draft.1/README.md), [schemas](core/v0.1.0-draft.1/schemas/), and [check coverage](core/v0.1.0-draft.1/coverage.md).
 - **Reviewers:** use the [review packet](docs/reviewer-packet.md), [38 proposed requirements](proposals/founding-core-v0.1.0/01-core-contract.md), and [standards crosswalk](proposals/founding-core-v0.1.0/03-standards-crosswalk.md).
 - **Contributors:** see [CONTRIBUTING](CONTRIBUTING.md), [governance status](GOVERNANCE.md), and the [90-day adoption work plan](docs/adoption-plan.md).
-- **Everyone exploring, implementing or reviewing TENSOR:** use the [current public dataset](dataset/current.json) and [current review package](review/current/README.md). The graph, profiles, Lab reference cases and review archive use these same exact artifacts. See [accepted bootstrap stewardship](docs/stewardship.md) and the [next-stage plan](docs/next-stage-plan.md). Earlier releases and review snapshots are historical archives.
+- **Everyone exploring, implementing or reviewing ORCIRA:** use the [current public dataset](dataset/current.json) and [current review package](review/current/README.md). The graph, profiles, Lab reference cases and review archive use these same exact artifacts. See [accepted bootstrap stewardship](docs/stewardship.md) and the [next-stage plan](docs/next-stage-plan.md). Earlier releases and review snapshots are historical archives.
 
-The [public website](https://tensor-standards.pages.dev) is live in the dedicated TENSOR Cloudflare account, with automatic publication from the website repository's `main` branch. This repository holds specification source and immutable graph releases. A branch or a passing local test is not proof that a later change has been deployed.
+The [original TENSOR address](https://tensor-standards.pages.dev) redirects to [ORCIRA.org](https://orcira.org/). The [website repository](https://github.com/ORCIRA/ORCIRA-Website) publishes the site. This repository holds specification source and immutable graph releases. A branch or a passing local test is not proof that a later change has been deployed.
 
 ## Run the candidate
 

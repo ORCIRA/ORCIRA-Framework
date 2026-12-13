@@ -1,6 +1,8 @@
-# Contributing to TENSOR
+# Contributing to ORCIRA
 
-TENSOR welcomes public review and implementations for all cyber investigations. Buying a product, membership, or sponsorship is not required to review the public materials or submit a contribution. Repository maintainers retain merge control; the [governance proposal](GOVERNANCE.md) has not yet been adopted.
+On first mention, use **ORCIRA** (pronounced **or-SEER-uh**, spelled **O-R-C-I-R-A**). The full name is **Open Reference for Cyber Investigations and Reproducible Analysis**. Keep original identifiers in code, examples and citations to older releases.
+
+ORCIRA welcomes public review and implementations for all cyber investigations. Buying a product, membership, or sponsorship is not required to review the public materials or submit a contribution. Repository maintainers retain merge control; the [governance proposal](GOVERNANCE.md) has not yet been adopted.
 
 ## Choose the right track
 

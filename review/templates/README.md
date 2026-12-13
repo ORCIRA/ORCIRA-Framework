@@ -1,4 +1,4 @@
-# TENSOR current technical review
+# ORCIRA current technical review
 
 This package contains the **same current public reference dataset** used by the website, graph, profiles and Lab examples. There is no reviewer-only graph. The public graph has {{QUESTIONS}} questions and {{ROUTES}} routes across {{DOMAINS}} domains, with {{PROFILES}} event profiles, {{QUALIFIED}} qualified definitions and {{REFERENCE_CASES}} reference cases.
 
@@ -33,10 +33,10 @@ These checks cover schemas, Core tests listed in `validation.json`, binding exam
 The Python regression suite and coverage-lineage audit read earlier committed artifacts using Git. They require a full clone; an archive, `git init`, or a shallow clone does not supply those historical objects. From the extracted review ZIP directory, obtain the exact same pinned source with its history:
 
 ```sh
-git clone https://github.com/TENSOR-Standards-Consortium/TENSOR-Framework.git TENSOR-review
-git -C TENSOR-review checkout --detach {{SOURCE_COMMIT}}
-python3 verify-snapshot.py TENSOR-review
-cd TENSOR-review
+git clone https://github.com/ORCIRA/ORCIRA-Framework.git ORCIRA-review
+git -C ORCIRA-review checkout --detach {{SOURCE_COMMIT}}
+python3 verify-snapshot.py ORCIRA-review
+cd ORCIRA-review
 npm ci
 npm run check
 node scripts/build_dataset.mjs --check

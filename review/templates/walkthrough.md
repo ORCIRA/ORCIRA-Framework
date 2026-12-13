@@ -19,6 +19,6 @@ Keep a copy of the original record. In separate trials change one policy version
 
 ## Optional team comparison
 
-Choose two equivalent fictional incidents and have teams alternate between their usual procedure and the TENSOR example. Agree on required steps and expected outcomes before starting. Include contradictory evidence, an unavailable source and a change of subject. Use separate reviewers and disclose shared tools or authors.
+Choose two equivalent fictional incidents and have teams alternate between their usual procedure and the ORCIRA example. Agree on required steps and expected outcomes before starting. Include contradictory evidence, an unavailable source and a change of subject. Use separate reviewers and disclose shared tools or authors.
 
 For each trial record the procedure and versions, actor type, time from intake through independent review, minutes of reviewer work, rework, unresolved backlog and final disposition. For each required step record the evidence reference or the reason and reviewer for an omission. Flag missing work, unsupported completion, incorrect dismissal and missed escalation separately. Compare totals and denominators with the usual procedure, including unfinished cases. Report results separately from record validation. No field comparison has been completed here.
