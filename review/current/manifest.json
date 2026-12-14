@@ -2,9 +2,9 @@
   "format": "tensor-current-review-package",
   "manifestVersion": 1,
   "sourceRepository": "https://github.com/ORCIRA/ORCIRA-Framework",
-  "sourceCommit": "f018d0b9a09cf7a551c5764c2a0185a7e78cd597",
+  "sourceCommit": "c380e5226e7677575c94857982c5aa394e611409",
   "dataset": {
-    "id": "urn:tensor:dataset:sha256:f8ac5839c2ef8cfc1ce4bba522973b7618fd29102a166d16e5b87aa8e8e66644",
+    "id": "urn:tensor:dataset:sha256:93244cb628ffd5d8a900352b51b55b774a272eed4c52af2d53677ebfe6f30c2f",
     "graphVersion": "0.20261016a",
     "counts": {
       "questions": 609,
@@ -19,8 +19,8 @@
   "scope": "The current public dataset, identical for implementers, visitors and reviewers. Generated review/current packaging is excluded from its own source archive.",
   "archive": {
     "path": "source.tar.gz",
-    "bytes": 3653916,
-    "sha256": "fe5f11988ecfaaa680c9a35cf95129123d7c2cc6b0c873d1615c868b9da99abf"
+    "bytes": 4104155,
+    "sha256": "9630884ed325f22afa4a6fda9e4c1e72f4e744767bc049336d0212cdbc277651"
   },
   "files": [
     {
@@ -105,8 +105,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 9902,
-      "sha256": "05080c80cc17486b6cb59f11bd2290d0506596d28dce9216a2b79746919b687c"
+      "bytes": 10028,
+      "sha256": "5b594afee9a4894267c43a07f05dddcb0a48d314154babe025c68ebdab93482a"
     },
     {
       "path": "SECURITY.md",
@@ -220,8 +220,8 @@
     },
     {
       "path": "dataset/current.json",
-      "bytes": 14694,
-      "sha256": "69120b89c6e756586cb61f57a7228026a2cd23d31b5e652dd3f1b40a8b3f7d50"
+      "bytes": 19694,
+      "sha256": "97638630dbe5ed471cf8d56de4030e5a09726b726298e369a63b177b63a4fff1"
     },
     {
       "path": "docs/adoption-plan.md",
@@ -850,8 +850,8 @@
     },
     {
       "path": "examples/investigations/build-cases.mjs",
-      "bytes": 14641,
-      "sha256": "046a8baa70e9b3f48c3631ee8bd3a71f06aa71eb5bc66c3183dffeabaa0125bd"
+      "bytes": 15886,
+      "sha256": "71f62dd365c15d64235ff51c589ccba72cbe43cd26b76b7e261134a416203857"
     },
     {
       "path": "examples/investigations/v1/README.md",
@@ -960,8 +960,8 @@
     },
     {
       "path": "examples/investigations/v2/build.mjs",
-      "bytes": 13450,
-      "sha256": "1e9844e4d935a5cffee237013a627f732850dd3d129814e9d47f8880eb7080d7"
+      "bytes": 13520,
+      "sha256": "f855124521d8a75baa48b23c2e6b0c7b52c9e2963f3510ef8fc0a3c49cb84f73"
     },
     {
       "path": "examples/investigations/v2/catalog.json",
@@ -1054,6 +1054,111 @@
       "sha256": "870ee3e203fde0803fb34502a03d1901390c4f0dd81f155bdf10cbb2fd9d2361"
     },
     {
+      "path": "examples/investigations/v3/README.md",
+      "bytes": 3392,
+      "sha256": "1c7a20c7eff4ec5522dc29bb5b6db550d286f2726fa0d7d3f0bef6f6f74e269f"
+    },
+    {
+      "path": "examples/investigations/v3/attachment-host-tool.bundle.json",
+      "bytes": 1872709,
+      "sha256": "2be79c568cbfb4d7395d3bff07774abd0109a7445f09f57c78dffc4ca3dd2326"
+    },
+    {
+      "path": "examples/investigations/v3/attachment-host-tool.layers.json",
+      "bytes": 3679,
+      "sha256": "3df4d26ba17aeb5f31005ca3751e211f2e6fc4d7f6275f2284be4eba951fd294"
+    },
+    {
+      "path": "examples/investigations/v3/attachment-host-tool.record.json",
+      "bytes": 64535,
+      "sha256": "cccb33f1f75a11a1487e07acbbea87ce01c8b16467ff3bfa002d120ed0d15eca"
+    },
+    {
+      "path": "examples/investigations/v3/build.mjs",
+      "bytes": 5115,
+      "sha256": "e353db00f61180cf722438df14d0f3076930cc8e99d4a998ce9aa28be6e1e15a"
+    },
+    {
+      "path": "examples/investigations/v3/catalog.json",
+      "bytes": 2902,
+      "sha256": "df74891a00456a21183352d3ab1f9169455083840cc2f64520d7a2ba3855a459"
+    },
+    {
+      "path": "examples/investigations/v3/cloud-review.bundle.json",
+      "bytes": 1839265,
+      "sha256": "951174d1d9d1c50bba62fb6818469662bb543ac4e8ce2ea8e82bc9de0711e541"
+    },
+    {
+      "path": "examples/investigations/v3/cloud-review.layers.json",
+      "bytes": 3180,
+      "sha256": "b0e6a4288d6c4e9aa0b9809c2de8324d91d5610689bd14c1f9825d1c3996de89"
+    },
+    {
+      "path": "examples/investigations/v3/cloud-review.record.json",
+      "bytes": 32501,
+      "sha256": "c19a59b9bebcb52365102f29d35c785bb972dd61dbb118f483f315705037b75c"
+    },
+    {
+      "path": "examples/investigations/v3/core.definition.json",
+      "bytes": 1675709,
+      "sha256": "ab61b5283978fa4bc3bd4620b0748cdbbac2169215aa5e55239bda88278393bb"
+    },
+    {
+      "path": "examples/investigations/v3/graph.mjs",
+      "bytes": 10489,
+      "sha256": "a32e69eb14c68cbd0170b57054750ee3ffddf0fa9625c07f0881eafa30f54851"
+    },
+    {
+      "path": "examples/investigations/v3/manifest.json",
+      "bytes": 2432,
+      "sha256": "c050fdfa81b9a5df13dd03294a0c0947cde952aa99b13e9c24762d3645df8a06"
+    },
+    {
+      "path": "examples/investigations/v3/parallel-followup.bundle.json",
+      "bytes": 1867790,
+      "sha256": "93f2d16d5890402e285e635480e60a473a3a599ea916bea38879c8ff2a6ca244"
+    },
+    {
+      "path": "examples/investigations/v3/parallel-followup.layers.json",
+      "bytes": 2681,
+      "sha256": "b6f7057e5cded43833c4789c3cbf3ddf5fc87afd3afecdc2561ed489f4068004"
+    },
+    {
+      "path": "examples/investigations/v3/parallel-followup.record.json",
+      "bytes": 59818,
+      "sha256": "dd0ebe99d027460ed9352e3508a96adf0b051939f8657118c737f09aead15722"
+    },
+    {
+      "path": "examples/investigations/v3/soc-signin.bundle.json",
+      "bytes": 1851309,
+      "sha256": "170290d07d1b0679618a853b338117684e63e1d8ccd0da6b461d4bb9722e1364"
+    },
+    {
+      "path": "examples/investigations/v3/soc-signin.layers.json",
+      "bytes": 2557,
+      "sha256": "47d94dfb6dffa6b08d051acfd46d7b3ef965b6c89e24389e08cbf3aab66bb60d"
+    },
+    {
+      "path": "examples/investigations/v3/soc-signin.record.json",
+      "bytes": 43975,
+      "sha256": "acf80129e738c2b266acc714044ebe6a144c69c4f49c413116b01107aadc8fc4"
+    },
+    {
+      "path": "examples/investigations/v3/workload-cloud-egress.bundle.json",
+      "bytes": 1854689,
+      "sha256": "1b3a96ea8de86562e0284b45afec516105d84fa06c314cc597ccdfdf0257149c"
+    },
+    {
+      "path": "examples/investigations/v3/workload-cloud-egress.layers.json",
+      "bytes": 2323,
+      "sha256": "b9dd92446a76b33f9ca58e0ee018b540020cd15f3c748a408d346247de6a911f"
+    },
+    {
+      "path": "examples/investigations/v3/workload-cloud-egress.record.json",
+      "bytes": 47329,
+      "sha256": "79540c56667b71be730ff844b5bd35a71bfd84611452458ee881592c69ebbb1e"
+    },
+    {
       "path": "examples/layers/cloud-investigation.layers.json",
       "bytes": 4241,
       "sha256": "f32863e837111d77408bab44ac06352da589a22a70cd3f59f68aff6c100bc445"
@@ -1075,8 +1180,8 @@
     },
     {
       "path": "package.json",
-      "bytes": 806,
-      "sha256": "3e77b63fbd5c7d2ba3259b829602b5409a78149d966903981d78fa860efd2b82"
+      "bytes": 859,
+      "sha256": "7c55bf1944d4a58dbf82054a20b6e893cfd9b35c9baea0a122edb467478cbb6c"
     },
     {
       "path": "proposals/founding-core-v0.1.0/00-charter.md",
@@ -1405,13 +1510,13 @@
     },
     {
       "path": "review/templates/validation.json",
-      "bytes": 3043,
-      "sha256": "9d1816e90eb74ac034689604e7bef6f4465b721614312f1a73604082f3f6ac93"
+      "bytes": 3121,
+      "sha256": "7164c169a769d380dad7d3f94055e020743fa4bb7bcfd0a4be308a65ed6eea05"
     },
     {
       "path": "review/templates/walkthrough.md",
-      "bytes": 4740,
-      "sha256": "c6a9e78dca8d7cbf03b006a03bc38972ff9b4ea82bd0afe851c0679e3d905cdd"
+      "bytes": 5094,
+      "sha256": "c76d17443bc0edfb6ecf8b991442bae06ee3bd4903ff5167d81d13778b1744d3"
     },
     {
       "path": "scripts/audit_graph_coverage.py",
@@ -1430,8 +1535,8 @@
     },
     {
       "path": "scripts/build_dataset.mjs",
-      "bytes": 4112,
-      "sha256": "68bdb79d8f6bb9fb57c1ef7f0f9ad1ea1deb072c5724a21bf397d36ce04f0e7f"
+      "bytes": 4351,
+      "sha256": "9905701100040a4137f6e5c864f75b1192f5c5847a0147ebcde2a47300b6f848"
     },
     {
       "path": "scripts/build_event_profiles.py",
@@ -1575,8 +1680,8 @@
     },
     {
       "path": "standards/core-vs-overlay-contract.md",
-      "bytes": 4932,
-      "sha256": "975b14731cad72b56185f420c6e79e21dd632401deabe8f524fae7533d6fc033"
+      "bytes": 5225,
+      "sha256": "e251f7308e8bb7427203f16a1c69a00c22b355ae0d024e25d16d606732c91414"
     },
     {
       "path": "standards/graph-assurance-policy.md",
@@ -1642,6 +1747,11 @@
       "path": "tests/core/serialization-budget.test.mjs",
       "bytes": 1317,
       "sha256": "22d954f6f46bc7512721c13abfc023a4c5d8748caf64f56cb6d26c4803f91f73"
+    },
+    {
+      "path": "tests/core/shared-investigations.test.mjs",
+      "bytes": 5996,
+      "sha256": "b022188381aed0e3918781ca5e14bb4b0b33e2e1cabad5c237df79539817ef96"
     },
     {
       "path": "tests/core/working-graph-schema.test.mjs",

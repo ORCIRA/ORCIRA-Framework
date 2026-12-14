@@ -10,11 +10,13 @@
     {
       "command": "npm run check",
       "status": "pass",
-      "nodeTests": 198,
+      "nodeTests": 202,
       "coreExamples": 2,
       "crossDomainCases": 4,
-      "walkthroughFrames": 36,
-      "datasetInventory": "53 exact artifacts",
+      "walkthroughFrames": 38,
+      "sharedDefinitionQuestions": 620,
+      "sharedDefinitionRoutes": 1814,
+      "datasetInventory": "71 exact artifacts",
       "executionContext": "full-history checkout",
       "referenceCases": 5
     },
