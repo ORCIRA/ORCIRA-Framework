@@ -2,7 +2,7 @@
   "format": "tensor-current-review-package",
   "manifestVersion": 1,
   "sourceRepository": "https://github.com/ORCIRA/ORCIRA-Framework",
-  "sourceCommit": "c9d5036c930dd68be651a380918b6ecb97259786",
+  "sourceCommit": "ffcaf1fe102a1bdb6dec5db5ce23892adf935eab",
   "dataset": {
     "id": "urn:tensor:dataset:sha256:b538f59bbd7ee14003735912ef1ee41a27e1ff59c24e72513e030b52d84f08db",
     "graphVersion": "0.20261016a",
@@ -19,8 +19,8 @@
   "scope": "The current public dataset, identical for implementers, visitors and reviewers. Generated review/current packaging is excluded from its own source archive.",
   "archive": {
     "path": "source.tar.gz",
-    "bytes": 4413189,
-    "sha256": "688757b2e1a4fda7c84f0fd515987a1569f784b8153e37e63ea0a51ee7daeb77"
+    "bytes": 4715384,
+    "sha256": "f0cf884766315b2356d5ed075935c0dc0998b98c2c3dc4937954f1af309d1896"
   },
   "files": [
     {
@@ -105,8 +105,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 10381,
-      "sha256": "06780b7fbeec5e69e6610ef8749741f148036f53c714425b52b6a8ef007485e7"
+      "bytes": 10435,
+      "sha256": "c77f02dfb85b5ab990457c090cb8587245a0451d4766e69e21d9aaeaedd57b92"
     },
     {
       "path": "SECURITY.md",
@@ -849,6 +849,246 @@
       "sha256": "6520f4cd90c26d72252c986e4db7e8639c76e30f2f5c865a7318101c2a513ad5"
     },
     {
+      "path": "examples/investigations/blind/README.md",
+      "bytes": 7267,
+      "sha256": "661e15b7e8970747a777cb45e997f384ea7df622bed5f399459f72f3001b2f45"
+    },
+    {
+      "path": "examples/investigations/blind/check_graph.py",
+      "bytes": 3097,
+      "sha256": "ebe2eabd4e6ac65e11b661e6674bc13e85e0a637ce06ec0e6775e7d88952fc1f"
+    },
+    {
+      "path": "examples/investigations/blind/experiment.py",
+      "bytes": 7558,
+      "sha256": "cbac44946fa83986db4374146474b96ae617a8f94b823ba9110375f4a92372db"
+    },
+    {
+      "path": "examples/investigations/blind/findings.py",
+      "bytes": 1749,
+      "sha256": "0b4477f5d4d8cb4793dca81e6a00c594cc815d149069af9e1413511f9ecbdf0f"
+    },
+    {
+      "path": "examples/investigations/blind/followup.py",
+      "bytes": 2300,
+      "sha256": "ac4fc65837b52e68d5fb243b343bd7102b4496e91a782bf9d942cf543acd253f"
+    },
+    {
+      "path": "examples/investigations/blind/handout.py",
+      "bytes": 13690,
+      "sha256": "ce8de5bf0b9d52640820de25db397ca07ee48ee4ccc58ea4c7440aaa50234c25"
+    },
+    {
+      "path": "examples/investigations/blind/reader_adapter.py",
+      "bytes": 3042,
+      "sha256": "735ed6a135c074aeb11d8ee0fe2a1536b8af77444ed158026293c8a4d20c8372"
+    },
+    {
+      "path": "examples/investigations/blind/report.py",
+      "bytes": 3970,
+      "sha256": "f5b0ca94972bb2c4ca150bf7ed5aaa1e067bd3b2b783df2f14a18b52205449eb"
+    },
+    {
+      "path": "examples/investigations/blind/results.json",
+      "bytes": 2402,
+      "sha256": "0bbbce4f2d4104cb55c4be0f7d6dfc2c09ac206390ca5f8922f499413ae4711c"
+    },
+    {
+      "path": "examples/investigations/blind/review.html",
+      "bytes": 5347,
+      "sha256": "b40eb542ab66d9c3822e23dc5ef4884ee9423c22c13d2a3092defe2d3a10d24c"
+    },
+    {
+      "path": "examples/investigations/blind/revision.py",
+      "bytes": 8672,
+      "sha256": "31f155411610211c33285c0fb7999da84155d128e50bbe4df9094a86156afa86"
+    },
+    {
+      "path": "examples/investigations/blind/shared/blind.definition.json",
+      "bytes": 1707679,
+      "sha256": "af09c762cc5d01a860a8798b703bcdab38961999e5eeac4b4eb500cdf98f5c18"
+    },
+    {
+      "path": "examples/investigations/blind/shared/core.definition.json",
+      "bytes": 1711188,
+      "sha256": "f7786cf3c612024599a1716d52095460f942eb30cdceeaa8a794f977efaf9314"
+    },
+    {
+      "path": "examples/investigations/blind/shared/retest.definition.json",
+      "bytes": 1708717,
+      "sha256": "c225e4896e344162209e0f9a21f213a4592170a50c7ead38cd76c0cc24ef6fa7"
+    },
+    {
+      "path": "examples/investigations/blind/strict.mjs",
+      "bytes": 1595,
+      "sha256": "59d9f64b1d0b88aa006c965bb238038f6be12373eeeebf70e40966131326b814"
+    },
+    {
+      "path": "examples/investigations/blind/tests.py",
+      "bytes": 3283,
+      "sha256": "7b3551bc5db953cf4e8f44b0604315e8ba4e35fae66b44c52de4ab9ff14f87fb"
+    },
+    {
+      "path": "examples/investigations/blind/trial/alpha.json",
+      "bytes": 18809,
+      "sha256": "3a951d86feeebfd9153140c63bca372da2ae608b7529b0b807808a5210453e6c"
+    },
+    {
+      "path": "examples/investigations/blind/trial/beta.json",
+      "bytes": 20276,
+      "sha256": "92562c01b2915a421d78950a298608af88b893cb98d94812d3bcc51903be4ad0"
+    },
+    {
+      "path": "examples/investigations/blind/trial/blue.json",
+      "bytes": 16412,
+      "sha256": "77e9eba9178eaff86688b361f75279623bf052e34113568e9a3117fb4185ca2a"
+    },
+    {
+      "path": "examples/investigations/blind/trial/confirmation-seal.txt",
+      "bytes": 184,
+      "sha256": "6db11e9011f349407304ada50fa3286c60c7e97e7e85c405d414bc5353665799"
+    },
+    {
+      "path": "examples/investigations/blind/trial/confirmation.json",
+      "bytes": 2406,
+      "sha256": "21982b3dfe5a135b3b4931a127a50512a994e9f75873627882ec32920c671297"
+    },
+    {
+      "path": "examples/investigations/blind/trial/cyber-key.json",
+      "bytes": 222,
+      "sha256": "f741ae3d76f3879553e18315c6848c8bfb4e1863c1f69bd4692820594388bcc8"
+    },
+    {
+      "path": "examples/investigations/blind/trial/cyber-seal.txt",
+      "bytes": 238,
+      "sha256": "b00910dff17886370355e1c3fd4c6c08fdb293fe4b14404f0579808096958360"
+    },
+    {
+      "path": "examples/investigations/blind/trial/cyber.json",
+      "bytes": 4031,
+      "sha256": "6a212c8b9d358e6ff1576b6aa6c514499f5a1cf5a199b995751654773bb125ad"
+    },
+    {
+      "path": "examples/investigations/blind/trial/east.json",
+      "bytes": 33480,
+      "sha256": "21207fd22e7961202c0002099de56a7bfd6d5eadbce526b5514b4c559f5590ee"
+    },
+    {
+      "path": "examples/investigations/blind/trial/green.json",
+      "bytes": 16518,
+      "sha256": "e60b71c4f2271c2d5cee0b4b69125034d16be6b284ce4304bf5f4683f3654a57"
+    },
+    {
+      "path": "examples/investigations/blind/trial/holdout-key.json",
+      "bytes": 218,
+      "sha256": "da6cf540dba95fb987414b317a94000fd7649034ac584132680deaa6d6bb64af"
+    },
+    {
+      "path": "examples/investigations/blind/trial/holdout-seal.txt",
+      "bytes": 242,
+      "sha256": "04e7fc178346aec45c2a254b6f4773837abe5ddefde1831fa513082540d58b66"
+    },
+    {
+      "path": "examples/investigations/blind/trial/holdout.json",
+      "bytes": 4308,
+      "sha256": "08f70b4448ad71a723cb614f5c77ce80126a1d3c7ba97e8fa2a55216405159a8"
+    },
+    {
+      "path": "examples/investigations/blind/trial/iris.json",
+      "bytes": 41165,
+      "sha256": "e48b49809f4f9d1b1c42904a0e7a463c2c8c2b89deabb85308cc156ac0ff7cb7"
+    },
+    {
+      "path": "examples/investigations/blind/trial/jade.json",
+      "bytes": 29369,
+      "sha256": "cbfcdbe2c575c29e3fa15bc31da4db2678557f7f48425ef901a74bd91b08cc2e"
+    },
+    {
+      "path": "examples/investigations/blind/trial/language.json",
+      "bytes": 8832,
+      "sha256": "24e963a746886015fd775f295e40715dae1ac1da10c6e1e4a40ef319030a0dc9"
+    },
+    {
+      "path": "examples/investigations/blind/trial/maple.json",
+      "bytes": 14952,
+      "sha256": "35959be4dba1a894b35d1de8b09f3fe1c45fc96389a97fd19feee799e5b30bfe"
+    },
+    {
+      "path": "examples/investigations/blind/trial/north.json",
+      "bytes": 14494,
+      "sha256": "a95a2781dc44746f405fa963a81555b47180198b41de718e0021b6bf3c56cd1f"
+    },
+    {
+      "path": "examples/investigations/blind/trial/packets.json",
+      "bytes": 5829,
+      "sha256": "bd0cd91f83d0332dd888aa58ebedad09b024be80a0c6402d12388c3fb8a6213f"
+    },
+    {
+      "path": "examples/investigations/blind/trial/path-review.json",
+      "bytes": 655,
+      "sha256": "faee4f06fbfa02063a7e53c0c715a3d502a36793c0919a4514308f1619400a3c"
+    },
+    {
+      "path": "examples/investigations/blind/trial/pine.json",
+      "bytes": 15881,
+      "sha256": "de135012766c57ec7df09c6bc9bfe86c513caba9936424b19a137202f111d42d"
+    },
+    {
+      "path": "examples/investigations/blind/trial/plain.json",
+      "bytes": 5715,
+      "sha256": "3f99f9a00b1052e7e7552e582f9e15eefcd8a24fea3f686d482039c23e4d251a"
+    },
+    {
+      "path": "examples/investigations/blind/trial/red.json",
+      "bytes": 14085,
+      "sha256": "0bc8db76f0ce48bd7323df1bebef7efa4e3ff781a4aeb2e99ef2ab8b832ed1c4"
+    },
+    {
+      "path": "examples/investigations/blind/trial/results-seal.txt",
+      "bytes": 1227,
+      "sha256": "5dffeed37c8312a554aec44ef8a8b3262306549ac92a4424128ddbe4c5622844"
+    },
+    {
+      "path": "examples/investigations/blind/trial/retest-seal.txt",
+      "bytes": 158,
+      "sha256": "9302294a9eb37f90c9375b2d6aa8ea19ced4a75adedac3021f33d9766d89424c"
+    },
+    {
+      "path": "examples/investigations/blind/trial/retest.json",
+      "bytes": 5852,
+      "sha256": "64745df4fd7e6b711ff58d8714230863a8763cf3cdb61a3e2ab0049340d0a4c4"
+    },
+    {
+      "path": "examples/investigations/blind/trial/rubric.txt",
+      "bytes": 961,
+      "sha256": "64cc57613e5baef7e540f0cdcaac854fe7dccfeb5ae1a47f50b430ec2897726b"
+    },
+    {
+      "path": "examples/investigations/blind/trial/sealed.txt",
+      "bytes": 310,
+      "sha256": "466001b275d9b36266c4f2445189889277eeb0f68d5aced312299c3159d8f296"
+    },
+    {
+      "path": "examples/investigations/blind/trial/south.json",
+      "bytes": 14764,
+      "sha256": "1947e1704c9d213196774a5391144037a03d51e3477283de409629920d68eee0"
+    },
+    {
+      "path": "examples/investigations/blind/trial/standard.json",
+      "bytes": 238,
+      "sha256": "a3ba09ef818e291ef6239a52ae4c48d71771ea092efdbc7e18338b302c8d2dc7"
+    },
+    {
+      "path": "examples/investigations/blind/trial/west.json",
+      "bytes": 31240,
+      "sha256": "817eea7bda481d8e6731a98d75c29a750bfe62a37ffc2e7c47c9e89c7e4866a8"
+    },
+    {
+      "path": "examples/investigations/blind/trial/yellow.json",
+      "bytes": 16998,
+      "sha256": "b31a25ad7303b51369d2ba9767507e99ffed1a8c6e4a2b5eb31f7e3e33c887c5"
+    },
+    {
       "path": "examples/investigations/build-cases.mjs",
       "bytes": 15886,
       "sha256": "71f62dd365c15d64235ff51c589ccba72cbe43cd26b76b7e261134a416203857"
@@ -1170,8 +1410,8 @@
     },
     {
       "path": "examples/investigations/v4/build.py",
-      "bytes": 7610,
-      "sha256": "80e68bf7cdcf2ce08491ba46353d55ed3aa75c39c4ad343a07f8ce4111310e72"
+      "bytes": 7745,
+      "sha256": "8bae4045a0c3a4a4e7a85d853d98316e8e0d6ed178cca0acda025b511a4a163b"
     },
     {
       "path": "examples/investigations/v4/cases.py",
@@ -1400,8 +1640,8 @@
     },
     {
       "path": "package.json",
-      "bytes": 1072,
-      "sha256": "442de253dde52392210b4a40721fc0283b0176c1a9dd41a3343b99339eb1b3dd"
+      "bytes": 1225,
+      "sha256": "1552503dd114428ae83a34bb029df8de67a198b78e6f7c9fb19970f4acd6c06c"
     },
     {
       "path": "proposals/founding-core-v0.1.0/00-charter.md",
@@ -1745,8 +1985,8 @@
     },
     {
       "path": "review/core-investigations/exchange.mjs",
-      "bytes": 13727,
-      "sha256": "d565e9df09e11f785372b4ea243869088199aca721807eb79e3e21eb8363d26b"
+      "bytes": 14317,
+      "sha256": "2956869c4892cbc072720a6919110bc46cc56877f5967d5ac7fb7cd14636cd7d"
     },
     {
       "path": "review/core-investigations/gaps.py",
@@ -1855,8 +2095,8 @@
     },
     {
       "path": "review/templates/validation.json",
-      "bytes": 3641,
-      "sha256": "4b6e4c0a635411d719b33bcec752a689764db0b4986f517fd9ef49fccdd6e770"
+      "bytes": 4312,
+      "sha256": "d928b0d768fcc23cf4474d45a5dd1651f425a46596a55a31db6666783b9d4c2c"
     },
     {
       "path": "review/templates/walkthrough.md",
