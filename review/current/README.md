@@ -2,7 +2,7 @@
 
 This package contains the **same current public reference dataset** used by the website, graph, profiles and Lab examples. There is no reviewer-only graph. The public graph has 609 questions and 1743 routes across 7 domains, with 16 event profiles, 567 qualified definitions and 5 reference cases.
 
-Graph: **0.20261016a**. Dataset: **urn:tensor:dataset:sha256:93244cb628ffd5d8a900352b51b55b774a272eed4c52af2d53677ebfe6f30c2f**. Exact source: **c380e5226e7677575c94857982c5aa394e611409**. `dataset.json` identifies every active artifact and its SHA-256. Graph and Core schema versions describe their respective formats; case records and vendor/company layers are contexts and additions, not alternate public datasets.
+Graph: **0.20261016a**. Dataset: **urn:tensor:dataset:sha256:b538f59bbd7ee14003735912ef1ee41a27e1ff59c24e72513e030b52d84f08db**. Exact source: **c9d5036c930dd68be651a380918b6ecb97259786**. `dataset.json` identifies every active artifact and its SHA-256. Graph and Core schema versions describe their respective formats; case records and vendor/company layers are contexts and additions, not alternate public datasets.
 
 Download [the ZIP](review-package.zip). Extract it into an empty directory. Verify the source archive before extracting it with `python3 verify-snapshot.py`, then verify an extracted source directory with `python3 verify-snapshot.py /absolute/path/to/source`. The archive contains committed source at the identified commit, excluding generated `review/current` packaging to avoid recursion. Historical releases and the earlier review snapshot remain archives.
 
@@ -26,7 +26,7 @@ npm ci
 npm run check
 ```
 
-These checks cover schemas, Core tests listed in `validation.json`, binding examples, cross-domain cases and the current dataset inventory. They do not run the historical-preservation Python regressions.
+These checks cover schemas, Core tests listed in `validation.json`, binding examples, cross-domain cases and the current dataset inventory. They also exercise the separate v4 investigation draft in `examples/investigations/v4/` with 20 synthetic histories. The draft is included for testing and does not replace the current Lab pin. The full-history Python regressions run separately.
 
 ### Full reproduction: verified checkout with history
 
@@ -34,7 +34,7 @@ The Python regression suite and coverage-lineage audit read earlier committed ar
 
 ```sh
 git clone https://github.com/ORCIRA/ORCIRA-Framework.git ORCIRA-review
-git -C ORCIRA-review checkout --detach c380e5226e7677575c94857982c5aa394e611409
+git -C ORCIRA-review checkout --detach c9d5036c930dd68be651a380918b6ecb97259786
 python3 verify-snapshot.py ORCIRA-review
 cd ORCIRA-review
 npm ci

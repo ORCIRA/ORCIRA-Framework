@@ -1,6 +1,6 @@
 # First-hour technical review
 
-Review the current public dataset at source **c380e5226e7677575c94857982c5aa394e611409**, graph **0.20261016a**, dataset **urn:tensor:dataset:sha256:93244cb628ffd5d8a900352b51b55b774a272eed4c52af2d53677ebfe6f30c2f**.
+Review the current public dataset at source **c9d5036c930dd68be651a380918b6ecb97259786**, graph **0.20261016a**, dataset **urn:tensor:dataset:sha256:b538f59bbd7ee14003735912ef1ee41a27e1ff59c24e72513e030b52d84f08db**.
 
 1. Follow the package README’s standalone Core checks or full-history reproduction. Historical Python checks require a verified full clone. Read the charter and logical contract in `proposals/founding-core-v0.1.0/`, then the binding and coverage notes in `core/v0.1.0-draft.1/`.
 2. Open the website's five-minute introduction and follow the SOC sign-in case into the graph and Lab. Check how human and agent assessments, Vendor mappings and Business responses remain distinct. Repeat with workload/cloud/network and attachment/host/tool cases.
