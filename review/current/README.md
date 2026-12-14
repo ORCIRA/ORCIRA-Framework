@@ -2,7 +2,7 @@
 
 This package contains the **same current public reference dataset** used by the website, graph, profiles and Lab examples. There is no reviewer-only graph. The public graph has 609 questions and 1743 routes across 7 domains, with 16 event profiles, 567 qualified definitions and 5 reference cases.
 
-Graph: **0.20261016a**. Dataset: **urn:tensor:dataset:sha256:b70e55f518abdbbe922dd51c9cf5e198780aedf5f6a0ab07a665aa897c719a10**. Exact source: **5afe3b4bfcfa964e4a1584ccc34b168fe3e6a563**. `dataset.json` identifies every active artifact and its SHA-256. Graph and Core schema versions describe their respective formats; case records and vendor/company layers are contexts and additions, not alternate public datasets.
+Graph: **0.20261016a**. Dataset: **urn:tensor:dataset:sha256:236c3fa6e06db236b245594a1ad5e8df772cc653ca42be5be56db3d591405160**. Exact source: **8a9b12fe688ddb2537840d0f4feaab4a9d93a82e**. `dataset.json` identifies every active artifact and its SHA-256. Graph and Core schema versions describe their respective formats; case records and vendor/company layers are contexts and additions, not alternate public datasets.
 
 Download [the ZIP](review-package.zip). Extract it into an empty directory. Verify the source archive before extracting it with `python3 verify-snapshot.py`, then verify an extracted source directory with `python3 verify-snapshot.py /absolute/path/to/source`. The archive contains committed source at the identified commit, excluding generated `review/current` packaging to avoid recursion. Historical releases and the earlier review snapshot remain archives.
 
@@ -34,7 +34,7 @@ The Python regression suite and coverage-lineage audit read earlier committed ar
 
 ```sh
 git clone https://github.com/ORCIRA/ORCIRA-Framework.git ORCIRA-review
-git -C ORCIRA-review checkout --detach 5afe3b4bfcfa964e4a1584ccc34b168fe3e6a563
+git -C ORCIRA-review checkout --detach 8a9b12fe688ddb2537840d0f4feaab4a9d93a82e
 python3 verify-snapshot.py ORCIRA-review
 cd ORCIRA-review
 npm ci

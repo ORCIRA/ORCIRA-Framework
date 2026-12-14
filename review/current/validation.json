@@ -1,6 +1,6 @@
 {
   "status": "observed-author-side-validation",
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "sourceIdentity": "See manifest.json sourceCommit; this record accompanies the exact archived source.",
   "environment": {
     "node": "24.21.0",
@@ -10,11 +10,11 @@
     {
       "command": "npm run check",
       "status": "pass",
-      "nodeTests": 179,
+      "nodeTests": 184,
       "coreExamples": 2,
       "crossDomainCases": 4,
       "walkthroughFrames": 36,
-      "datasetInventory": "35 exact artifacts",
+      "datasetInventory": "52 exact artifacts",
       "executionContext": "full-history checkout",
       "referenceCases": 5
     },
