@@ -1,0 +1,667 @@
+[
+  {
+    "id": "J",
+    "steps": [
+      {
+        "q": "Q1",
+        "answer": "unknown",
+        "refs": [
+          "J1"
+        ],
+        "why": "The ledger identifies C4 on L9, but the operator sign-in record expired. The named role cannot be resolved to a signing principal or matched to this sync.",
+        "bindings": {
+          "subject": "Operator sign-in for the Birch sync on L9",
+          "principalId": "Person assigned to L9",
+          "identityAction": "Sign in as the operator of Birch C4 for this sync"
+        },
+        "window": [
+          "2026-04-09T08:00:00Z",
+          "2026-04-09T08:30:00Z"
+        ],
+        "from": 0
+      },
+      {
+        "q": "reconciled",
+        "answer": "yes",
+        "refs": [
+          "J1",
+          "J2",
+          "J3",
+          "J5"
+        ],
+        "why": "The queue records intent only. L9 itself attributes the completed F2 write to C4 at 08:05:42Z, before both the journal gap and the 08:09:10Z pause.",
+        "bindings": {
+          "subject": "C4 writing F2 to L9 before the Birch pause",
+          "claimId": "C4 wrote F2 to L9 before the administrator paused sync.",
+          "evidenceSet": "J1 J2 J3 J5",
+          "scopeId": "C4 writing F2 to L9 before the Birch pause"
+        },
+        "window": [
+          "2026-04-09T08:00:00Z",
+          "2026-04-09T08:30:00Z"
+        ],
+        "from": 1
+      },
+      {
+        "q": "reconciled",
+        "answer": "no",
+        "refs": [
+          "J2",
+          "J4",
+          "J5"
+        ],
+        "why": "The complete Birch ledger excludes every upload from C4 over the window. The queue and the F3 send concern transfers toward C4.",
+        "bindings": {
+          "subject": "All file uploads from C4 to Birch",
+          "claimId": "C4 uploaded at least one file to Birch during the window.",
+          "evidenceSet": "J2 J4 J5",
+          "scopeId": "All file uploads from C4 to Birch"
+        },
+        "window": [
+          "2026-04-09T08:00:00Z",
+          "2026-04-09T08:30:00Z"
+        ],
+        "from": 1
+      },
+      {
+        "q": "reconciled",
+        "answer": "unknown",
+        "refs": [
+          "J1",
+          "J2",
+          "J3",
+          "J4",
+          "J5"
+        ],
+        "why": "The F3 queue and 08:07:30Z server send establish no disk receipt. L9 lacks its journal from 08:06Z through 08:15Z, spanning both the send and pause. The completed F2 write is a separate event.",
+        "bindings": {
+          "subject": "Completed write of F3 by C4 on L9",
+          "claimId": "C4 saved F3 to disk on L9 during the window.",
+          "evidenceSet": "J1 J2 J3 J4 J5",
+          "scopeId": "Completed write of F3 by C4 on L9"
+        },
+        "window": [
+          "2026-04-09T08:00:00Z",
+          "2026-04-09T08:30:00Z"
+        ],
+        "from": 1
+      },
+      {
+        "q": "reconciled",
+        "answer": "no",
+        "refs": [
+          "J4",
+          "J5"
+        ],
+        "why": "Birch finished this F3 send at 08:07:30Z. The administrator paused C4 at 08:09:10Z. The complete ledger shows no resume.",
+        "bindings": {
+          "subject": "Birch completion of the F3 send to C4 relative to the administrative pause",
+          "claimId": "Birch finished sending F3 after the pause.",
+          "evidenceSet": "J4 J5",
+          "scopeId": "Birch completion of the F3 send to C4 relative to the administrative pause"
+        },
+        "window": [
+          "2026-04-09T08:00:00Z",
+          "2026-04-09T08:30:00Z"
+        ],
+        "from": 1
+      },
+      {
+        "q": "reconciled",
+        "answer": "unknown",
+        "refs": [
+          "J1",
+          "J2",
+          "J3"
+        ],
+        "why": "The operator sign-in evidence expired. Neither the server queue nor C4's write connects initiation to the person assigned to L9. The client-to-device mapping cannot identify a human initiator.",
+        "bindings": {
+          "subject": "Initiation of C4 sync by the person assigned to L9",
+          "claimId": "The person assigned to L9 initiated the sync.",
+          "evidenceSet": "J1 J2 J3",
+          "scopeId": "Initiation of C4 sync by the person assigned to L9"
+        },
+        "window": [
+          "2026-04-09T08:00:00Z",
+          "2026-04-09T08:30:00Z"
+        ],
+        "from": 1
+      },
+      {
+        "q": "handoff",
+        "answer": "yes",
+        "refs": [
+          "J1",
+          "J2",
+          "J3",
+          "J4",
+          "J5"
+        ],
+        "why": "Steps 1–6 preserve J1–J5 and the initial assessments for this window. Step 1 leaves sign-in open. Steps 2, 3 and 5 resolve F2, uploads and the F3 send order. Steps 4 and 6 retain the journal gap and unresolved operator. No revisions.",
+        "bindings": {
+          "subject": "J Unexpected use of the Birch sync client"
+        },
+        "window": [
+          "2026-04-09T08:00:00Z",
+          "2026-04-09T08:30:00Z"
+        ],
+        "from": 6
+      }
+    ],
+    "claims": [
+      {
+        "answer": "yes",
+        "refs": [
+          "J1",
+          "J2",
+          "J3",
+          "J5"
+        ],
+        "why": "L9 recorded C4 writing F2 at 08:05:42Z. The pause came at 08:09:10Z.",
+        "step": 2,
+        "gap": ""
+      },
+      {
+        "answer": "no",
+        "refs": [
+          "J2",
+          "J4",
+          "J5"
+        ],
+        "why": "The complete server ledger excludes uploads from C4.",
+        "step": 3,
+        "gap": ""
+      },
+      {
+        "answer": "unknown",
+        "refs": [
+          "J1",
+          "J2",
+          "J3",
+          "J4",
+          "J5"
+        ],
+        "why": "The F3 send falls in L9's journal gap. Birch retains no local write receipt.",
+        "step": 4,
+        "gap": ""
+      },
+      {
+        "answer": "no",
+        "refs": [
+          "J4",
+          "J5"
+        ],
+        "why": "The F3 send finished 100 seconds before the pause.",
+        "step": 5,
+        "gap": ""
+      },
+      {
+        "answer": "unknown",
+        "refs": [
+          "J1",
+          "J2",
+          "J3"
+        ],
+        "why": "The ledger connects C4 to L9 only. The initiator's identity remains unresolved.",
+        "step": 6,
+        "gap": ""
+      }
+    ]
+  },
+  {
+    "id": "K",
+    "steps": [
+      {
+        "q": "Q5",
+        "answer": "yes",
+        "refs": [
+          "K1",
+          "K3"
+        ],
+        "why": "The partner journal records M61 entering the addressed partner inbox at 14:09:01Z. The sealed archive identifies M61 as revision 8.",
+        "bindings": {
+          "subject": "Partner inbox delivery of Meadow M61",
+          "messageId": "M61",
+          "mailboxId": "Partner mailbox"
+        },
+        "window": [
+          "2026-05-14T14:00:00Z",
+          "2026-05-14T14:45:00Z"
+        ],
+        "from": 0
+      },
+      {
+        "q": "relation",
+        "answer": "no",
+        "refs": [
+          "K1",
+          "K2"
+        ],
+        "why": "The dispatch archive maps revision 8 to M61. The gateway identifies the earlier of the two acceptances as M62 at 14:06:12Z, then M61 at 14:08:40Z. The different message IDs exclude the match despite the shared subject and recipient.",
+        "bindings": {
+          "subject": "Meadow price sheet accepted first",
+          "leftId": "Meadow dispatch of revision 8",
+          "rightId": "First gateway acceptance of the M61 and M62 pair",
+          "relationKind": "Same message",
+          "discriminator": "Sealed message ID and revision matched to the gateway ID in acceptance order"
+        },
+        "window": [
+          "2026-05-14T14:00:00Z",
+          "2026-05-14T14:45:00Z"
+        ],
+        "from": 1
+      },
+      {
+        "q": "stage",
+        "answer": "unknown",
+        "refs": [
+          "K1",
+          "K3",
+          "K4"
+        ],
+        "why": "M61 reached the partner inbox. Read events were disabled, so its delivery does not establish or exclude the recipient opening it.",
+        "bindings": {
+          "subject": "Partner recipient opening M61",
+          "transactionId": "M61",
+          "revisionId": "Revision 8",
+          "stageId": "Recipient opened message",
+          "registerId": "Partner mailbox read events"
+        },
+        "window": [
+          "2026-05-14T14:00:00Z",
+          "2026-05-14T14:45:00Z"
+        ],
+        "from": 1
+      },
+      {
+        "q": "stage",
+        "answer": "no",
+        "refs": [
+          "K1",
+          "K2",
+          "K3",
+          "K4"
+        ],
+        "why": "The archive binds revision 9 to M62. Gateway acceptance queued it for inspection. The complete journal places M62 in quarantine and excludes both inbox delivery and release through 14:45Z.",
+        "bindings": {
+          "subject": "Partner inbox delivery of Meadow M62",
+          "transactionId": "M62",
+          "revisionId": "Revision 9",
+          "stageId": "Entered partner inbox",
+          "registerId": "Partner delivery and quarantine journal"
+        },
+        "window": [
+          "2026-05-14T14:00:00Z",
+          "2026-05-14T14:45:00Z"
+        ],
+        "from": 1
+      },
+      {
+        "q": "stage",
+        "answer": "yes",
+        "refs": [
+          "K1",
+          "K2",
+          "K3"
+        ],
+        "why": "The gateway records M62 accepted at 14:06:12Z. The upper bound is the partner journal's 14:09:01Z inbox entry for M61. The recorded acceptance strictly precedes it.",
+        "bindings": {
+          "subject": "Gateway acceptance of M62 before M61 inbox entry",
+          "transactionId": "M62",
+          "revisionId": "Revision 9",
+          "stageId": "Partner gateway accepted message",
+          "registerId": "Partner gateway acceptance records"
+        },
+        "window": [
+          "2026-05-14T14:00:00Z",
+          "2026-05-14T14:09:01Z"
+        ],
+        "from": 1
+      },
+      {
+        "q": "stage",
+        "answer": "yes",
+        "refs": [
+          "K1",
+          "K3"
+        ],
+        "why": "Meadow sealed revision 9 as M62. The partner journal records M62 entering quarantine at 14:10:20Z.",
+        "bindings": {
+          "subject": "Partner quarantine of Meadow M62",
+          "transactionId": "M62",
+          "revisionId": "Revision 9",
+          "stageId": "Entered quarantine",
+          "registerId": "Partner delivery and quarantine journal"
+        },
+        "window": [
+          "2026-05-14T14:00:00Z",
+          "2026-05-14T14:45:00Z"
+        ],
+        "from": 1
+      },
+      {
+        "q": "handoff",
+        "answer": "yes",
+        "refs": [
+          "K1",
+          "K2",
+          "K3",
+          "K4"
+        ],
+        "why": "Steps 1–6 retain K1–K4 for both revisions. Steps 1, 2 and 5 preserve the distinction between acceptance order and delivery. Steps 4 and 6 record M62's disposition. Step 3 leaves M61 opening unresolved because reads were disabled. No revisions.",
+        "bindings": {
+          "subject": "K Disputed delivery of the Meadow price sheet"
+        },
+        "window": [
+          "2026-05-14T14:00:00Z",
+          "2026-05-14T14:45:00Z"
+        ],
+        "from": 6
+      }
+    ],
+    "claims": [
+      {
+        "answer": "no",
+        "refs": [
+          "K1",
+          "K2"
+        ],
+        "why": "The gateway accepted M62 carrying revision 9 before M61 carrying revision 8.",
+        "step": 2,
+        "gap": ""
+      },
+      {
+        "answer": "unknown",
+        "refs": [
+          "K1",
+          "K3",
+          "K4"
+        ],
+        "why": "Read events were disabled. Inbox delivery leaves opening unresolved.",
+        "step": 3,
+        "gap": ""
+      },
+      {
+        "answer": "no",
+        "refs": [
+          "K1",
+          "K2",
+          "K3",
+          "K4"
+        ],
+        "why": "M62 carried revision 9. The full journal excludes inbox delivery and quarantine release.",
+        "step": 4,
+        "gap": ""
+      },
+      {
+        "answer": "yes",
+        "refs": [
+          "K1",
+          "K2",
+          "K3"
+        ],
+        "why": "M62 acceptance at 14:06:12Z preceded M61 inbox delivery at 14:09:01Z.",
+        "step": 5,
+        "gap": ""
+      },
+      {
+        "answer": "yes",
+        "refs": [
+          "K1",
+          "K3"
+        ],
+        "why": "The partner journal records M62 carrying revision 9 entering quarantine at 14:10:20Z.",
+        "step": 6,
+        "gap": ""
+      }
+    ]
+  },
+  {
+    "id": "L",
+    "steps": [
+      {
+        "q": "Q6",
+        "answer": "yes",
+        "refs": [
+          "L2"
+        ],
+        "why": "The reserve region rejected the retention service's exact R deletion request at 19:06:02Z, establishing that it handled the 19:06:00Z request.",
+        "bindings": {
+          "subject": "Reserve handling of the retention service request for R",
+          "applicationId": "Alder reserve region object service",
+          "requestId": "Retention service deletion request for R at 19:06:00Z"
+        },
+        "window": [
+          "2026-06-22T19:00:00Z",
+          "2026-06-22T20:00:00Z"
+        ],
+        "from": 0
+      },
+      {
+        "q": "commit",
+        "answer": "no",
+        "refs": [
+          "L2"
+        ],
+        "why": "The reserve region rejected this exact request two seconds after submission. This determines the request outcome only.",
+        "bindings": {
+          "subject": "Retention request to delete reserve object R",
+          "operationId": "Retention service request at 19:06:00Z",
+          "objectId": "R",
+          "changeId": "Delete reserve object R"
+        },
+        "window": [
+          "2026-06-22T19:00:00Z",
+          "2026-06-22T20:00:00Z"
+        ],
+        "from": 1
+      },
+      {
+        "q": "Q1",
+        "answer": "no",
+        "refs": [
+          "L2",
+          "L3",
+          "L4"
+        ],
+        "why": "No retained record identifies the retention service as the caller of a successful R deletion. The only named request was rejected. The lost log prevents excluding later use of this identity.",
+        "bindings": {
+          "subject": "Caller identity for successful deletion of reserve R",
+          "principalId": "Retention service",
+          "identityAction": "Use of the retention service identity as caller for a successful deletion of R"
+        },
+        "window": [
+          "2026-06-22T19:00:00Z",
+          "2026-06-22T20:00:00Z"
+        ],
+        "from": 1
+      },
+      {
+        "q": "reconciled",
+        "answer": "unknown",
+        "refs": [
+          "L1",
+          "L2",
+          "L3",
+          "L4"
+        ],
+        "why": "R was present at 19:01Z and the 19:06Z request failed. The missing operation log spans 19:10:00Z through 19:39:59Z, leaving successful deletion possible on either side of 19:25Z.",
+        "bindings": {
+          "subject": "R deletion strictly before 19:25Z",
+          "claimId": "R was deleted before 2026-06-22T19:25:00Z.",
+          "evidenceSet": "L1 L2 L3 L4",
+          "scopeId": "R deletion strictly before 19:25Z"
+        },
+        "window": [
+          "2026-06-22T19:00:00Z",
+          "2026-06-22T19:25:00Z"
+        ],
+        "from": 3
+      },
+      {
+        "q": "reconciled",
+        "answer": "yes",
+        "refs": [
+          "L1",
+          "L2",
+          "L3",
+          "L4"
+        ],
+        "why": "R went from present at 19:01Z to absent at 19:40Z. Only successful deletion can explain that change. The earlier request failed, and complete records outside the gap exclude every successful R deletion there. This bounds the event by elimination without assuming a log entry.",
+        "bindings": {
+          "subject": "Successful deletion of R during the reserve log gap",
+          "claimId": "A successful deletion of R occurred during the logging gap.",
+          "evidenceSet": "L1 L2 L3 L4",
+          "scopeId": "Successful deletion of R during the reserve log gap"
+        },
+        "window": [
+          "2026-06-22T19:10:00Z",
+          "2026-06-22T19:39:59Z"
+        ],
+        "from": 3
+      },
+      {
+        "q": "reconciled",
+        "answer": "unknown",
+        "refs": [
+          "L2",
+          "L3",
+          "L4"
+        ],
+        "why": "The rejected request names the retention service, but it cannot identify the caller of the separate successful operation. No caller evidence survives for the gap. A later request from the same service and a request from another caller remain possible.",
+        "bindings": {
+          "subject": "Retention service as caller of the successful deletion of R",
+          "claimId": "The retention service performed the successful deletion of R.",
+          "evidenceSet": "L2 L3 L4",
+          "scopeId": "Retention service as caller of the successful deletion of R"
+        },
+        "window": [
+          "2026-06-22T19:00:00Z",
+          "2026-06-22T20:00:00Z"
+        ],
+        "from": 3
+      },
+      {
+        "q": "reconciled",
+        "answer": "no",
+        "refs": [
+          "L1",
+          "L4",
+          "L5"
+        ],
+        "why": "P and R are independent. P was present at 19:40Z and provided the source for S. Crucially the complete primary log excludes any successful deletion of P, including a deletion followed by replacement.",
+        "bindings": {
+          "subject": "Any successful deletion of primary object P",
+          "claimId": "P was deleted during the window.",
+          "evidenceSet": "L1 L4 L5",
+          "scopeId": "Any successful deletion of primary object P"
+        },
+        "window": [
+          "2026-06-22T19:00:00Z",
+          "2026-06-22T20:00:00Z"
+        ],
+        "from": 3
+      },
+      {
+        "q": "commit",
+        "answer": "yes",
+        "refs": [
+          "L1",
+          "L4",
+          "L5"
+        ],
+        "why": "The 19:40Z inventory found R absent and P present. At 19:47Z the recovery service completed the copy from P to a new reserve object S, distinct from R.",
+        "bindings": {
+          "subject": "Creation of S after the inventory found R missing",
+          "operationId": "Recovery service copy of P into S at 19:47Z",
+          "objectId": "S",
+          "changeId": "Create reserve copy S from P"
+        },
+        "window": [
+          "2026-06-22T19:40:00Z",
+          "2026-06-22T20:00:00Z"
+        ],
+        "from": 1
+      },
+      {
+        "q": "handoff",
+        "answer": "yes",
+        "refs": [
+          "L1",
+          "L2",
+          "L3",
+          "L4",
+          "L5"
+        ],
+        "why": "Steps 1–8 preserve L1–L5. Steps 1–3 distinguish the rejected request and missing caller record. Steps 4–6 bound R's deletion to the log gap while leaving the 19:25Z cutoff and caller open. Steps 7–8 separately account for P and S. No revisions.",
+        "bindings": {
+          "subject": "L Missing copy of the Alder project archive"
+        },
+        "window": [
+          "2026-06-22T19:00:00Z",
+          "2026-06-22T20:00:00Z"
+        ],
+        "from": 8
+      }
+    ],
+    "claims": [
+      {
+        "answer": "unknown",
+        "refs": [
+          "L1",
+          "L2",
+          "L3",
+          "L4"
+        ],
+        "why": "The gap straddles 19:25Z and leaves the deletion time unresolved.",
+        "step": 4,
+        "gap": ""
+      },
+      {
+        "answer": "yes",
+        "refs": [
+          "L1",
+          "L2",
+          "L3",
+          "L4"
+        ],
+        "why": "Disappearance requires deletion, and complete records exclude every time outside the gap.",
+        "step": 5,
+        "gap": ""
+      },
+      {
+        "answer": "unknown",
+        "refs": [
+          "L2",
+          "L3",
+          "L4"
+        ],
+        "why": "The named request failed. The successful deletion's caller is unidentified.",
+        "step": 6,
+        "gap": ""
+      },
+      {
+        "answer": "no",
+        "refs": [
+          "L1",
+          "L4",
+          "L5"
+        ],
+        "why": "The complete primary log excludes successful deletion of P throughout the window.",
+        "step": 7,
+        "gap": ""
+      },
+      {
+        "answer": "yes",
+        "refs": [
+          "L1",
+          "L4",
+          "L5"
+        ],
+        "why": "The recovery service created S at 19:47Z, seven minutes after the inventory found R absent.",
+        "step": 8,
+        "gap": ""
+      }
+    ]
+  }
+]

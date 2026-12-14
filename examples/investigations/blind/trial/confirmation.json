@@ -1,0 +1,44 @@
+[
+  {
+    "id": "C",
+    "title": "The missing fourth recipient",
+    "window": [
+      "2026-11-03T11:00:00Z",
+      "2026-11-03T11:30:00Z"
+    ],
+    "evidence": {
+      "C1": "Mailbox service M's signed delivery ledger records delivery of bulletin J revision 2 to boxes T1 and T2. Distribution roster D lists exactly T1, T2, T3 and T4.",
+      "C2": "The authoritative complete end-to-end history for T3 shows quarantine before delivery and excludes delivery of J revision 2 to T3. For T4, only queue acceptance survived an archival outage.",
+      "C3": "The independent dashboard for T4 is a presentation of the same queue record. There is no retained body or part list for any copy."
+    },
+    "claims": [
+      "T1 received J revision 2.",
+      "T2 received J revision 2.",
+      "T3 received J revision 2.",
+      "T4 received J revision 2.",
+      "The delivery disposition is established for every roster member."
+    ]
+  },
+  {
+    "id": "L",
+    "title": "Missing copy of the Alder project archive",
+    "window": [
+      "2026-06-22T19:00:00Z",
+      "2026-06-22T20:00:00Z"
+    ],
+    "evidence": {
+      "L1": "2026-06-22T19:01:00Z The cloud inventory lists two independent copies of archive A7, object P in the primary region and object R in the reserve region. An operation on either object leaves the other unchanged.",
+      "L2": "2026-06-22T19:06:00Z The retention service requested deletion of R. At 2026-06-22T19:06:02Z the reserve region rejected that request.",
+      "L3": "The reserve region lost its operation log from 2026-06-22T19:10:00Z through 2026-06-22T19:39:59Z. Complete records outside that gap show no successful deletion of R.",
+      "L4": "2026-06-22T19:40:00Z A full inventory found P present and R absent. Objects disappear only after a successful deletion. No record identifies the caller for a deletion during the gap.",
+      "L5": "2026-06-22T19:47:00Z The recovery service completed a copy of P into a new reserve object S. The primary region's complete log shows no successful deletion of P during the window."
+    },
+    "claims": [
+      "R was deleted before 2026-06-22T19:25:00Z.",
+      "A successful deletion of R occurred during the logging gap.",
+      "The retention service performed the successful deletion of R.",
+      "P was deleted during the window.",
+      "The recovery service created S after the inventory found R missing."
+    ]
+  }
+]

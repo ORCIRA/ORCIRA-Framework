@@ -1,0 +1,23 @@
+{
+  "G": [
+    "yes",
+    "no",
+    "unknown",
+    "yes",
+    "unknown"
+  ],
+  "H": [
+    "no",
+    "yes",
+    "no",
+    "unknown",
+    "yes"
+  ],
+  "I": [
+    "yes",
+    "unknown",
+    "no",
+    "yes",
+    "no"
+  ]
+}

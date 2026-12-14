@@ -1,0 +1,1397 @@
+[
+  {
+    "id": "B",
+    "steps": [
+      {
+        "q": "Q6",
+        "from": 0,
+        "answer": "yes",
+        "refs": [
+          "B1"
+        ],
+        "why": "The signed P log lists R1 for E at 10:01. R2 is a second entry even though both carry K.",
+        "bindings": {
+          "subject": "P handling R1 for E",
+          "applicationId": "P",
+          "requestId": "R1"
+        },
+        "window": [
+          "2026-11-02T10:00:00Z",
+          "2026-11-02T10:30:00Z"
+        ]
+      },
+      {
+        "q": "Q85",
+        "from": 1,
+        "answer": "yes",
+        "refs": [
+          "B1",
+          "B2"
+        ],
+        "why": "P signed the record and distinguished each request. Acceptance means processing. R1 later aborting is consistent with that meaning.",
+        "bindings": {
+          "subject": "P handling R1 for E",
+          "applicationId": "P",
+          "requestId": "R1"
+        },
+        "window": [
+          "2026-11-02T10:00:00Z",
+          "2026-11-02T10:30:00Z"
+        ]
+      },
+      {
+        "q": "reconciled",
+        "from": 2,
+        "answer": "yes",
+        "refs": [
+          "B1",
+          "B2"
+        ],
+        "why": "The signed handling entry and P’s final transaction outcome agree on R1. The abort concerns commit only. There is no contrary handling evidence.",
+        "bindings": {
+          "subject": "P handling R1",
+          "claimId": "P handled R1 for E",
+          "evidenceSet": "B1 B2",
+          "scopeId": "P log and ledger for R1, excluding R2 despite shared K"
+        },
+        "window": [
+          "2026-11-02T10:00:00Z",
+          "2026-11-02T10:30:00Z"
+        ]
+      },
+      {
+        "q": "commit",
+        "from": 1,
+        "answer": "no",
+        "refs": [
+          "B1",
+          "B2"
+        ],
+        "why": "P’s complete authoritative ledger gives a pre-commit abort for R1. Its acceptance response cannot override that outcome.",
+        "bindings": {
+          "subject": "R1 payroll update",
+          "operationId": "R1",
+          "objectId": "E",
+          "changeId": "update requested by R1"
+        },
+        "window": [
+          "2026-11-02T10:00:00Z",
+          "2026-11-02T10:30:00Z"
+        ]
+      },
+      {
+        "q": "commit",
+        "from": 1,
+        "answer": "yes",
+        "refs": [
+          "B1",
+          "B2"
+        ],
+        "why": "The separate R2 entry warrants its own ledger check. It committed revision 2 to 3 at 10:05 for E. The shared batch does not merge operations.",
+        "bindings": {
+          "subject": "R2 payroll update",
+          "operationId": "R2",
+          "objectId": "E",
+          "changeId": "revision 2 to 3"
+        },
+        "window": [
+          "2026-11-02T10:00:00Z",
+          "2026-11-02T10:30:00Z"
+        ]
+      },
+      {
+        "q": "commit",
+        "from": 1,
+        "answer": "yes",
+        "refs": [
+          "B2",
+          "B3"
+        ],
+        "why": "The complete history links a distinct completed R3 to reversal of the exact revision created by R2. At 10:10 it restored 2 from 3. Equal endpoints miss both changes.",
+        "bindings": {
+          "subject": "Reversal of R2 by R3",
+          "operationId": "R3",
+          "objectId": "E",
+          "changeId": "revision 3 to 2 reversing R2"
+        },
+        "window": [
+          "2026-11-02T10:00:00Z",
+          "2026-11-02T10:30:00Z"
+        ],
+        "also": [
+          5
+        ]
+      },
+      {
+        "q": "approval",
+        "from": 1,
+        "answer": "no",
+        "refs": [
+          "B1",
+          "B4"
+        ],
+        "why": "R2 is distinct from R1. The reviewed ticket explicitly restricts coverage to R1 for E and excludes every other request. Other approvals were outside the evidence.",
+        "bindings": {
+          "subject": "Ticket coverage for R2 on E",
+          "activity": "R2 update of E",
+          "approvalSource": "reviewed R1-only ticket"
+        },
+        "window": [
+          "2026-11-02T10:00:00Z",
+          "2026-11-02T10:30:00Z"
+        ]
+      },
+      {
+        "q": "handoff",
+        "from": 7,
+        "answer": "yes",
+        "refs": [
+          "B1",
+          "B2",
+          "B3",
+          "B4"
+        ],
+        "why": "Initial assessment, steps 1 through 7 with their scoped sources, windows and evidence references. Steps 1–3 support handling. Steps 4–6 distinguish abort, commit and reversal. Step 7 excludes R2 only from the reviewed ticket. Other authorization remains unassessed. No prior revisions or closure finding. Recheck dependent findings if evidence changes.",
+        "bindings": {
+          "subject": "B Queue rollback and retry"
+        },
+        "window": [
+          "2026-11-02T10:00:00Z",
+          "2026-11-02T10:30:00Z"
+        ],
+        "also": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      }
+    ],
+    "claims": [
+      {
+        "answer": "yes",
+        "refs": [
+          "B1",
+          "B2"
+        ],
+        "why": "P logged R1 as accepted for processing and later recorded its abort.",
+        "step": 3,
+        "gap": ""
+      },
+      {
+        "answer": "no",
+        "refs": [
+          "B1",
+          "B2"
+        ],
+        "why": "R1 aborted before commit.",
+        "step": 4,
+        "gap": ""
+      },
+      {
+        "answer": "yes",
+        "refs": [
+          "B1",
+          "B2"
+        ],
+        "why": "The authoritative ledger records R2 committing revision 3 at 10:05.",
+        "step": 5,
+        "gap": ""
+      },
+      {
+        "answer": "yes",
+        "refs": [
+          "B2",
+          "B3"
+        ],
+        "why": "R3 restored revision 2 at 10:10 after R2 committed revision 3.",
+        "step": 6,
+        "gap": ""
+      },
+      {
+        "answer": "no",
+        "refs": [
+          "B1",
+          "B4"
+        ],
+        "why": "The ticket explicitly covers R1 alone, regardless of the shared batch.",
+        "step": 7,
+        "gap": ""
+      }
+    ]
+  },
+  {
+    "id": "C",
+    "steps": [
+      {
+        "q": "Q5",
+        "from": 0,
+        "answer": "yes",
+        "refs": [
+          "C1"
+        ],
+        "why": "M’s signed ledger contains a delivery entry naming T1 and J revision 2. Roster membership alone would not establish it.",
+        "bindings": {
+          "subject": "T1 delivery record for J revision 2",
+          "messageId": "J revision 2",
+          "mailboxId": "T1"
+        },
+        "window": [
+          "2026-11-03T11:00:00Z",
+          "2026-11-03T11:30:00Z"
+        ]
+      },
+      {
+        "q": "stage",
+        "from": 1,
+        "answer": "yes",
+        "refs": [
+          "C1"
+        ],
+        "why": "The signed service delivery ledger identifies the exact J revision 2 delivery transaction to T1 as delivered. No claim about parts follows.",
+        "bindings": {
+          "subject": "T1 receipt of J revision 2",
+          "transactionId": "M distribution D, J revision 2 to T1",
+          "revisionId": "J revision 2",
+          "stageId": "delivery into T1",
+          "registerId": "M signed delivery ledger"
+        },
+        "window": [
+          "2026-11-03T11:00:00Z",
+          "2026-11-03T11:30:00Z"
+        ]
+      },
+      {
+        "q": "stage",
+        "from": 1,
+        "answer": "yes",
+        "refs": [
+          "C1"
+        ],
+        "why": "T2 has its own delivery result in M’s signed ledger for J revision 2, independent of the inference for T1.",
+        "bindings": {
+          "subject": "T2 receipt of J revision 2",
+          "transactionId": "M distribution D, J revision 2 to T2",
+          "revisionId": "J revision 2",
+          "stageId": "delivery into T2",
+          "registerId": "M signed delivery ledger"
+        },
+        "window": [
+          "2026-11-03T11:00:00Z",
+          "2026-11-03T11:30:00Z"
+        ]
+      },
+      {
+        "q": "stage",
+        "from": 1,
+        "answer": "no",
+        "refs": [
+          "C1",
+          "C2"
+        ],
+        "why": "The roster identifies T3 as an intended destination. Complete authoritative T3 history shows quarantine before delivery and expressly excludes that stage.",
+        "bindings": {
+          "subject": "T3 receipt of J revision 2",
+          "transactionId": "M distribution D, J revision 2 to T3",
+          "revisionId": "J revision 2",
+          "stageId": "delivery into T3",
+          "registerId": "T3 complete end-to-end history"
+        },
+        "window": [
+          "2026-11-03T11:00:00Z",
+          "2026-11-03T11:30:00Z"
+        ]
+      },
+      {
+        "q": "stage",
+        "from": 1,
+        "answer": "unknown",
+        "refs": [
+          "C1",
+          "C2",
+          "C3"
+        ],
+        "why": "The T4 transaction reached queue acceptance. The archival outage removes later history, and the dashboard repeats that one entry. Delivery and non-delivery both remain possible.",
+        "bindings": {
+          "subject": "T4 receipt of J revision 2",
+          "transactionId": "M distribution D, J revision 2 to T4",
+          "revisionId": "J revision 2",
+          "stageId": "delivery into T4",
+          "registerId": "T4 surviving queue record and derived dashboard"
+        },
+        "window": [
+          "2026-11-03T11:00:00Z",
+          "2026-11-03T11:30:00Z"
+        ]
+      },
+      {
+        "q": "inventory",
+        "from": 1,
+        "answer": "unknown",
+        "refs": [
+          "C1",
+          "C2",
+          "C3"
+        ],
+        "why": "D contains exactly four distinct recipients. Steps 2–5 establish T1 and T2 delivered, T3 excluded, and T4 unresolved. The roster itself is intact.",
+        "bindings": {
+          "subject": "J revision 2 roster outcomes",
+          "populationId": "D",
+          "inclusionRule": "each of T1, T2, T3, T4 exactly once",
+          "disposition": "established delivery or non-delivery of J revision 2",
+          "sourceId": "D, M delivery ledger, T3 history and T4 queue lineage"
+        },
+        "window": [
+          "2026-11-03T11:00:00Z",
+          "2026-11-03T11:30:00Z"
+        ],
+        "also": [
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "q": "sufficiency",
+        "from": 6,
+        "answer": "no",
+        "refs": [
+          "C1",
+          "C2",
+          "C3"
+        ],
+        "why": "A known negative for T3 satisfies the test. T4 demonstrably lacks either disposition in this fixed snapshot, so the all-member requirement fails without deciding T4 delivery.",
+        "bindings": {
+          "subject": "Complete evidence for all D members",
+          "snapshotId": "C1 through C3",
+          "requiredSet": "T1, T2, T3, T4",
+          "requirement": "known positive or negative J revision 2 delivery outcome for each mailbox"
+        },
+        "window": [
+          "2026-11-03T11:00:00Z",
+          "2026-11-03T11:30:00Z"
+        ],
+        "also": [
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "q": "handoff",
+        "from": 7,
+        "answer": "yes",
+        "refs": [
+          "C1",
+          "C2",
+          "C3"
+        ],
+        "why": "Initial assessment, steps 1 through 7 with their scoped sources, windows and evidence references. Step 1 locates the entry. Steps 2–5 distinguish two deliveries, one quarantine and unresolved T4. Steps 6–7 retain the T4 gap and failed completeness test. No message contents or parts were inferred. No prior revisions or closure finding. Recheck dependent findings if evidence changes.",
+        "bindings": {
+          "subject": "C The missing fourth recipient"
+        },
+        "window": [
+          "2026-11-03T11:00:00Z",
+          "2026-11-03T11:30:00Z"
+        ],
+        "also": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      }
+    ],
+    "claims": [
+      {
+        "answer": "yes",
+        "refs": [
+          "C1"
+        ],
+        "why": "M’s signed ledger records delivery of this revision to T1.",
+        "step": 2,
+        "gap": ""
+      },
+      {
+        "answer": "yes",
+        "refs": [
+          "C1"
+        ],
+        "why": "M’s signed ledger separately records delivery of this revision to T2.",
+        "step": 3,
+        "gap": ""
+      },
+      {
+        "answer": "no",
+        "refs": [
+          "C1",
+          "C2"
+        ],
+        "why": "Complete T3 history rules out delivery following quarantine.",
+        "step": 4,
+        "gap": ""
+      },
+      {
+        "answer": "unknown",
+        "refs": [
+          "C1",
+          "C2",
+          "C3"
+        ],
+        "why": "Only acceptance survives, displayed twice from the same queue record.",
+        "step": 5,
+        "gap": ""
+      },
+      {
+        "answer": "no",
+        "refs": [
+          "C1",
+          "C2",
+          "C3"
+        ],
+        "why": "T4 has no supported disposition in this snapshot. T3 has a supported negative.",
+        "step": 7,
+        "gap": ""
+      }
+    ]
+  },
+  {
+    "id": "D",
+    "steps": [
+      {
+        "q": "Q7",
+        "from": 0,
+        "answer": "yes",
+        "refs": [
+          "D1"
+        ],
+        "why": "The signed file inventory identifies F version 5 on Pine at 12:02.",
+        "bindings": {
+          "subject": "F v5 on Pine",
+          "fileId": "F v5",
+          "systemId": "Pine"
+        },
+        "window": [
+          "2026-11-04T12:00:00Z",
+          "2026-11-04T12:20:00Z"
+        ]
+      },
+      {
+        "q": "Q86",
+        "from": 1,
+        "answer": "yes",
+        "refs": [
+          "D1"
+        ],
+        "why": "The complete signed inventory binds the file version to Pine. The following audit on that host matches the identifiers and raises no presence contradiction.",
+        "bindings": {
+          "subject": "F v5 on Pine",
+          "fileId": "F v5",
+          "systemId": "Pine"
+        },
+        "window": [
+          "2026-11-04T12:00:00Z",
+          "2026-11-04T12:20:00Z"
+        ]
+      },
+      {
+        "q": "reconciled",
+        "from": 2,
+        "answer": "yes",
+        "refs": [
+          "D1"
+        ],
+        "why": "Inventory at 12:02 and an independent open at 12:03 with matching journal identifiers establish local presence. Neither requires executable use.",
+        "bindings": {
+          "subject": "F v5 on Pine",
+          "claimId": "F v5 was present",
+          "evidenceSet": "D1",
+          "scopeId": "Pine signed inventory, application audit and host identifiers"
+        },
+        "window": [
+          "2026-11-04T12:00:00Z",
+          "2026-11-04T12:20:00Z"
+        ]
+      },
+      {
+        "q": "use",
+        "from": 2,
+        "answer": "yes",
+        "refs": [
+          "D1",
+          "D2"
+        ],
+        "why": "The independent application audit records the completed data open at 12:03. Signed process and object identifiers match the host journal. The host ledger confirms V as viewer.",
+        "bindings": {
+          "subject": "V opening F v5 as data",
+          "fileVersion": "F v5",
+          "systemId": "Pine",
+          "processId": "V",
+          "operation": "open as document"
+        },
+        "window": [
+          "2026-11-04T12:00:00Z",
+          "2026-11-04T12:20:00Z"
+        ]
+      },
+      {
+        "q": "operator",
+        "from": 4,
+        "answer": "unknown",
+        "refs": [
+          "D1",
+          "D2",
+          "D3"
+        ],
+        "why": "The audit names V. No independent operator record distinguishes a particular human or establishes an unattended open.",
+        "bindings": {
+          "subject": "Initiation of the V document open",
+          "operationId": "12:03 open of F v5 by V",
+          "systemId": "Pine",
+          "operatorBasis": "independent operator attribution for that open"
+        },
+        "window": [
+          "2026-11-04T12:00:00Z",
+          "2026-11-04T12:20:00Z"
+        ]
+      },
+      {
+        "q": "sufficiency",
+        "from": 5,
+        "answer": "no",
+        "refs": [
+          "D1",
+          "D2",
+          "D3"
+        ],
+        "why": "The inspected records identify only the process for this open. D3 explicitly records no independent operator evidence, so identification fails even though human involvement remains unresolved.",
+        "bindings": {
+          "subject": "Evidence identifying the initiator",
+          "snapshotId": "D1 through D3",
+          "requiredSet": "V open of F v5 at 12:03 on Pine",
+          "requirement": "independent evidence identifying the individual who initiated this operation"
+        },
+        "window": [
+          "2026-11-04T12:00:00Z",
+          "2026-11-04T12:20:00Z"
+        ]
+      },
+      {
+        "q": "Q2",
+        "from": 1,
+        "answer": "yes",
+        "refs": [
+          "D1",
+          "D2"
+        ],
+        "why": "The independent audit names the viewer. The verified process ledger records V running on Pine. This asks only about V.",
+        "bindings": {
+          "subject": "Viewer process V on Pine",
+          "hostId": "Pine",
+          "processId": "V"
+        },
+        "window": [
+          "2026-11-04T12:00:00Z",
+          "2026-11-04T12:20:00Z"
+        ]
+      },
+      {
+        "q": "Q156",
+        "from": 7,
+        "answer": "yes",
+        "refs": [
+          "D1",
+          "D2"
+        ],
+        "why": "Pine’s verified ledger identifies the executing viewer and the signed audit identifiers match the host journal. The heuristic does not dispute that V ran.",
+        "bindings": {
+          "subject": "Viewer process V on Pine",
+          "hostId": "Pine",
+          "processId": "V"
+        },
+        "window": [
+          "2026-11-04T12:00:00Z",
+          "2026-11-04T12:20:00Z"
+        ]
+      },
+      {
+        "q": "Q214",
+        "from": 8,
+        "answer": "yes",
+        "refs": [
+          "D1",
+          "D2",
+          "D3"
+        ],
+        "why": "Test the viewer hypothesis by requiring a signed data-open record tied to V and F v5 with no executable load of F. The 12:03 audit and complete load trace meet the test. L conflates the two modes.",
+        "bindings": {
+          "subject": "Viewer process V on Pine",
+          "hostId": "Pine",
+          "processId": "V"
+        },
+        "window": [
+          "2026-11-04T12:00:00Z",
+          "2026-11-04T12:20:00Z"
+        ],
+        "also": [
+          4
+        ]
+      },
+      {
+        "q": "Q268",
+        "from": 9,
+        "answer": "yes",
+        "refs": [
+          "D1",
+          "D2",
+          "D3"
+        ],
+        "why": "Within 12:00–12:20 UTC on Pine, include V, F v5, the 12:03 data open and both presentations of L. Exclude loading F as code by the complete image audit. Retain the unknown operator. Scope is confined to this open and its alerts.",
+        "bindings": {
+          "subject": "Viewer process V on Pine",
+          "hostId": "Pine",
+          "processId": "V"
+        },
+        "window": [
+          "2026-11-04T12:00:00Z",
+          "2026-11-04T12:20:00Z"
+        ],
+        "also": [
+          4,
+          5
+        ]
+      },
+      {
+        "q": "Q348",
+        "from": 10,
+        "answer": "yes",
+        "refs": [
+          "D1",
+          "D2"
+        ],
+        "why": "The independent application audit records the 12:03 data open. Its signed object and process identifiers match Pine’s journal, and the verified host process ledger identifies V as the viewer. This supports the viewer link only.",
+        "bindings": {
+          "subject": "Viewer process V on Pine",
+          "hostId": "Pine",
+          "processId": "V"
+        },
+        "window": [
+          "2026-11-04T12:00:00Z",
+          "2026-11-04T12:20:00Z"
+        ],
+        "also": [
+          4,
+          8
+        ]
+      },
+      {
+        "q": "inventory",
+        "from": 11,
+        "answer": "yes",
+        "refs": [
+          "D3"
+        ],
+        "why": "The two specified displays have known origin dispositions. Each repeats the single original heuristic from L. Counting displays separately preserves both observations of the UI without duplicating the underlying alarm.",
+        "bindings": {
+          "subject": "Provenance of the two screens",
+          "populationId": "two screens in D3",
+          "inclusionRule": "each displayed alert for this open in D3 once",
+          "disposition": "identify the original detector observation behind each screen",
+          "sourceId": "D3 screen lineage"
+        },
+        "window": [
+          "2026-11-04T12:00:00Z",
+          "2026-11-04T12:20:00Z"
+        ]
+      },
+      {
+        "q": "sufficiency",
+        "from": 12,
+        "answer": "no",
+        "refs": [
+          "D3"
+        ],
+        "why": "For this pair, each display would need an independently originating observation. Both inherit the same L heuristic and neither observes image loads. Only one origin exists.",
+        "bindings": {
+          "subject": "Independence of the alert pair",
+          "snapshotId": "D3",
+          "requiredSet": "the two screens described in D3",
+          "requirement": "a distinct independently originating observation behind each screen"
+        },
+        "window": [
+          "2026-11-04T12:00:00Z",
+          "2026-11-04T12:20:00Z"
+        ]
+      },
+      {
+        "q": "reconciled",
+        "from": 7,
+        "answer": "no",
+        "refs": [
+          "D1",
+          "D2",
+          "D3"
+        ],
+        "why": "V ran and opened data. The complete authoritative image-load audit excludes executable use of F v5 in every Pine process for the whole interval. Both contrary screens derive from the same heuristic without image observations.",
+        "bindings": {
+          "subject": "F v5 as executable code on Pine",
+          "claimId": "F v5 executed on Pine",
+          "evidenceSet": "D1 D2 D3",
+          "scopeId": "all processes on Pine, complete image-load audit and the two L screens"
+        },
+        "window": [
+          "2026-11-04T12:00:00Z",
+          "2026-11-04T12:20:00Z"
+        ],
+        "also": [
+          4,
+          8,
+          11,
+          12,
+          13
+        ]
+      },
+      {
+        "q": "handoff",
+        "from": 14,
+        "answer": "yes",
+        "refs": [
+          "D1",
+          "D2",
+          "D3"
+        ],
+        "why": "Initial assessment, steps 1 through 14 with their scoped sources, windows and evidence references. Steps 1–4 establish presence and a data open. Steps 5–6 retain the unknown initiator and failed evidence test. Steps 7–11 distinguish V from F. Steps 12–13 count one alarm origin, and step 14 excludes executable use on Pine. No prior revisions or closure finding. Recheck dependent findings if evidence changes.",
+        "bindings": {
+          "subject": "D Two copies of one alarm"
+        },
+        "window": [
+          "2026-11-04T12:00:00Z",
+          "2026-11-04T12:20:00Z"
+        ],
+        "also": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ]
+      }
+    ],
+    "claims": [
+      {
+        "answer": "yes",
+        "refs": [
+          "D1"
+        ],
+        "why": "Inventory and the subsequent independent open confirm presence.",
+        "step": 3,
+        "gap": ""
+      },
+      {
+        "answer": "yes",
+        "refs": [
+          "D1",
+          "D2"
+        ],
+        "why": "The application audit and host identifiers tie the document open to V.",
+        "step": 4,
+        "gap": ""
+      },
+      {
+        "answer": "no",
+        "refs": [
+          "D1",
+          "D2",
+          "D3"
+        ],
+        "why": "The full image-load trace excludes F v5 as code. The heuristic misinterprets the document open.",
+        "step": 14,
+        "gap": ""
+      },
+      {
+        "answer": "no",
+        "refs": [
+          "D1",
+          "D2",
+          "D3"
+        ],
+        "why": "The snapshot explicitly lacks independent operator evidence. Whether a person initiated the open remains unknown.",
+        "step": 6,
+        "gap": ""
+      },
+      {
+        "answer": "no",
+        "refs": [
+          "D3"
+        ],
+        "why": "Both screens reproduce a single observation from L.",
+        "step": 13,
+        "gap": ""
+      }
+    ]
+  },
+  {
+    "id": "J",
+    "steps": [
+      {
+        "q": "Q3",
+        "from": 0,
+        "answer": "yes",
+        "refs": [
+          "J4"
+        ],
+        "why": "Birch records finishing its F3 send to C4 at 08:07:30Z. The observation covers the server side only.",
+        "bindings": {
+          "subject": "Birch F3 transfer to C4",
+          "sourceEndpoint": "Birch",
+          "destinationEndpoint": "C4",
+          "communicationId": "F3 send completed at 08:07:30Z"
+        },
+        "window": [
+          "2026-04-09T08:00:00Z",
+          "2026-04-09T08:30:00Z"
+        ]
+      },
+      {
+        "q": "Q2",
+        "from": 1,
+        "answer": "unknown",
+        "refs": [
+          "J1",
+          "J3"
+        ],
+        "why": "The destination C4 is bound to L9 and credited with a local write. No process instance identifier or complete execution history is supplied. The local write warrants checking which process ran the sync on L9. Client attribution alone cannot resolve a specific runtime record.",
+        "bindings": {
+          "subject": "C4 client execution on L9",
+          "hostId": "L9",
+          "processId": "C4 sync client, runtime instance unresolved"
+        },
+        "window": [
+          "2026-04-09T08:00:00Z",
+          "2026-04-09T08:30:00Z"
+        ]
+      },
+      {
+        "q": "Q1",
+        "from": 1,
+        "answer": "unknown",
+        "refs": [
+          "J1",
+          "J2"
+        ],
+        "why": "The queue identifies the client, but the operator sign-in record expired. No assignee identity or sign-in for this sync can be resolved from the supplied records.",
+        "bindings": {
+          "subject": "Operator identity for the C4 sync",
+          "principalId": "L9 assignee, identity unresolved",
+          "identityAction": "operator sign-in associated with this C4 sync"
+        },
+        "window": [
+          "2026-04-09T08:00:00Z",
+          "2026-04-09T08:30:00Z"
+        ]
+      },
+      {
+        "q": "reconciled",
+        "from": 2,
+        "answer": "yes",
+        "refs": [
+          "J1",
+          "J2",
+          "J3",
+          "J5"
+        ],
+        "why": "L9’s completed local write identifies C4 and F2 at 08:05:42Z. The same client is bound to L9. This UTC instant precedes the recorded 08:09:10Z pause and the journal gap. The queue records intent only.",
+        "bindings": {
+          "subject": "C4 local F2 write to L9",
+          "claimId": "C4 completed the F2 write strictly before the pause",
+          "evidenceSet": "J1 J2 J3 J5",
+          "scopeId": "L9 local writes by C4 before the 08:09:10Z administrator pause"
+        },
+        "window": [
+          "2026-04-09T08:00:00Z",
+          "2026-04-09T08:09:10Z"
+        ]
+      },
+      {
+        "q": "reconciled",
+        "from": 2,
+        "answer": "no",
+        "refs": [
+          "J1",
+          "J2",
+          "J3",
+          "J4",
+          "J5"
+        ],
+        "why": "Check the opposite direction independently. Birch’s complete server ledger excludes every C4 upload for this interval. Queue entries, local writes and the outbound F3 send do not conflict with that exclusion.",
+        "bindings": {
+          "subject": "Files uploaded from C4 to Birch",
+          "claimId": "C4 uploaded one or more files to Birch",
+          "evidenceSet": "J1 J2 J3 J4 J5",
+          "scopeId": "Birch complete server ledger, C4 to Birch only, all files"
+        },
+        "window": [
+          "2026-04-09T08:00:00Z",
+          "2026-04-09T08:30:00Z"
+        ]
+      },
+      {
+        "q": "received",
+        "from": 1,
+        "answer": "unknown",
+        "refs": [
+          "J1",
+          "J2",
+          "J3",
+          "J4",
+          "J5"
+        ],
+        "why": "The intended F3 transfer and server send are identified, but Birch has no local-write receipt. L9’s 08:06–08:15 journal gap spans the send. A pause does not settle the earlier local outcome.",
+        "bindings": {
+          "subject": "Saving the C4 transfer of F3 to disk",
+          "contentId": "F3 queued at 08:04Z",
+          "destinationId": "L9 local disk via C4",
+          "transferId": "Birch F3 send to C4 completed 08:07:30Z"
+        },
+        "window": [
+          "2026-04-09T08:00:00Z",
+          "2026-04-09T08:30:00Z"
+        ]
+      },
+      {
+        "q": "reconciled",
+        "from": 2,
+        "answer": "no",
+        "refs": [
+          "J2",
+          "J4",
+          "J5"
+        ],
+        "why": "For this queued F3 transfer to C4, Birch finished at 08:07:30Z. The administrator paused C4 at 08:09:10Z on the same UTC timeline. That completion precedes the cutoff, with no later resume in the complete ledger.",
+        "bindings": {
+          "subject": "Birch completion of the specified F3 send",
+          "claimId": "Birch finished the F3 send strictly after the C4 pause",
+          "evidenceSet": "J2 J4 J5",
+          "scopeId": "the J4 transfer, after 08:09:10Z only"
+        },
+        "window": [
+          "2026-04-09T08:09:10Z",
+          "2026-04-09T08:30:00Z"
+        ],
+        "also": [
+          1
+        ]
+      },
+      {
+        "q": "reconciled",
+        "from": 3,
+        "answer": "unknown",
+        "refs": [
+          "J1",
+          "J2",
+          "J3",
+          "J5"
+        ],
+        "why": "The device ledger and local write identify C4 on L9. Operator sign-in expired, and the later administrative pause does not identify the initiator. Assignment, another user and unattended sync are not distinguished.",
+        "bindings": {
+          "subject": "Initiator of the C4 sync on L9",
+          "claimId": "L9 assignee initiated the sync",
+          "evidenceSet": "J1 J2 J3 J5",
+          "scopeId": "operator evidence for the sync of F2 and F3 on C4"
+        },
+        "window": [
+          "2026-04-09T08:00:00Z",
+          "2026-04-09T08:30:00Z"
+        ],
+        "also": [
+          2
+        ]
+      },
+      {
+        "q": "handoff",
+        "from": 8,
+        "answer": "yes",
+        "refs": [
+          "J1",
+          "J2",
+          "J3",
+          "J4",
+          "J5"
+        ],
+        "why": "Initial assessment, steps 1 through 8 with their scoped sources, windows and evidence references. Steps 1–3 locate the send and retain unresolved process and sign-in records. Steps 4–7 establish the F2 write, exclude upload and late completion for the named send, and leave F3 storage open. Step 8 retains the unknown initiator. No prior revisions or closure finding. Recheck dependent findings if evidence changes.",
+        "bindings": {
+          "subject": "J Unexpected use of the Birch sync client"
+        },
+        "window": [
+          "2026-04-09T08:00:00Z",
+          "2026-04-09T08:30:00Z"
+        ],
+        "also": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      }
+    ],
+    "claims": [
+      {
+        "answer": "yes",
+        "refs": [
+          "J1",
+          "J2",
+          "J3",
+          "J5"
+        ],
+        "why": "The C4 write completed on L9 at 08:05:42Z, before the 08:09:10Z pause.",
+        "step": 4,
+        "gap": ""
+      },
+      {
+        "answer": "no",
+        "refs": [
+          "J1",
+          "J2",
+          "J3",
+          "J4",
+          "J5"
+        ],
+        "why": "The complete server ledger excludes C4 uploads in the window.",
+        "step": 5,
+        "gap": ""
+      },
+      {
+        "answer": "unknown",
+        "refs": [
+          "J1",
+          "J2",
+          "J3",
+          "J4",
+          "J5"
+        ],
+        "why": "The journal gap spans the server send. No local F3 receipt is available.",
+        "step": 6,
+        "gap": ""
+      },
+      {
+        "answer": "no",
+        "refs": [
+          "J2",
+          "J4",
+          "J5"
+        ],
+        "why": "The specified send finished at 08:07:30Z, before the pause.",
+        "step": 7,
+        "gap": ""
+      },
+      {
+        "answer": "unknown",
+        "refs": [
+          "J1",
+          "J2",
+          "J3",
+          "J5"
+        ],
+        "why": "Client-to-device binding and a later administrator action cannot establish who initiated sync.",
+        "step": 8,
+        "gap": ""
+      }
+    ]
+  },
+  {
+    "id": "L",
+    "steps": [
+      {
+        "q": "Q6",
+        "from": 0,
+        "answer": "yes",
+        "refs": [
+          "L2",
+          "L3"
+        ],
+        "why": "The reserve service returned a rejection at 19:06:02Z for the retention service’s 19:06 request on R. This predates the missing operation log segment.",
+        "bindings": {
+          "subject": "Handling of the 19:06 R deletion request",
+          "applicationId": "reserve region object service",
+          "requestId": "retention service request to delete R at 19:06Z"
+        },
+        "window": [
+          "2026-06-22T19:00:00Z",
+          "2026-06-22T20:00:00Z"
+        ]
+      },
+      {
+        "q": "commit",
+        "from": 1,
+        "answer": "no",
+        "refs": [
+          "L2",
+          "L3"
+        ],
+        "why": "The rejection is explicit and outside the gap. This particular request did not commit deletion. A different successful operation remains possible.",
+        "bindings": {
+          "subject": "Outcome of the 19:06 R deletion request",
+          "operationId": "retention request at 19:06Z",
+          "objectId": "A7 reserve R",
+          "changeId": "delete R"
+        },
+        "window": [
+          "2026-06-22T19:00:00Z",
+          "2026-06-22T20:00:00Z"
+        ]
+      },
+      {
+        "q": "Q1",
+        "from": 1,
+        "answer": "unknown",
+        "refs": [
+          "L2",
+          "L3",
+          "L4"
+        ],
+        "why": "The rejection identifies a candidate service principal to check for the later deletion. For the successful deletion, the relevant log is lost and the caller cannot be resolved from any retained record.",
+        "bindings": {
+          "subject": "Caller identity on the successful R deletion",
+          "principalId": "retention service",
+          "identityAction": "identification as the calling principal on successful R deletion"
+        },
+        "window": [
+          "2026-06-22T19:10:00Z",
+          "2026-06-22T19:39:59Z"
+        ],
+        "also": [
+          2
+        ]
+      },
+      {
+        "q": "reconciled",
+        "from": 3,
+        "answer": "yes",
+        "refs": [
+          "L1",
+          "L2",
+          "L3",
+          "L4"
+        ],
+        "why": "R existed at 19:01Z and was absent from the full 19:40Z inventory. Only successful deletion causes disappearance. Complete records exclude success outside the gap, including the rejected request. Together these observations force a success during the gap without identifying its caller.",
+        "bindings": {
+          "subject": "A7 reserve object R",
+          "claimId": "R was successfully deleted during the lost log interval",
+          "evidenceSet": "L1 L2 L3 L4",
+          "scopeId": "reserve R only, gap inclusive, bounded by inventories and complete outside records"
+        },
+        "window": [
+          "2026-06-22T19:10:00Z",
+          "2026-06-22T19:39:59Z"
+        ],
+        "also": [
+          2
+        ]
+      },
+      {
+        "q": "reconciled",
+        "from": 3,
+        "answer": "unknown",
+        "refs": [
+          "L1",
+          "L2",
+          "L3",
+          "L4"
+        ],
+        "why": "The forced deletion interval from step 4 includes possibilities before and at or after 19:25Z. The rejected operation supplies no earlier success, and neither inventory fixes the time more closely.",
+        "bindings": {
+          "subject": "A7 reserve object R before the cutoff",
+          "claimId": "R was deleted strictly before 19:25:00Z",
+          "evidenceSet": "L1 L2 L3 L4",
+          "scopeId": "R only, strict 19:25Z upper bound"
+        },
+        "window": [
+          "2026-06-22T19:00:00Z",
+          "2026-06-22T19:25:00Z"
+        ],
+        "also": [
+          2,
+          4
+        ]
+      },
+      {
+        "q": "reconciled",
+        "from": 3,
+        "answer": "unknown",
+        "refs": [
+          "L1",
+          "L2",
+          "L3",
+          "L4"
+        ],
+        "why": "The successful deletion is established independently, but the only request naming the retention service failed. No caller evidence for the successful deletion distinguishes a retry by that service from another caller.",
+        "bindings": {
+          "subject": "Successful R deletion by the retention service",
+          "claimId": "Retention service performed the successful deletion of R",
+          "evidenceSet": "L1 L2 L3 L4",
+          "scopeId": "reserve R, successful operation during the gap, caller evidence"
+        },
+        "window": [
+          "2026-06-22T19:10:00Z",
+          "2026-06-22T19:39:59Z"
+        ],
+        "also": [
+          2,
+          4
+        ]
+      },
+      {
+        "q": "reconciled",
+        "from": 3,
+        "answer": "no",
+        "refs": [
+          "L1",
+          "L4",
+          "L5"
+        ],
+        "why": "The unexplained deletion raises a separate scope question for the other A7 copy, P. Its own primary log supplies the independent test. It covers the entire interval and excludes success. P is also present at 19:40Z. R’s disappearance has no effect on P.",
+        "bindings": {
+          "subject": "A7 primary object P",
+          "claimId": "P was successfully deleted",
+          "evidenceSet": "L1 L4 L5",
+          "scopeId": "primary P only, complete primary log and inventories"
+        },
+        "window": [
+          "2026-06-22T19:00:00Z",
+          "2026-06-22T20:00:00Z"
+        ]
+      },
+      {
+        "q": "commit",
+        "from": 1,
+        "answer": "yes",
+        "refs": [
+          "L1",
+          "L4",
+          "L5"
+        ],
+        "why": "The recovery operation is separate from the rejected deletion. Completion at 19:47Z records the actual new object S copied from P. The full inventory first cited as missing R is at 19:40Z, strictly earlier on the same UTC timeline.",
+        "bindings": {
+          "subject": "Recovery service creation of S after the missing-R inventory",
+          "operationId": "recovery service copy from P at 19:47Z",
+          "objectId": "A7 new reserve object S",
+          "changeId": "create S from P strictly after the 19:40Z missing-R inventory"
+        },
+        "window": [
+          "2026-06-22T19:40:00Z",
+          "2026-06-22T20:00:00Z"
+        ],
+        "also": [
+          4,
+          7
+        ]
+      },
+      {
+        "q": "handoff",
+        "from": 8,
+        "answer": "yes",
+        "refs": [
+          "L1",
+          "L2",
+          "L3",
+          "L4",
+          "L5"
+        ],
+        "why": "Initial assessment, steps 1 through 8 with their scoped sources, windows and evidence references. Steps 1–3 distinguish the failed request and missing caller evidence. Steps 4–6 establish deletion in the gap while leaving its exact time and caller unknown. Steps 7–8 distinguish intact P and newly created S from absent R. No prior revisions or closure finding. Recheck dependent findings if evidence changes.",
+        "bindings": {
+          "subject": "L Missing copy of the Alder project archive"
+        },
+        "window": [
+          "2026-06-22T19:00:00Z",
+          "2026-06-22T20:00:00Z"
+        ],
+        "also": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      }
+    ],
+    "claims": [
+      {
+        "answer": "unknown",
+        "refs": [
+          "L1",
+          "L2",
+          "L3",
+          "L4"
+        ],
+        "why": "The possible deletion interval crosses 19:25Z.",
+        "step": 5,
+        "gap": ""
+      },
+      {
+        "answer": "yes",
+        "refs": [
+          "L1",
+          "L2",
+          "L3",
+          "L4"
+        ],
+        "why": "The two inventories, exclusive disappearance rule and complete records outside the gap require a deletion within it.",
+        "step": 4,
+        "gap": ""
+      },
+      {
+        "answer": "unknown",
+        "refs": [
+          "L1",
+          "L2",
+          "L3",
+          "L4"
+        ],
+        "why": "The known request failed. The successful operation has no retained caller identity.",
+        "step": 6,
+        "gap": ""
+      },
+      {
+        "answer": "no",
+        "refs": [
+          "L1",
+          "L4",
+          "L5"
+        ],
+        "why": "The complete primary log rules out deletion of P independently of R.",
+        "step": 7,
+        "gap": ""
+      },
+      {
+        "answer": "yes",
+        "refs": [
+          "L1",
+          "L4",
+          "L5"
+        ],
+        "why": "Recovery completed creation of S at 19:47Z, after the 19:40Z inventory.",
+        "step": 8,
+        "gap": ""
+      }
+    ]
+  }
+]

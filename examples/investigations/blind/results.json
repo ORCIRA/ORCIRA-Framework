@@ -1,0 +1,117 @@
+{
+  "original": {
+    "questions": 607,
+    "routes": 1922,
+    "primaryReach": 152,
+    "aliasedQuestions": 41,
+    "groups": 39,
+    "aliasedRoutes": 139,
+    "steps": 312,
+    "outcomes": {
+      "yes": 192,
+      "no": 31,
+      "unknown": 89
+    },
+    "selections": 292,
+    "parallel": 57,
+    "joins": 48,
+    "usedQuestions": 119,
+    "usedRoutes": 204,
+    "sharedQuestions": 72,
+    "sharedRoutes": 43,
+    "gapChecks": 46,
+    "previous": {
+      "partial": 12,
+      "open": 14,
+      "covered": 20
+    },
+    "outcomeControls": 294
+  },
+  "readers": {
+    "before": {
+      "version": "4.0.0-draft.1",
+      "histories": 12,
+      "visits": 81,
+      "claims": 60,
+      "sealed": 60,
+      "correct": 54,
+      "linked": 51,
+      "reviewed": 43,
+      "unlinked": 6,
+      "agreement": 30,
+      "both": 25
+    },
+    "repeat": {
+      "version": "4.0.0-draft.2",
+      "histories": 12,
+      "visits": 85,
+      "claims": 60,
+      "sealed": 54,
+      "correct": 60,
+      "linked": 60,
+      "reviewed": 55,
+      "unlinked": 0,
+      "agreement": 30,
+      "both": 30
+    },
+    "unseen": {
+      "version": "4.0.0-draft.2",
+      "histories": 6,
+      "visits": 46,
+      "claims": 30,
+      "sealed": 30,
+      "correct": 30,
+      "linked": 30,
+      "reviewed": 25,
+      "unlinked": 0,
+      "agreement": 15,
+      "both": 15
+    },
+    "retest": {
+      "version": "4.0.0-draft.3",
+      "histories": 10,
+      "visits": 90,
+      "claims": 50,
+      "sealed": 50,
+      "correct": 50,
+      "linked": 45,
+      "reviewed": 40,
+      "unlinked": 5,
+      "agreement": 25,
+      "both": 20
+    },
+    "confirmation": {
+      "version": "4.0.0-draft.4",
+      "histories": 4,
+      "visits": 35,
+      "claims": 20,
+      "sealed": 20,
+      "correct": 20,
+      "linked": 20,
+      "reviewed": 19,
+      "unlinked": 0,
+      "agreement": 10,
+      "both": 10
+    },
+    "transfer": {
+      "version": "4.0.0-draft.2",
+      "histories": 6,
+      "visits": 25,
+      "claims": 30,
+      "sealed": 30,
+      "correct": 30,
+      "linked": 15,
+      "reviewed": null,
+      "unlinked": 15,
+      "agreement": 15,
+      "both": 6
+    }
+  },
+  "latest": {
+    "id": "urn:orcira:core:investigation",
+    "version": "4.0.0-draft.4",
+    "artifact": "core.definition.json",
+    "sha256": "f7786cf3c612024599a1716d52095460f942eb30cdceeaa8a794f977efaf9314"
+  },
+  "reusedHistories": 18
+}

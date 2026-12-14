@@ -18,9 +18,14 @@ const pin = {
   sha256: createHash('sha256').update(content).digest('hex'),
 };
 const questions = new Map(core.questions.map(q => [q.id.split(':').at(-1), q]));
-const cases = ['mail', 'identity', 'cloud', 'endpoint', 'services']
+// Optional independent exercise batches supply every question, parent and binding.
+const independent = process.argv[6] === '--traces';
+const cases = independent ? JSON.parse(readFileSync(process.argv[5], 'utf8')) : ['mail', 'identity', 'cloud', 'endpoint', 'services']
   .flatMap(name => JSON.parse(readFileSync(process.argv[5] ? join(process.argv[5], name + '.json') : new URL(name + '.json', import.meta.url))));
-assert.deepEqual(cases.map(c => c.id), Array.from({ length: 20 }, (_, i) => String(i + 1).padStart(2, '0')));
+if (independent) {
+  assert.equal(new Set(cases.map(c => c.id)).size,cases.length);
+  for (const c of cases) assert(/^[a-z]+-[A-Z]$/.test(c.id));
+} else assert.deepEqual(cases.map(c => c.id), Array.from({ length: 20 }, (_, i) => String(i + 1).padStart(2, '0')));
 
 // One case can have several independent subject contexts. Reuse identifiers
 // within a case, never the parent question's answer or observation.
@@ -72,6 +77,7 @@ function bindings(c, step, q) {
     labels.identityAction = 'reject prompts P61 to P66 for B06';
   if (c.id === '13' && ['Q505','Q579'].includes(step.q)) labels.processId = 'S13';
   const overrides = step.bindings || {};
+  if (independent) assert.deepEqual(Object.keys(overrides).sort(), [...fields].sort());
   for (const k of Object.keys(overrides)) assert(fields.includes(k), 'Undeclared binding ' + k);
   Object.assign(labels, overrides);
   const primary = ['messageId','fileId','processId','communicationId','principalId','resourceId','requestId','objectId']
@@ -92,7 +98,7 @@ function buildRecord(c) {
   const [ , date, start, end ] = c.scope.match(/(\d{4}-\d\d-\d\d|\d\d May),? (\d\d:\d\d)–(\d\d:\d\d) UTC/);
   const day = date.endsWith('May') ? '2026-05-' + date.slice(0, 2) : date;
   const time = t => day + 'T' + t + ':00Z';
-  const window = { status: 'bounded', start: time(start), end: time(end) };
+  const window = c.interval ?? { status: 'bounded', start: time(start), end: time(end) };
   const lastTime = Math.max(Date.parse(window.end), ...c.steps.filter(s=>s.window).map(s=>Date.parse(s.window.end)));
   const id = name => 'urn:orcira:audit:' + c.id + ':' + pin.sha256 + ':' + name;
   const steps = c.steps.map((s, i) => ({ ...s, n: i + 1, question: questions.get(s.q), selections: [] }));
@@ -135,7 +141,10 @@ function buildRecord(c) {
     });
     const observation = add('Observation', 'observation-' + n, {
       statement:evidence, evidenceRefIds:[ref],
-      ...(s.proof ? { metadata:{ accounting:s.proof } } : {}),
+      ...(s.packetRefs || s.proof ? { metadata:{
+        ...(s.packetRefs ? { packetRefs:s.packetRefs } : {}),
+        ...(s.proof ? { accounting:s.proof } : {}),
+      } } : {}),
       method:'Retained scenario statement', independentlyVerified:false,
       eventTime:timeContext,
     });
@@ -196,7 +205,7 @@ console.log(JSON.stringify({ pin, results, validated:results.length, steps:resul
 
 // Counterfactual entry probes use the same observation, only a different start.
 // Keep them out of the twenty trajectories and the published coverage totals.
-if (core.version === '3.1.0-review.1' && process.argv[5]) {
+if (!independent && core.version === '3.1.0-review.1' && process.argv[5]) {
   const probes = [];
   for (const [caseId, q] of [['09','read'],['09','effective'],['18','service-effect']]) {
     const c = cases.find(t => t.id === caseId);

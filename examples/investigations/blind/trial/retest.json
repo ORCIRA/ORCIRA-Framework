@@ -1,0 +1,107 @@
+[
+  {
+    "id": "B",
+    "title": "Queue rollback and retry",
+    "window": [
+      "2026-11-02T10:00:00Z",
+      "2026-11-02T10:30:00Z"
+    ],
+    "evidence": {
+      "B1": "Payroll service P signed log records handling distinct update requests R1 at 10:01 and R2 at 10:04 for employee E. The two requests share batch label K. Both responses say accepted for processing.",
+      "B2": "P\u2019s complete authoritative transaction ledger identifies R1 as aborted before commit and R2 as committed at 10:05, changing E from revision 2 to 3.",
+      "B3": "Authoritative, complete payroll history shows revision 3 reversed at 10:10 by a separate operation R3 restoring revision 2. Both endpoint snapshots show 2.",
+      "B4": "The reviewed authorization ticket names E and R1 only, explicitly excluding any other request. No other authorization data is supplied."
+    },
+    "claims": [
+      "P handled R1.",
+      "R1 committed the update.",
+      "R2 committed the update.",
+      "The R2 change was reversed during the window.",
+      "The reviewed ticket covers R2."
+    ]
+  },
+  {
+    "id": "C",
+    "title": "The missing fourth recipient",
+    "window": [
+      "2026-11-03T11:00:00Z",
+      "2026-11-03T11:30:00Z"
+    ],
+    "evidence": {
+      "C1": "Mailbox service M's signed delivery ledger records delivery of bulletin J revision 2 to boxes T1 and T2. Distribution roster D lists exactly T1, T2, T3 and T4.",
+      "C2": "The authoritative complete end-to-end history for T3 shows quarantine before delivery and excludes delivery of J revision 2 to T3. For T4, only queue acceptance survived an archival outage.",
+      "C3": "The independent dashboard for T4 is a presentation of the same queue record. There is no retained body or part list for any copy."
+    },
+    "claims": [
+      "T1 received J revision 2.",
+      "T2 received J revision 2.",
+      "T3 received J revision 2.",
+      "T4 received J revision 2.",
+      "The delivery disposition is established for every roster member."
+    ]
+  },
+  {
+    "id": "D",
+    "title": "Two copies of one alarm",
+    "window": [
+      "2026-11-04T12:00:00Z",
+      "2026-11-04T12:20:00Z"
+    ],
+    "evidence": {
+      "D1": "Signed, complete file inventory identifies document F version 5 on host Pine at 12:02. Independent application audit records that viewer process V opened F v5 as data at 12:03. Its signed object and process identifiers match the host journal.",
+      "D2": "The verified host process ledger for Pine records V running as the viewer. A complete, authoritative image-load audit excludes F v5 being loaded as executable code in any process throughout the window.",
+      "D3": "Two alert screens repeat the same original heuristic from detector L, which equates opening a document with running it. They have no image-load observations. There is no independent operator record."
+    },
+    "claims": [
+      "F v5 was present on Pine.",
+      "V opened F v5 as a document.",
+      "F v5 ran as executable code on Pine.",
+      "Independent evidence identifies the human who initiated the open.",
+      "The two screens represent two independent observations."
+    ]
+  },
+  {
+    "id": "J",
+    "title": "Unexpected use of the Birch sync client",
+    "window": [
+      "2026-04-09T08:00:00Z",
+      "2026-04-09T08:30:00Z"
+    ],
+    "evidence": {
+      "J1": "Birch's device ledger binds client C4 to laptop L9 for the entire window. Its last operator sign-in record expired before collection.",
+      "J2": "2026-04-09T08:04:00Z Birch queued files F2 and F3 for C4. Queue entries record intended transfers only.",
+      "J3": "2026-04-09T08:05:42Z L9 recorded a completed local write of F2 by C4. Its file journal is missing from 2026-04-09T08:06:00Z through 2026-04-09T08:15:00Z.",
+      "J4": "2026-04-09T08:07:30Z Birch finished sending F3 to C4. The service keeps no receipt for local writes.",
+      "J5": "2026-04-09T08:09:10Z A workspace administrator paused C4. Birch's complete server ledger for this window contains no uploads from C4 and no subsequent resume."
+    },
+    "claims": [
+      "C4 wrote F2 to L9 before the administrator paused sync.",
+      "C4 uploaded at least one file to Birch during the window.",
+      "C4 saved F3 to disk on L9 during the window.",
+      "Birch finished sending F3 after the pause.",
+      "The person assigned to L9 initiated the sync."
+    ]
+  },
+  {
+    "id": "L",
+    "title": "Missing copy of the Alder project archive",
+    "window": [
+      "2026-06-22T19:00:00Z",
+      "2026-06-22T20:00:00Z"
+    ],
+    "evidence": {
+      "L1": "2026-06-22T19:01:00Z The cloud inventory lists two independent copies of archive A7, object P in the primary region and object R in the reserve region. An operation on either object leaves the other unchanged.",
+      "L2": "2026-06-22T19:06:00Z The retention service requested deletion of R. At 2026-06-22T19:06:02Z the reserve region rejected that request.",
+      "L3": "The reserve region lost its operation log from 2026-06-22T19:10:00Z through 2026-06-22T19:39:59Z. Complete records outside that gap show no successful deletion of R.",
+      "L4": "2026-06-22T19:40:00Z A full inventory found P present and R absent. Objects disappear only after a successful deletion. No record identifies the caller for a deletion during the gap.",
+      "L5": "2026-06-22T19:47:00Z The recovery service completed a copy of P into a new reserve object S. The primary region's complete log shows no successful deletion of P during the window."
+    },
+    "claims": [
+      "R was deleted before 2026-06-22T19:25:00Z.",
+      "A successful deletion of R occurred during the logging gap.",
+      "The retention service performed the successful deletion of R.",
+      "P was deleted during the window.",
+      "The recovery service created S after the inventory found R missing."
+    ]
+  }
+]

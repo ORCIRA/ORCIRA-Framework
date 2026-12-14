@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ORCIRA | Can two investigators reproduce the same findings?</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.5 system-ui,sans-serif;color:#142f42;background:#f0f4f6;font-variant-numeric:tabular-nums}
+main{max-width:970px;margin:auto;padding:35px 4% 70px}
+header{background:#102f45;color:white;padding:26px 32px;border-radius:15px}
+strong,small{color:#08645c;font-weight:650}
+header strong{color:#8de5d3;letter-spacing:.15em;font-size:.86em}
+header p{color:#c7dce7;max-width:68ch;margin-bottom:0}
+h1{font-size:clamp(1.8em,4vw,2.45em);line-height:1.11;letter-spacing:-.035em;margin:16px 0;max-width:23ch}
+h2,h3{letter-spacing:-.025em;margin:1em 0 .3em;line-height:1.2}
+h2{font-size:1.42em}h3{font-size:1.12em}
+p{margin:.42em 0 .8em}
+section,.case{border:1px solid #d5e2e7;background:white;border-radius:12px;margin:16px 0;padding:18px 23px}
+section h2:first-child{margin-top:0}
+article{border-top:1px solid #dce7ed;padding:12px 0}
+summary,select{cursor:pointer;color:#095b59;font-weight:620}
+select{font:inherit;padding:.45em;width:min(360px,100%);border-radius:6px}
+summary{padding:5px 0}details[open]>summary{margin-bottom:8px}
+.case>summary small{display:block;padding-left:20px;color:#526a77}
+.muted,footer{color:#4c6777;font-size:.92em}
+.caution{color:#904605;font-size:.9em}
+table{width:100%;border-collapse:collapse;margin:15px 0}
+th,td{text-align:right;padding:8px 5px;border-bottom:1px solid #dce7ed}
+th:first-child{text-align:left}
+thead{color:#496979;font-size:.88em}
+tbody tr:nth-child(5){background:#e6f6f3}
+footer,article{overflow-wrap:anywhere}
+@media(max-width:560px){main{padding:12px 10px 25px}header,section,.case{padding:15px}table{font-size:.79em}th,td{padding:8px 3px}td{white-space:nowrap}}
+@media print{body{font-size:9.8pt;line-height:1.36;background:white}main{padding:0}header{padding:18px 23px}h1{font-size:22pt;margin:10px 0}section{padding:12px 17px;margin:12px 0}p{margin:.4em 0}table{margin:6px 0}th,td{padding:5px 4px}.explore{display:none}header,section{break-inside:avoid}*{print-color-adjust:exact}}
+</style>
+<main>
+<header><strong>ORCIRA &nbsp; / &nbsp; CORE &nbsp; / &nbsp; 14 DEC 2026</strong>
+<h1>Can two investigators reproduce the same findings?</h1>
+<p>Both readers answered all ten claims correctly in the last two cases. One path still treated a service copying a file as a separate identity event. The other reader verified the copy directly from object history.</p>
+</header>
+<section>
+<h2>What the readers recorded</h2>
+<p>Each case has five claims and two independent submissions. Readers saw the fictional evidence and graph without an answer key or prescribed path. Each row counts both submissions.</p>
+<table><thead><tr><th>Exercise</th><th>Draft</th><th>Answer</th><th>Linked</th><th>Reviewed</th></tr></thead><tbody>@rows@</tbody></table>
+<p class="muted"><b>Answer</b> matches the adjudicated key. <b>Linked</b> also points to a real visit with the same answer. <b>Reviewed</b> counts links remaining after a narrower check for record-only findings and disputed entry assumptions. It is a reviewer judgment. The last row tests use outside cyber.</p>
+<p class="muted">Three original labels changed after two readers checked the wording. The first run scored 60/60 against the original key and the repeat scored 54/60. When one recipient’s delivery is unknown, the answer to “Do we know every outcome?” is <b>no</b>. Delivery itself remains <b>unknown</b>.</p>
+</section>
+<section>
+<h2>Two new questions, 28 new routes</h2>
+<p><strong>Does this evidence meet the stated requirement?</strong> A confirmed negative can satisfy a requirement for a known outcome. Missing records can leave delivery open.</p>
+<p><strong>Did this factor contribute to the measured change?</strong> A service slowdown alone cannot establish that one client caused it. Record the competing explanation and the evidence needed to distinguish them.</p>
+<p>Existing questions now cover the direct paths to approval, population checks, event review and object history. Every new route stays in Core. Vendor tools and Business actions are optional.</p>
+</section>
+<section>
+<h2>What still needs testing</h2>
+<p>All 20 original investigations replayed on draft 4.0.0-draft.4 with the same 312 assessments and 46 follow-up checks. The focused retest used five familiar cases. Its five missing links led to new routes for roster checks and object history. The last round repeated both affected cases. All readers used the same AI model. A human field trial and independent exchange remain open.</p>
+</section>
+<div class="explore">
+<h2>Inspect the evidence and paths</h2>
+<p>Open a case, then a finding or the complete visit list. The parent number shows where a parallel lead began. A handoff indexes the findings, including unknowns.</p>
+<label>Exercise &nbsp; <select id="round"><option value="all">All exercises</option>@nav@</select></label>
+@cases@
+</div>
+<footer>ORCIRA · Investigation draft 4.0.0-draft.4 · Local evaluation · SHA-256 @pin@</footer>
+</main>
+<script>
+const picker=document.querySelector('#round');
+picker.onchange=()=>document.querySelectorAll('.case').forEach(c=>c.hidden=picker.value!=='all'&&c.dataset.round!==picker.value);
+</script>
+</html>

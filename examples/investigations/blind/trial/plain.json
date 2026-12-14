@@ -1,0 +1,261 @@
+[
+  {
+    "id": "A",
+    "claims": [
+      {
+        "answer": "yes",
+        "refs": [
+          "A1"
+        ],
+        "why": "The signed journal records C1 committing on H/O v3 at 09:04."
+      },
+      {
+        "answer": "yes",
+        "refs": [
+          "A1"
+        ],
+        "why": "The effective policy allowed anonymous reads at 09:07."
+      },
+      {
+        "answer": "no",
+        "refs": [
+          "A1"
+        ],
+        "why": "C2 restored private access before 09:20."
+      },
+      {
+        "answer": "unknown",
+        "refs": [
+          "A1",
+          "A2"
+        ],
+        "why": "The only read export omits 09:06–09:10, inside the public interval."
+      },
+      {
+        "answer": "yes",
+        "refs": [
+          "A1",
+          "A3"
+        ],
+        "why": "The register explicitly covers C1 on H/O v3 at its commit time."
+      }
+    ]
+  },
+  {
+    "id": "B",
+    "claims": [
+      {
+        "answer": "yes",
+        "refs": [
+          "B1"
+        ],
+        "why": "P logged handling R1 at 10:01."
+      },
+      {
+        "answer": "no",
+        "refs": [
+          "B2"
+        ],
+        "why": "The transaction ledger records R1 aborting before commit."
+      },
+      {
+        "answer": "yes",
+        "refs": [
+          "B2"
+        ],
+        "why": "R2 committed revision 3 at 10:05."
+      },
+      {
+        "answer": "yes",
+        "refs": [
+          "B2",
+          "B3"
+        ],
+        "why": "R3 reversed the revision created by R2 at 10:10, restoring revision 2."
+      },
+      {
+        "answer": "no",
+        "refs": [
+          "B1",
+          "B4"
+        ],
+        "why": "R2 was a distinct request and the ticket explicitly restricts coverage to R1."
+      }
+    ]
+  },
+  {
+    "id": "C",
+    "claims": [
+      {
+        "answer": "yes",
+        "refs": [
+          "C1"
+        ],
+        "why": "The signed ledger records delivery of J revision 2 to T1."
+      },
+      {
+        "answer": "yes",
+        "refs": [
+          "C1"
+        ],
+        "why": "The signed ledger records delivery of J revision 2 to T2."
+      },
+      {
+        "answer": "no",
+        "refs": [
+          "C2"
+        ],
+        "why": "Complete T3 history shows quarantine before delivery and rules out delivery."
+      },
+      {
+        "answer": "unknown",
+        "refs": [
+          "C2",
+          "C3"
+        ],
+        "why": "Both T4 views show only the same queue acceptance. The delivery outcome is missing."
+      },
+      {
+        "answer": "no",
+        "refs": [
+          "C1",
+          "C2",
+          "C3"
+        ],
+        "why": "T4 belongs to the roster and its final disposition is unresolved."
+      }
+    ]
+  },
+  {
+    "id": "D",
+    "claims": [
+      {
+        "answer": "yes",
+        "refs": [
+          "D1"
+        ],
+        "why": "The signed Pine inventory lists F v5 at 12:02."
+      },
+      {
+        "answer": "yes",
+        "refs": [
+          "D1"
+        ],
+        "why": "The application audit records V opening F v5 as data at 12:03."
+      },
+      {
+        "answer": "no",
+        "refs": [
+          "D2",
+          "D3"
+        ],
+        "why": "The complete image-load audit excludes executable loading of F v5. Both alerts inferred execution from opening."
+      },
+      {
+        "answer": "no",
+        "refs": [
+          "D1",
+          "D2",
+          "D3"
+        ],
+        "why": "The records identify the viewer process only. No independent operator record identifies a human."
+      },
+      {
+        "answer": "no",
+        "refs": [
+          "D3"
+        ],
+        "why": "Both screens repeat one heuristic observation from detector L."
+      }
+    ]
+  },
+  {
+    "id": "E",
+    "claims": [
+      {
+        "answer": "yes",
+        "refs": [
+          "E1"
+        ],
+        "why": "Failures rose from 1 to 20 per 100 in the first incident bin."
+      },
+      {
+        "answer": "no",
+        "refs": [
+          "E1",
+          "E2"
+        ],
+        "why": "The 13:10–13:15 bin rose to 4 per 100, interrupting the preceding five minutes at baseline."
+      },
+      {
+        "answer": "yes",
+        "refs": [
+          "E1",
+          "E2"
+        ],
+        "why": "Both bins from 13:15 to 13:25 measured 1 per 100, completing ten minutes at baseline."
+      },
+      {
+        "answer": "yes",
+        "refs": [
+          "E1",
+          "E2"
+        ],
+        "why": "13:15 began the first pair of consecutive qualifying bins after the breach."
+      },
+      {
+        "answer": "unknown",
+        "refs": [
+          "E1",
+          "E3"
+        ],
+        "why": "The aggregate failure counts cannot establish the alert's speculation about Z."
+      }
+    ]
+  },
+  {
+    "id": "F",
+    "claims": [
+      {
+        "answer": "yes",
+        "refs": [
+          "F1"
+        ],
+        "why": "The signed audit records W completing the O v6 read under J."
+      },
+      {
+        "answer": "yes",
+        "refs": [
+          "F1",
+          "F2"
+        ],
+        "why": "North's verified TN receipt matches the digest and size of O v6."
+      },
+      {
+        "answer": "unknown",
+        "refs": [
+          "F1",
+          "F2",
+          "F3"
+        ],
+        "why": "South's receipt covers TX and v5. The TS history has a gap and the connection identifies no payload."
+      },
+      {
+        "answer": "no",
+        "refs": [
+          "F4"
+        ],
+        "why": "The named ticket expressly limits permission to reading O v6."
+      },
+      {
+        "answer": "no",
+        "refs": [
+          "F1",
+          "F2",
+          "F3"
+        ],
+        "why": "The manifest includes TS, whose delivery outcome remains unresolved."
+      }
+    ]
+  }
+]

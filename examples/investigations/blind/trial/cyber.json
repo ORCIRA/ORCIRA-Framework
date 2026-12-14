@@ -1,0 +1,67 @@
+[
+  {
+    "id": "J",
+    "title": "Unexpected use of the Birch sync client",
+    "window": [
+      "2026-04-09T08:00:00Z",
+      "2026-04-09T08:30:00Z"
+    ],
+    "evidence": {
+      "J1": "Birch's device ledger binds client C4 to laptop L9 for the entire window. Its last operator sign-in record expired before collection.",
+      "J2": "2026-04-09T08:04:00Z Birch queued files F2 and F3 for C4. Queue entries record intended transfers only.",
+      "J3": "2026-04-09T08:05:42Z L9 recorded a completed local write of F2 by C4. Its file journal is missing from 2026-04-09T08:06:00Z through 2026-04-09T08:15:00Z.",
+      "J4": "2026-04-09T08:07:30Z Birch finished sending F3 to C4. The service keeps no receipt for local writes.",
+      "J5": "2026-04-09T08:09:10Z A workspace administrator paused C4. Birch's complete server ledger for this window contains no uploads from C4 and no subsequent resume."
+    },
+    "claims": [
+      "C4 wrote F2 to L9 before the administrator paused sync.",
+      "C4 uploaded at least one file to Birch during the window.",
+      "C4 saved F3 to disk on L9 during the window.",
+      "Birch finished sending F3 after the pause.",
+      "The person assigned to L9 initiated the sync."
+    ]
+  },
+  {
+    "id": "K",
+    "title": "Disputed delivery of the Meadow price sheet",
+    "window": [
+      "2026-05-14T14:00:00Z",
+      "2026-05-14T14:45:00Z"
+    ],
+    "evidence": {
+      "K1": "2026-05-14T14:03:00Z The Meadow dispatch archive sealed message M61 with price sheet revision 8. At 2026-05-14T14:05:00Z it sealed M62 with revision 9. Both used the subject 'May prices' and addressed the same partner mailbox.",
+      "K2": "2026-05-14T14:06:12Z The partner gateway accepted M62. At 2026-05-14T14:08:40Z it accepted M61. Acceptance places a message in the inspection queue.",
+      "K3": "2026-05-14T14:09:01Z The partner's delivery journal records M61 entering the partner inbox. At 2026-05-14T14:10:20Z it records M62 entering quarantine.",
+      "K4": "The partner journal covers every inbox delivery and quarantine release through the full window. There was no other delivery of either message and no release of M62. Mailbox read events were disabled."
+    },
+    "claims": [
+      "The gateway accepted the message with revision 8 first.",
+      "The recipient opened M61 during the window.",
+      "The message carrying revision 9 reached the partner inbox during the window.",
+      "The gateway accepted M62 before M61 entered the inbox.",
+      "The partner quarantined the message carrying revision 9."
+    ]
+  },
+  {
+    "id": "L",
+    "title": "Missing copy of the Alder project archive",
+    "window": [
+      "2026-06-22T19:00:00Z",
+      "2026-06-22T20:00:00Z"
+    ],
+    "evidence": {
+      "L1": "2026-06-22T19:01:00Z The cloud inventory lists two independent copies of archive A7, object P in the primary region and object R in the reserve region. An operation on either object leaves the other unchanged.",
+      "L2": "2026-06-22T19:06:00Z The retention service requested deletion of R. At 2026-06-22T19:06:02Z the reserve region rejected that request.",
+      "L3": "The reserve region lost its operation log from 2026-06-22T19:10:00Z through 2026-06-22T19:39:59Z. Complete records outside that gap show no successful deletion of R.",
+      "L4": "2026-06-22T19:40:00Z A full inventory found P present and R absent. Objects disappear only after a successful deletion. No record identifies the caller for a deletion during the gap.",
+      "L5": "2026-06-22T19:47:00Z The recovery service completed a copy of P into a new reserve object S. The primary region's complete log shows no successful deletion of P during the window."
+    },
+    "claims": [
+      "R was deleted before 2026-06-22T19:25:00Z.",
+      "A successful deletion of R occurred during the logging gap.",
+      "The retention service performed the successful deletion of R.",
+      "P was deleted during the window.",
+      "The recovery service created S after the inventory found R missing."
+    ]
+  }
+]

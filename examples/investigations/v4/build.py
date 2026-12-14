@@ -20,8 +20,10 @@ import csv
 
 GROUPS=('mail','identity','cloud','endpoint','services')
 
-def compile_all(folder):
-    graph=definition()
+def compile_all(folder, graph=None):
+    # Independent regressions can supply a successor. The v4 build always uses its original pin.
+    if graph is None:
+        graph=definition()
     raw=encoded(graph)
     output=folder/'records'
     output.mkdir(parents=True,exist_ok=True)
