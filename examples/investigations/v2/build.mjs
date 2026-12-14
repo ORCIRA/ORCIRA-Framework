@@ -86,7 +86,7 @@ const descriptions = {
   'workload-cloud-egress':'Compare workload, storage and connection records. Check which data, if any, reached the destination.',
   'cloud-review':'Verify the change, check log coverage and identify the resource environment.',
 };
-const cases = [...scenarios,cloudScenario].map(original=>{
+export const cases = [...scenarios,cloudScenario].map(original=>{
   const id=original.id;
   const {sources:originalPins,layers,questions}=caseSources(original);
   const {graph,criteria,profiles}=originalPins;
@@ -120,8 +120,8 @@ const cases = [...scenarios,cloudScenario].map(original=>{
 function task(id, kind, task, owner, mode='manual', approvalBy) {
   return {id,kind,task,owner,mode,...(approvalBy?{approvalBy}:{})};
 }
-function describeLayers(scenario,definition,pin) {
-  const q = n => definition.questions.find(item=>item.metadata.displayId==='S'+n).id;
+export function describeLayers(scenario,definition,pin) {
+  const q = n => scenario.steps[n-1].questionId ?? definition.questions.find(item=>item.metadata.displayId==='S'+n).id;
   const answer = (n,outcome) => ({questionId:q(n),event:'assessed',outcome});
   const examples = {
     'soc-signin': {
@@ -215,4 +215,4 @@ function describeLayers(scenario,definition,pin) {
     ],
   };
 }
-await buildCases(new URL('./',import.meta.url),'2.0.0',cases,describeLayers);
+if (import.meta.main) await buildCases(new URL('./',import.meta.url),'2.0.0',cases,describeLayers);

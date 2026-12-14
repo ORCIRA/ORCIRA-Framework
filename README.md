@@ -59,13 +59,14 @@ Legacy identifiers such as `Q12` are meaningful only with their source graph ver
 | `core/v0.1.0-draft.1/` | Executable candidate binding, schemas, examples, CLI, and check boundaries |
 | `proposals/founding-core-v0.1.0/` | Founding text; proposed requirements TC-01 through TC-38 |
 | `drafts/core/source/` | Editable legacy graph questions, edges, and entry nodes |
-| `examples/investigations/v2/` | Core cases, independent Vendor mappings and Business response playbooks |
+| `examples/investigations/v3/` | Five records on the same pinned Core graph, independent Vendor mappings and Business response playbooks |
+| `examples/investigations/v2/` | Earlier per-case definitions and the response interpreter |
 | `releases/` | Existing immutable snapshots, release catalog, and checksums |
 | `standards/` | Existing graph compatibility and authoring policies |
 | `tests/`, `scripts/` | Candidate checks and legacy preservation tooling |
 | `docs/` | Candidate design decision, reviewer packet, migration, and release preparation |
 
-Every [current reference investigation](examples/investigations/v2/README.md) can be followed with Core alone. Business playbooks respond to a question opening, an answer, a revision or elapsed time. Vendor mappings support collection and authorized work. Either can be used independently. Removing both leaves the same findings, route history and handoff. See the [layer contract](standards/core-vs-overlay-contract.md) and [response replay](examples/investigations/v2/README.md#reproduce-a-preview).
+Every [current reference investigation](examples/investigations/v3/README.md) can be followed with Core alone. Business playbooks respond to a question opening, an answer, a revision or elapsed time. Vendor mappings support collection and authorized work. Either can be used independently. Removing both leaves the same findings, route history and handoff. See the [layer contract](standards/core-vs-overlay-contract.md) and [response replay](examples/investigations/v2/README.md#reproduce-a-preview).
 
 The Core boundary remains vendor-neutral. A business policy or vendor tool may supply context and perform authorized work; it cannot turn `unknown` into `no`, suppress conflicting assessments, or replace Core semantics under the same identity. Public profiles must remain usable without buying a vendor product.
 

@@ -1,0 +1,94 @@
+{
+  "format": "orcira-response-layers",
+  "version": "1.0.0",
+  "definition": {
+    "id": "urn:orcira:core:investigation",
+    "version": "3.0.0",
+    "sha256": "ab61b5283978fa4bc3bd4620b0748cdbbac2169215aa5e55239bda88278393bb",
+    "artifact": "core.definition.json"
+  },
+  "layers": [
+    {
+      "id": "vendor",
+      "owner": "Fictional vendor",
+      "name": "soc-signin-tools",
+      "version": "3.0.0",
+      "annotations": [
+        {
+          "questionId": "urn:orcira:core:Q1",
+          "text": "Collect sign-in time, account and session ID from the identity log."
+        },
+        {
+          "questionId": "urn:orcira:core:mail-rule",
+          "text": "Match the session ID across the sign-in and mailbox logs."
+        },
+        {
+          "questionId": "urn:orcira:core:delivery",
+          "text": "Request delivery receipts and check the mail log for gaps."
+        }
+      ],
+      "methods": {
+        "call": "On-call directory",
+        "notify": "Team chat",
+        "draft": "Drafting assistant",
+        "convene": "Meeting service"
+      }
+    },
+    {
+      "id": "company",
+      "owner": "Fictional SOC",
+      "name": "soc-signin-response",
+      "version": "3.0.0",
+      "rules": [
+        {
+          "id": "missing-approval",
+          "when": {
+            "questionId": "urn:orcira:core:approval",
+            "event": "assessed",
+            "outcome": "no"
+          },
+          "actions": [
+            {
+              "id": "alert",
+              "kind": "notify",
+              "task": "Message Zac",
+              "owner": "Duty analyst",
+              "mode": "automatic"
+            },
+            {
+              "id": "prepare",
+              "kind": "draft",
+              "task": "Draft a media response for review",
+              "owner": "Communications",
+              "mode": "assisted",
+              "approvalBy": "Communications lead"
+            },
+            {
+              "id": "meet",
+              "kind": "convene",
+              "task": "Open the war room",
+              "owner": "Incident lead",
+              "mode": "manual"
+            }
+          ]
+        },
+        {
+          "id": "plan-opened",
+          "when": {
+            "questionId": "urn:orcira:core:plan",
+            "event": "entered"
+          },
+          "actions": [
+            {
+              "id": "escalate",
+              "kind": "call",
+              "task": "Call the CISO",
+              "owner": "Incident lead",
+              "mode": "manual"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "format": "orcira-response-layers",
+  "version": "1.0.0",
+  "definition": {
+    "id": "urn:orcira:core:investigation",
+    "version": "3.0.0",
+    "sha256": "ab61b5283978fa4bc3bd4620b0748cdbbac2169215aa5e55239bda88278393bb",
+    "artifact": "core.definition.json"
+  },
+  "layers": [
+    {
+      "id": "vendor",
+      "owner": "Fictional vendor",
+      "name": "workload-cloud-egress-tools",
+      "version": "3.0.0",
+      "annotations": [
+        {
+          "questionId": "urn:orcira:core:read",
+          "text": "Collect the object-read event and token identifier."
+        },
+        {
+          "questionId": "urn:orcira:core:Q3",
+          "text": "Match runtime connections to gateway records, including translated addresses."
+        },
+        {
+          "questionId": "urn:orcira:core:delivery",
+          "text": "Look for a destination receipt that identifies the report."
+        }
+      ],
+      "methods": {
+        "notify": "Team chat",
+        "review": "Change queue"
+      }
+    },
+    {
+      "id": "company",
+      "owner": "Fictional SOC",
+      "name": "workload-cloud-egress-response",
+      "version": "3.0.0",
+      "rules": [
+        {
+          "id": "uncovered-read",
+          "when": {
+            "questionId": "urn:orcira:core:approval",
+            "event": "assessed",
+            "outcome": "no"
+          },
+          "requires": [
+            {
+              "questionId": "urn:orcira:core:read",
+              "outcome": "yes"
+            }
+          ],
+          "actions": [
+            {
+              "id": "alert",
+              "kind": "notify",
+              "task": "Notify the report owner about the out-of-scope read",
+              "owner": "Duty analyst",
+              "mode": "automatic"
+            }
+          ]
+        },
+        {
+          "id": "workload-plan",
+          "when": {
+            "questionId": "urn:orcira:core:plan",
+            "event": "assessed",
+            "outcome": "yes"
+          },
+          "actions": [
+            {
+              "id": "review",
+              "kind": "review",
+              "task": "Review the proposed suspension with the service owner",
+              "owner": "Incident lead",
+              "mode": "manual",
+              "approvalBy": "Service owner"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

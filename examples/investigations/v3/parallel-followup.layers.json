@@ -1,0 +1,100 @@
+{
+  "format": "orcira-response-layers",
+  "version": "1.0.0",
+  "definition": {
+    "id": "urn:orcira:core:investigation",
+    "version": "3.0.0",
+    "sha256": "ab61b5283978fa4bc3bd4620b0748cdbbac2169215aa5e55239bda88278393bb",
+    "artifact": "core.definition.json"
+  },
+  "layers": [
+    {
+      "id": "vendor",
+      "owner": "Fictional vendor",
+      "name": "parallel-followup-tools",
+      "version": "3.0.0",
+      "annotations": [
+        {
+          "questionId": "urn:orcira:core:mail-rule",
+          "text": "Collect the mailbox change and session identifier."
+        },
+        {
+          "questionId": "urn:orcira:core:Q2",
+          "text": "Match the host and process identifiers to the file digest."
+        },
+        {
+          "questionId": "urn:orcira:core:Q3",
+          "text": "Compare the process and network records for this connection."
+        }
+      ],
+      "methods": {
+        "notify": "Team chat",
+        "review": "Review queue",
+        "call": "On-call directory"
+      }
+    },
+    {
+      "id": "company",
+      "owner": "Fictional SOC",
+      "name": "parallel-followup-response",
+      "version": "3.0.0",
+      "rules": [
+        {
+          "id": "priority-identity",
+          "when": {
+            "questionId": "urn:orcira:core:Q1",
+            "event": "assessed",
+            "outcome": "yes"
+          },
+          "context": {
+            "key": "account-class",
+            "value": "executive"
+          },
+          "actions": [
+            {
+              "id": "escalate",
+              "kind": "call",
+              "task": "Call the executive support lead",
+              "owner": "Incident lead",
+              "mode": "manual"
+            }
+          ]
+        },
+        {
+          "id": "exception-check",
+          "when": {
+            "questionId": "urn:orcira:core:approval",
+            "event": "assessed",
+            "outcome": "no"
+          },
+          "actions": [
+            {
+              "id": "alert",
+              "kind": "notify",
+              "task": "Notify the application owner",
+              "owner": "Duty analyst",
+              "mode": "automatic"
+            }
+          ]
+        },
+        {
+          "id": "handoff-review",
+          "when": {
+            "questionId": "urn:orcira:core:handoff",
+            "event": "assessed",
+            "outcome": "yes"
+          },
+          "actions": [
+            {
+              "id": "review",
+              "kind": "review",
+              "task": "Assign the unresolved attachment check to the next shift",
+              "owner": "Shift lead",
+              "mode": "manual"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

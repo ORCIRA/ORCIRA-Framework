@@ -14,6 +14,8 @@ Core owns the complete investigation. A lead may open in parallel with another. 
 
 **The investigation record preserves what happened.** A matching rule, approval, attempt, reported completion and independent evidence of effect are distinct. Review affected decisions after corrections. Preserve the original record. Ticket lifecycles, delivery and assignment remain with the operator.
 
+The [shared investigation draft](../examples/investigations/v3/README.md) binds all five records to the same Core question and transition identities. Select each optional playbook explicitly. A graph digest identifies the graph and cannot choose a policy or transfer a finding between cases.
+
 See the [draft response profile and replay](../examples/investigations/v2/README.md). It is a separate optional file. The graph extension rules below apply when embedding overlays into a graph. Core record validation alone cannot check response semantics.
 
 ## Core (Allowed / Required)

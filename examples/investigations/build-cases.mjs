@@ -2,13 +2,13 @@ import { createHash } from 'node:crypto';
 import { readFile, writeFile } from 'node:fs/promises';
 import { validateBundle } from '../../core/v0.1.0-draft.1/index.mjs';
 
-export async function buildCases(root, version, cases, describeLayers) {
+export async function buildCases(root, version, cases, describeLayers, shared) {
 const contractRef = { proposal: '0.1.0', bindingVersion: '0.1.0-draft.1', status: 'candidate; unratified' };
 const json = value => JSON.stringify(value, null, 2) + '\n';
 const hash = value => createHash('sha256').update(value).digest('hex');
 const files = [];
-async function artifact(name, value) {
-  const content = json(value);
+async function artifact(name, value, compact = false) {
+  const content = compact ? JSON.stringify(value) + '\n' : json(value);
   if (process.argv.includes('--check')) {
     if (await readFile(new URL(name, root), 'utf8') !== content) throw new Error(`Regenerate ${name}`);
   } else await writeFile(new URL(name, root), content);
@@ -16,13 +16,21 @@ async function artifact(name, value) {
   return content;
 }
 const catalog = [];
+const sharedName = 'core.definition.json';
+const sharedContent = shared && await artifact(sharedName, shared, true);
+const sharedQuestions = new Map(shared?.questions.map(q => [q.id, q]));
+let commonPin;
 for (const {scenario,plan,sources,layers,questions:links} of cases) {
   const coreOnly = layers.length === 1;
   const base = `urn:tensor:example:${scenario.id}:`;
   const semanticId = suffix => base + (coreOnly ? 'core:' : '') + suffix;
   const id = suffix => base + version + ':' + suffix;
   const window = { status: 'bounded', start: '2026-10-13T08:35:00Z', end: '2026-10-13T09:00:00Z' };
-  const questions = scenario.steps.map((s, i) => ({
+  const questions = shared ? scenario.steps.map(s => {
+    const question = sharedQuestions.get(s.questionId);
+    if (!question) throw new Error('Unknown Core question ' + s.questionId);
+    return question;
+  }) : scenario.steps.map((s, i) => ({
     id: semanticId(`${s.layer}:question-${i + 1}`), prompt: s.question,
     proposition: `${s.question} Apply only to the resolved subject and interval; a different context requires a separate question instance.`,
     parameters: {
@@ -36,7 +44,7 @@ for (const {scenario,plan,sources,layers,questions:links} of cases) {
     metadata: { title: s.questionTitle||s.title, displayId: `S${i + 1}`, domain: s.domain, layerId: s.layer, layerVersion: layers.find(l => l.id === s.layer).version, source: links[i], archetype: s.archetype || (i === 0 ? 'detect' : i === scenario.steps.length - 1 ? 'terminal' : s.policyBound ? 'classify' : 'correlate') },
   }));
   for (const [i,s] of scenario.steps.entries()) if(s.revisit) questions[i]=questions[s.revisit-1];
-  const definition = {
+  const definition = shared ?? {
     id: semanticId(coreOnly?'core-definition':'composed-definition'), version, publicationStatus: 'draft', title: scenario.title, contractRef,
     questions: [...new Map(questions.map(q=>[q.id,q])).values()], transitions: plan.routes.map(([source,outcome,target,sourceEdgeId]) => ({
       id: semanticId(`route-${source}-${target}-${outcome}`), sourceQuestionId: questions[source-1].id, targetQuestionId: questions[target-1].id, guardOutcome: outcome,
@@ -45,8 +53,8 @@ for (const {scenario,plan,sources,layers,questions:links} of cases) {
     })), entryQuestionIds: [questions[0].id], dependencies: [],
     metadata: { illustrative: true, sources, layers, composition: coreOnly ? 'All investigative questions and transitions are contained here. Optional annotations neither supply nor select routes.' : 'Case-specific questions composed in one pinned artifact. These are additional example definitions, not routes added to the public working or published graph.' },
   };
-  const definitionName = `${scenario.id}.definition.json`;
-  const definitionContent = await artifact(definitionName, definition);
+  const definitionName = shared ? sharedName : `${scenario.id}.definition.json`;
+  const definitionContent = sharedContent ?? await artifact(definitionName, definition);
   const pin = { id: definition.id, version, sha256: hash(definitionContent), artifact: definitionName };
   const entries = [], frames = [];
   const instances = new Map();
@@ -61,6 +69,7 @@ for (const {scenario,plan,sources,layers,questions:links} of cases) {
       if(originDecisionId&&previous.origin.originDecisionId!==originDecisionId) throw new Error('A second selection must create a separate target instance.');
       return previous;
     }
+    if (shared && n !== 1 && !originDecisionId) throw new Error('Disconnected visit ' + n);
     const s=scenario.steps[n-1];
     const boundWindow=s.window||window;
     const subjectBindings = { subject: id(s.subject), ...Object.fromEntries(Object.entries(s.bindings || {}).map(([k,v]) => [k,id(v)])) };
@@ -76,6 +85,12 @@ for (const {scenario,plan,sources,layers,questions:links} of cases) {
     const targets=(early?plan.earlySelected?.[n]:plan.selected[n])||[];
     const suffix=early?`early-decision-${n}`:`decision-${n}`;
     const selections=targets.map(target=>{
+      if (shared) {
+        const matches = shared.transitions.filter(t => t.sourceQuestionId === questions[n-1].id &&
+          t.guardOutcome === assessment.outcome && t.targetQuestionId === questions[target-1].id);
+        if (matches.length !== 1) throw new Error('Expected one eligible Core edge for ' + n + ' to ' + target);
+        return {transitionId:matches[0].id,targetInstanceId:id(`instance-${target}`)};
+      }
       if(!plan.routes.some(([source,outcome,destination])=>source===n&&outcome===assessment.outcome&&destination===target)) throw new Error('Selected route is not explicitly declared.');
       return {transitionId:semanticId(`route-${n}-${target}-${assessment.outcome}`),targetInstanceId:id(`instance-${target}`)};
     });
@@ -132,12 +147,16 @@ for (const {scenario,plan,sources,layers,questions:links} of cases) {
   const report = await validateBundle(bundle);
   if (report.status !== 'pass') throw new Error(`${scenario.id}: ${JSON.stringify(report.checks.filter(c => c.status === 'fail'))}`);
   await artifact(`${scenario.id}.bundle.json`, bundle);
+  if (shared) {
+    commonPin = pin;
+    await artifact(scenario.id+'.record.json', record);
+  }
   if (coreOnly) {
     await artifact(scenario.id+'.layers.json', describeLayers(scenario,definition,pin));
   }
-  catalog.push({ id: scenario.id, title: scenario.title, description: scenario.description, domains: scenario.domains, frames: frames.length, questions: definition.questions.length, ...(coreOnly ? {overlays:scenario.id+'.layers.json'} : {}), bundle: `${scenario.id}.bundle.json`, definition: definitionName });
+  catalog.push({ id: scenario.id, title: scenario.title, description: scenario.description, domains: scenario.domains, frames: frames.length, questions: new Set(questions.map(q=>q.id)).size, ...(coreOnly ? {overlays:scenario.id+'.layers.json'} : {}), bundle: `${scenario.id}.bundle.json`, definition: definitionName });
 }
-await artifact('catalog.json', { version, bindingVersion: contractRef.bindingVersion, illustrative: true, scenarios: catalog });
+await artifact('catalog.json', { version, bindingVersion: contractRef.bindingVersion, illustrative: true, ...(shared ? {core:commonPin, questions:shared.questions.length, routes:shared.transitions.length} : {}), scenarios: catalog });
 await artifact('manifest.json', { version, files: [...files] });
 console.log(`Validated ${catalog.length} reference example bundles; ${catalog.reduce((n,s)=>n+s.frames,0)} walkthrough frames.`);
 }
