@@ -29,8 +29,32 @@
       "id": "company",
       "owner": "Fictional SOC",
       "name": "cloud-review-response",
-      "version": "2.0.0",
+      "version": "2.1.0",
       "rules": [
+        {
+          "id": "recorded-change",
+          "source": {
+            "nodeId": "Q4",
+            "graphVersion": "0.20261016a",
+            "graphSha256": "72a4e8a80ae9b20538b80a282f96882b65595ff6887b7161cfc64fca3ba5dc55",
+            "criteriaSha256": "98df19d3f63ac91979376ffb9421058f2cb0ded7b43312f86057efe8febb7b3d",
+            "questionSha256": "614edcd0441b5897f227fe0aa5b8b006f4b90a4c9e5d1dbe3cd9933f1f42d487"
+          },
+          "when": {
+            "event": "assessed",
+            "outcome": "yes",
+            "questionId": "urn:tensor:example:cloud-review:core:public:question-1"
+          },
+          "actions": [
+            {
+              "id": "notify-lead",
+              "kind": "notify",
+              "task": "Notify the cloud lead of the recorded change",
+              "owner": "Duty analyst",
+              "mode": "manual"
+            }
+          ]
+        },
         {
           "id": "classify",
           "when": {

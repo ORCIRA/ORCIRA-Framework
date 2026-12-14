@@ -23,6 +23,21 @@ function unique(set, id) {
   check(key(id) && !set.has(id), 'invalid or duplicate identifier');
   set.add(id);
 }
+// The authoring step also verifies exact graph, criteria and reviewed question
+// bytes. At replay the case definition is already pinned by Core validation.
+export function directQuestion(definition, source) {
+  shape(source,['nodeId','graphVersion','graphSha256','criteriaSha256','questionSha256']);
+  const {graph,criteria}=definition.metadata.sources;
+  check(source.graphVersion===graph.version && source.graphSha256===graph.sha256 &&
+    source.criteriaSha256===criteria.sha256 && /^[a-f0-9]{64}$/.test(source.questionSha256),'different public source');
+  const candidates=definition.questions.filter(q=>{
+    const origin=q.metadata?.source;
+    return origin?.relationship==='direct' && origin.references.length===1 &&
+      origin.references[0].nodeId===source.nodeId && !Object.hasOwn(origin.references[0],'profileId');
+  });
+  check(candidates.length===1,'expected one direct public question');
+  return candidates[0];
+}
 export function checkLayers(record, definition, pack) {
   shape(pack, ['format','version','definition','layers']);
   check(pack.format==='orcira-response-layers' && pack.version==='1.0.0', 'unsupported format');
@@ -53,10 +68,11 @@ export function checkLayers(record, definition, pack) {
     const rules = new Set();
     check(list(layer.rules), 'missing rules');
     for (const rule of layer.rules) {
-      shape(rule,['id','when','actions'],['requires','context']);
+      shape(rule,['id','when','actions'],['requires','context','source']);
       unique(rules, rule.id);
       const {when, actions} = rule;
       check(ids.has(when.questionId) && Object.hasOwn(events,when.event), 'invalid trigger');
+      if (Object.hasOwn(rule,'source')) check(!rule.requires && directQuestion(definition,rule.source).id===when.questionId,'wrong public anchor');
       shape(when,['event','questionId',...events[when.event]]);
       for (const field of ['outcome','from']) if (Object.hasOwn(when, field))
         check(outcomes.includes(when[field]), 'invalid outcome');
@@ -143,7 +159,7 @@ export function replayResponses(record, definition, pack, {
     }
     const matchedAt = new Date(time).toISOString();
     matches.push({
-      ruleId:rule.id, when:{...rule.when}, matchedAt, instanceId:instance.id,
+      ruleId:rule.id, source:rule.source, when:{...rule.when}, matchedAt, instanceId:instance.id,
       subject:instance.subjectBindings.subject, inputIds:inputs, context,
       actorId:event.attribution.actorId, status:'proposed',
       actions:rule.actions.map(action=>({

@@ -29,6 +29,14 @@ Optional `requires` conditions on assessments are conjunctive. Each needs one ex
 
 Each action has a stable ID, kind, task, responsible role and intended mode (manual, assisted or automatic). Optional `approvalBy` names a required reviewer. Drafting never includes publishing. Vendor annotations identify collection help. Vendor methods map action kinds to example tools. Tool labels are inert. Local systems remain responsible for authorization, conflict resolution, assignments, delivery, retries and checking effects.
 
+## Reuse a rule across definitions
+
+The [cloud change rule](cloud-change.rule.json) is authored once against the shared base question Q4. Its organization wants the cloud lead notified when the log confirms a change. In this illustrative rule the public node ID is paired with the exact graph version, graph and criteria digests and a fingerprint of the reviewed question semantics. The fingerprint covers the prompt, proposition, parameters, applicability, assessment criteria and evidence requirements. A display label or a matching number alone is insufficient.
+
+At build time, [bindGraphRule](graph-rule.mjs) accepts one direct, unambiguous base question with matching source bytes, criteria, subject fields and reviewed meaning. It adds the local question identity to a copy of the rule. Pin the resulting layer to the receiving definition and verify the complete pack before use. This example supports a single public trigger. Profile-specific questions, related predicates, new evidence requirements and multi-question joins need separate review. A valid record alone cannot authenticate a Business file.
+
+Run `node --test tests/core/graph-rule.test.mjs` to compare two synthetic definitions with different identifiers. The test reuses the cloud rule in both and rejects the related cloud data access question. This is a same-implementation exercise. Independent tool exchange remains untested.
+
 ## Reproduce a preview
 
 After verifying the dataset and bundle bytes, use Node 24 from the Framework root.

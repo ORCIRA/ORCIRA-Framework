@@ -10,11 +10,11 @@
     {
       "command": "npm run check",
       "status": "pass",
-      "nodeTests": 196,
+      "nodeTests": 198,
       "coreExamples": 2,
       "crossDomainCases": 4,
       "walkthroughFrames": 36,
-      "datasetInventory": "52 exact artifacts",
+      "datasetInventory": "53 exact artifacts",
       "executionContext": "full-history checkout",
       "referenceCases": 5
     },

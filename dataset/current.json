@@ -1,7 +1,7 @@
 {
   "format": "tensor-current-dataset",
   "manifestVersion": 1,
-  "id": "urn:tensor:dataset:sha256:73bb90bf040dffa7271cedf954005cc7230b735d7fa200723d68ca363b6ff9fa",
+  "id": "urn:tensor:dataset:sha256:f8ac5839c2ef8cfc1ce4bba522973b7618fd29102a166d16e5b87aa8e8e66644",
   "graphVersion": "0.20261016a",
   "graphSchemaVersion": "0.20260206e",
   "bindingVersion": "0.1.0-draft.1",
@@ -232,6 +232,12 @@
       "sha256": "ee56f1c305d8fb08e6d172bb1022c3b4de052b05d47f82ee6cd78725e90f10f0"
     },
     {
+      "source": "examples/investigations/v2/cloud-change.rule.json",
+      "publicPath": "/investigations/v2/cloud-change.rule.json",
+      "bytes": 632,
+      "sha256": "b00b01a34b363b88b9c885ac4686bc147c590ec4804db829ac90db33d2ef7663"
+    },
+    {
       "source": "examples/investigations/v2/cloud-review.bundle.json",
       "publicPath": "/investigations/v2/cloud-review.bundle.json",
       "bytes": 31438,
@@ -246,14 +252,14 @@
     {
       "source": "examples/investigations/v2/cloud-review.layers.json",
       "publicPath": "/investigations/v2/cloud-review.layers.json",
-      "bytes": 2461,
-      "sha256": "f0eafa5b9bb3dd39ce01da508d42c5fa738e4f713152d9d987561f5c6d59907d"
+      "bytes": 3362,
+      "sha256": "54f21d77c64c5b6fd2446509fda2788d4f36a6c12804e78fe49e21f8c794a39a"
     },
     {
       "source": "examples/investigations/v2/manifest.json",
       "publicPath": "/investigations/v2/manifest.json",
       "bytes": 2318,
-      "sha256": "75fb58f76ec4f08f981988c27a15260c34ed0d5c4a666374c5f6e119161975bf"
+      "sha256": "00ce12e776956c1716e81d8f5ca2573caacce673f4452caf8eb05b72d080bd71"
     },
     {
       "source": "examples/investigations/v2/parallel-followup.bundle.json",

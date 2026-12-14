@@ -1,4 +1,7 @@
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { bindGraphRule } from './graph-rule.mjs';
+import cloudChange from './cloud-change.rule.json' with {type:'json'};
 import { buildCases } from '../build-cases.mjs';
 import { caseSources, cloudScenario, cloudPlan } from '../v1/sources.mjs';
 import { scenarios } from '../v1/scenarios.mjs';
@@ -187,6 +190,9 @@ function describeLayers(scenario,definition,pin) {
       collect:{2:'Check the export receipt for gaps. The gap starts after the recorded change.'},
       methods:{request:'Inventory queue',notify:'On-call service',review:'Change queue'},
       rules: () => [
+        bindGraphRule(cloudChange,definition,
+          readFileSync(new URL('../../../drafts/core/tensor.core.graph.json',import.meta.url)),
+          readFileSync(new URL('../../../drafts/core/entry-evidence-criteria.json',import.meta.url))),
         {id:'classify',when:answer(3,'unknown'),actions:[
           task('request','request','Ask the resource owner to confirm the environment','Duty analyst','automatic'),
         ]},
@@ -205,7 +211,7 @@ function describeLayers(scenario,definition,pin) {
     layers:[
       {id:'vendor',owner:'Fictional vendor',name:scenario.id+'-tools',version:'2.0.0',
         annotations:Object.entries(collect).map(([n,text])=>({questionId:q(n),text})),methods},
-      {id:'company',owner:'Fictional SOC',name:scenario.id+'-response',version:'2.0.0',rules:rules()},
+      {id:'company',owner:'Fictional SOC',name:scenario.id+'-response',version:scenario.id==='cloud-review'?'2.1.0':'2.0.0',rules:rules()},
     ],
   };
 }

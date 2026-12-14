@@ -21,7 +21,7 @@ Keep a copy of the original record. In separate trials change one policy version
 
 Follow the response example in `examples/investigations/v2/README.md`. At the sign-in approval check, find the three tasks proposed by a negative finding. Identify the separate trigger for the CISO call. Change only the Vendor mapping and compare action keys. Change only the Business playbook and verify that the record and selected transitions remain identical. No proposal grants authority or establishes execution.
 
-In the cloud case, compare unknown with a negative answer and test the deadline. In the attachment case, identify which proposal needs review after new evidence and which decisions still require reconciliation for a current handoff. In the parallel case ensure that a context fact cannot leak to a different subject.
+In the cloud case, check the shared Q4 rule against a second definition with different identifiers. Reject a merely related predicate. Compare unknown with a negative answer and test the deadline. In the attachment case, identify which proposal needs review after new evidence and which decisions still require reconciliation for a current handoff. In the parallel case ensure that a context fact cannot leak to a different subject.
 
 ## Optional team comparison
 

@@ -72,16 +72,16 @@ test('business and tool changes are independent and preserve the original invest
 test('time uses an explicit cutoff, does not assume production, respects corrections at the deadline',()=>{
   const {record,run,at} = sample('cloud-review');
   const {pending:[timer]} = run();
-  assert.deepEqual(rules(run({through:at(2)})),[]);
-  assert.deepEqual(rules(run({asOf:new Date(Date.parse(timer.dueAt)-1).toISOString()})),['classify']);
-  assert.deepEqual(rules(run({asOf:timer.dueAt})),['classify','classification-overdue']);
+  assert.deepEqual(rules(run({through:at(2)})),['recorded-change']);
+  assert.deepEqual(rules(run({asOf:new Date(Date.parse(timer.dueAt)-1).toISOString()})),['recorded-change','classify']);
+  assert.deepEqual(rules(run({asOf:timer.dueAt})),['recorded-change','classify','classification-overdue']);
   const previous = record.entries.find(e=>e.id===timer.inputId);
   record.entries.push({...previous,id:'correction',outcome:'yes',recordedAt:timer.dueAt,supersedes:{entryId:previous.id}});
-  assert.deepEqual(rules(run()),['classify','production-review']);
-  assert.equal(run().matches[0].status,'review');
+  assert.deepEqual(rules(run()),['recorded-change','classify','production-review']);
+  assert.equal(run().matches[1].status,'review');
   assert.deepEqual(run().pending,[]);
   record.entries.at(-1).recordedAt=new Date(Date.parse(timer.dueAt)+1).toISOString();
-  assert.deepEqual(run().matches.map(m=>m.status),['review','review','proposed']);
+  assert.deepEqual(run().matches.map(m=>m.status),['proposed','review','review','proposed']);
 });
 
 test('revisions flag earlier proposals and create distinct findings, without assuming delivery',()=>{
@@ -145,6 +145,6 @@ test('reject drift, executable fields, unknown semantics, duplicate IDs and inva
   assert.throws(()=>run({through:-1}));
   assert.throws(()=>run({asOf:'invalid'}));
   assert.throws(()=>run({asOf:'2026-01-01T00:00:00.000Z'}));
-  business.rules[1].when.minutes=-1;
+  business.rules[2].when.minutes=-1;
   assert.throws(()=>run());
 });
