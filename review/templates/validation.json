@@ -10,7 +10,7 @@
     {
       "command": "npm run check",
       "status": "pass",
-      "nodeTests": 184,
+      "nodeTests": 196,
       "coreExamples": 2,
       "crossDomainCases": 4,
       "walkthroughFrames": 36,
@@ -67,6 +67,7 @@
     }
   ],
   "limits": [
+    "Response replay uses synthetic records. No tool dispatch, delivery or authority verification was exercised.",
     "Author-side checks and fictional supplied observations do not establish evidence truth or institutional approval.",
     "Independent implementation exchange, CASE/UCO loss analysis and authorized field validation remain open.",
     "No invitations or formal review window have been initiated.",

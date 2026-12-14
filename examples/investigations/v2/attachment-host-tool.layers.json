@@ -1,5 +1,5 @@
 {
-  "format": "orcira-example-annotations",
+  "format": "orcira-response-layers",
   "version": "1.0.0",
   "definition": {
     "id": "urn:tensor:example:attachment-host-tool:core:core-definition",
@@ -10,12 +10,13 @@
   "layers": [
     {
       "id": "vendor",
-      "owner": "Fictional telemetry vendor",
-      "version": "1.0",
+      "owner": "Fictional vendor",
+      "name": "attachment-host-tool-tools",
+      "version": "2.0.0",
       "annotations": [
         {
           "questionId": "urn:tensor:example:attachment-host-tool:core:public:question-2",
-          "text": "Compare the file size and SHA-256 digest from both acquisition receipts."
+          "text": "Compare file size and SHA-256 digest from both acquisition receipts."
         },
         {
           "questionId": "urn:tensor:example:attachment-host-tool:core:public:question-3",
@@ -25,25 +26,106 @@
           "questionId": "urn:tensor:example:attachment-host-tool:core:public:question-4",
           "text": "Compare endpoint and gateway records for the same request."
         }
-      ]
+      ],
+      "methods": {
+        "request": "Evidence queue",
+        "severity": "Incident tracker",
+        "review": "Review queue",
+        "notify": "On-call service"
+      }
     },
     {
       "id": "company",
-      "owner": "Fictional company",
-      "version": "1.0",
-      "policy": {
-        "id": "urn:tensor:example:policy:IR-07",
-        "version": "1",
-        "sha256": "3fc9ecb1afeb16d6ed3c202cda2fee2a9e1e79c1b5b91be81ec8c081d20afd97"
-      },
-      "annotations": [
+      "owner": "Fictional SOC",
+      "name": "attachment-host-tool-response",
+      "version": "2.0.0",
+      "rules": [
         {
-          "questionId": "urn:tensor:example:attachment-host-tool:core:public:question-6",
-          "text": "IR-07 requires an exception for this report and destination."
+          "id": "missing-content",
+          "when": {
+            "questionId": "urn:tensor:example:attachment-host-tool:core:public:question-5",
+            "event": "assessed",
+            "outcome": "unknown"
+          },
+          "actions": [
+            {
+              "id": "obtain",
+              "kind": "request",
+              "task": "Request the missing upload receipt",
+              "owner": "Duty analyst",
+              "mode": "manual"
+            }
+          ]
         },
         {
-          "questionId": "urn:tensor:example:attachment-host-tool:core:public:question-8",
-          "text": "Verify the responder’s authority under IR-07 before taking action on the named workstation."
+          "id": "restricted-request",
+          "when": {
+            "questionId": "urn:tensor:example:attachment-host-tool:core:public:question-5",
+            "event": "assessed",
+            "outcome": "yes"
+          },
+          "actions": [
+            {
+              "id": "prioritize",
+              "kind": "severity",
+              "task": "Mark the incident Critical",
+              "owner": "Incident lead",
+              "mode": "automatic"
+            }
+          ]
+        },
+        {
+          "id": "content-corrected",
+          "when": {
+            "questionId": "urn:tensor:example:attachment-host-tool:core:public:question-5",
+            "event": "revised",
+            "outcome": "yes",
+            "from": "unknown"
+          },
+          "actions": [
+            {
+              "id": "recheck",
+              "kind": "review",
+              "task": "Recheck decisions based on the earlier unknown",
+              "owner": "Duty analyst",
+              "mode": "manual"
+            }
+          ]
+        },
+        {
+          "id": "missing-exception",
+          "when": {
+            "questionId": "urn:tensor:example:attachment-host-tool:core:public:question-6",
+            "event": "assessed",
+            "outcome": "no"
+          },
+          "actions": [
+            {
+              "id": "alert",
+              "kind": "notify",
+              "task": "Notify the data owner about the missing exception",
+              "owner": "Duty analyst",
+              "mode": "manual"
+            }
+          ]
+        },
+        {
+          "id": "isolation-plan",
+          "when": {
+            "questionId": "urn:tensor:example:attachment-host-tool:core:public:question-8",
+            "event": "assessed",
+            "outcome": "yes"
+          },
+          "actions": [
+            {
+              "id": "review",
+              "kind": "review",
+              "task": "Review the proposed workstation isolation",
+              "owner": "Incident lead",
+              "mode": "manual",
+              "approvalBy": "Response lead"
+            }
+          ]
         }
       ]
     }

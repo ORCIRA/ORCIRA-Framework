@@ -112,42 +112,101 @@ const cases = [...scenarios,cloudScenario].map(original=>{
   return {scenario,plan,sources:{graph,criteria,...(profiles?{profiles}:{})},layers:[layers[0]],questions};
 });
 
-// Each annotation describes assistance at an existing question. It owns no
-// route, outcome, assessment, permission or execution record.
-const overlays = {
-  'soc-signin': {
-    vendor:{1:'Collect sign-in time, account and session ID from the identity log.',3:'Match the session ID across the sign-in and mailbox logs.',5:'Request delivery receipts and check the mail log for gaps.'},
-    company:{4:'MAIL-04 requires a recorded approval for external forwarding.',6:'MAIL-04 limits the response to the named session and rule. Verify who can authorize the plan before acting.'},
-  },
-  'workload-cloud-egress': {
-    vendor:{2:'Collect the object-read event and token identifier.',3:'Match runtime connections to gateway records, including translated addresses.',5:'Look for a destination receipt that identifies the report.'},
-    company:{4:'CLOUD-12 requires the ticket to cover the exact object.',6:'Check suspension authority for this workload under CLOUD-12. Broader changes require separate approval.'},
-  },
-  'attachment-host-tool': {
-    vendor:{2:'Compare the file size and SHA-256 digest from both acquisition receipts.',3:'Retrieve process-start records for the matching file and workstation.',4:'Compare endpoint and gateway records for the same request.'},
-    company:{6:'IR-07 requires an exception for this report and destination.',8:'Verify the responder’s authority under IR-07 before taking action on the named workstation.'},
-  },
-  'parallel-followup': {
-    vendor:{2:'Collect the mailbox change and session identifier.',4:'Match the host and process identifiers to the file digest.',6:'Compare the process and network records for this connection.'},
-    company:{7:'APP-09 requires an exception for this specific report request.',9:'Include the missing approval and outstanding evidence in the review queue.'},
-  },
-  'cloud-review': {
-    vendor:{2:'Q9001 checks the export receipt and collection gaps. The gap starts after the recorded change.'},
-    company:{3:'Q9002 applies the local review rule to production resources. Review remains undecided until classification is known.'},
-  },
-};
+// Resolve display numbers only at authoring time. A deployed rule would
+// reference the pinned definition and stable question ID, never a frame.
+function task(id, kind, task, owner, mode='manual', approvalBy) {
+  return {id,kind,task,owner,mode,...(approvalBy?{approvalBy}:{})};
+}
 function describeLayers(scenario,definition,pin) {
-  const original=[...scenarios,cloudScenario].find(s=>s.id===scenario.id);
-  const {layers,sources}=caseSources(original);
+  const q = n => definition.questions.find(item=>item.metadata.displayId==='S'+n).id;
+  const answer = (n,outcome) => ({questionId:q(n),event:'assessed',outcome});
+  const examples = {
+    'soc-signin': {
+      collect: {1:'Collect sign-in time, account and session ID from the identity log.',3:'Match the session ID across the sign-in and mailbox logs.',5:'Request delivery receipts and check the mail log for gaps.'},
+      methods: {call:'On-call directory',notify:'Team chat',draft:'Drafting assistant',convene:'Meeting service'},
+      rules: () => [
+        {id:'missing-approval',when:answer(4,'no'),actions:[
+          task('alert','notify','Message Zac','Duty analyst','automatic'),
+          task('prepare','draft','Draft a media response for review','Communications','assisted','Communications lead'),
+          task('meet','convene','Open the war room','Incident lead','manual'),
+        ]},
+        {id:'plan-opened',when:{questionId:q(6),event:'entered'},actions:[
+          task('escalate','call','Call the CISO','Incident lead'),
+        ]},
+      ],
+    },
+    'workload-cloud-egress': {
+      collect:{2:'Collect the object-read event and token identifier.',3:'Match runtime connections to gateway records, including translated addresses.',5:'Look for a destination receipt that identifies the report.'},
+      methods:{notify:'Team chat',review:'Change queue'},
+      rules: () => [
+        {id:'uncovered-read',when:answer(4,'no'),requires:[{questionId:q(2),outcome:'yes'}],actions:[
+          task('alert','notify','Notify the report owner about the out-of-scope read','Duty analyst','automatic'),
+        ]},
+        {id:'workload-plan',when:answer(6,'yes'),actions:[
+          task('review','review','Review the proposed suspension with the service owner','Incident lead','manual','Service owner'),
+        ]},
+      ],
+    },
+    'attachment-host-tool': {
+      collect:{2:'Compare file size and SHA-256 digest from both acquisition receipts.',3:'Retrieve process-start records for the matching file and workstation.',4:'Compare endpoint and gateway records for the same request.'},
+      methods:{request:'Evidence queue',severity:'Incident tracker',review:'Review queue',notify:'On-call service'},
+      rules: () => [
+        {id:'missing-content',when:answer(5,'unknown'),actions:[
+          task('obtain','request','Request the missing upload receipt','Duty analyst'),
+        ]},
+        {id:'restricted-request',when:answer(5,'yes'),actions:[
+          task('prioritize','severity','Mark the incident Critical','Incident lead','automatic'),
+        ]},
+        {id:'content-corrected',when:{...answer(5,'yes'),event:'revised',from:'unknown'},actions:[
+          task('recheck','review','Recheck decisions based on the earlier unknown','Duty analyst'),
+        ]},
+        {id:'missing-exception',when:answer(6,'no'),actions:[
+          task('alert','notify','Notify the data owner about the missing exception','Duty analyst','manual'),
+        ]},
+        {id:'isolation-plan',when:answer(8,'yes'),actions:[
+          task('review','review','Review the proposed workstation isolation','Incident lead','manual','Response lead'),
+        ]},
+      ],
+    },
+    'parallel-followup': {
+      collect:{2:'Collect the mailbox change and session identifier.',4:'Match the host and process identifiers to the file digest.',6:'Compare the process and network records for this connection.'},
+      methods:{notify:'Team chat',review:'Review queue',call:'On-call directory'},
+      rules: () => [
+        {id:'priority-identity',when:answer(1,'yes'),context:{key:'account-class',value:'executive'},actions:[
+          task('escalate','call','Call the executive support lead','Incident lead'),
+        ]},
+        {id:'exception-check',when:answer(7,'no'),actions:[
+          task('alert','notify','Notify the application owner','Duty analyst','automatic'),
+        ]},
+        {id:'handoff-review',when:answer(9,'yes'),actions:[
+          task('review','review','Assign the unresolved attachment check to the next shift','Shift lead'),
+        ]},
+      ],
+    },
+    'cloud-review': {
+      collect:{2:'Check the export receipt for gaps. The gap starts after the recorded change.'},
+      methods:{request:'Inventory queue',notify:'On-call service',review:'Change queue'},
+      rules: () => [
+        {id:'classify',when:answer(3,'unknown'),actions:[
+          task('request','request','Ask the resource owner to confirm the environment','Duty analyst','automatic'),
+        ]},
+        {id:'classification-overdue',when:{questionId:q(3),event:'unknownFor',minutes:30},actions:[
+          task('alert','notify','Escalate to the SOC manager','Shift lead','automatic'),
+        ]},
+        {id:'production-review',when:answer(3,'yes'),actions:[
+          task('review','review','Open a production change review','Cloud lead'),
+        ]},
+      ],
+    },
+  };
+  const {collect,methods,rules}=examples[scenario.id];
   return {
-    format:'orcira-example-annotations',version:'1.0.0',definition:pin,
-    layers:layers.slice(1).map(layer=>({
-      id:layer.id, owner:layer.owner, version:layer.version,
-      ...(layer.id==='company'?{policy:sources.policy}:{}),
-      annotations:Object.entries(overlays[scenario.id][layer.id]).map(([number,text])=>({
-        questionId:definition.questions.find(q=>q.metadata.displayId==='S'+number).id,text,
-      })),
-    })),
+    format:'orcira-response-layers',version:'1.0.0',definition:pin,
+    layers:[
+      {id:'vendor',owner:'Fictional vendor',name:scenario.id+'-tools',version:'2.0.0',
+        annotations:Object.entries(collect).map(([n,text])=>({questionId:q(n),text})),methods},
+      {id:'company',owner:'Fictional SOC',name:scenario.id+'-response',version:'2.0.0',rules:rules()},
+    ],
   };
 }
 await buildCases(new URL('./',import.meta.url),'2.0.0',cases,describeLayers);

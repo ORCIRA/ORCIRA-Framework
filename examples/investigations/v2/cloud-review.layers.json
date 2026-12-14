@@ -1,5 +1,5 @@
 {
-  "format": "orcira-example-annotations",
+  "format": "orcira-response-layers",
   "version": "1.0.0",
   "definition": {
     "id": "urn:tensor:example:cloud-review:core:core-definition",
@@ -10,27 +10,77 @@
   "layers": [
     {
       "id": "vendor",
-      "owner": "Example vendor (fictional)",
-      "version": "1.1",
+      "owner": "Fictional vendor",
+      "name": "cloud-review-tools",
+      "version": "2.0.0",
       "annotations": [
         {
           "questionId": "urn:tensor:example:cloud-review:core:public:question-2",
-          "text": "Q9001 checks the export receipt and collection gaps. The gap starts after the recorded change."
+          "text": "Check the export receipt for gaps. The gap starts after the recorded change."
         }
-      ]
+      ],
+      "methods": {
+        "request": "Inventory queue",
+        "notify": "On-call service",
+        "review": "Change queue"
+      }
     },
     {
       "id": "company",
-      "owner": "Example organization (fictional)",
-      "version": "1.1",
-      "policy": {
-        "id": "https://example.org/policies/cloud-change-review",
-        "version": "1.0"
-      },
-      "annotations": [
+      "owner": "Fictional SOC",
+      "name": "cloud-review-response",
+      "version": "2.0.0",
+      "rules": [
         {
-          "questionId": "urn:tensor:example:cloud-review:core:public:question-3",
-          "text": "Q9002 applies the local review rule to production resources. Review remains undecided until classification is known."
+          "id": "classify",
+          "when": {
+            "questionId": "urn:tensor:example:cloud-review:core:public:question-3",
+            "event": "assessed",
+            "outcome": "unknown"
+          },
+          "actions": [
+            {
+              "id": "request",
+              "kind": "request",
+              "task": "Ask the resource owner to confirm the environment",
+              "owner": "Duty analyst",
+              "mode": "automatic"
+            }
+          ]
+        },
+        {
+          "id": "classification-overdue",
+          "when": {
+            "questionId": "urn:tensor:example:cloud-review:core:public:question-3",
+            "event": "unknownFor",
+            "minutes": 30
+          },
+          "actions": [
+            {
+              "id": "alert",
+              "kind": "notify",
+              "task": "Escalate to the SOC manager",
+              "owner": "Shift lead",
+              "mode": "automatic"
+            }
+          ]
+        },
+        {
+          "id": "production-review",
+          "when": {
+            "questionId": "urn:tensor:example:cloud-review:core:public:question-3",
+            "event": "assessed",
+            "outcome": "yes"
+          },
+          "actions": [
+            {
+              "id": "review",
+              "kind": "review",
+              "task": "Open a production change review",
+              "owner": "Cloud lead",
+              "mode": "manual"
+            }
+          ]
         }
       ]
     }

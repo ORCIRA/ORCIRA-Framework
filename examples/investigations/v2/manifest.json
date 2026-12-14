@@ -11,7 +11,7 @@
     },
     {
       "path": "soc-signin.layers.json",
-      "sha256": "45214c5ea5dd377e4ae67b523c50296b0c885e03ce1605d8e7cfb72bb8d4d2df"
+      "sha256": "e6dc120751b3ce31a9c3e696e5acee49e914051e5de35f8a2e8b09d277918dbc"
     },
     {
       "path": "workload-cloud-egress.definition.json",
@@ -23,7 +23,7 @@
     },
     {
       "path": "workload-cloud-egress.layers.json",
-      "sha256": "5b2ecfa79d4a9c9b95f8ef123ab9885b908cae0cb921527baa0d61ebba11a95b"
+      "sha256": "870ee3e203fde0803fb34502a03d1901390c4f0dd81f155bdf10cbb2fd9d2361"
     },
     {
       "path": "attachment-host-tool.definition.json",
@@ -35,7 +35,7 @@
     },
     {
       "path": "attachment-host-tool.layers.json",
-      "sha256": "be5ed56b48db70df98db94a4882997d704a94e04d80a30fb3ecdaaad55b08d1c"
+      "sha256": "fb0d5c98838abd4a26d3fd577252ceca687ebc0f1a8d7cb06a179e45b919c027"
     },
     {
       "path": "parallel-followup.definition.json",
@@ -47,7 +47,7 @@
     },
     {
       "path": "parallel-followup.layers.json",
-      "sha256": "a1e973c97c004c649a1ed4041457d6bd131b66a1131d79df9e4980dcc69ccf19"
+      "sha256": "885873490f4137746eed040cdddbe4bff75a9a524dc449242c680d1cf9b7c0dd"
     },
     {
       "path": "cloud-review.definition.json",
@@ -59,7 +59,7 @@
     },
     {
       "path": "cloud-review.layers.json",
-      "sha256": "9d03ad8f132bb3a9215f0277ef24a1f772a06c2ad876d5dd69a9ed95c9daab81"
+      "sha256": "f0eafa5b9bb3dd39ce01da508d42c5fa738e4f713152d9d987561f5c6d59907d"
     },
     {
       "path": "catalog.json",

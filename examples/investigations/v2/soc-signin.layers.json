@@ -1,5 +1,5 @@
 {
-  "format": "orcira-example-annotations",
+  "format": "orcira-response-layers",
   "version": "1.0.0",
   "definition": {
     "id": "urn:tensor:example:soc-signin:core:core-definition",
@@ -10,8 +10,9 @@
   "layers": [
     {
       "id": "vendor",
-      "owner": "Fictional telemetry vendor",
-      "version": "1.0",
+      "owner": "Fictional vendor",
+      "name": "soc-signin-tools",
+      "version": "2.0.0",
       "annotations": [
         {
           "questionId": "urn:tensor:example:soc-signin:core:public:question-1",
@@ -25,25 +26,67 @@
           "questionId": "urn:tensor:example:soc-signin:core:public:question-5",
           "text": "Request delivery receipts and check the mail log for gaps."
         }
-      ]
+      ],
+      "methods": {
+        "call": "On-call directory",
+        "notify": "Team chat",
+        "draft": "Drafting assistant",
+        "convene": "Meeting service"
+      }
     },
     {
       "id": "company",
-      "owner": "Fictional company",
-      "version": "1.0",
-      "policy": {
-        "id": "urn:tensor:example:policy:MAIL-04",
-        "version": "1",
-        "sha256": "2790eb22aa4855af376c299739f562fedd2b1d4fa40ed9280cd5570f217add2f"
-      },
-      "annotations": [
+      "owner": "Fictional SOC",
+      "name": "soc-signin-response",
+      "version": "2.0.0",
+      "rules": [
         {
-          "questionId": "urn:tensor:example:soc-signin:core:public:question-4",
-          "text": "MAIL-04 requires a recorded approval for external forwarding."
+          "id": "missing-approval",
+          "when": {
+            "questionId": "urn:tensor:example:soc-signin:core:public:question-4",
+            "event": "assessed",
+            "outcome": "no"
+          },
+          "actions": [
+            {
+              "id": "alert",
+              "kind": "notify",
+              "task": "Message Zac",
+              "owner": "Duty analyst",
+              "mode": "automatic"
+            },
+            {
+              "id": "prepare",
+              "kind": "draft",
+              "task": "Draft a media response for review",
+              "owner": "Communications",
+              "mode": "assisted",
+              "approvalBy": "Communications lead"
+            },
+            {
+              "id": "meet",
+              "kind": "convene",
+              "task": "Open the war room",
+              "owner": "Incident lead",
+              "mode": "manual"
+            }
+          ]
         },
         {
-          "questionId": "urn:tensor:example:soc-signin:core:public:question-6",
-          "text": "MAIL-04 limits the response to the named session and rule. Verify who can authorize the plan before acting."
+          "id": "plan-opened",
+          "when": {
+            "questionId": "urn:tensor:example:soc-signin:core:public:question-6",
+            "event": "entered"
+          },
+          "actions": [
+            {
+              "id": "escalate",
+              "kind": "call",
+              "task": "Call the CISO",
+              "owner": "Incident lead",
+              "mode": "manual"
+            }
+          ]
         }
       ]
     }

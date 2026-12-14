@@ -6,7 +6,7 @@ Say **or-SEER-uh**. Spell it **O-R-C-I-R-A**. The middle letters **R-C-I** stand
 
 ORCIRA was previously called TENSOR. The repositories have moved to [ORCIRA](https://github.com/ORCIRA). Published artifacts and technical identifiers retain their original names so integrations and citations keep working.
 
-ORCIRA is being developed as a public standard for **all cyber investigations**, with one shared investigative layer for humans and agents. Public domain profiles, vendor integrations, and business policies build on that layer without silently changing its meaning.
+ORCIRA is being developed as a public standard for **all cyber investigations**, with one shared investigative layer for humans and agents. Public domain profiles, Vendor integrations, and Business response playbooks build on that layer without silently changing its meaning.
 
 The project preserves its existing question graphs and introduces a **Core investigation-record candidate, `0.1.0-draft.1`**, for public review. The candidate connects questions, evidence references, observations, assessments, decisions, and revisions in a portable record. It is not a ratified standard or a certification program.
 
@@ -43,7 +43,7 @@ The runtime is usable in Node and browsers without third-party runtime dependenc
 
 | Track | Current artifacts | Meaning |
 | --- | --- | --- |
-| Current public graph | `0.20261013b`; 609 questions and 2,131 routes, unchanged schema `0.20260206e` | Shared by every public tool and reviewer; [per-item semantic review](drafts/core/reviews/2026-10-13-semantic/README.md), 16 event profiles and 1,791 evidence scenarios. External review and independent exchange remain open |
+| Current public graph | `0.20261016a` with 609 questions and 1,743 routes, unchanged schema `0.20260206e` | [Current routing review](drafts/core/reviews/2026-10-16-contextual-routing/README.md), 16 event profiles and 1,791 evidence scenarios. External review and independent exchange remain open |
 | Historical graph release | Graph/schema `0.20260206e`; 588 questions and 1,554 routes | Preserved definitions under their original release contract; archive only |
 | Founding proposal | `proposals/founding-core-v0.1.0/`; proposal `0.1.0` | Public purpose, logical contract, and proposed governance |
 | Core implementation candidate | `core/v0.1.0-draft.1/`; binding `0.1.0-draft.1` | Trial JSON representation, validator, CLI, schemas, and synthetic records |
@@ -59,13 +59,13 @@ Legacy identifiers such as `Q12` are meaningful only with their source graph ver
 | `core/v0.1.0-draft.1/` | Executable candidate binding, schemas, examples, CLI, and check boundaries |
 | `proposals/founding-core-v0.1.0/` | Founding text; proposed requirements TC-01 through TC-38 |
 | `drafts/core/source/` | Editable legacy graph questions, edges, and entry nodes |
-| `drafts/extensions/`, `drafts/vendors/`, `drafts/orgs/` | Existing extension and overlay authoring tracks |
+| `examples/investigations/v2/` | Core cases, independent Vendor mappings and Business response playbooks |
 | `releases/` | Existing immutable snapshots, release catalog, and checksums |
 | `standards/` | Existing graph compatibility and authoring policies |
 | `tests/`, `scripts/` | Candidate checks and legacy preservation tooling |
 | `docs/` | Candidate design decision, reviewer packet, migration, and release preparation |
 
-Every [current reference investigation](examples/investigations/v2/README.md) can be followed with Core alone. Vendor and business annotations independently attach to existing questions. Removing both leaves the same findings, route history and handoff.
+Every [current reference investigation](examples/investigations/v2/README.md) can be followed with Core alone. Business playbooks respond to a question opening, an answer, a revision or elapsed time. Vendor mappings support collection and authorized work. Either can be used independently. Removing both leaves the same findings, route history and handoff. See the [layer contract](standards/core-vs-overlay-contract.md) and [response replay](examples/investigations/v2/README.md#reproduce-a-preview).
 
 The Core boundary remains vendor-neutral. A business policy or vendor tool may supply context and perform authorized work; it cannot turn `unknown` into `no`, suppress conflicting assessments, or replace Core semantics under the same identity. Public profiles must remain usable without buying a vendor product.
 

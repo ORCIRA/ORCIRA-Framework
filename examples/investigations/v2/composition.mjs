@@ -1,7 +1,8 @@
+import { checkLayers } from './response.mjs';
 import assert from 'node:assert/strict';
 
 // Reference-case authoring profile. Run after validating the bundle itself.
-// Optional annotations may explain how to do work, never define that work.
+// A response may request work, never supply an investigative transition.
 export function checkComposition(bundle, extensions) {
   const definition = JSON.parse(bundle.definitions[0].content);
   const ids = new Set(definition.questions.map(q => q.id));
@@ -29,26 +30,5 @@ export function checkComposition(bundle, extensions) {
       for (const selection of item.selections || []) instances.add(selection.targetInstanceId);
     }
   }
-  if (!extensions) return;
-  const shape = (value, fields) => assert.deepEqual(Object.keys(value).sort(), fields.sort());
-  shape(extensions,['format','version','definition','layers']);
-  assert.equal(extensions.format,'orcira-example-annotations');
-  assert.equal(extensions.version,'1.0.0');
-  assert.deepEqual(extensions.definition,bundle.record.definitionReferences[0]);
-  const seen = new Set();
-  for (const layer of extensions.layers) {
-    assert.ok(['vendor','company'].includes(layer.id) && !seen.has(layer.id));
-    seen.add(layer.id);
-    shape(layer,['id','version','owner','annotations',...(layer.id==='company'?['policy']:[])]);
-    if (layer.id==='company') {
-      shape(layer.policy,['id','version',...('sha256' in layer.policy?['sha256']:[])]);
-    }
-    const anchors = new Set();
-    for (const note of layer.annotations) {
-      shape(note,['questionId','text']);
-      assert.ok(ids.has(note.questionId) && !anchors.has(note.questionId));
-      assert.ok(typeof note.text==='string' && note.text.trim());
-      anchors.add(note.questionId);
-    }
-  }
+  if (extensions) checkLayers(bundle.record,definition,extensions);
 }

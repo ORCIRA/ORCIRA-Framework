@@ -1,5 +1,5 @@
 {
-  "format": "orcira-example-annotations",
+  "format": "orcira-response-layers",
   "version": "1.0.0",
   "definition": {
     "id": "urn:tensor:example:workload-cloud-egress:core:core-definition",
@@ -10,8 +10,9 @@
   "layers": [
     {
       "id": "vendor",
-      "owner": "Fictional telemetry vendor",
-      "version": "1.0",
+      "owner": "Fictional vendor",
+      "name": "workload-cloud-egress-tools",
+      "version": "2.0.0",
       "annotations": [
         {
           "questionId": "urn:tensor:example:workload-cloud-egress:core:public:question-2",
@@ -25,25 +26,58 @@
           "questionId": "urn:tensor:example:workload-cloud-egress:core:public:question-5",
           "text": "Look for a destination receipt that identifies the report."
         }
-      ]
+      ],
+      "methods": {
+        "notify": "Team chat",
+        "review": "Change queue"
+      }
     },
     {
       "id": "company",
-      "owner": "Fictional company",
-      "version": "1.0",
-      "policy": {
-        "id": "urn:tensor:example:policy:CLOUD-12",
-        "version": "1",
-        "sha256": "c4588e70a2cbc1e291370c0ea21b0808e5e1b5ff82e42572cebaae6b94c2c3ee"
-      },
-      "annotations": [
+      "owner": "Fictional SOC",
+      "name": "workload-cloud-egress-response",
+      "version": "2.0.0",
+      "rules": [
         {
-          "questionId": "urn:tensor:example:workload-cloud-egress:core:public:question-4",
-          "text": "CLOUD-12 requires the ticket to cover the exact object."
+          "id": "uncovered-read",
+          "when": {
+            "questionId": "urn:tensor:example:workload-cloud-egress:core:public:question-4",
+            "event": "assessed",
+            "outcome": "no"
+          },
+          "requires": [
+            {
+              "questionId": "urn:tensor:example:workload-cloud-egress:core:public:question-2",
+              "outcome": "yes"
+            }
+          ],
+          "actions": [
+            {
+              "id": "alert",
+              "kind": "notify",
+              "task": "Notify the report owner about the out-of-scope read",
+              "owner": "Duty analyst",
+              "mode": "automatic"
+            }
+          ]
         },
         {
-          "questionId": "urn:tensor:example:workload-cloud-egress:core:public:question-6",
-          "text": "Check suspension authority for this workload under CLOUD-12. Broader changes require separate approval."
+          "id": "workload-plan",
+          "when": {
+            "questionId": "urn:tensor:example:workload-cloud-egress:core:public:question-6",
+            "event": "assessed",
+            "outcome": "yes"
+          },
+          "actions": [
+            {
+              "id": "review",
+              "kind": "review",
+              "task": "Review the proposed suspension with the service owner",
+              "owner": "Incident lead",
+              "mode": "manual",
+              "approvalBy": "Service owner"
+            }
+          ]
         }
       ]
     }
