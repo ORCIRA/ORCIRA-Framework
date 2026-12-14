@@ -65,6 +65,8 @@ Legacy identifiers such as `Q12` are meaningful only with their source graph ver
 | `tests/`, `scripts/` | Candidate checks and legacy preservation tooling |
 | `docs/` | Candidate design decision, reviewer packet, migration, and release preparation |
 
+Every [current reference investigation](examples/investigations/v2/README.md) can be followed with Core alone. Vendor and business annotations independently attach to existing questions. Removing both leaves the same findings, route history and handoff.
+
 The Core boundary remains vendor-neutral. A business policy or vendor tool may supply context and perform authorized work; it cannot turn `unknown` into `no`, suppress conflicting assessments, or replace Core semantics under the same identity. Public profiles must remain usable without buying a vendor product.
 
 ## Legacy graph checks

@@ -1,7 +1,7 @@
 {
   "format": "tensor-current-dataset",
   "manifestVersion": 1,
-  "id": "urn:tensor:dataset:sha256:b70e55f518abdbbe922dd51c9cf5e198780aedf5f6a0ab07a665aa897c719a10",
+  "id": "urn:tensor:dataset:sha256:236c3fa6e06db236b245594a1ad5e8df772cc653ca42be5be56db3d591405160",
   "graphVersion": "0.20261016a",
   "graphSchemaVersion": "0.20260206e",
   "bindingVersion": "0.1.0-draft.1",
@@ -17,7 +17,7 @@
   "graph": "/graphs/working/tensor.core.graph.json",
   "criteria": "/graphs/working/entry-evidence-criteria.json",
   "eventProfiles": "/graphs/working/event-profiles/catalog.json",
-  "referenceCases": "/investigations/v1/catalog.json",
+  "referenceCases": "/investigations/v2/catalog.json",
   "reviewPackage": "/review/current/review-package.zip",
   "scope": "The same current public reference dataset for exploration, implementation and review. Case records and event profiles supply declared contexts; they are not audience-specific graph versions. Historical releases are archives.",
   "files": [
@@ -206,6 +206,108 @@
       "publicPath": "/investigations/v1/workload-cloud-egress.definition.json",
       "bytes": 34800,
       "sha256": "612147ccacbeacfc872945621a2ac529756ca39ad0e02fac1bb1e38e53d8bd77"
+    },
+    {
+      "source": "examples/investigations/v2/attachment-host-tool.bundle.json",
+      "publicPath": "/investigations/v2/attachment-host-tool.bundle.json",
+      "bytes": 112423,
+      "sha256": "2a0fca86ace82062f9739a04c598093d3a274221899bfed0912d1d6712dda471"
+    },
+    {
+      "source": "examples/investigations/v2/attachment-host-tool.definition.json",
+      "publicPath": "/investigations/v2/attachment-host-tool.definition.json",
+      "bytes": 43803,
+      "sha256": "8de64d528063a2e13484f059dea7f08d972a32bcd17409e83050986ddfe9c11c"
+    },
+    {
+      "source": "examples/investigations/v2/attachment-host-tool.layers.json",
+      "publicPath": "/investigations/v2/attachment-host-tool.layers.json",
+      "bytes": 1800,
+      "sha256": "be5ed56b48db70df98db94a4882997d704a94e04d80a30fb3ecdaaad55b08d1c"
+    },
+    {
+      "source": "examples/investigations/v2/catalog.json",
+      "publicPath": "/investigations/v2/catalog.json",
+      "bytes": 2694,
+      "sha256": "ee56f1c305d8fb08e6d172bb1022c3b4de052b05d47f82ee6cd78725e90f10f0"
+    },
+    {
+      "source": "examples/investigations/v2/cloud-review.bundle.json",
+      "publicPath": "/investigations/v2/cloud-review.bundle.json",
+      "bytes": 31438,
+      "sha256": "9b38bff0eb19b71337ca1536f231e2456e7e628aa89da20b6fdfedee9baddbba"
+    },
+    {
+      "source": "examples/investigations/v2/cloud-review.definition.json",
+      "publicPath": "/investigations/v2/cloud-review.definition.json",
+      "bytes": 8886,
+      "sha256": "f65ccd745b74a8c0e57e77bb7bfc0178435d573bf3badb89768c33a3fe4e2c5d"
+    },
+    {
+      "source": "examples/investigations/v2/cloud-review.layers.json",
+      "publicPath": "/investigations/v2/cloud-review.layers.json",
+      "bytes": 1178,
+      "sha256": "9d03ad8f132bb3a9215f0277ef24a1f772a06c2ad876d5dd69a9ed95c9daab81"
+    },
+    {
+      "source": "examples/investigations/v2/manifest.json",
+      "publicPath": "/investigations/v2/manifest.json",
+      "bytes": 2318,
+      "sha256": "2ca6f79478d3950e452ace72f3450a1ff6a0fc519f7d4a3aad677e345aaad36a"
+    },
+    {
+      "source": "examples/investigations/v2/parallel-followup.bundle.json",
+      "publicPath": "/investigations/v2/parallel-followup.bundle.json",
+      "bytes": 96193,
+      "sha256": "af9dc8cc7c571b85fc84911648f267d600a3307e94c07a59f74caa4e4778c69d"
+    },
+    {
+      "source": "examples/investigations/v2/parallel-followup.definition.json",
+      "publicPath": "/investigations/v2/parallel-followup.definition.json",
+      "bytes": 34069,
+      "sha256": "f7edc9fe3e906d6f7d8c68b2a1f18d8031a1dee4842ea0568ac5bc9e0c4a5f85"
+    },
+    {
+      "source": "examples/investigations/v2/parallel-followup.layers.json",
+      "publicPath": "/investigations/v2/parallel-followup.layers.json",
+      "bytes": 1732,
+      "sha256": "a1e973c97c004c649a1ed4041457d6bd131b66a1131d79df9e4980dcc69ccf19"
+    },
+    {
+      "source": "examples/investigations/v2/soc-signin.bundle.json",
+      "publicPath": "/investigations/v2/soc-signin.bundle.json",
+      "bytes": 83309,
+      "sha256": "4e943414bc31ba8a7c0c78dfe34933283377cb20927242fd0875acc695a6b2fc"
+    },
+    {
+      "source": "examples/investigations/v2/soc-signin.definition.json",
+      "publicPath": "/investigations/v2/soc-signin.definition.json",
+      "bytes": 35343,
+      "sha256": "430f73a195c9daacae01f8b5d09ec13171220a0ae7a92d2d1d30be8c88facd3c"
+    },
+    {
+      "source": "examples/investigations/v2/soc-signin.layers.json",
+      "publicPath": "/investigations/v2/soc-signin.layers.json",
+      "bytes": 1730,
+      "sha256": "45214c5ea5dd377e4ae67b523c50296b0c885e03ce1605d8e7cfb72bb8d4d2df"
+    },
+    {
+      "source": "examples/investigations/v2/workload-cloud-egress.bundle.json",
+      "publicPath": "/investigations/v2/workload-cloud-egress.bundle.json",
+      "bytes": 83832,
+      "sha256": "2e0eba91ff0cf6eb76cde0a0dbb3c4fe14902f3d0f4a96155be1c28a0f647b88"
+    },
+    {
+      "source": "examples/investigations/v2/workload-cloud-egress.definition.json",
+      "publicPath": "/investigations/v2/workload-cloud-egress.definition.json",
+      "bytes": 33598,
+      "sha256": "fb31290f2df3e66c60e441c9c6a458d3425d8f07b59c06d64f9f015f01e06592"
+    },
+    {
+      "source": "examples/investigations/v2/workload-cloud-egress.layers.json",
+      "publicPath": "/investigations/v2/workload-cloud-egress.layers.json",
+      "bytes": 1802,
+      "sha256": "5b2ecfa79d4a9c9b95f8ef123ab9885b908cae0cb921527baa0d61ebba11a95b"
     },
     {
       "source": "examples/layers/cloud-investigation.layers.json",

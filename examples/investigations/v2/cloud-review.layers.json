@@ -1,0 +1,38 @@
+{
+  "format": "orcira-example-annotations",
+  "version": "1.0.0",
+  "definition": {
+    "id": "urn:tensor:example:cloud-review:core:core-definition",
+    "version": "2.0.0",
+    "sha256": "f65ccd745b74a8c0e57e77bb7bfc0178435d573bf3badb89768c33a3fe4e2c5d",
+    "artifact": "cloud-review.definition.json"
+  },
+  "layers": [
+    {
+      "id": "vendor",
+      "owner": "Example vendor (fictional)",
+      "version": "1.1",
+      "annotations": [
+        {
+          "questionId": "urn:tensor:example:cloud-review:core:public:question-2",
+          "text": "Q9001 checks the export receipt and collection gaps. The gap starts after the recorded change."
+        }
+      ]
+    },
+    {
+      "id": "company",
+      "owner": "Example organization (fictional)",
+      "version": "1.1",
+      "policy": {
+        "id": "https://example.org/policies/cloud-change-review",
+        "version": "1.0"
+      },
+      "annotations": [
+        {
+          "questionId": "urn:tensor:example:cloud-review:core:public:question-3",
+          "text": "Q9002 applies the local review rule to production resources. Review remains undecided until classification is known."
+        }
+      ]
+    }
+  ]
+}

@@ -13,7 +13,7 @@ The reference cases use fictional observations. No graph position, route, valida
 
 ## Reuse exercise
 
-Open `cloud-review`. Use the dataset to resolve Q4 and the two layer files. Compare question text and answer criteria. Q4 records the resource change. Q9001 records whether the export documents its origin and gaps. Q9002 stays open because the reviewer lacks a resource classification. A documented gap still counts as a gap.
+Start with the v2 `cloud-review` bundle alone. Check the change, log coverage and resource classification. Add Vendor and Business independently and verify that the Core answers stay the same. For the separate v1 comparison, use the dataset to resolve Q4 and the two layer files. Compare question text and answer criteria. Q4 records the resource change. Q9001 records whether the export documents its origin and gaps. Q9002 stays open because the reviewer lacks a resource classification. A documented gap still counts as a gap.
 
 Keep a copy of the original record. In separate trials change one policy version, one vendor mapping, then one public predicate. Record which source digest and version changed and whether a second reviewer can reconstruct the earlier assessment. A changed definition requires new pins. Retain old evidence and decisions. Report a discrepancy if a policy change silently alters the original technical finding.
 

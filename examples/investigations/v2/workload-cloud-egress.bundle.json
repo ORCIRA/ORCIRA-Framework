@@ -1,0 +1,1109 @@
+{
+  "format": "tensor-investigation-bundle",
+  "bindingVersion": "0.1.0-draft.1",
+  "record": {
+    "snapshotId": "urn:tensor:example:workload-cloud-egress:2.0.0:snapshot-1",
+    "investigationId": "urn:tensor:example:workload-cloud-egress:2.0.0:investigation",
+    "contractRef": {
+      "proposal": "0.1.0",
+      "bindingVersion": "0.1.0-draft.1",
+      "status": "candidate; unratified"
+    },
+    "producer": {
+      "label": "ORCIRA Core example",
+      "version": "2.0.0",
+      "implementationStatus": "Fictional example, not an operational deployment"
+    },
+    "recordedAt": "2026-10-13T09:00:37.000Z",
+    "scope": {
+      "purpose": "Compare workload, storage and connection records. Check which data, if any, reached the destination.",
+      "subjectBoundary": [
+        "urn:tensor:example:workload-cloud-egress:2.0.0:job-17",
+        "urn:tensor:example:workload-cloud-egress:2.0.0:object-obj9",
+        "urn:tensor:example:workload-cloud-egress:2.0.0:flow-f8"
+      ]
+    },
+    "definitionReferences": [
+      {
+        "id": "urn:tensor:example:workload-cloud-egress:core:core-definition",
+        "version": "2.0.0",
+        "sha256": "fb31290f2df3e66c60e441c9c6a458d3425d8f07b59c06d64f9f015f01e06592",
+        "artifact": "workload-cloud-egress.definition.json"
+      }
+    ],
+    "dependencies": [],
+    "entries": [
+      {
+        "id": "urn:tensor:example:workload-cloud-egress:2.0.0:actor-analyst",
+        "type": "Actor",
+        "recordedAt": "2026-10-13T09:00:00.000Z",
+        "attribution": {
+          "actorId": "urn:tensor:example:workload-cloud-egress:2.0.0:actor-analyst"
+        },
+        "kind": "human",
+        "label": "SOC analyst",
+        "identityStatus": "selfDeclared"
+      },
+      {
+        "id": "urn:tensor:example:workload-cloud-egress:2.0.0:actor-agent",
+        "type": "Actor",
+        "recordedAt": "2026-10-13T09:00:01.000Z",
+        "attribution": {
+          "actorId": "urn:tensor:example:workload-cloud-egress:2.0.0:actor-agent"
+        },
+        "kind": "agent",
+        "label": "Assisting investigation agent",
+        "identityStatus": "selfDeclared"
+      },
+      {
+        "id": "urn:tensor:example:workload-cloud-egress:2.0.0:actor-responder",
+        "type": "Actor",
+        "recordedAt": "2026-10-13T09:00:02.000Z",
+        "attribution": {
+          "actorId": "urn:tensor:example:workload-cloud-egress:2.0.0:actor-responder"
+        },
+        "kind": "human",
+        "label": "On-duty response lead",
+        "identityStatus": "selfDeclared"
+      },
+      {
+        "id": "urn:tensor:example:workload-cloud-egress:2.0.0:instance-1",
+        "type": "QuestionInstance",
+        "recordedAt": "2026-10-13T09:00:03.000Z",
+        "attribution": {
+          "actorId": "urn:tensor:example:workload-cloud-egress:2.0.0:actor-analyst"
+        },
+        "definitionRef": {
+          "id": "urn:tensor:example:workload-cloud-egress:core:core-definition",
+          "version": "2.0.0",
+          "sha256": "fb31290f2df3e66c60e441c9c6a458d3425d8f07b59c06d64f9f015f01e06592",
+          "artifact": "workload-cloud-egress.definition.json"
+        },
+        "questionId": "urn:tensor:example:workload-cloud-egress:core:public:question-1",
+        "metadata": {
+          "subjectLabels": {
+            "urn:tensor:example:workload-cloud-egress:2.0.0:job-17": "Reporting workload"
+          }
+        },
+        "subjectBindings": {
+          "subject": "urn:tensor:example:workload-cloud-egress:2.0.0:job-17"
+        },
+        "timeContext": {
+          "status": "bounded",
+          "start": "2026-10-13T08:35:00Z",
+          "end": "2026-10-13T09:00:00Z"
+        },
+        "parameterBindings": {
+          "subject": "urn:tensor:example:workload-cloud-egress:2.0.0:job-17",
+          "window": {
+            "status": "bounded",
+            "start": "2026-10-13T08:35:00Z",
+            "end": "2026-10-13T09:00:00Z"
+          }
+        },
+        "origin": {
+          "kind": "entry",
+          "rationale": "Open the bounded example investigation."
+        }
+      },
+      {
+        "id": "urn:tensor:example:workload-cloud-egress:2.0.0:evidence-1",
+        "type": "EvidenceReference",
+        "recordedAt": "2026-10-13T09:00:04.000Z",
+        "attribution": {
+          "actorId": "urn:tensor:example:workload-cloud-egress:2.0.0:actor-analyst"
+        },
+        "description": "C1 · Fictional issuer and workload records share an authenticated workload identifier, the workload token’s transaction discriminator, and issuance time 08:41 UTC; collector receipts and event meanings are retained.",
+        "source": {
+          "label": "Identity example evidence",
+          "provenanceStatus": "Authored fictional evidence; no real incident source is authenticated"
+        },
+        "availability": "unavailable",
+        "locatorAbsentReason": "The example supplies observations and references, not real source evidence bytes."
+      },
+      {
+        "id": "urn:tensor:example:workload-cloud-egress:2.0.0:observation-1",
+        "type": "Observation",
+        "recordedAt": "2026-10-13T09:00:05.000Z",
+        "attribution": {
+          "actorId": "urn:tensor:example:workload-cloud-egress:2.0.0:actor-analyst"
+        },
+        "statement": "C1 · Fictional issuer and workload records share an authenticated workload identifier, the workload token’s transaction discriminator, and issuance time 08:41 UTC; collector receipts and event meanings are retained.",
+        "evidenceRefIds": [
+          "urn:tensor:example:workload-cloud-egress:2.0.0:evidence-1"
+        ],
+        "method": "Authored observation; discriminator and collection limits are described in the statement.",
+        "eventTime": {
+          "status": "bounded",
+          "start": "2026-10-13T08:35:00Z",
+          "end": "2026-10-13T09:00:00Z"
+        }
+      },
+      {
+        "id": "urn:tensor:example:workload-cloud-egress:2.0.0:assessment-1",
+        "type": "Assessment",
+        "recordedAt": "2026-10-13T09:00:06.000Z",
+        "attribution": {
+          "actorId": "urn:tensor:example:workload-cloud-egress:2.0.0:actor-analyst"
+        },
+        "targetInstanceId": "urn:tensor:example:workload-cloud-egress:2.0.0:instance-1",
+        "applicability": {
+          "status": "applicable",
+          "rationale": "The declared subject, interval, and required parameters are resolved."
+        },
+        "outcome": "yes",
+        "rationale": "Validated issuer and workload discriminators bind the workload token to the reporting workload in the interval. A workload binding does not establish the controlling person or permission.",
+        "inputs": [
+          {
+            "entryId": "urn:tensor:example:workload-cloud-egress:2.0.0:observation-1",
+            "role": "supports"
+          }
+        ],
+        "method": "Authored example applies the pinned question criteria to retained illustrative observations."
+      },
+      {
+        "id": "urn:tensor:example:workload-cloud-egress:2.0.0:decision-1",
+        "type": "Decision",
+        "recordedAt": "2026-10-13T09:00:07.000Z",
+        "attribution": {
+          "actorId": "urn:tensor:example:workload-cloud-egress:2.0.0:actor-analyst"
+        },
+        "targetInstanceId": "urn:tensor:example:workload-cloud-egress:2.0.0:instance-1",
+        "selectedAssessmentId": "urn:tensor:example:workload-cloud-egress:2.0.0:assessment-1",
+        "selectedInputIds": [
+          "urn:tensor:example:workload-cloud-egress:2.0.0:assessment-1"
+        ],
+        "disposition": "transition",
+        "rationale": "Open 2 independently assessed leads; retain this yes answer and the unselected alternatives.",
+        "policyStatus": {
+          "status": "notApplicable"
+        },
+        "authorityStatus": {
+          "status": "notApplicable"
+        },
+        "limitations": [
+          "A workload binding does not establish the controlling person or permission."
+        ],
+        "selections": [
+          {
+            "transitionId": "urn:tensor:example:workload-cloud-egress:core:route-1-2-yes",
+            "targetInstanceId": "urn:tensor:example:workload-cloud-egress:2.0.0:instance-2"
+          },
+          {
+            "transitionId": "urn:tensor:example:workload-cloud-egress:core:route-1-3-yes",
+            "targetInstanceId": "urn:tensor:example:workload-cloud-egress:2.0.0:instance-3"
+          }
+        ]
+      },
+      {
+        "id": "urn:tensor:example:workload-cloud-egress:2.0.0:instance-2",
+        "type": "QuestionInstance",
+        "recordedAt": "2026-10-13T09:00:08.000Z",
+        "attribution": {
+          "actorId": "urn:tensor:example:workload-cloud-egress:2.0.0:actor-agent"
+        },
+        "definitionRef": {
+          "id": "urn:tensor:example:workload-cloud-egress:core:core-definition",
+          "version": "2.0.0",
+          "sha256": "fb31290f2df3e66c60e441c9c6a458d3425d8f07b59c06d64f9f015f01e06592",
+          "artifact": "workload-cloud-egress.definition.json"
+        },
+        "questionId": "urn:tensor:example:workload-cloud-egress:core:public:question-2",
+        "metadata": {
+          "subjectLabels": {
+            "urn:tensor:example:workload-cloud-egress:2.0.0:object-obj9": "Restricted report object"
+          }
+        },
+        "subjectBindings": {
+          "subject": "urn:tensor:example:workload-cloud-egress:2.0.0:object-obj9"
+        },
+        "timeContext": {
+          "status": "bounded",
+          "start": "2026-10-13T08:35:00Z",
+          "end": "2026-10-13T09:00:00Z"
+        },
+        "parameterBindings": {
+          "subject": "urn:tensor:example:workload-cloud-egress:2.0.0:object-obj9",
+          "window": {
+            "status": "bounded",
+            "start": "2026-10-13T08:35:00Z",
+            "end": "2026-10-13T09:00:00Z"
+          }
+        },
+        "origin": {
+          "kind": "transition",
+          "rationale": "Explicitly selected investigative lead; target evidence and subject remain separate.",
+          "originDecisionId": "urn:tensor:example:workload-cloud-egress:2.0.0:decision-1"
+        }
+      },
+      {
+        "id": "urn:tensor:example:workload-cloud-egress:2.0.0:instance-3",
+        "type": "QuestionInstance",
+        "recordedAt": "2026-10-13T09:00:09.000Z",
+        "attribution": {
+          "actorId": "urn:tensor:example:workload-cloud-egress:2.0.0:actor-agent"
+        },
+        "definitionRef": {
+          "id": "urn:tensor:example:workload-cloud-egress:core:core-definition",
+          "version": "2.0.0",
+          "sha256": "fb31290f2df3e66c60e441c9c6a458d3425d8f07b59c06d64f9f015f01e06592",
+          "artifact": "workload-cloud-egress.definition.json"
+        },
+        "questionId": "urn:tensor:example:workload-cloud-egress:core:public:question-3",
+        "metadata": {
+          "subjectLabels": {
+            "urn:tensor:example:workload-cloud-egress:2.0.0:flow-f8": "Outbound connection"
+          }
+        },
+        "subjectBindings": {
+          "subject": "urn:tensor:example:workload-cloud-egress:2.0.0:flow-f8"
+        },
+        "timeContext": {
+          "status": "bounded",
+          "start": "2026-10-13T08:35:00Z",
+          "end": "2026-10-13T09:00:00Z"
+        },
+        "parameterBindings": {
+          "subject": "urn:tensor:example:workload-cloud-egress:2.0.0:flow-f8",
+          "window": {
+            "status": "bounded",
+            "start": "2026-10-13T08:35:00Z",
+            "end": "2026-10-13T09:00:00Z"
+          }
+        },
+        "origin": {
+          "kind": "transition",
+          "rationale": "Explicitly selected investigative lead; target evidence and subject remain separate.",
+          "originDecisionId": "urn:tensor:example:workload-cloud-egress:2.0.0:decision-1"
+        }
+      },
+      {
+        "id": "urn:tensor:example:workload-cloud-egress:2.0.0:evidence-2",
+        "type": "EvidenceReference",
+        "recordedAt": "2026-10-13T09:00:10.000Z",
+        "attribution": {
+          "actorId": "urn:tensor:example:workload-cloud-egress:2.0.0:actor-agent"
+        },
+        "description": "C2 · A fictional object audit records a completed read of the restricted report object with the workload token’s transaction discriminator. The export and parser basis are assessed.",
+        "source": {
+          "label": "Cloud example evidence",
+          "provenanceStatus": "Authored fictional evidence; no real incident source is authenticated"
+        },
+        "availability": "unavailable",
+        "locatorAbsentReason": "The example supplies observations and references, not real source evidence bytes."
+      },
+      {
+        "id": "urn:tensor:example:workload-cloud-egress:2.0.0:observation-2",
+        "type": "Observation",
+        "recordedAt": "2026-10-13T09:00:11.000Z",
+        "attribution": {
+          "actorId": "urn:tensor:example:workload-cloud-egress:2.0.0:actor-agent"
+        },
+        "statement": "C2 · A fictional object audit records a completed read of the restricted report object with the workload token’s transaction discriminator. The export and parser basis are assessed.",
+        "evidenceRefIds": [
+          "urn:tensor:example:workload-cloud-egress:2.0.0:evidence-2"
+        ],
+        "method": "Authored observation; discriminator and collection limits are described in the statement.",
+        "eventTime": {
+          "status": "bounded",
+          "start": "2026-10-13T08:35:00Z",
+          "end": "2026-10-13T09:00:00Z"
+        }
+      },
+      {
+        "id": "urn:tensor:example:workload-cloud-egress:2.0.0:assessment-2",
+        "type": "Assessment",
+        "recordedAt": "2026-10-13T09:00:12.000Z",
+        "attribution": {
+          "actorId": "urn:tensor:example:workload-cloud-egress:2.0.0:actor-agent"
+        },
+        "targetInstanceId": "urn:tensor:example:workload-cloud-egress:2.0.0:instance-2",
+        "applicability": {
+          "status": "applicable",
+          "rationale": "The declared subject, interval, and required parameters are resolved."
+        },
+        "outcome": "yes",
+        "rationale": "A validated completed-read event binds the restricted report object and the workload token in the interval. One read is supported; other objects and regions remain unexamined.",
+        "inputs": [
+          {
+            "entryId": "urn:tensor:example:workload-cloud-egress:2.0.0:observation-2",
+            "role": "supports"
+          }
+        ],
+        "method": "Authored example applies the pinned question criteria to retained illustrative observations."
+      },
+      {
+        "id": "urn:tensor:example:workload-cloud-egress:2.0.0:decision-2",
+        "type": "Decision",
+        "recordedAt": "2026-10-13T09:00:13.000Z",
+        "attribution": {
+          "actorId": "urn:tensor:example:workload-cloud-egress:2.0.0:actor-analyst"
+        },
+        "targetInstanceId": "urn:tensor:example:workload-cloud-egress:2.0.0:instance-2",
+        "selectedAssessmentId": "urn:tensor:example:workload-cloud-egress:2.0.0:assessment-2",
+        "selectedInputIds": [
+          "urn:tensor:example:workload-cloud-egress:2.0.0:assessment-2"
+        ],
+        "disposition": "transition",
+        "rationale": "Open 1 independently assessed lead; retain this yes answer and the unselected alternatives.",
+        "policyStatus": {
+          "status": "notApplicable"
+        },
+        "authorityStatus": {
+          "status": "notApplicable"
+        },
+        "limitations": [
+          "One read is supported; other objects and regions remain unexamined."
+        ],
+        "selections": [
+          {
+            "transitionId": "urn:tensor:example:workload-cloud-egress:core:route-2-4-yes",
+            "targetInstanceId": "urn:tensor:example:workload-cloud-egress:2.0.0:instance-4"
+          }
+        ]
+      },
+      {
+        "id": "urn:tensor:example:workload-cloud-egress:2.0.0:instance-4",
+        "type": "QuestionInstance",
+        "recordedAt": "2026-10-13T09:00:14.000Z",
+        "attribution": {
+          "actorId": "urn:tensor:example:workload-cloud-egress:2.0.0:actor-analyst"
+        },
+        "definitionRef": {
+          "id": "urn:tensor:example:workload-cloud-egress:core:core-definition",
+          "version": "2.0.0",
+          "sha256": "fb31290f2df3e66c60e441c9c6a458d3425d8f07b59c06d64f9f015f01e06592",
+          "artifact": "workload-cloud-egress.definition.json"
+        },
+        "questionId": "urn:tensor:example:workload-cloud-egress:core:public:question-4",
+        "metadata": {
+          "subjectLabels": {
+            "urn:tensor:example:workload-cloud-egress:2.0.0:object-obj9": "Restricted report object"
+          }
+        },
+        "subjectBindings": {
+          "subject": "urn:tensor:example:workload-cloud-egress:2.0.0:object-obj9"
+        },
+        "timeContext": {
+          "status": "bounded",
+          "start": "2026-10-13T08:35:00Z",
+          "end": "2026-10-13T09:00:00Z"
+        },
+        "parameterBindings": {
+          "subject": "urn:tensor:example:workload-cloud-egress:2.0.0:object-obj9",
+          "window": {
+            "status": "bounded",
+            "start": "2026-10-13T08:35:00Z",
+            "end": "2026-10-13T09:00:00Z"
+          }
+        },
+        "origin": {
+          "kind": "transition",
+          "rationale": "Explicitly selected investigative lead; target evidence and subject remain separate.",
+          "originDecisionId": "urn:tensor:example:workload-cloud-egress:2.0.0:decision-2"
+        }
+      },
+      {
+        "id": "urn:tensor:example:workload-cloud-egress:2.0.0:evidence-3",
+        "type": "EvidenceReference",
+        "recordedAt": "2026-10-13T09:00:15.000Z",
+        "attribution": {
+          "actorId": "urn:tensor:example:workload-cloud-egress:2.0.0:actor-agent"
+        },
+        "description": "C3 · Runtime and gateway records match on process instance, connection endpoints, address translation and time.",
+        "source": {
+          "label": "Network example evidence",
+          "provenanceStatus": "Authored fictional evidence; no real incident source is authenticated"
+        },
+        "availability": "unavailable",
+        "locatorAbsentReason": "The example supplies observations and references, not real source evidence bytes."
+      },
+      {
+        "id": "urn:tensor:example:workload-cloud-egress:2.0.0:observation-3",
+        "type": "Observation",
+        "recordedAt": "2026-10-13T09:00:16.000Z",
+        "attribution": {
+          "actorId": "urn:tensor:example:workload-cloud-egress:2.0.0:actor-agent"
+        },
+        "statement": "C3 · Runtime and gateway records match on process instance, connection endpoints, address translation and time.",
+        "evidenceRefIds": [
+          "urn:tensor:example:workload-cloud-egress:2.0.0:evidence-3"
+        ],
+        "method": "Authored observation; discriminator and collection limits are described in the statement.",
+        "eventTime": {
+          "status": "bounded",
+          "start": "2026-10-13T08:35:00Z",
+          "end": "2026-10-13T09:00:00Z"
+        }
+      },
+      {
+        "id": "urn:tensor:example:workload-cloud-egress:2.0.0:assessment-3",
+        "type": "Assessment",
+        "recordedAt": "2026-10-13T09:00:17.000Z",
+        "attribution": {
+          "actorId": "urn:tensor:example:workload-cloud-egress:2.0.0:actor-agent"
+        },
+        "targetInstanceId": "urn:tensor:example:workload-cloud-egress:2.0.0:instance-3",
+        "applicability": {
+          "status": "applicable",
+          "rationale": "The declared subject, interval, and required parameters are resolved."
+        },
+        "outcome": "yes",
+        "rationale": "Independent runtime and gateway discriminators establish the named process-to-flow relationship. A flow does not establish which object bytes were transmitted.",
+        "inputs": [
+          {
+            "entryId": "urn:tensor:example:workload-cloud-egress:2.0.0:observation-3",
+            "role": "supports"
+          }
+        ],
+        "method": "Authored example applies the pinned question criteria to retained illustrative observations."
+      },
+      {
+        "id": "urn:tensor:example:workload-cloud-egress:2.0.0:decision-3",
+        "type": "Decision",
+        "recordedAt": "2026-10-13T09:00:18.000Z",
+        "attribution": {
+          "actorId": "urn:tensor:example:workload-cloud-egress:2.0.0:actor-analyst"
+        },
+        "targetInstanceId": "urn:tensor:example:workload-cloud-egress:2.0.0:instance-3",
+        "selectedAssessmentId": "urn:tensor:example:workload-cloud-egress:2.0.0:assessment-3",
+        "selectedInputIds": [
+          "urn:tensor:example:workload-cloud-egress:2.0.0:assessment-3"
+        ],
+        "disposition": "retain",
+        "rationale": "Retain this assessment and its limitations; no additional route is selected by this decision.",
+        "policyStatus": {
+          "status": "notApplicable"
+        },
+        "authorityStatus": {
+          "status": "notApplicable"
+        },
+        "limitations": [
+          "A flow does not establish which object bytes were transmitted."
+        ]
+      },
+      {
+        "id": "urn:tensor:example:workload-cloud-egress:2.0.0:evidence-4",
+        "type": "EvidenceReference",
+        "recordedAt": "2026-10-13T09:00:19.000Z",
+        "attribution": {
+          "actorId": "urn:tensor:example:workload-cloud-egress:2.0.0:actor-analyst"
+        },
+        "description": "C4 · The complete ticket names the reporting workload and a different reference object. The restricted report is outside its scope.",
+        "source": {
+          "label": "Cloud example evidence",
+          "provenanceStatus": "Authored fictional evidence; no real incident source is authenticated"
+        },
+        "availability": "unavailable",
+        "locatorAbsentReason": "The example supplies observations and references, not real source evidence bytes."
+      },
+      {
+        "id": "urn:tensor:example:workload-cloud-egress:2.0.0:observation-4",
+        "type": "Observation",
+        "recordedAt": "2026-10-13T09:00:20.000Z",
+        "attribution": {
+          "actorId": "urn:tensor:example:workload-cloud-egress:2.0.0:actor-analyst"
+        },
+        "statement": "C4 · The complete ticket names the reporting workload and a different reference object. The restricted report is outside its scope.",
+        "evidenceRefIds": [
+          "urn:tensor:example:workload-cloud-egress:2.0.0:evidence-4"
+        ],
+        "method": "Authored observation; discriminator and collection limits are described in the statement.",
+        "eventTime": {
+          "status": "bounded",
+          "start": "2026-10-13T08:35:00Z",
+          "end": "2026-10-13T09:00:00Z"
+        }
+      },
+      {
+        "id": "urn:tensor:example:workload-cloud-egress:2.0.0:assessment-4",
+        "type": "Assessment",
+        "recordedAt": "2026-10-13T09:00:21.000Z",
+        "attribution": {
+          "actorId": "urn:tensor:example:workload-cloud-egress:2.0.0:actor-analyst"
+        },
+        "targetInstanceId": "urn:tensor:example:workload-cloud-egress:2.0.0:instance-4",
+        "applicability": {
+          "status": "applicable",
+          "rationale": "The declared subject, interval, and required parameters are resolved."
+        },
+        "outcome": "no",
+        "rationale": "The ticket identifies a different object. A scope mismatch leaves the reason for the read open.",
+        "inputs": [
+          {
+            "entryId": "urn:tensor:example:workload-cloud-egress:2.0.0:observation-4",
+            "role": "contradicts"
+          },
+          {
+            "entryId": "urn:tensor:example:workload-cloud-egress:2.0.0:assessment-2",
+            "role": "context"
+          }
+        ],
+        "method": "Authored example applies the pinned question criteria to retained illustrative observations."
+      },
+      {
+        "id": "urn:tensor:example:workload-cloud-egress:2.0.0:decision-4",
+        "type": "Decision",
+        "recordedAt": "2026-10-13T09:00:22.000Z",
+        "attribution": {
+          "actorId": "urn:tensor:example:workload-cloud-egress:2.0.0:actor-analyst"
+        },
+        "targetInstanceId": "urn:tensor:example:workload-cloud-egress:2.0.0:instance-4",
+        "selectedAssessmentId": "urn:tensor:example:workload-cloud-egress:2.0.0:assessment-4",
+        "selectedInputIds": [
+          "urn:tensor:example:workload-cloud-egress:2.0.0:assessment-4"
+        ],
+        "disposition": "transition",
+        "rationale": "Open 2 independently assessed leads; retain this no answer and the unselected alternatives.",
+        "policyStatus": {
+          "status": "notApplicable"
+        },
+        "authorityStatus": {
+          "status": "notApplicable"
+        },
+        "limitations": [
+          "A scope mismatch leaves the reason for the read open."
+        ],
+        "selections": [
+          {
+            "transitionId": "urn:tensor:example:workload-cloud-egress:core:route-4-5-no",
+            "targetInstanceId": "urn:tensor:example:workload-cloud-egress:2.0.0:instance-5"
+          },
+          {
+            "transitionId": "urn:tensor:example:workload-cloud-egress:core:route-4-6-no",
+            "targetInstanceId": "urn:tensor:example:workload-cloud-egress:2.0.0:instance-6"
+          }
+        ]
+      },
+      {
+        "id": "urn:tensor:example:workload-cloud-egress:2.0.0:instance-5",
+        "type": "QuestionInstance",
+        "recordedAt": "2026-10-13T09:00:23.000Z",
+        "attribution": {
+          "actorId": "urn:tensor:example:workload-cloud-egress:2.0.0:actor-agent"
+        },
+        "definitionRef": {
+          "id": "urn:tensor:example:workload-cloud-egress:core:core-definition",
+          "version": "2.0.0",
+          "sha256": "fb31290f2df3e66c60e441c9c6a458d3425d8f07b59c06d64f9f015f01e06592",
+          "artifact": "workload-cloud-egress.definition.json"
+        },
+        "questionId": "urn:tensor:example:workload-cloud-egress:core:public:question-5",
+        "metadata": {
+          "subjectLabels": {
+            "urn:tensor:example:workload-cloud-egress:2.0.0:flow-f8": "Outbound connection"
+          }
+        },
+        "subjectBindings": {
+          "subject": "urn:tensor:example:workload-cloud-egress:2.0.0:flow-f8"
+        },
+        "timeContext": {
+          "status": "bounded",
+          "start": "2026-10-13T08:35:00Z",
+          "end": "2026-10-13T09:00:00Z"
+        },
+        "parameterBindings": {
+          "subject": "urn:tensor:example:workload-cloud-egress:2.0.0:flow-f8",
+          "window": {
+            "status": "bounded",
+            "start": "2026-10-13T08:35:00Z",
+            "end": "2026-10-13T09:00:00Z"
+          }
+        },
+        "origin": {
+          "kind": "transition",
+          "rationale": "Explicitly selected investigative lead; target evidence and subject remain separate.",
+          "originDecisionId": "urn:tensor:example:workload-cloud-egress:2.0.0:decision-4"
+        }
+      },
+      {
+        "id": "urn:tensor:example:workload-cloud-egress:2.0.0:instance-6",
+        "type": "QuestionInstance",
+        "recordedAt": "2026-10-13T09:00:24.000Z",
+        "attribution": {
+          "actorId": "urn:tensor:example:workload-cloud-egress:2.0.0:actor-responder"
+        },
+        "definitionRef": {
+          "id": "urn:tensor:example:workload-cloud-egress:core:core-definition",
+          "version": "2.0.0",
+          "sha256": "fb31290f2df3e66c60e441c9c6a458d3425d8f07b59c06d64f9f015f01e06592",
+          "artifact": "workload-cloud-egress.definition.json"
+        },
+        "questionId": "urn:tensor:example:workload-cloud-egress:core:public:question-6",
+        "metadata": {
+          "subjectLabels": {
+            "urn:tensor:example:workload-cloud-egress:2.0.0:job-17": "Reporting workload"
+          }
+        },
+        "subjectBindings": {
+          "subject": "urn:tensor:example:workload-cloud-egress:2.0.0:job-17"
+        },
+        "timeContext": {
+          "status": "bounded",
+          "start": "2026-10-13T08:35:00Z",
+          "end": "2026-10-13T09:00:00Z"
+        },
+        "parameterBindings": {
+          "subject": "urn:tensor:example:workload-cloud-egress:2.0.0:job-17",
+          "window": {
+            "status": "bounded",
+            "start": "2026-10-13T08:35:00Z",
+            "end": "2026-10-13T09:00:00Z"
+          }
+        },
+        "origin": {
+          "kind": "transition",
+          "rationale": "Explicitly selected investigative lead; target evidence and subject remain separate.",
+          "originDecisionId": "urn:tensor:example:workload-cloud-egress:2.0.0:decision-4"
+        }
+      },
+      {
+        "id": "urn:tensor:example:workload-cloud-egress:2.0.0:evidence-5",
+        "type": "EvidenceReference",
+        "recordedAt": "2026-10-13T09:00:25.000Z",
+        "attribution": {
+          "actorId": "urn:tensor:example:workload-cloud-egress:2.0.0:actor-agent"
+        },
+        "description": "C5 · The retained network record contains flow metadata, not payload bytes or an independent destination receipt. The cloud read and network connection are distinct observations.",
+        "source": {
+          "label": "Network example evidence",
+          "provenanceStatus": "Authored fictional evidence; no real incident source is authenticated"
+        },
+        "availability": "unavailable",
+        "locatorAbsentReason": "The example supplies observations and references, not real source evidence bytes."
+      },
+      {
+        "id": "urn:tensor:example:workload-cloud-egress:2.0.0:observation-5",
+        "type": "Observation",
+        "recordedAt": "2026-10-13T09:00:26.000Z",
+        "attribution": {
+          "actorId": "urn:tensor:example:workload-cloud-egress:2.0.0:actor-agent"
+        },
+        "statement": "C5 · The retained network record contains flow metadata, not payload bytes or an independent destination receipt. The cloud read and network connection are distinct observations.",
+        "evidenceRefIds": [
+          "urn:tensor:example:workload-cloud-egress:2.0.0:evidence-5"
+        ],
+        "method": "Authored observation; discriminator and collection limits are described in the statement.",
+        "eventTime": {
+          "status": "bounded",
+          "start": "2026-10-13T08:35:00Z",
+          "end": "2026-10-13T09:00:00Z"
+        }
+      },
+      {
+        "id": "urn:tensor:example:workload-cloud-egress:2.0.0:assessment-5",
+        "type": "Assessment",
+        "recordedAt": "2026-10-13T09:00:27.000Z",
+        "attribution": {
+          "actorId": "urn:tensor:example:workload-cloud-egress:2.0.0:actor-agent"
+        },
+        "targetInstanceId": "urn:tensor:example:workload-cloud-egress:2.0.0:instance-5",
+        "applicability": {
+          "status": "applicable",
+          "rationale": "The declared subject, interval, and required parameters are resolved."
+        },
+        "outcome": "unknown",
+        "rationale": "A cloud read plus a temporally nearby flow does not establish content delivery. Do not infer exfiltration from correlation alone.",
+        "inputs": [
+          {
+            "entryId": "urn:tensor:example:workload-cloud-egress:2.0.0:observation-5",
+            "role": "context"
+          },
+          {
+            "entryId": "urn:tensor:example:workload-cloud-egress:2.0.0:assessment-2",
+            "role": "context"
+          },
+          {
+            "entryId": "urn:tensor:example:workload-cloud-egress:2.0.0:assessment-3",
+            "role": "context"
+          }
+        ],
+        "method": "Authored example applies the pinned question criteria to retained illustrative observations.",
+        "unknownReasons": [
+          {
+            "code": "insufficient",
+            "explanation": "A cloud read plus a temporally nearby flow does not establish content delivery. Do not infer exfiltration from correlation alone."
+          }
+        ]
+      },
+      {
+        "id": "urn:tensor:example:workload-cloud-egress:2.0.0:decision-5",
+        "type": "Decision",
+        "recordedAt": "2026-10-13T09:00:28.000Z",
+        "attribution": {
+          "actorId": "urn:tensor:example:workload-cloud-egress:2.0.0:actor-analyst"
+        },
+        "targetInstanceId": "urn:tensor:example:workload-cloud-egress:2.0.0:instance-5",
+        "selectedAssessmentId": "urn:tensor:example:workload-cloud-egress:2.0.0:assessment-5",
+        "selectedInputIds": [
+          "urn:tensor:example:workload-cloud-egress:2.0.0:assessment-5"
+        ],
+        "disposition": "retain",
+        "rationale": "Retain this assessment and its limitations; no additional route is selected by this decision.",
+        "policyStatus": {
+          "status": "notApplicable"
+        },
+        "authorityStatus": {
+          "status": "notApplicable"
+        },
+        "limitations": [
+          "Do not infer exfiltration from correlation alone."
+        ]
+      },
+      {
+        "id": "urn:tensor:example:workload-cloud-egress:2.0.0:evidence-6",
+        "type": "EvidenceReference",
+        "recordedAt": "2026-10-13T09:00:29.000Z",
+        "attribution": {
+          "actorId": "urn:tensor:example:workload-cloud-egress:2.0.0:actor-responder"
+        },
+        "description": "C6 · The plan proposes suspending the reporting workload and requesting destination records. It excludes other workloads.",
+        "source": {
+          "label": "Cloud example evidence",
+          "provenanceStatus": "Authored fictional evidence; no real incident source is authenticated"
+        },
+        "availability": "unavailable",
+        "locatorAbsentReason": "The example supplies observations and references, not real source evidence bytes."
+      },
+      {
+        "id": "urn:tensor:example:workload-cloud-egress:2.0.0:observation-6",
+        "type": "Observation",
+        "recordedAt": "2026-10-13T09:00:30.000Z",
+        "attribution": {
+          "actorId": "urn:tensor:example:workload-cloud-egress:2.0.0:actor-responder"
+        },
+        "statement": "C6 · The plan proposes suspending the reporting workload and requesting destination records. It excludes other workloads.",
+        "evidenceRefIds": [
+          "urn:tensor:example:workload-cloud-egress:2.0.0:evidence-6"
+        ],
+        "method": "Authored observation; discriminator and collection limits are described in the statement.",
+        "eventTime": {
+          "status": "bounded",
+          "start": "2026-10-13T08:35:00Z",
+          "end": "2026-10-13T09:00:00Z"
+        }
+      },
+      {
+        "id": "urn:tensor:example:workload-cloud-egress:2.0.0:assessment-6",
+        "type": "Assessment",
+        "recordedAt": "2026-10-13T09:00:31.000Z",
+        "attribution": {
+          "actorId": "urn:tensor:example:workload-cloud-egress:2.0.0:actor-responder"
+        },
+        "targetInstanceId": "urn:tensor:example:workload-cloud-egress:2.0.0:instance-6",
+        "applicability": {
+          "status": "applicable",
+          "rationale": "The declared subject, interval, and required parameters are resolved."
+        },
+        "outcome": "yes",
+        "rationale": "The record names the affected subject and a specific proposed action. A plan does not establish permission, execution or success.",
+        "inputs": [
+          {
+            "entryId": "urn:tensor:example:workload-cloud-egress:2.0.0:observation-6",
+            "role": "supports"
+          },
+          {
+            "entryId": "urn:tensor:example:workload-cloud-egress:2.0.0:assessment-2",
+            "role": "context"
+          },
+          {
+            "entryId": "urn:tensor:example:workload-cloud-egress:2.0.0:assessment-3",
+            "role": "context"
+          },
+          {
+            "entryId": "urn:tensor:example:workload-cloud-egress:2.0.0:assessment-4",
+            "role": "context"
+          }
+        ],
+        "method": "Authored example applies the pinned question criteria to retained illustrative observations."
+      },
+      {
+        "id": "urn:tensor:example:workload-cloud-egress:2.0.0:decision-6",
+        "type": "Decision",
+        "recordedAt": "2026-10-13T09:00:32.000Z",
+        "attribution": {
+          "actorId": "urn:tensor:example:workload-cloud-egress:2.0.0:actor-analyst"
+        },
+        "targetInstanceId": "urn:tensor:example:workload-cloud-egress:2.0.0:instance-6",
+        "selectedAssessmentId": "urn:tensor:example:workload-cloud-egress:2.0.0:assessment-6",
+        "selectedInputIds": [
+          "urn:tensor:example:workload-cloud-egress:2.0.0:assessment-6"
+        ],
+        "disposition": "transition",
+        "rationale": "Open 1 independently assessed lead; retain this yes answer and the unselected alternatives.",
+        "policyStatus": {
+          "status": "notApplicable"
+        },
+        "authorityStatus": {
+          "status": "notApplicable"
+        },
+        "limitations": [
+          "A plan does not establish permission, execution or success."
+        ],
+        "selections": [
+          {
+            "transitionId": "urn:tensor:example:workload-cloud-egress:core:route-6-7-yes",
+            "targetInstanceId": "urn:tensor:example:workload-cloud-egress:2.0.0:instance-7"
+          }
+        ]
+      },
+      {
+        "id": "urn:tensor:example:workload-cloud-egress:2.0.0:instance-7",
+        "type": "QuestionInstance",
+        "recordedAt": "2026-10-13T09:00:33.000Z",
+        "attribution": {
+          "actorId": "urn:tensor:example:workload-cloud-egress:2.0.0:actor-analyst"
+        },
+        "definitionRef": {
+          "id": "urn:tensor:example:workload-cloud-egress:core:core-definition",
+          "version": "2.0.0",
+          "sha256": "fb31290f2df3e66c60e441c9c6a458d3425d8f07b59c06d64f9f015f01e06592",
+          "artifact": "workload-cloud-egress.definition.json"
+        },
+        "questionId": "urn:tensor:example:workload-cloud-egress:core:public:question-7",
+        "metadata": {
+          "subjectLabels": {
+            "urn:tensor:example:workload-cloud-egress:2.0.0:flow-f8": "Outbound connection"
+          }
+        },
+        "subjectBindings": {
+          "subject": "urn:tensor:example:workload-cloud-egress:2.0.0:flow-f8"
+        },
+        "timeContext": {
+          "status": "bounded",
+          "start": "2026-10-13T08:35:00Z",
+          "end": "2026-10-13T09:00:00Z"
+        },
+        "parameterBindings": {
+          "subject": "urn:tensor:example:workload-cloud-egress:2.0.0:flow-f8",
+          "window": {
+            "status": "bounded",
+            "start": "2026-10-13T08:35:00Z",
+            "end": "2026-10-13T09:00:00Z"
+          }
+        },
+        "origin": {
+          "kind": "transition",
+          "rationale": "Explicitly selected investigative lead; target evidence and subject remain separate.",
+          "originDecisionId": "urn:tensor:example:workload-cloud-egress:2.0.0:decision-6"
+        }
+      },
+      {
+        "id": "urn:tensor:example:workload-cloud-egress:2.0.0:evidence-7",
+        "type": "EvidenceReference",
+        "recordedAt": "2026-10-13T09:00:34.000Z",
+        "attribution": {
+          "actorId": "urn:tensor:example:workload-cloud-egress:2.0.0:actor-analyst"
+        },
+        "description": "C7 · The handoff retains C1–C6 with their separate discriminators, the negative ticket finding, unknown content delivery, and unexamined regions.",
+        "source": {
+          "label": "Network example evidence",
+          "provenanceStatus": "Authored fictional evidence; no real incident source is authenticated"
+        },
+        "availability": "unavailable",
+        "locatorAbsentReason": "The example supplies observations and references, not real source evidence bytes."
+      },
+      {
+        "id": "urn:tensor:example:workload-cloud-egress:2.0.0:observation-7",
+        "type": "Observation",
+        "recordedAt": "2026-10-13T09:00:35.000Z",
+        "attribution": {
+          "actorId": "urn:tensor:example:workload-cloud-egress:2.0.0:actor-analyst"
+        },
+        "statement": "C7 · The handoff retains C1–C6 with their separate discriminators, the negative ticket finding, unknown content delivery, and unexamined regions.",
+        "evidenceRefIds": [
+          "urn:tensor:example:workload-cloud-egress:2.0.0:evidence-7"
+        ],
+        "method": "Authored observation; discriminator and collection limits are described in the statement.",
+        "eventTime": {
+          "status": "bounded",
+          "start": "2026-10-13T08:35:00Z",
+          "end": "2026-10-13T09:00:00Z"
+        }
+      },
+      {
+        "id": "urn:tensor:example:workload-cloud-egress:2.0.0:assessment-7",
+        "type": "Assessment",
+        "recordedAt": "2026-10-13T09:00:36.000Z",
+        "attribution": {
+          "actorId": "urn:tensor:example:workload-cloud-egress:2.0.0:actor-analyst"
+        },
+        "targetInstanceId": "urn:tensor:example:workload-cloud-egress:2.0.0:instance-7",
+        "applicability": {
+          "status": "applicable",
+          "rationale": "The declared subject, interval, and required parameters are resolved."
+        },
+        "outcome": "yes",
+        "rationale": "The required independent findings, evidence references, and limits are all retained. The observed chain does not establish wider compromise or case closure.",
+        "inputs": [
+          {
+            "entryId": "urn:tensor:example:workload-cloud-egress:2.0.0:observation-7",
+            "role": "supports"
+          },
+          {
+            "entryId": "urn:tensor:example:workload-cloud-egress:2.0.0:assessment-1",
+            "role": "context"
+          },
+          {
+            "entryId": "urn:tensor:example:workload-cloud-egress:2.0.0:assessment-2",
+            "role": "context"
+          },
+          {
+            "entryId": "urn:tensor:example:workload-cloud-egress:2.0.0:assessment-3",
+            "role": "context"
+          },
+          {
+            "entryId": "urn:tensor:example:workload-cloud-egress:2.0.0:assessment-4",
+            "role": "context"
+          },
+          {
+            "entryId": "urn:tensor:example:workload-cloud-egress:2.0.0:assessment-5",
+            "role": "context"
+          },
+          {
+            "entryId": "urn:tensor:example:workload-cloud-egress:2.0.0:assessment-6",
+            "role": "context"
+          }
+        ],
+        "method": "Authored example applies the pinned question criteria to retained illustrative observations."
+      },
+      {
+        "id": "urn:tensor:example:workload-cloud-egress:2.0.0:decision-7",
+        "type": "Decision",
+        "recordedAt": "2026-10-13T09:00:37.000Z",
+        "attribution": {
+          "actorId": "urn:tensor:example:workload-cloud-egress:2.0.0:actor-analyst"
+        },
+        "targetInstanceId": "urn:tensor:example:workload-cloud-egress:2.0.0:instance-7",
+        "selectedAssessmentId": "urn:tensor:example:workload-cloud-egress:2.0.0:assessment-7",
+        "selectedInputIds": [
+          "urn:tensor:example:workload-cloud-egress:2.0.0:assessment-1",
+          "urn:tensor:example:workload-cloud-egress:2.0.0:assessment-2",
+          "urn:tensor:example:workload-cloud-egress:2.0.0:assessment-3",
+          "urn:tensor:example:workload-cloud-egress:2.0.0:assessment-4",
+          "urn:tensor:example:workload-cloud-egress:2.0.0:assessment-5",
+          "urn:tensor:example:workload-cloud-egress:2.0.0:assessment-6",
+          "urn:tensor:example:workload-cloud-egress:2.0.0:assessment-7"
+        ],
+        "disposition": "handoff",
+        "rationale": "Hand off the separate findings, retained revisions and open evidence gaps.",
+        "policyStatus": {
+          "status": "notApplicable"
+        },
+        "authorityStatus": {
+          "status": "notApplicable"
+        },
+        "limitations": [
+          "The observed chain does not establish wider compromise or case closure."
+        ]
+      }
+    ],
+    "completeness": {
+      "exchangeScope": "full",
+      "meaning": "All referenced Core entries and exact definition bytes are included; actual source evidence bytes do not exist in this fictional example."
+    },
+    "omissions": [],
+    "losses": [],
+    "view": {
+      "mode": "historical"
+    },
+    "metadata": {
+      "illustrative": true,
+      "sources": {
+        "graph": {
+          "path": "drafts/core/tensor.core.graph.json",
+          "sha256": "72a4e8a80ae9b20538b80a282f96882b65595ff6887b7161cfc64fca3ba5dc55",
+          "version": "0.20261016a"
+        },
+        "criteria": {
+          "path": "drafts/core/entry-evidence-criteria.json",
+          "sha256": "98df19d3f63ac91979376ffb9421058f2cb0ded7b43312f86057efe8febb7b3d"
+        },
+        "profiles": {
+          "path": "drafts/core/event-profiles/definitions.json",
+          "sha256": "a21f88a7f52145bbc642685cb232321b621df6359cdd08e3693098038a7c8196",
+          "version": "0.1.0-draft.2"
+        }
+      },
+      "layers": [
+        {
+          "id": "public",
+          "sourceId": "urn:tensor:graph:working",
+          "label": "Public investigation graph",
+          "owner": "TENSOR Standards Consortium",
+          "version": "0.20261016a",
+          "sha256": "72a4e8a80ae9b20538b80a282f96882b65595ff6887b7161cfc64fca3ba5dc55"
+        }
+      ],
+      "walkthrough": {
+        "format": "tensor-example-walkthrough",
+        "version": 1,
+        "id": "workload-cloud-egress",
+        "title": "Workload identity, cloud read, and network egress",
+        "description": "Compare workload, storage and connection records. Check which data, if any, reached the destination.",
+        "domains": [
+          "Identity",
+          "Cloud",
+          "Network"
+        ],
+        "frames": [
+          {
+            "title": "Observe the workload binding",
+            "assessmentId": "urn:tensor:example:workload-cloud-egress:2.0.0:assessment-1",
+            "decisionId": "urn:tensor:example:workload-cloud-egress:2.0.0:decision-1",
+            "through": 10,
+            "limitation": "A workload binding does not establish the controlling person or permission."
+          },
+          {
+            "title": "Observe the object read",
+            "assessmentId": "urn:tensor:example:workload-cloud-egress:2.0.0:assessment-2",
+            "decisionId": "urn:tensor:example:workload-cloud-egress:2.0.0:decision-2",
+            "through": 15,
+            "limitation": "One read is supported; other objects and regions remain unexamined."
+          },
+          {
+            "title": "Test the network relationship",
+            "assessmentId": "urn:tensor:example:workload-cloud-egress:2.0.0:assessment-3",
+            "decisionId": "urn:tensor:example:workload-cloud-egress:2.0.0:decision-3",
+            "through": 19,
+            "limitation": "A flow does not establish which object bytes were transmitted."
+          },
+          {
+            "title": "Compare the object with the ticket",
+            "assessmentId": "urn:tensor:example:workload-cloud-egress:2.0.0:assessment-4",
+            "decisionId": "urn:tensor:example:workload-cloud-egress:2.0.0:decision-4",
+            "through": 25,
+            "limitation": "A scope mismatch leaves the reason for the read open."
+          },
+          {
+            "title": "Keep content transfer unknown",
+            "assessmentId": "urn:tensor:example:workload-cloud-egress:2.0.0:assessment-5",
+            "decisionId": "urn:tensor:example:workload-cloud-egress:2.0.0:decision-5",
+            "through": 29,
+            "limitation": "Do not infer exfiltration from correlation alone."
+          },
+          {
+            "title": "Check the response plan",
+            "assessmentId": "urn:tensor:example:workload-cloud-egress:2.0.0:assessment-6",
+            "decisionId": "urn:tensor:example:workload-cloud-egress:2.0.0:decision-6",
+            "through": 34,
+            "limitation": "A plan does not establish permission, execution or success."
+          },
+          {
+            "title": "Retain the cross-domain handoff",
+            "assessmentId": "urn:tensor:example:workload-cloud-egress:2.0.0:assessment-7",
+            "decisionId": "urn:tensor:example:workload-cloud-egress:2.0.0:decision-7",
+            "through": 38,
+            "limitation": "The observed chain does not establish wider compromise or case closure."
+          }
+        ]
+      }
+    }
+  },
+  "definitions": [
+    {
+      "path": "workload-cloud-egress.definition.json",
+      "content": "{\n  \"id\": \"urn:tensor:example:workload-cloud-egress:core:core-definition\",\n  \"version\": \"2.0.0\",\n  \"publicationStatus\": \"draft\",\n  \"title\": \"Workload identity, cloud read, and network egress\",\n  \"contractRef\": {\n    \"proposal\": \"0.1.0\",\n    \"bindingVersion\": \"0.1.0-draft.1\",\n    \"status\": \"candidate; unratified\"\n  },\n  \"questions\": [\n    {\n      \"id\": \"urn:tensor:example:workload-cloud-egress:core:public:question-1\",\n      \"prompt\": \"Was the workload token issued for the reporting workload?\",\n      \"proposition\": \"Was the workload token issued for the reporting workload? Apply only to the resolved subject and interval; a different context requires a separate question instance.\",\n      \"parameters\": {\n        \"subject\": {\n          \"type\": \"URI\",\n          \"required\": true,\n          \"bindsTo\": \"subject:subject\"\n        },\n        \"window\": {\n          \"type\": \"timeContext\",\n          \"required\": true,\n          \"bindsTo\": \"timeContext\"\n        }\n      },\n      \"applicabilityCriteria\": \"Requires a resolved subject, time interval and evidence scope.\",\n      \"assessmentCriteria\": {\n        \"yes\": \"Validated issuer and workload discriminators bind the workload token to the reporting workload in the interval.\",\n        \"no\": \"Validated discriminators contradict this particular workload/token binding.\",\n        \"unknown\": \"A label alone, missing issuer provenance, or unresolved workload binding prevents an answer.\"\n      },\n      \"evidenceRequirements\": [\n        \"Retained source provenance and interpretation basis; exact subject and interval; falsifiable discriminators and alternatives.\",\n        \"Negative findings require authoritative observation or register coverage. Unknowns and separate policy, intent, execution, and delivery propositions remain explicit.\"\n      ],\n      \"metadata\": {\n        \"title\": \"Observe the workload binding\",\n        \"displayId\": \"S1\",\n        \"domain\": \"Identity\",\n        \"layerId\": \"public\",\n        \"layerVersion\": \"0.20261016a\",\n        \"source\": {\n          \"relationship\": \"related\",\n          \"scope\": \"The case binds token issuance to the workload.\",\n          \"references\": [\n            {\n              \"nodeId\": \"Q1\",\n              \"predicate\": \"Does the examined evidence contain a record of the bound principal performing the bound identity action within the bound time interval?\",\n              \"boundSubjectFields\": [\n                \"principalId\",\n                \"identityAction\"\n              ],\n              \"rule\": \"primary-match\"\n            }\n          ]\n        },\n        \"archetype\": \"detect\"\n      }\n    },\n    {\n      \"id\": \"urn:tensor:example:workload-cloud-egress:core:public:question-2\",\n      \"prompt\": \"Was the restricted report object read using the workload token?\",\n      \"proposition\": \"Was the restricted report object read using the workload token? Apply only to the resolved subject and interval; a different context requires a separate question instance.\",\n      \"parameters\": {\n        \"subject\": {\n          \"type\": \"URI\",\n          \"required\": true,\n          \"bindsTo\": \"subject:subject\"\n        },\n        \"window\": {\n          \"type\": \"timeContext\",\n          \"required\": true,\n          \"bindsTo\": \"timeContext\"\n        }\n      },\n      \"applicabilityCriteria\": \"Requires a resolved subject, time interval and evidence scope.\",\n      \"assessmentCriteria\": {\n        \"yes\": \"A validated completed-read event binds the restricted report object and the workload token in the interval.\",\n        \"no\": \"Complete authoritative read coverage contradicts that specific object/token read.\",\n        \"unknown\": \"An attempted call, incomplete logging, or unresolved token mapping is insufficient.\"\n      },\n      \"evidenceRequirements\": [\n        \"Retained source provenance and interpretation basis; exact subject and interval; falsifiable discriminators and alternatives.\",\n        \"Negative findings require authoritative observation or register coverage. Unknowns and separate policy, intent, execution, and delivery propositions remain explicit.\"\n      ],\n      \"metadata\": {\n        \"title\": \"Observe the object read\",\n        \"displayId\": \"S2\",\n        \"domain\": \"Cloud\",\n        \"layerId\": \"public\",\n        \"layerVersion\": \"0.20261016a\",\n        \"source\": {\n          \"relationship\": \"related\",\n          \"scope\": \"This case also checks who or what made the data access.\",\n          \"references\": [\n            {\n              \"nodeId\": \"Q4\",\n              \"profileId\": \"cloud-data-access\",\n              \"profileVersion\": \"0.1.0-draft.2\",\n              \"definitionId\": \"urn:tensor:event-profile:cloud-data-access:0.1.0-draft.2:Q4\",\n              \"predicate\": \"Does the examined evidence contain a record of the named data-plane access operation on a cloud resource matching every declared subject and the bound interval?\",\n              \"boundSubjectFields\": [\n                \"tenantId\",\n                \"resourceId\",\n                \"operationId\"\n              ],\n              \"rule\": \"primary-match\"\n            }\n          ]\n        },\n        \"archetype\": \"correlate\"\n      }\n    },\n    {\n      \"id\": \"urn:tensor:example:workload-cloud-egress:core:public:question-3\",\n      \"prompt\": \"Did the reporting workload runtime originate the outbound connection?\",\n      \"proposition\": \"Did the reporting workload runtime originate the outbound connection? Apply only to the resolved subject and interval; a different context requires a separate question instance.\",\n      \"parameters\": {\n        \"subject\": {\n          \"type\": \"URI\",\n          \"required\": true,\n          \"bindsTo\": \"subject:subject\"\n        },\n        \"window\": {\n          \"type\": \"timeContext\",\n          \"required\": true,\n          \"bindsTo\": \"timeContext\"\n        }\n      },\n      \"applicabilityCriteria\": \"Requires a resolved subject, time interval and evidence scope.\",\n      \"assessmentCriteria\": {\n        \"yes\": \"Independent runtime and gateway discriminators establish the named process-to-flow relationship.\",\n        \"no\": \"Chronology, socket identity, or NAT mapping contradicts this named relationship.\",\n        \"unknown\": \"Shared IP addresses or copied trace identifiers without independent discrimination are insufficient.\"\n      },\n      \"evidenceRequirements\": [\n        \"Retained source provenance and interpretation basis; exact subject and interval; falsifiable discriminators and alternatives.\",\n        \"Negative findings require authoritative observation or register coverage. Unknowns and separate policy, intent, execution, and delivery propositions remain explicit.\"\n      ],\n      \"metadata\": {\n        \"title\": \"Test the network relationship\",\n        \"displayId\": \"S3\",\n        \"domain\": \"Network\",\n        \"layerId\": \"public\",\n        \"layerVersion\": \"0.20261016a\",\n        \"source\": {\n          \"relationship\": \"related\",\n          \"scope\": \"Origin attribution requires additional evidence beyond the communication record.\",\n          \"references\": [\n            {\n              \"nodeId\": \"Q3\",\n              \"predicate\": \"Does the examined evidence contain a record of the bound communication between the bound endpoints within the bound time interval?\",\n              \"boundSubjectFields\": [\n                \"sourceEndpoint\",\n                \"destinationEndpoint\",\n                \"communicationId\"\n              ],\n              \"rule\": \"primary-match\"\n            }\n          ]\n        },\n        \"archetype\": \"correlate\"\n      }\n    },\n    {\n      \"id\": \"urn:tensor:example:workload-cloud-egress:core:public:question-4\",\n      \"prompt\": \"Does the ticket name this workload, restricted report and time?\",\n      \"proposition\": \"Does the ticket name this workload, restricted report and time? Apply only to the resolved subject and interval; a different context requires a separate question instance.\",\n      \"parameters\": {\n        \"subject\": {\n          \"type\": \"URI\",\n          \"required\": true,\n          \"bindsTo\": \"subject:subject\"\n        },\n        \"window\": {\n          \"type\": \"timeContext\",\n          \"required\": true,\n          \"bindsTo\": \"timeContext\"\n        }\n      },\n      \"applicabilityCriteria\": \"Requires a resolved subject, time interval and evidence scope.\",\n      \"assessmentCriteria\": {\n        \"yes\": \"All three identifiers match the ticket.\",\n        \"no\": \"The ticket identifies a different object.\",\n        \"unknown\": \"The ticket or object identifiers are unavailable.\"\n      },\n      \"evidenceRequirements\": [\n        \"Retained source provenance and interpretation basis; exact subject and interval; falsifiable discriminators and alternatives.\",\n        \"Negative findings require authoritative observation or register coverage. Unknowns and separate policy, intent, execution, and delivery propositions remain explicit.\"\n      ],\n      \"metadata\": {\n        \"title\": \"Compare the object with the ticket\",\n        \"displayId\": \"S4\",\n        \"domain\": \"Cloud\",\n        \"layerId\": \"public\",\n        \"layerVersion\": \"0.20261016a\",\n        \"source\": {\n          \"relationship\": \"local\",\n          \"scope\": \"This example defines its own evidence test for this question.\",\n          \"references\": []\n        },\n        \"archetype\": \"correlate\"\n      }\n    },\n    {\n      \"id\": \"urn:tensor:example:workload-cloud-egress:core:public:question-5\",\n      \"prompt\": \"Is delivery of the restricted report object’s content through the outbound connection established?\",\n      \"proposition\": \"Is delivery of the restricted report object’s content through the outbound connection established? Apply only to the resolved subject and interval; a different context requires a separate question instance.\",\n      \"parameters\": {\n        \"subject\": {\n          \"type\": \"URI\",\n          \"required\": true,\n          \"bindsTo\": \"subject:subject\"\n        },\n        \"window\": {\n          \"type\": \"timeContext\",\n          \"required\": true,\n          \"bindsTo\": \"timeContext\"\n        }\n      },\n      \"applicabilityCriteria\": \"Requires a resolved subject, time interval and evidence scope.\",\n      \"assessmentCriteria\": {\n        \"yes\": \"Content discriminators and independently originating destination evidence link the restricted report object delivery to the outbound connection.\",\n        \"no\": \"Complete content and delivery coverage contradicts this exact transfer proposition.\",\n        \"unknown\": \"A cloud read plus a temporally nearby flow does not establish content delivery.\"\n      },\n      \"evidenceRequirements\": [\n        \"Retained source provenance and interpretation basis; exact subject and interval; falsifiable discriminators and alternatives.\",\n        \"Negative findings require authoritative observation or register coverage. Unknowns and separate policy, intent, execution, and delivery propositions remain explicit.\"\n      ],\n      \"metadata\": {\n        \"title\": \"Keep content transfer unknown\",\n        \"displayId\": \"S5\",\n        \"domain\": \"Network\",\n        \"layerId\": \"public\",\n        \"layerVersion\": \"0.20261016a\",\n        \"source\": {\n          \"relationship\": \"local\",\n          \"scope\": \"Successful delivery requires its own receipt or equivalent evidence.\",\n          \"references\": []\n        },\n        \"archetype\": \"correlate\"\n      }\n    },\n    {\n      \"id\": \"urn:tensor:example:workload-cloud-egress:core:public:question-6\",\n      \"prompt\": \"Does the response plan identify the reporting workload and the proposed action?\",\n      \"proposition\": \"Does the response plan identify the reporting workload and the proposed action? Apply only to the resolved subject and interval; a different context requires a separate question instance.\",\n      \"parameters\": {\n        \"subject\": {\n          \"type\": \"URI\",\n          \"required\": true,\n          \"bindsTo\": \"subject:subject\"\n        },\n        \"window\": {\n          \"type\": \"timeContext\",\n          \"required\": true,\n          \"bindsTo\": \"timeContext\"\n        }\n      },\n      \"applicabilityCriteria\": \"Requires a resolved subject, time interval and evidence scope.\",\n      \"assessmentCriteria\": {\n        \"yes\": \"The record names the affected subject and a specific proposed action.\",\n        \"no\": \"The complete plan omits the subject or proposed action.\",\n        \"unknown\": \"The plan is missing or its scope is unclear.\"\n      },\n      \"evidenceRequirements\": [\n        \"Retained source provenance and interpretation basis; exact subject and interval; falsifiable discriminators and alternatives.\",\n        \"Negative findings require authoritative observation or register coverage. Unknowns and separate policy, intent, execution, and delivery propositions remain explicit.\"\n      ],\n      \"metadata\": {\n        \"title\": \"Check the response plan\",\n        \"displayId\": \"S6\",\n        \"domain\": \"Cloud\",\n        \"layerId\": \"public\",\n        \"layerVersion\": \"0.20261016a\",\n        \"source\": {\n          \"relationship\": \"local\",\n          \"scope\": \"This example defines its own evidence test for this question.\",\n          \"references\": []\n        },\n        \"archetype\": \"correlate\"\n      }\n    },\n    {\n      \"id\": \"urn:tensor:example:workload-cloud-egress:core:public:question-7\",\n      \"prompt\": \"Does the handoff keep identity, object-read, flow, ticket, and delivery findings distinct?\",\n      \"proposition\": \"Does the handoff keep identity, object-read, flow, ticket, and delivery findings distinct? Apply only to the resolved subject and interval; a different context requires a separate question instance.\",\n      \"parameters\": {\n        \"subject\": {\n          \"type\": \"URI\",\n          \"required\": true,\n          \"bindsTo\": \"subject:subject\"\n        },\n        \"window\": {\n          \"type\": \"timeContext\",\n          \"required\": true,\n          \"bindsTo\": \"timeContext\"\n        }\n      },\n      \"applicabilityCriteria\": \"Requires a resolved subject, time interval and evidence scope.\",\n      \"assessmentCriteria\": {\n        \"yes\": \"The required independent findings, evidence references, and limits are all retained.\",\n        \"no\": \"A named finding or material uncertainty is demonstrably omitted.\",\n        \"unknown\": \"Record availability is insufficient to assess the handoff content.\"\n      },\n      \"evidenceRequirements\": [\n        \"Retained source provenance and interpretation basis; exact subject and interval; falsifiable discriminators and alternatives.\",\n        \"Negative findings require authoritative observation or register coverage. Unknowns and separate policy, intent, execution, and delivery propositions remain explicit.\"\n      ],\n      \"metadata\": {\n        \"title\": \"Retain the cross-domain handoff\",\n        \"displayId\": \"S7\",\n        \"domain\": \"Network\",\n        \"layerId\": \"public\",\n        \"layerVersion\": \"0.20261016a\",\n        \"source\": {\n          \"relationship\": \"local\",\n          \"scope\": \"This case defines its own handoff requirements.\",\n          \"references\": []\n        },\n        \"archetype\": \"terminal\"\n      }\n    }\n  ],\n  \"transitions\": [\n    {\n      \"id\": \"urn:tensor:example:workload-cloud-egress:core:route-1-2-yes\",\n      \"sourceQuestionId\": \"urn:tensor:example:workload-cloud-egress:core:public:question-1\",\n      \"targetQuestionId\": \"urn:tensor:example:workload-cloud-egress:core:public:question-2\",\n      \"guardOutcome\": \"yes\",\n      \"metadata\": {\n        \"meaning\": \"The yes source assessment permits opening this separate question: Was the restricted report object read using the workload token? Bind its own subject and evidence; no target answer, causal relationship or response permission is inherited.\",\n        \"selection\": \"A human or agent explicitly selects one or several eligible routes. An eligible option is not a recorded selection.\"\n      }\n    },\n    {\n      \"id\": \"urn:tensor:example:workload-cloud-egress:core:route-1-3-yes\",\n      \"sourceQuestionId\": \"urn:tensor:example:workload-cloud-egress:core:public:question-1\",\n      \"targetQuestionId\": \"urn:tensor:example:workload-cloud-egress:core:public:question-3\",\n      \"guardOutcome\": \"yes\",\n      \"metadata\": {\n        \"meaning\": \"The yes source assessment permits opening this separate question: Did the reporting workload runtime originate the outbound connection? Bind its own subject and evidence; no target answer, causal relationship or response permission is inherited.\",\n        \"selection\": \"A human or agent explicitly selects one or several eligible routes. An eligible option is not a recorded selection.\"\n      }\n    },\n    {\n      \"id\": \"urn:tensor:example:workload-cloud-egress:core:route-1-7-no\",\n      \"sourceQuestionId\": \"urn:tensor:example:workload-cloud-egress:core:public:question-1\",\n      \"targetQuestionId\": \"urn:tensor:example:workload-cloud-egress:core:public:question-7\",\n      \"guardOutcome\": \"no\",\n      \"metadata\": {\n        \"meaning\": \"The no source assessment permits opening this separate question: Does the handoff keep identity, object-read, flow, ticket, and delivery findings distinct? Bind its own subject and evidence; no target answer, causal relationship or response permission is inherited.\",\n        \"selection\": \"A human or agent explicitly selects one or several eligible routes. An eligible option is not a recorded selection.\"\n      }\n    },\n    {\n      \"id\": \"urn:tensor:example:workload-cloud-egress:core:route-1-2-unknown\",\n      \"sourceQuestionId\": \"urn:tensor:example:workload-cloud-egress:core:public:question-1\",\n      \"targetQuestionId\": \"urn:tensor:example:workload-cloud-egress:core:public:question-2\",\n      \"guardOutcome\": \"unknown\",\n      \"metadata\": {\n        \"meaning\": \"The unknown source assessment permits opening this separate question: Was the restricted report object read using the workload token? Bind its own subject and evidence; no target answer, causal relationship or response permission is inherited.\",\n        \"selection\": \"A human or agent explicitly selects one or several eligible routes. An eligible option is not a recorded selection.\"\n      }\n    },\n    {\n      \"id\": \"urn:tensor:example:workload-cloud-egress:core:route-1-7-unknown\",\n      \"sourceQuestionId\": \"urn:tensor:example:workload-cloud-egress:core:public:question-1\",\n      \"targetQuestionId\": \"urn:tensor:example:workload-cloud-egress:core:public:question-7\",\n      \"guardOutcome\": \"unknown\",\n      \"metadata\": {\n        \"meaning\": \"The unknown source assessment permits opening this separate question: Does the handoff keep identity, object-read, flow, ticket, and delivery findings distinct? Bind its own subject and evidence; no target answer, causal relationship or response permission is inherited.\",\n        \"selection\": \"A human or agent explicitly selects one or several eligible routes. An eligible option is not a recorded selection.\"\n      }\n    },\n    {\n      \"id\": \"urn:tensor:example:workload-cloud-egress:core:route-2-4-yes\",\n      \"sourceQuestionId\": \"urn:tensor:example:workload-cloud-egress:core:public:question-2\",\n      \"targetQuestionId\": \"urn:tensor:example:workload-cloud-egress:core:public:question-4\",\n      \"guardOutcome\": \"yes\",\n      \"metadata\": {\n        \"meaning\": \"The yes source assessment permits opening this separate question: Does the ticket name this workload, restricted report and time? Bind its own subject and evidence; no target answer, causal relationship or response permission is inherited.\",\n        \"selection\": \"A human or agent explicitly selects one or several eligible routes. An eligible option is not a recorded selection.\"\n      }\n    },\n    {\n      \"id\": \"urn:tensor:example:workload-cloud-egress:core:route-2-7-no\",\n      \"sourceQuestionId\": \"urn:tensor:example:workload-cloud-egress:core:public:question-2\",\n      \"targetQuestionId\": \"urn:tensor:example:workload-cloud-egress:core:public:question-7\",\n      \"guardOutcome\": \"no\",\n      \"metadata\": {\n        \"meaning\": \"The no source assessment permits opening this separate question: Does the handoff keep identity, object-read, flow, ticket, and delivery findings distinct? Bind its own subject and evidence; no target answer, causal relationship or response permission is inherited.\",\n        \"selection\": \"A human or agent explicitly selects one or several eligible routes. An eligible option is not a recorded selection.\"\n      }\n    },\n    {\n      \"id\": \"urn:tensor:example:workload-cloud-egress:core:route-2-4-unknown\",\n      \"sourceQuestionId\": \"urn:tensor:example:workload-cloud-egress:core:public:question-2\",\n      \"targetQuestionId\": \"urn:tensor:example:workload-cloud-egress:core:public:question-4\",\n      \"guardOutcome\": \"unknown\",\n      \"metadata\": {\n        \"meaning\": \"The unknown source assessment permits opening this separate question: Does the ticket name this workload, restricted report and time? Bind its own subject and evidence; no target answer, causal relationship or response permission is inherited.\",\n        \"selection\": \"A human or agent explicitly selects one or several eligible routes. An eligible option is not a recorded selection.\"\n      }\n    },\n    {\n      \"id\": \"urn:tensor:example:workload-cloud-egress:core:route-2-7-unknown\",\n      \"sourceQuestionId\": \"urn:tensor:example:workload-cloud-egress:core:public:question-2\",\n      \"targetQuestionId\": \"urn:tensor:example:workload-cloud-egress:core:public:question-7\",\n      \"guardOutcome\": \"unknown\",\n      \"metadata\": {\n        \"meaning\": \"The unknown source assessment permits opening this separate question: Does the handoff keep identity, object-read, flow, ticket, and delivery findings distinct? Bind its own subject and evidence; no target answer, causal relationship or response permission is inherited.\",\n        \"selection\": \"A human or agent explicitly selects one or several eligible routes. An eligible option is not a recorded selection.\"\n      }\n    },\n    {\n      \"id\": \"urn:tensor:example:workload-cloud-egress:core:route-3-5-yes\",\n      \"sourceQuestionId\": \"urn:tensor:example:workload-cloud-egress:core:public:question-3\",\n      \"targetQuestionId\": \"urn:tensor:example:workload-cloud-egress:core:public:question-5\",\n      \"guardOutcome\": \"yes\",\n      \"metadata\": {\n        \"meaning\": \"The yes source assessment permits opening this separate question: Is delivery of the restricted report object’s content through the outbound connection established? Bind its own subject and evidence; no target answer, causal relationship or response permission is inherited.\",\n        \"selection\": \"A human or agent explicitly selects one or several eligible routes. An eligible option is not a recorded selection.\"\n      }\n    },\n    {\n      \"id\": \"urn:tensor:example:workload-cloud-egress:core:route-3-5-no\",\n      \"sourceQuestionId\": \"urn:tensor:example:workload-cloud-egress:core:public:question-3\",\n      \"targetQuestionId\": \"urn:tensor:example:workload-cloud-egress:core:public:question-5\",\n      \"guardOutcome\": \"no\",\n      \"metadata\": {\n        \"meaning\": \"The no source assessment permits opening this separate question: Is delivery of the restricted report object’s content through the outbound connection established? Bind its own subject and evidence; no target answer, causal relationship or response permission is inherited.\",\n        \"selection\": \"A human or agent explicitly selects one or several eligible routes. An eligible option is not a recorded selection.\"\n      }\n    },\n    {\n      \"id\": \"urn:tensor:example:workload-cloud-egress:core:route-3-5-unknown\",\n      \"sourceQuestionId\": \"urn:tensor:example:workload-cloud-egress:core:public:question-3\",\n      \"targetQuestionId\": \"urn:tensor:example:workload-cloud-egress:core:public:question-5\",\n      \"guardOutcome\": \"unknown\",\n      \"metadata\": {\n        \"meaning\": \"The unknown source assessment permits opening this separate question: Is delivery of the restricted report object’s content through the outbound connection established? Bind its own subject and evidence; no target answer, causal relationship or response permission is inherited.\",\n        \"selection\": \"A human or agent explicitly selects one or several eligible routes. An eligible option is not a recorded selection.\"\n      }\n    },\n    {\n      \"id\": \"urn:tensor:example:workload-cloud-egress:core:route-4-5-yes\",\n      \"sourceQuestionId\": \"urn:tensor:example:workload-cloud-egress:core:public:question-4\",\n      \"targetQuestionId\": \"urn:tensor:example:workload-cloud-egress:core:public:question-5\",\n      \"guardOutcome\": \"yes\",\n      \"metadata\": {\n        \"meaning\": \"The yes source assessment permits opening this separate question: Is delivery of the restricted report object’s content through the outbound connection established? Bind its own subject and evidence; no target answer, causal relationship or response permission is inherited.\",\n        \"selection\": \"A human or agent explicitly selects one or several eligible routes. An eligible option is not a recorded selection.\"\n      }\n    },\n    {\n      \"id\": \"urn:tensor:example:workload-cloud-egress:core:route-4-5-no\",\n      \"sourceQuestionId\": \"urn:tensor:example:workload-cloud-egress:core:public:question-4\",\n      \"targetQuestionId\": \"urn:tensor:example:workload-cloud-egress:core:public:question-5\",\n      \"guardOutcome\": \"no\",\n      \"metadata\": {\n        \"meaning\": \"The no source assessment permits opening this separate question: Is delivery of the restricted report object’s content through the outbound connection established? Bind its own subject and evidence; no target answer, causal relationship or response permission is inherited.\",\n        \"selection\": \"A human or agent explicitly selects one or several eligible routes. An eligible option is not a recorded selection.\"\n      }\n    },\n    {\n      \"id\": \"urn:tensor:example:workload-cloud-egress:core:route-4-6-no\",\n      \"sourceQuestionId\": \"urn:tensor:example:workload-cloud-egress:core:public:question-4\",\n      \"targetQuestionId\": \"urn:tensor:example:workload-cloud-egress:core:public:question-6\",\n      \"guardOutcome\": \"no\",\n      \"metadata\": {\n        \"meaning\": \"The no source assessment permits opening this separate question: Does the response plan identify the reporting workload and the proposed action? Bind its own subject and evidence; no target answer, causal relationship or response permission is inherited.\",\n        \"selection\": \"A human or agent explicitly selects one or several eligible routes. An eligible option is not a recorded selection.\"\n      }\n    },\n    {\n      \"id\": \"urn:tensor:example:workload-cloud-egress:core:route-4-5-unknown\",\n      \"sourceQuestionId\": \"urn:tensor:example:workload-cloud-egress:core:public:question-4\",\n      \"targetQuestionId\": \"urn:tensor:example:workload-cloud-egress:core:public:question-5\",\n      \"guardOutcome\": \"unknown\",\n      \"metadata\": {\n        \"meaning\": \"The unknown source assessment permits opening this separate question: Is delivery of the restricted report object’s content through the outbound connection established? Bind its own subject and evidence; no target answer, causal relationship or response permission is inherited.\",\n        \"selection\": \"A human or agent explicitly selects one or several eligible routes. An eligible option is not a recorded selection.\"\n      }\n    },\n    {\n      \"id\": \"urn:tensor:example:workload-cloud-egress:core:route-4-7-unknown\",\n      \"sourceQuestionId\": \"urn:tensor:example:workload-cloud-egress:core:public:question-4\",\n      \"targetQuestionId\": \"urn:tensor:example:workload-cloud-egress:core:public:question-7\",\n      \"guardOutcome\": \"unknown\",\n      \"metadata\": {\n        \"meaning\": \"The unknown source assessment permits opening this separate question: Does the handoff keep identity, object-read, flow, ticket, and delivery findings distinct? Bind its own subject and evidence; no target answer, causal relationship or response permission is inherited.\",\n        \"selection\": \"A human or agent explicitly selects one or several eligible routes. An eligible option is not a recorded selection.\"\n      }\n    },\n    {\n      \"id\": \"urn:tensor:example:workload-cloud-egress:core:route-5-7-yes\",\n      \"sourceQuestionId\": \"urn:tensor:example:workload-cloud-egress:core:public:question-5\",\n      \"targetQuestionId\": \"urn:tensor:example:workload-cloud-egress:core:public:question-7\",\n      \"guardOutcome\": \"yes\",\n      \"metadata\": {\n        \"meaning\": \"The yes source assessment permits opening this separate question: Does the handoff keep identity, object-read, flow, ticket, and delivery findings distinct? Bind its own subject and evidence; no target answer, causal relationship or response permission is inherited.\",\n        \"selection\": \"A human or agent explicitly selects one or several eligible routes. An eligible option is not a recorded selection.\"\n      }\n    },\n    {\n      \"id\": \"urn:tensor:example:workload-cloud-egress:core:route-5-7-no\",\n      \"sourceQuestionId\": \"urn:tensor:example:workload-cloud-egress:core:public:question-5\",\n      \"targetQuestionId\": \"urn:tensor:example:workload-cloud-egress:core:public:question-7\",\n      \"guardOutcome\": \"no\",\n      \"metadata\": {\n        \"meaning\": \"The no source assessment permits opening this separate question: Does the handoff keep identity, object-read, flow, ticket, and delivery findings distinct? Bind its own subject and evidence; no target answer, causal relationship or response permission is inherited.\",\n        \"selection\": \"A human or agent explicitly selects one or several eligible routes. An eligible option is not a recorded selection.\"\n      }\n    },\n    {\n      \"id\": \"urn:tensor:example:workload-cloud-egress:core:route-5-7-unknown\",\n      \"sourceQuestionId\": \"urn:tensor:example:workload-cloud-egress:core:public:question-5\",\n      \"targetQuestionId\": \"urn:tensor:example:workload-cloud-egress:core:public:question-7\",\n      \"guardOutcome\": \"unknown\",\n      \"metadata\": {\n        \"meaning\": \"The unknown source assessment permits opening this separate question: Does the handoff keep identity, object-read, flow, ticket, and delivery findings distinct? Bind its own subject and evidence; no target answer, causal relationship or response permission is inherited.\",\n        \"selection\": \"A human or agent explicitly selects one or several eligible routes. An eligible option is not a recorded selection.\"\n      }\n    },\n    {\n      \"id\": \"urn:tensor:example:workload-cloud-egress:core:route-6-7-yes\",\n      \"sourceQuestionId\": \"urn:tensor:example:workload-cloud-egress:core:public:question-6\",\n      \"targetQuestionId\": \"urn:tensor:example:workload-cloud-egress:core:public:question-7\",\n      \"guardOutcome\": \"yes\",\n      \"metadata\": {\n        \"meaning\": \"The yes source assessment permits opening this separate question: Does the handoff keep identity, object-read, flow, ticket, and delivery findings distinct? Bind its own subject and evidence; no target answer, causal relationship or response permission is inherited.\",\n        \"selection\": \"A human or agent explicitly selects one or several eligible routes. An eligible option is not a recorded selection.\"\n      }\n    },\n    {\n      \"id\": \"urn:tensor:example:workload-cloud-egress:core:route-6-7-no\",\n      \"sourceQuestionId\": \"urn:tensor:example:workload-cloud-egress:core:public:question-6\",\n      \"targetQuestionId\": \"urn:tensor:example:workload-cloud-egress:core:public:question-7\",\n      \"guardOutcome\": \"no\",\n      \"metadata\": {\n        \"meaning\": \"The no source assessment permits opening this separate question: Does the handoff keep identity, object-read, flow, ticket, and delivery findings distinct? Bind its own subject and evidence; no target answer, causal relationship or response permission is inherited.\",\n        \"selection\": \"A human or agent explicitly selects one or several eligible routes. An eligible option is not a recorded selection.\"\n      }\n    },\n    {\n      \"id\": \"urn:tensor:example:workload-cloud-egress:core:route-6-7-unknown\",\n      \"sourceQuestionId\": \"urn:tensor:example:workload-cloud-egress:core:public:question-6\",\n      \"targetQuestionId\": \"urn:tensor:example:workload-cloud-egress:core:public:question-7\",\n      \"guardOutcome\": \"unknown\",\n      \"metadata\": {\n        \"meaning\": \"The unknown source assessment permits opening this separate question: Does the handoff keep identity, object-read, flow, ticket, and delivery findings distinct? Bind its own subject and evidence; no target answer, causal relationship or response permission is inherited.\",\n        \"selection\": \"A human or agent explicitly selects one or several eligible routes. An eligible option is not a recorded selection.\"\n      }\n    }\n  ],\n  \"entryQuestionIds\": [\n    \"urn:tensor:example:workload-cloud-egress:core:public:question-1\"\n  ],\n  \"dependencies\": [],\n  \"metadata\": {\n    \"illustrative\": true,\n    \"sources\": {\n      \"graph\": {\n        \"path\": \"drafts/core/tensor.core.graph.json\",\n        \"sha256\": \"72a4e8a80ae9b20538b80a282f96882b65595ff6887b7161cfc64fca3ba5dc55\",\n        \"version\": \"0.20261016a\"\n      },\n      \"criteria\": {\n        \"path\": \"drafts/core/entry-evidence-criteria.json\",\n        \"sha256\": \"98df19d3f63ac91979376ffb9421058f2cb0ded7b43312f86057efe8febb7b3d\"\n      },\n      \"profiles\": {\n        \"path\": \"drafts/core/event-profiles/definitions.json\",\n        \"sha256\": \"a21f88a7f52145bbc642685cb232321b621df6359cdd08e3693098038a7c8196\",\n        \"version\": \"0.1.0-draft.2\"\n      }\n    },\n    \"layers\": [\n      {\n        \"id\": \"public\",\n        \"sourceId\": \"urn:tensor:graph:working\",\n        \"label\": \"Public investigation graph\",\n        \"owner\": \"TENSOR Standards Consortium\",\n        \"version\": \"0.20261016a\",\n        \"sha256\": \"72a4e8a80ae9b20538b80a282f96882b65595ff6887b7161cfc64fca3ba5dc55\"\n      }\n    ],\n    \"composition\": \"All investigative questions and transitions are contained here. Optional annotations neither supply nor select routes.\"\n  }\n}\n"
+    }
+  ]
+}

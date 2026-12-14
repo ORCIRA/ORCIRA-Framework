@@ -1,0 +1,764 @@
+{
+  "id": "urn:tensor:example:attachment-host-tool:core:core-definition",
+  "version": "2.0.0",
+  "publicationStatus": "draft",
+  "title": "Email attachment, host execution, and an application tool",
+  "contractRef": {
+    "proposal": "0.1.0",
+    "bindingVersion": "0.1.0-draft.1",
+    "status": "candidate; unratified"
+  },
+  "questions": [
+    {
+      "id": "urn:tensor:example:attachment-host-tool:core:public:question-1",
+      "prompt": "Was the invoice email delivered to the named mailbox?",
+      "proposition": "Was the invoice email delivered to the named mailbox? Apply only to the resolved subject and interval; a different context requires a separate question instance.",
+      "parameters": {
+        "subject": {
+          "type": "URI",
+          "required": true,
+          "bindsTo": "subject:subject"
+        },
+        "window": {
+          "type": "timeContext",
+          "required": true,
+          "bindsTo": "timeContext"
+        }
+      },
+      "applicabilityCriteria": "Requires a resolved subject, time interval and evidence scope.",
+      "assessmentCriteria": {
+        "yes": "A validated mailbox delivery event matches the message and named mailbox.",
+        "no": "Complete validated delivery coverage contradicts this particular message delivery.",
+        "unknown": "A sender claim or gateway acceptance alone does not establish mailbox delivery."
+      },
+      "evidenceRequirements": [
+        "Retained source provenance and interpretation basis; exact subject and interval; falsifiable discriminators and alternatives.",
+        "Negative findings require authoritative observation or register coverage. Unknowns and separate policy, intent, execution, and delivery propositions remain explicit."
+      ],
+      "metadata": {
+        "title": "Establish the message",
+        "displayId": "S1",
+        "domain": "Email",
+        "layerId": "public",
+        "layerVersion": "0.20261016a",
+        "source": {
+          "relationship": "related",
+          "scope": "The case also assesses delivery evidence and coverage.",
+          "references": [
+            {
+              "nodeId": "Q5",
+              "predicate": "Does the examined evidence contain a record of the bound message being delivered to the bound mailbox within the bound time interval?",
+              "boundSubjectFields": [
+                "messageId",
+                "mailboxId"
+              ],
+              "rule": "primary-match"
+            }
+          ]
+        },
+        "archetype": "detect"
+      }
+    },
+    {
+      "id": "urn:tensor:example:attachment-host-tool:core:public:question-2",
+      "prompt": "Do the retained attachment’s bytes match the attachment in the invoice email?",
+      "proposition": "Do the retained attachment’s bytes match the attachment in the invoice email? Apply only to the resolved subject and interval; a different context requires a separate question instance.",
+      "parameters": {
+        "subject": {
+          "type": "URI",
+          "required": true,
+          "bindsTo": "subject:subject"
+        },
+        "window": {
+          "type": "timeContext",
+          "required": true,
+          "bindsTo": "timeContext"
+        }
+      },
+      "applicabilityCriteria": "Requires a resolved subject, time interval and evidence scope.",
+      "assessmentCriteria": {
+        "yes": "Independent byte acquisitions and a documented digest comparison establish this named artifact match.",
+        "no": "Verified digest or size evidence contradicts equality of these exact artifacts.",
+        "unknown": "A filename, missing bytes, or copied hash value without independent acquisition is insufficient."
+      },
+      "evidenceRequirements": [
+        "Retained source provenance and interpretation basis; exact subject and interval; falsifiable discriminators and alternatives.",
+        "Negative findings require authoritative observation or register coverage. Unknowns and separate policy, intent, execution, and delivery propositions remain explicit."
+      ],
+      "metadata": {
+        "title": "Identify the attachment bytes",
+        "displayId": "S2",
+        "domain": "File",
+        "layerId": "public",
+        "layerVersion": "0.20261016a",
+        "source": {
+          "relationship": "related",
+          "scope": "Presence alone cannot establish equality of attachment bytes.",
+          "references": [
+            {
+              "nodeId": "Q7",
+              "predicate": "Does the examined evidence contain a record of the bound file being present on the bound system within the bound time interval?",
+              "boundSubjectFields": [
+                "fileId",
+                "systemId"
+              ],
+              "rule": "primary-match"
+            }
+          ]
+        },
+        "archetype": "correlate"
+      }
+    },
+    {
+      "id": "urn:tensor:example:attachment-host-tool:core:public:question-3",
+      "prompt": "Did the attachment’s process instance execute the retained attachment on the finance workstation?",
+      "proposition": "Did the attachment’s process instance execute the retained attachment on the finance workstation? Apply only to the resolved subject and interval; a different context requires a separate question instance.",
+      "parameters": {
+        "subject": {
+          "type": "URI",
+          "required": true,
+          "bindsTo": "subject:subject"
+        },
+        "window": {
+          "type": "timeContext",
+          "required": true,
+          "bindsTo": "timeContext"
+        }
+      },
+      "applicabilityCriteria": "Requires a resolved subject, time interval and evidence scope.",
+      "assessmentCriteria": {
+        "yes": "Validated process-instance and artifact discriminators establish execution of these bytes on the finance workstation.",
+        "no": "Validated process or digest discrimination contradicts that particular execution claim.",
+        "unknown": "A process name, filesystem presence, or incomplete execution telemetry cannot resolve the claim."
+      },
+      "evidenceRequirements": [
+        "Retained source provenance and interpretation basis; exact subject and interval; falsifiable discriminators and alternatives.",
+        "Negative findings require authoritative observation or register coverage. Unknowns and separate policy, intent, execution, and delivery propositions remain explicit."
+      ],
+      "metadata": {
+        "title": "Bind execution to the file",
+        "displayId": "S3",
+        "domain": "Host",
+        "layerId": "public",
+        "layerVersion": "0.20261016a",
+        "source": {
+          "relationship": "related",
+          "scope": "The case also binds execution to the attachment.",
+          "references": [
+            {
+              "nodeId": "Q2",
+              "predicate": "Does the examined evidence contain a record of the bound process executing on the bound host within the bound time interval?",
+              "boundSubjectFields": [
+                "hostId",
+                "processId"
+              ],
+              "rule": "primary-match"
+            }
+          ]
+        },
+        "archetype": "correlate"
+      }
+    },
+    {
+      "id": "urn:tensor:example:attachment-host-tool:core:public:question-4",
+      "prompt": "Did the attachment’s process instance originate the report-upload request?",
+      "proposition": "Did the attachment’s process instance originate the report-upload request? Apply only to the resolved subject and interval; a different context requires a separate question instance.",
+      "parameters": {
+        "subject": {
+          "type": "URI",
+          "required": true,
+          "bindsTo": "subject:subject"
+        },
+        "window": {
+          "type": "timeContext",
+          "required": true,
+          "bindsTo": "timeContext"
+        }
+      },
+      "applicabilityCriteria": "Requires a resolved subject, time interval and evidence scope.",
+      "assessmentCriteria": {
+        "yes": "Independent connection and authenticated request discriminators establish the named process-to-request relationship.",
+        "no": "Chronology or authenticated connection evidence contradicts this particular relationship.",
+        "unknown": "A shared client label or temporal proximity without independent binding is insufficient."
+      },
+      "evidenceRequirements": [
+        "Retained source provenance and interpretation basis; exact subject and interval; falsifiable discriminators and alternatives.",
+        "Negative findings require authoritative observation or register coverage. Unknowns and separate policy, intent, execution, and delivery propositions remain explicit."
+      ],
+      "metadata": {
+        "title": "Test the application pivot",
+        "displayId": "S4",
+        "domain": "Application",
+        "layerId": "public",
+        "layerVersion": "0.20261016a",
+        "source": {
+          "relationship": "related",
+          "scope": "The case separately checks request origin or content.",
+          "references": [
+            {
+              "nodeId": "Q6",
+              "predicate": "Does the examined evidence contain a record of the bound application handling the bound request within the bound time interval?",
+              "boundSubjectFields": [
+                "applicationId",
+                "requestId"
+              ],
+              "rule": "primary-match"
+            }
+          ]
+        },
+        "archetype": "correlate"
+      }
+    },
+    {
+      "id": "urn:tensor:example:attachment-host-tool:core:public:question-5",
+      "prompt": "Did the report-upload request specify an external upload of the restricted report?",
+      "proposition": "Did the report-upload request specify an external upload of the restricted report? Apply only to the resolved subject and interval; a different context requires a separate question instance.",
+      "parameters": {
+        "subject": {
+          "type": "URI",
+          "required": true,
+          "bindsTo": "subject:subject"
+        },
+        "window": {
+          "type": "timeContext",
+          "required": true,
+          "bindsTo": "timeContext"
+        }
+      },
+      "applicabilityCriteria": "Requires a resolved subject, time interval and evidence scope.",
+      "assessmentCriteria": {
+        "yes": "Validated request-body content identifies the restricted report and an external destination under the declared criterion.",
+        "no": "Validated complete request content contradicts this exact report/destination criterion.",
+        "unknown": "A tool name, redacted body, missing report binding, or missing destination test prevents classification."
+      },
+      "evidenceRequirements": [
+        "Retained source provenance and interpretation basis; exact subject and interval; falsifiable discriminators and alternatives.",
+        "Negative findings require authoritative observation or register coverage. Unknowns and separate policy, intent, execution, and delivery propositions remain explicit."
+      ],
+      "metadata": {
+        "title": "Assess the requested content",
+        "displayId": "S5",
+        "domain": "Application",
+        "layerId": "public",
+        "layerVersion": "0.20261016a",
+        "source": {
+          "relationship": "related",
+          "scope": "The case separately checks request origin or content.",
+          "references": [
+            {
+              "nodeId": "Q6",
+              "predicate": "Does the examined evidence contain a record of the bound application handling the bound request within the bound time interval?",
+              "boundSubjectFields": [
+                "applicationId",
+                "requestId"
+              ],
+              "rule": "primary-match"
+            }
+          ]
+        },
+        "archetype": "correlate"
+      }
+    },
+    {
+      "id": "urn:tensor:example:attachment-host-tool:core:public:question-6",
+      "prompt": "Does the approval register contain a matching entry for the upload request?",
+      "proposition": "Does the approval register contain a matching entry for the upload request? Apply only to the resolved subject and interval; a different context requires a separate question instance.",
+      "parameters": {
+        "subject": {
+          "type": "URI",
+          "required": true,
+          "bindsTo": "subject:subject"
+        },
+        "window": {
+          "type": "timeContext",
+          "required": true,
+          "bindsTo": "timeContext"
+        }
+      },
+      "applicabilityCriteria": "Requires a resolved subject, time interval and evidence scope.",
+      "assessmentCriteria": {
+        "yes": "A valid entry covers the same subject, operation, scope and time.",
+        "no": "The complete register has no matching entry for this scope and time.",
+        "unknown": "The register is incomplete, inaccessible or ambiguous."
+      },
+      "evidenceRequirements": [
+        "Retained source provenance and interpretation basis; exact subject and interval; falsifiable discriminators and alternatives.",
+        "Negative findings require authoritative observation or register coverage. Unknowns and separate policy, intent, execution, and delivery propositions remain explicit."
+      ],
+      "metadata": {
+        "title": "Look for a matching approval",
+        "displayId": "S6",
+        "domain": "Application",
+        "layerId": "public",
+        "layerVersion": "0.20261016a",
+        "source": {
+          "relationship": "local",
+          "scope": "This example defines its own evidence test for this question.",
+          "references": []
+        },
+        "archetype": "correlate"
+      }
+    },
+    {
+      "id": "urn:tensor:example:attachment-host-tool:core:public:question-7",
+      "prompt": "Is successful delivery of the restricted report established?",
+      "proposition": "Is successful delivery of the restricted report established? Apply only to the resolved subject and interval; a different context requires a separate question instance.",
+      "parameters": {
+        "subject": {
+          "type": "URI",
+          "required": true,
+          "bindsTo": "subject:subject"
+        },
+        "window": {
+          "type": "timeContext",
+          "required": true,
+          "bindsTo": "timeContext"
+        }
+      },
+      "applicabilityCriteria": "Requires a resolved subject, time interval and evidence scope.",
+      "assessmentCriteria": {
+        "yes": "Independent destination and content discriminators establish actual delivery of the named report.",
+        "no": "Complete delivery evidence contradicts this exact report delivery.",
+        "unknown": "A request or a copy of its trace cannot establish successful delivery."
+      },
+      "evidenceRequirements": [
+        "Retained source provenance and interpretation basis; exact subject and interval; falsifiable discriminators and alternatives.",
+        "Negative findings require authoritative observation or register coverage. Unknowns and separate policy, intent, execution, and delivery propositions remain explicit."
+      ],
+      "metadata": {
+        "title": "Keep delivery unresolved",
+        "displayId": "S7",
+        "domain": "Application",
+        "layerId": "public",
+        "layerVersion": "0.20261016a",
+        "source": {
+          "relationship": "local",
+          "scope": "Successful delivery requires its own receipt or equivalent evidence.",
+          "references": []
+        },
+        "archetype": "correlate"
+      }
+    },
+    {
+      "id": "urn:tensor:example:attachment-host-tool:core:public:question-8",
+      "prompt": "Does the response plan identify the finance workstation and the proposed action?",
+      "proposition": "Does the response plan identify the finance workstation and the proposed action? Apply only to the resolved subject and interval; a different context requires a separate question instance.",
+      "parameters": {
+        "subject": {
+          "type": "URI",
+          "required": true,
+          "bindsTo": "subject:subject"
+        },
+        "window": {
+          "type": "timeContext",
+          "required": true,
+          "bindsTo": "timeContext"
+        }
+      },
+      "applicabilityCriteria": "Requires a resolved subject, time interval and evidence scope.",
+      "assessmentCriteria": {
+        "yes": "The record names the affected subject and a specific proposed action.",
+        "no": "The complete plan omits the subject or proposed action.",
+        "unknown": "The plan is missing or its scope is unclear."
+      },
+      "evidenceRequirements": [
+        "Retained source provenance and interpretation basis; exact subject and interval; falsifiable discriminators and alternatives.",
+        "Negative findings require authoritative observation or register coverage. Unknowns and separate policy, intent, execution, and delivery propositions remain explicit."
+      ],
+      "metadata": {
+        "title": "Check the response plan",
+        "displayId": "S8",
+        "domain": "Host",
+        "layerId": "public",
+        "layerVersion": "0.20261016a",
+        "source": {
+          "relationship": "local",
+          "scope": "This example defines its own evidence test for this question.",
+          "references": []
+        },
+        "archetype": "correlate"
+      }
+    },
+    {
+      "id": "urn:tensor:example:attachment-host-tool:core:public:question-9",
+      "prompt": "Does the handoff preserve the earlier unknown content assessment and its evidence-driven revision?",
+      "proposition": "Does the handoff preserve the earlier unknown content assessment and its evidence-driven revision? Apply only to the resolved subject and interval; a different context requires a separate question instance.",
+      "parameters": {
+        "subject": {
+          "type": "URI",
+          "required": true,
+          "bindsTo": "subject:subject"
+        },
+        "window": {
+          "type": "timeContext",
+          "required": true,
+          "bindsTo": "timeContext"
+        }
+      },
+      "applicabilityCriteria": "Requires a resolved subject, time interval and evidence scope.",
+      "assessmentCriteria": {
+        "yes": "Both assessment versions, their separate inputs, decisions, and unresolved questions remain in the record.",
+        "no": "The earlier assessment or the material basis for its revision is demonstrably missing.",
+        "unknown": "Available history is insufficient to assess retention of the revision."
+      },
+      "evidenceRequirements": [
+        "Retained source provenance and interpretation basis; exact subject and interval; falsifiable discriminators and alternatives.",
+        "Negative findings require authoritative observation or register coverage. Unknowns and separate policy, intent, execution, and delivery propositions remain explicit."
+      ],
+      "metadata": {
+        "title": "Hand off the retained revision",
+        "displayId": "S9",
+        "domain": "Application",
+        "layerId": "public",
+        "layerVersion": "0.20261016a",
+        "source": {
+          "relationship": "local",
+          "scope": "This case defines its own handoff requirements.",
+          "references": []
+        },
+        "archetype": "terminal"
+      }
+    }
+  ],
+  "transitions": [
+    {
+      "id": "urn:tensor:example:attachment-host-tool:core:route-1-2-yes",
+      "sourceQuestionId": "urn:tensor:example:attachment-host-tool:core:public:question-1",
+      "targetQuestionId": "urn:tensor:example:attachment-host-tool:core:public:question-2",
+      "guardOutcome": "yes",
+      "metadata": {
+        "meaning": "The yes source assessment permits opening this separate question: Do the retained attachment’s bytes match the attachment in the invoice email? Bind its own subject and evidence; no target answer, causal relationship or response permission is inherited.",
+        "selection": "A human or agent explicitly selects one or several eligible routes. An eligible option is not a recorded selection."
+      }
+    },
+    {
+      "id": "urn:tensor:example:attachment-host-tool:core:route-1-9-no",
+      "sourceQuestionId": "urn:tensor:example:attachment-host-tool:core:public:question-1",
+      "targetQuestionId": "urn:tensor:example:attachment-host-tool:core:public:question-9",
+      "guardOutcome": "no",
+      "metadata": {
+        "meaning": "The no source assessment permits opening this separate question: Does the handoff preserve the earlier unknown content assessment and its evidence-driven revision? Bind its own subject and evidence; no target answer, causal relationship or response permission is inherited.",
+        "selection": "A human or agent explicitly selects one or several eligible routes. An eligible option is not a recorded selection."
+      }
+    },
+    {
+      "id": "urn:tensor:example:attachment-host-tool:core:route-1-2-unknown",
+      "sourceQuestionId": "urn:tensor:example:attachment-host-tool:core:public:question-1",
+      "targetQuestionId": "urn:tensor:example:attachment-host-tool:core:public:question-2",
+      "guardOutcome": "unknown",
+      "metadata": {
+        "meaning": "The unknown source assessment permits opening this separate question: Do the retained attachment’s bytes match the attachment in the invoice email? Bind its own subject and evidence; no target answer, causal relationship or response permission is inherited.",
+        "selection": "A human or agent explicitly selects one or several eligible routes. An eligible option is not a recorded selection."
+      }
+    },
+    {
+      "id": "urn:tensor:example:attachment-host-tool:core:route-1-9-unknown",
+      "sourceQuestionId": "urn:tensor:example:attachment-host-tool:core:public:question-1",
+      "targetQuestionId": "urn:tensor:example:attachment-host-tool:core:public:question-9",
+      "guardOutcome": "unknown",
+      "metadata": {
+        "meaning": "The unknown source assessment permits opening this separate question: Does the handoff preserve the earlier unknown content assessment and its evidence-driven revision? Bind its own subject and evidence; no target answer, causal relationship or response permission is inherited.",
+        "selection": "A human or agent explicitly selects one or several eligible routes. An eligible option is not a recorded selection."
+      }
+    },
+    {
+      "id": "urn:tensor:example:attachment-host-tool:core:route-2-3-yes",
+      "sourceQuestionId": "urn:tensor:example:attachment-host-tool:core:public:question-2",
+      "targetQuestionId": "urn:tensor:example:attachment-host-tool:core:public:question-3",
+      "guardOutcome": "yes",
+      "metadata": {
+        "meaning": "The yes source assessment permits opening this separate question: Did the attachment’s process instance execute the retained attachment on the finance workstation? Bind its own subject and evidence; no target answer, causal relationship or response permission is inherited.",
+        "selection": "A human or agent explicitly selects one or several eligible routes. An eligible option is not a recorded selection."
+      }
+    },
+    {
+      "id": "urn:tensor:example:attachment-host-tool:core:route-2-9-no",
+      "sourceQuestionId": "urn:tensor:example:attachment-host-tool:core:public:question-2",
+      "targetQuestionId": "urn:tensor:example:attachment-host-tool:core:public:question-9",
+      "guardOutcome": "no",
+      "metadata": {
+        "meaning": "The no source assessment permits opening this separate question: Does the handoff preserve the earlier unknown content assessment and its evidence-driven revision? Bind its own subject and evidence; no target answer, causal relationship or response permission is inherited.",
+        "selection": "A human or agent explicitly selects one or several eligible routes. An eligible option is not a recorded selection."
+      }
+    },
+    {
+      "id": "urn:tensor:example:attachment-host-tool:core:route-2-3-unknown",
+      "sourceQuestionId": "urn:tensor:example:attachment-host-tool:core:public:question-2",
+      "targetQuestionId": "urn:tensor:example:attachment-host-tool:core:public:question-3",
+      "guardOutcome": "unknown",
+      "metadata": {
+        "meaning": "The unknown source assessment permits opening this separate question: Did the attachment’s process instance execute the retained attachment on the finance workstation? Bind its own subject and evidence; no target answer, causal relationship or response permission is inherited.",
+        "selection": "A human or agent explicitly selects one or several eligible routes. An eligible option is not a recorded selection."
+      }
+    },
+    {
+      "id": "urn:tensor:example:attachment-host-tool:core:route-2-9-unknown",
+      "sourceQuestionId": "urn:tensor:example:attachment-host-tool:core:public:question-2",
+      "targetQuestionId": "urn:tensor:example:attachment-host-tool:core:public:question-9",
+      "guardOutcome": "unknown",
+      "metadata": {
+        "meaning": "The unknown source assessment permits opening this separate question: Does the handoff preserve the earlier unknown content assessment and its evidence-driven revision? Bind its own subject and evidence; no target answer, causal relationship or response permission is inherited.",
+        "selection": "A human or agent explicitly selects one or several eligible routes. An eligible option is not a recorded selection."
+      }
+    },
+    {
+      "id": "urn:tensor:example:attachment-host-tool:core:route-3-4-yes",
+      "sourceQuestionId": "urn:tensor:example:attachment-host-tool:core:public:question-3",
+      "targetQuestionId": "urn:tensor:example:attachment-host-tool:core:public:question-4",
+      "guardOutcome": "yes",
+      "metadata": {
+        "meaning": "The yes source assessment permits opening this separate question: Did the attachment’s process instance originate the report-upload request? Bind its own subject and evidence; no target answer, causal relationship or response permission is inherited.",
+        "selection": "A human or agent explicitly selects one or several eligible routes. An eligible option is not a recorded selection."
+      }
+    },
+    {
+      "id": "urn:tensor:example:attachment-host-tool:core:route-3-8-yes",
+      "sourceQuestionId": "urn:tensor:example:attachment-host-tool:core:public:question-3",
+      "targetQuestionId": "urn:tensor:example:attachment-host-tool:core:public:question-8",
+      "guardOutcome": "yes",
+      "metadata": {
+        "meaning": "The yes source assessment permits opening this separate question: Does the response plan identify the finance workstation and the proposed action? Bind its own subject and evidence; no target answer, causal relationship or response permission is inherited.",
+        "selection": "A human or agent explicitly selects one or several eligible routes. An eligible option is not a recorded selection."
+      }
+    },
+    {
+      "id": "urn:tensor:example:attachment-host-tool:core:route-3-9-no",
+      "sourceQuestionId": "urn:tensor:example:attachment-host-tool:core:public:question-3",
+      "targetQuestionId": "urn:tensor:example:attachment-host-tool:core:public:question-9",
+      "guardOutcome": "no",
+      "metadata": {
+        "meaning": "The no source assessment permits opening this separate question: Does the handoff preserve the earlier unknown content assessment and its evidence-driven revision? Bind its own subject and evidence; no target answer, causal relationship or response permission is inherited.",
+        "selection": "A human or agent explicitly selects one or several eligible routes. An eligible option is not a recorded selection."
+      }
+    },
+    {
+      "id": "urn:tensor:example:attachment-host-tool:core:route-3-4-unknown",
+      "sourceQuestionId": "urn:tensor:example:attachment-host-tool:core:public:question-3",
+      "targetQuestionId": "urn:tensor:example:attachment-host-tool:core:public:question-4",
+      "guardOutcome": "unknown",
+      "metadata": {
+        "meaning": "The unknown source assessment permits opening this separate question: Did the attachment’s process instance originate the report-upload request? Bind its own subject and evidence; no target answer, causal relationship or response permission is inherited.",
+        "selection": "A human or agent explicitly selects one or several eligible routes. An eligible option is not a recorded selection."
+      }
+    },
+    {
+      "id": "urn:tensor:example:attachment-host-tool:core:route-3-9-unknown",
+      "sourceQuestionId": "urn:tensor:example:attachment-host-tool:core:public:question-3",
+      "targetQuestionId": "urn:tensor:example:attachment-host-tool:core:public:question-9",
+      "guardOutcome": "unknown",
+      "metadata": {
+        "meaning": "The unknown source assessment permits opening this separate question: Does the handoff preserve the earlier unknown content assessment and its evidence-driven revision? Bind its own subject and evidence; no target answer, causal relationship or response permission is inherited.",
+        "selection": "A human or agent explicitly selects one or several eligible routes. An eligible option is not a recorded selection."
+      }
+    },
+    {
+      "id": "urn:tensor:example:attachment-host-tool:core:route-4-5-yes",
+      "sourceQuestionId": "urn:tensor:example:attachment-host-tool:core:public:question-4",
+      "targetQuestionId": "urn:tensor:example:attachment-host-tool:core:public:question-5",
+      "guardOutcome": "yes",
+      "metadata": {
+        "meaning": "The yes source assessment permits opening this separate question: Did the report-upload request specify an external upload of the restricted report? Bind its own subject and evidence; no target answer, causal relationship or response permission is inherited.",
+        "selection": "A human or agent explicitly selects one or several eligible routes. An eligible option is not a recorded selection."
+      }
+    },
+    {
+      "id": "urn:tensor:example:attachment-host-tool:core:route-4-9-no",
+      "sourceQuestionId": "urn:tensor:example:attachment-host-tool:core:public:question-4",
+      "targetQuestionId": "urn:tensor:example:attachment-host-tool:core:public:question-9",
+      "guardOutcome": "no",
+      "metadata": {
+        "meaning": "The no source assessment permits opening this separate question: Does the handoff preserve the earlier unknown content assessment and its evidence-driven revision? Bind its own subject and evidence; no target answer, causal relationship or response permission is inherited.",
+        "selection": "A human or agent explicitly selects one or several eligible routes. An eligible option is not a recorded selection."
+      }
+    },
+    {
+      "id": "urn:tensor:example:attachment-host-tool:core:route-4-5-unknown",
+      "sourceQuestionId": "urn:tensor:example:attachment-host-tool:core:public:question-4",
+      "targetQuestionId": "urn:tensor:example:attachment-host-tool:core:public:question-5",
+      "guardOutcome": "unknown",
+      "metadata": {
+        "meaning": "The unknown source assessment permits opening this separate question: Did the report-upload request specify an external upload of the restricted report? Bind its own subject and evidence; no target answer, causal relationship or response permission is inherited.",
+        "selection": "A human or agent explicitly selects one or several eligible routes. An eligible option is not a recorded selection."
+      }
+    },
+    {
+      "id": "urn:tensor:example:attachment-host-tool:core:route-4-9-unknown",
+      "sourceQuestionId": "urn:tensor:example:attachment-host-tool:core:public:question-4",
+      "targetQuestionId": "urn:tensor:example:attachment-host-tool:core:public:question-9",
+      "guardOutcome": "unknown",
+      "metadata": {
+        "meaning": "The unknown source assessment permits opening this separate question: Does the handoff preserve the earlier unknown content assessment and its evidence-driven revision? Bind its own subject and evidence; no target answer, causal relationship or response permission is inherited.",
+        "selection": "A human or agent explicitly selects one or several eligible routes. An eligible option is not a recorded selection."
+      }
+    },
+    {
+      "id": "urn:tensor:example:attachment-host-tool:core:route-5-6-yes",
+      "sourceQuestionId": "urn:tensor:example:attachment-host-tool:core:public:question-5",
+      "targetQuestionId": "urn:tensor:example:attachment-host-tool:core:public:question-6",
+      "guardOutcome": "yes",
+      "metadata": {
+        "meaning": "The yes source assessment permits opening this separate question: Does the approval register contain a matching entry for the upload request? Bind its own subject and evidence; no target answer, causal relationship or response permission is inherited.",
+        "selection": "A human or agent explicitly selects one or several eligible routes. An eligible option is not a recorded selection."
+      }
+    },
+    {
+      "id": "urn:tensor:example:attachment-host-tool:core:route-5-7-yes",
+      "sourceQuestionId": "urn:tensor:example:attachment-host-tool:core:public:question-5",
+      "targetQuestionId": "urn:tensor:example:attachment-host-tool:core:public:question-7",
+      "guardOutcome": "yes",
+      "metadata": {
+        "meaning": "The yes source assessment permits opening this separate question: Is successful delivery of the restricted report established? Bind its own subject and evidence; no target answer, causal relationship or response permission is inherited.",
+        "selection": "A human or agent explicitly selects one or several eligible routes. An eligible option is not a recorded selection."
+      }
+    },
+    {
+      "id": "urn:tensor:example:attachment-host-tool:core:route-5-7-no",
+      "sourceQuestionId": "urn:tensor:example:attachment-host-tool:core:public:question-5",
+      "targetQuestionId": "urn:tensor:example:attachment-host-tool:core:public:question-7",
+      "guardOutcome": "no",
+      "metadata": {
+        "meaning": "The no source assessment permits opening this separate question: Is successful delivery of the restricted report established? Bind its own subject and evidence; no target answer, causal relationship or response permission is inherited.",
+        "selection": "A human or agent explicitly selects one or several eligible routes. An eligible option is not a recorded selection."
+      }
+    },
+    {
+      "id": "urn:tensor:example:attachment-host-tool:core:route-5-6-unknown",
+      "sourceQuestionId": "urn:tensor:example:attachment-host-tool:core:public:question-5",
+      "targetQuestionId": "urn:tensor:example:attachment-host-tool:core:public:question-6",
+      "guardOutcome": "unknown",
+      "metadata": {
+        "meaning": "The unknown source assessment permits opening this separate question: Does the approval register contain a matching entry for the upload request? Bind its own subject and evidence; no target answer, causal relationship or response permission is inherited.",
+        "selection": "A human or agent explicitly selects one or several eligible routes. An eligible option is not a recorded selection."
+      }
+    },
+    {
+      "id": "urn:tensor:example:attachment-host-tool:core:route-5-7-unknown",
+      "sourceQuestionId": "urn:tensor:example:attachment-host-tool:core:public:question-5",
+      "targetQuestionId": "urn:tensor:example:attachment-host-tool:core:public:question-7",
+      "guardOutcome": "unknown",
+      "metadata": {
+        "meaning": "The unknown source assessment permits opening this separate question: Is successful delivery of the restricted report established? Bind its own subject and evidence; no target answer, causal relationship or response permission is inherited.",
+        "selection": "A human or agent explicitly selects one or several eligible routes. An eligible option is not a recorded selection."
+      }
+    },
+    {
+      "id": "urn:tensor:example:attachment-host-tool:core:route-6-9-yes",
+      "sourceQuestionId": "urn:tensor:example:attachment-host-tool:core:public:question-6",
+      "targetQuestionId": "urn:tensor:example:attachment-host-tool:core:public:question-9",
+      "guardOutcome": "yes",
+      "metadata": {
+        "meaning": "The yes source assessment permits opening this separate question: Does the handoff preserve the earlier unknown content assessment and its evidence-driven revision? Bind its own subject and evidence; no target answer, causal relationship or response permission is inherited.",
+        "selection": "A human or agent explicitly selects one or several eligible routes. An eligible option is not a recorded selection."
+      }
+    },
+    {
+      "id": "urn:tensor:example:attachment-host-tool:core:route-6-9-no",
+      "sourceQuestionId": "urn:tensor:example:attachment-host-tool:core:public:question-6",
+      "targetQuestionId": "urn:tensor:example:attachment-host-tool:core:public:question-9",
+      "guardOutcome": "no",
+      "metadata": {
+        "meaning": "The no source assessment permits opening this separate question: Does the handoff preserve the earlier unknown content assessment and its evidence-driven revision? Bind its own subject and evidence; no target answer, causal relationship or response permission is inherited.",
+        "selection": "A human or agent explicitly selects one or several eligible routes. An eligible option is not a recorded selection."
+      }
+    },
+    {
+      "id": "urn:tensor:example:attachment-host-tool:core:route-6-9-unknown",
+      "sourceQuestionId": "urn:tensor:example:attachment-host-tool:core:public:question-6",
+      "targetQuestionId": "urn:tensor:example:attachment-host-tool:core:public:question-9",
+      "guardOutcome": "unknown",
+      "metadata": {
+        "meaning": "The unknown source assessment permits opening this separate question: Does the handoff preserve the earlier unknown content assessment and its evidence-driven revision? Bind its own subject and evidence; no target answer, causal relationship or response permission is inherited.",
+        "selection": "A human or agent explicitly selects one or several eligible routes. An eligible option is not a recorded selection."
+      }
+    },
+    {
+      "id": "urn:tensor:example:attachment-host-tool:core:route-7-9-yes",
+      "sourceQuestionId": "urn:tensor:example:attachment-host-tool:core:public:question-7",
+      "targetQuestionId": "urn:tensor:example:attachment-host-tool:core:public:question-9",
+      "guardOutcome": "yes",
+      "metadata": {
+        "meaning": "The yes source assessment permits opening this separate question: Does the handoff preserve the earlier unknown content assessment and its evidence-driven revision? Bind its own subject and evidence; no target answer, causal relationship or response permission is inherited.",
+        "selection": "A human or agent explicitly selects one or several eligible routes. An eligible option is not a recorded selection."
+      }
+    },
+    {
+      "id": "urn:tensor:example:attachment-host-tool:core:route-7-9-no",
+      "sourceQuestionId": "urn:tensor:example:attachment-host-tool:core:public:question-7",
+      "targetQuestionId": "urn:tensor:example:attachment-host-tool:core:public:question-9",
+      "guardOutcome": "no",
+      "metadata": {
+        "meaning": "The no source assessment permits opening this separate question: Does the handoff preserve the earlier unknown content assessment and its evidence-driven revision? Bind its own subject and evidence; no target answer, causal relationship or response permission is inherited.",
+        "selection": "A human or agent explicitly selects one or several eligible routes. An eligible option is not a recorded selection."
+      }
+    },
+    {
+      "id": "urn:tensor:example:attachment-host-tool:core:route-7-9-unknown",
+      "sourceQuestionId": "urn:tensor:example:attachment-host-tool:core:public:question-7",
+      "targetQuestionId": "urn:tensor:example:attachment-host-tool:core:public:question-9",
+      "guardOutcome": "unknown",
+      "metadata": {
+        "meaning": "The unknown source assessment permits opening this separate question: Does the handoff preserve the earlier unknown content assessment and its evidence-driven revision? Bind its own subject and evidence; no target answer, causal relationship or response permission is inherited.",
+        "selection": "A human or agent explicitly selects one or several eligible routes. An eligible option is not a recorded selection."
+      }
+    },
+    {
+      "id": "urn:tensor:example:attachment-host-tool:core:route-8-9-yes",
+      "sourceQuestionId": "urn:tensor:example:attachment-host-tool:core:public:question-8",
+      "targetQuestionId": "urn:tensor:example:attachment-host-tool:core:public:question-9",
+      "guardOutcome": "yes",
+      "metadata": {
+        "meaning": "The yes source assessment permits opening this separate question: Does the handoff preserve the earlier unknown content assessment and its evidence-driven revision? Bind its own subject and evidence; no target answer, causal relationship or response permission is inherited.",
+        "selection": "A human or agent explicitly selects one or several eligible routes. An eligible option is not a recorded selection."
+      }
+    },
+    {
+      "id": "urn:tensor:example:attachment-host-tool:core:route-8-9-no",
+      "sourceQuestionId": "urn:tensor:example:attachment-host-tool:core:public:question-8",
+      "targetQuestionId": "urn:tensor:example:attachment-host-tool:core:public:question-9",
+      "guardOutcome": "no",
+      "metadata": {
+        "meaning": "The no source assessment permits opening this separate question: Does the handoff preserve the earlier unknown content assessment and its evidence-driven revision? Bind its own subject and evidence; no target answer, causal relationship or response permission is inherited.",
+        "selection": "A human or agent explicitly selects one or several eligible routes. An eligible option is not a recorded selection."
+      }
+    },
+    {
+      "id": "urn:tensor:example:attachment-host-tool:core:route-8-9-unknown",
+      "sourceQuestionId": "urn:tensor:example:attachment-host-tool:core:public:question-8",
+      "targetQuestionId": "urn:tensor:example:attachment-host-tool:core:public:question-9",
+      "guardOutcome": "unknown",
+      "metadata": {
+        "meaning": "The unknown source assessment permits opening this separate question: Does the handoff preserve the earlier unknown content assessment and its evidence-driven revision? Bind its own subject and evidence; no target answer, causal relationship or response permission is inherited.",
+        "selection": "A human or agent explicitly selects one or several eligible routes. An eligible option is not a recorded selection."
+      }
+    }
+  ],
+  "entryQuestionIds": [
+    "urn:tensor:example:attachment-host-tool:core:public:question-1"
+  ],
+  "dependencies": [],
+  "metadata": {
+    "illustrative": true,
+    "sources": {
+      "graph": {
+        "path": "drafts/core/tensor.core.graph.json",
+        "sha256": "72a4e8a80ae9b20538b80a282f96882b65595ff6887b7161cfc64fca3ba5dc55",
+        "version": "0.20261016a"
+      },
+      "criteria": {
+        "path": "drafts/core/entry-evidence-criteria.json",
+        "sha256": "98df19d3f63ac91979376ffb9421058f2cb0ded7b43312f86057efe8febb7b3d"
+      }
+    },
+    "layers": [
+      {
+        "id": "public",
+        "sourceId": "urn:tensor:graph:working",
+        "label": "Public investigation graph",
+        "owner": "TENSOR Standards Consortium",
+        "version": "0.20261016a",
+        "sha256": "72a4e8a80ae9b20538b80a282f96882b65595ff6887b7161cfc64fca3ba5dc55"
+      }
+    ],
+    "composition": "All investigative questions and transitions are contained here. Optional annotations neither supply nor select routes."
+  }
+}

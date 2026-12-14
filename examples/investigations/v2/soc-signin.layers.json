@@ -1,0 +1,51 @@
+{
+  "format": "orcira-example-annotations",
+  "version": "1.0.0",
+  "definition": {
+    "id": "urn:tensor:example:soc-signin:core:core-definition",
+    "version": "2.0.0",
+    "sha256": "430f73a195c9daacae01f8b5d09ec13171220a0ae7a92d2d1d30be8c88facd3c",
+    "artifact": "soc-signin.definition.json"
+  },
+  "layers": [
+    {
+      "id": "vendor",
+      "owner": "Fictional telemetry vendor",
+      "version": "1.0",
+      "annotations": [
+        {
+          "questionId": "urn:tensor:example:soc-signin:core:public:question-1",
+          "text": "Collect sign-in time, account and session ID from the identity log."
+        },
+        {
+          "questionId": "urn:tensor:example:soc-signin:core:public:question-3",
+          "text": "Match the session ID across the sign-in and mailbox logs."
+        },
+        {
+          "questionId": "urn:tensor:example:soc-signin:core:public:question-5",
+          "text": "Request delivery receipts and check the mail log for gaps."
+        }
+      ]
+    },
+    {
+      "id": "company",
+      "owner": "Fictional company",
+      "version": "1.0",
+      "policy": {
+        "id": "urn:tensor:example:policy:MAIL-04",
+        "version": "1",
+        "sha256": "2790eb22aa4855af376c299739f562fedd2b1d4fa40ed9280cd5570f217add2f"
+      },
+      "annotations": [
+        {
+          "questionId": "urn:tensor:example:soc-signin:core:public:question-4",
+          "text": "MAIL-04 requires a recorded approval for external forwarding."
+        },
+        {
+          "questionId": "urn:tensor:example:soc-signin:core:public:question-6",
+          "text": "MAIL-04 limits the response to the named session and rule. Verify who can authorize the plan before acting."
+        }
+      ]
+    }
+  ]
+}

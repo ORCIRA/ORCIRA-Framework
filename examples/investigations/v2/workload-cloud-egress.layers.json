@@ -1,0 +1,51 @@
+{
+  "format": "orcira-example-annotations",
+  "version": "1.0.0",
+  "definition": {
+    "id": "urn:tensor:example:workload-cloud-egress:core:core-definition",
+    "version": "2.0.0",
+    "sha256": "fb31290f2df3e66c60e441c9c6a458d3425d8f07b59c06d64f9f015f01e06592",
+    "artifact": "workload-cloud-egress.definition.json"
+  },
+  "layers": [
+    {
+      "id": "vendor",
+      "owner": "Fictional telemetry vendor",
+      "version": "1.0",
+      "annotations": [
+        {
+          "questionId": "urn:tensor:example:workload-cloud-egress:core:public:question-2",
+          "text": "Collect the object-read event and token identifier."
+        },
+        {
+          "questionId": "urn:tensor:example:workload-cloud-egress:core:public:question-3",
+          "text": "Match runtime connections to gateway records, including translated addresses."
+        },
+        {
+          "questionId": "urn:tensor:example:workload-cloud-egress:core:public:question-5",
+          "text": "Look for a destination receipt that identifies the report."
+        }
+      ]
+    },
+    {
+      "id": "company",
+      "owner": "Fictional company",
+      "version": "1.0",
+      "policy": {
+        "id": "urn:tensor:example:policy:CLOUD-12",
+        "version": "1",
+        "sha256": "c4588e70a2cbc1e291370c0ea21b0808e5e1b5ff82e42572cebaae6b94c2c3ee"
+      },
+      "annotations": [
+        {
+          "questionId": "urn:tensor:example:workload-cloud-egress:core:public:question-4",
+          "text": "CLOUD-12 requires the ticket to cover the exact object."
+        },
+        {
+          "questionId": "urn:tensor:example:workload-cloud-egress:core:public:question-6",
+          "text": "Check suspension authority for this workload under CLOUD-12. Broader changes require separate approval."
+        }
+      ]
+    }
+  ]
+}
