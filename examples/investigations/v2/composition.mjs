@@ -26,6 +26,12 @@ export function checkComposition(bundle, extensions) {
       assert.ok(instances.has(item.id), 'A recorded visit requires a Core entry or selection');
     }
     if (item.type === 'Decision') {
+      // TC-28 review decisions attach to an investigation, not an individual visit.
+      if (item.reviewedEntryIds) {
+        assert.equal(item.targetInvestigationId, bundle.record.investigationId);
+        assert.ok(!item.targetInstanceId && !item.selections?.length);
+        continue;
+      }
       assert.ok(instances.has(item.targetInstanceId));
       for (const selection of item.selections || []) instances.add(selection.targetInstanceId);
     }

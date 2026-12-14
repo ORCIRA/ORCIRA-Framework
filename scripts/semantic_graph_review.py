@@ -260,6 +260,8 @@ def ready_leads(graph, source, outcome, context):
             or source_profile['domain'] != original['domain'] or original.get('profileVersion') != profile_version):
         return []
     source_card = criteria['nodes'][source]
+    if source_profile is None and original.get('questionId') != source:
+        return []
     if source_profile and (original.get('questionId') != definition_id(original['eventProfile'], source)
             or (source_card.get('role') == 'restored' and source_card.get('stage') != 'terminal'
                 and source_card.get('sourceFacet') not in source_profile['facets'])):

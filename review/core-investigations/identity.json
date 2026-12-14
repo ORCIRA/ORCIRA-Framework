@@ -1,0 +1,96 @@
+[
+  {
+    "id": "05",
+    "title": "Disputed successful sign-in",
+    "trigger": "The owner of U05 disputes a successful sign-in to the finance portal.",
+    "scope": "Tenant T05, principal U05, successful sign-in E05, session S05, portal F05. 2026-11-05 09:00–09:15 UTC. Compare session counts with 08:45–09:00 UTC.",
+    "steps": [
+      {"q":"Q1","answer":"yes","from":0,"evidence":"Issuer log I05 records E05 success for T05/U05 at 09:06, issuing S05 for F05."},
+      {"q":"Q155","answer":"yes","from":1,"evidence":"The signed I05 export verifies. Its schema distinguishes completed sign-in from an accepted challenge. The owner disputes who signed in."},
+      {"q":"Q233","answer":"yes","from":2,"evidence":"E05 meets the fresh interactive sign-in test. A completed interactive flow issued a new S05 with no parent refresh event."},
+      {"q":"Q253","answer":"yes","from":3,"evidence":"Scope sheet B05 uses the I05 tenant and event keys for this interval, includes T05/U05/E05/S05, excludes T50/U05/E50/S50 and leaves the person unknown."},
+      {"q":"Q379","answer":"yes","from":4,"evidence":"Independently verified F05 receipt P05 accepted S05 for T05/U05 at 09:06:02. Issuer, audience and one-time request reference match E05."},
+      {"q":"Q425","answer":"yes","from":5,"evidence":"I05 and P05 verify issuer East for E05 by its dedicated signing identity. The alternative West issuer has a different verified identity."},
+      {"q":"Q492","answer":"yes","from":6,"evidence":"F05 ledger L05 covers both 15-minute windows for T05/U05. Unique accepted sessions rose from zero to one."},
+      {"q":"Q558","answer":"yes","from":7,"evidence":"Finding R05 retains B05, I05, P05, L05, both windows, the interactive session test and open questions about the user and later actions."},
+      {"q":"controller","answer":"unknown","from":1,"evidence":"Owner report D05 denies control. I05 and P05 identify an account and session without independently identifying the person."},
+      {"q":"handoff","answer":"yes","from":9,"evidence":"H05 reconciles R05 and D05 for S05, retains each source, records no revisions and leaves control and downstream activity open."}
+    ],
+    "conclusion":"An interactive sign-in succeeded and the portal accepted the session. Human control, authorization and subsequent activity remain unresolved.",
+    "gaps":[
+      {"after":5,"need":"Which application requests and changes belong to S05, including actions outside mail and object storage?","why":"Q379 can assess one proposed relation. Its positive exits offer a cloud change, delivery or technical source, with no route to Q6 for related application requests."},
+      {"after":9,"need":"Can a disputed session be linked to known independent controller evidence or a documented delegation?","why":"An unknown controller leads only to a forwarding rule or handoff. The user denial deserves a distinct finding even when no mail is involved."}
+    ]
+  },
+  {
+    "id":"06",
+    "title":"Repeated rejected prompts",
+    "trigger":"A user reports repeated authentication prompts. The alert counts six rejections and reports no successful sign-in.",
+    "scope":"Tenant T06, U06, rejected prompts P61–P66, billing application B06 and request R66. Separately test any successful T06/U06 sign-in to B06. 2026-11-06 12:00–12:10 UTC.",
+    "steps":[
+      {"q":"Q157","answer":"yes","from":0,"evidence":"Verified device journal J06 and independent issuer records I06 agree on six T06/U06 prompt IDs P61–P66 and six explicit rejections at 12:01–12:04."},
+      {"q":"Q171","answer":"yes","from":1,"evidence":"J06 and I06 meet the test of at least five distinct rejected prompts in five minutes. Unique IDs and explicit responses distinguish duplicate alerts and expirations."},
+      {"q":"Q304","answer":"yes","from":2,"evidence":"Scope record S06 includes B06/R66. Verified app trace A06 names its outgoing dependency D66 and I06 names D66 as the incoming request for T06/U06/P66 at 12:04."},
+      {"q":"Q361","answer":"yes","from":3,"evidence":"The validated B06/R66 and T06/U06/P66 records both carry typed request reference T06/R66 within the 12:04 exchange."},
+      {"q":"Q6","answer":"yes","from":4,"evidence":"B06 request log A06 shows R66 handled at 12:04 for T06/U06 with an authentication rejection."},
+      {"q":"Q85","answer":"yes","from":5,"evidence":"A06 verifies against the signed application archive. Its final response code denotes rejection for R66."},
+      {"q":"Q1","answer":"no","from":6,"evidence":"A completed search of the available I06 export found no T06/U06 sign-in success to B06 in the interval. The final two minutes are missing."},
+      {"q":"Q589","answer":"no","from":7,"evidence":"Coverage manifest M06 confirms that I06 omits 12:08–12:10. It cannot exclude a successful sign-in throughout the window."},
+      {"q":"Q8","answer":"unknown","from":7,"evidence":"The sign-in dashboard is a copy of I06. A06 covers only R66 and the independent B06 session ledger is unavailable."},
+      {"q":"Q596","answer":"yes","from":9,"evidence":"R06 retains J06, I06, A06 and M06, the six denials, the scoped search result and the missing interval and session ledger as separate limitations."}
+    ],
+    "conclusion":"Six prompt rejections are corroborated. R66 was rejected. A successful sign-in elsewhere in the ten-minute window is neither confirmed nor excluded.",
+    "gaps":[
+      {"after":2,"need":"Did any of the six requests or a separate request for this principal lead to a successful sign-in or session in the follow-up window?","why":"Q171 has no direct outcome check. Reaching Q1 here required a documented dependency, matching identifier and application request for a single prompt."},
+      {"after":8,"need":"Which segment lacks coverage, and what independent evidence could resolve it?","why":"Q589 is terminal even when exclusion fails. Q8 was possible only as a parallel branch from Q1."}
+    ]
+  },
+  {
+    "id":"07",
+    "title":"Unexpected privileged role grant",
+    "trigger":"An access review flags a new administrator assignment for analyst U07. The cited change ticket describes read access.",
+    "scope":"Tenant T07, grantor G07, grant action E07, grantee U07, administrator role A07 on project P07, operation O07. Approval record C07. 2026-11-07 14:00–14:30 UTC.",
+    "steps":[
+      {"q":"Q43","answer":"yes","from":0,"evidence":"Privilege journal J07 records G07 granting T07/U07 role A07 on P07 in E07 at 14:09."},
+      {"q":"Q136","answer":"yes","from":1,"evidence":"Independently verified directory commit D07 and signed J07 agree on E07, G07, U07, A07, P07 and the completed grant at 14:09."},
+      {"q":"Q233","answer":"yes","from":2,"evidence":"E07 meets the direct assignment test. D07 added U07 itself to A07 on P07 and identifies no group inheritance."},
+      {"q":"Q253","answer":"yes","from":3,"evidence":"B07 retains the D07 tenant, interval, grantor, action and exact U07/A07/P07 assignment, excludes U70 by immutable ID and leaves effective sessions unknown."},
+      {"q":"Q379","answer":"yes","from":4,"evidence":"Independent signed control record K07 maps O07 to D07 by the transaction receipt, G07, matching U07/A07/P07 change and commit sequence at 14:09."},
+      {"q":"Q4","answer":"yes","from":5,"evidence":"K07 records completed control-plane operation O07 on T07/P07 at 14:09."},
+      {"q":"Q153","answer":"yes","from":6,"evidence":"The K07 archive signature verifies. The operation schema identifies a committed assignment and distinguishes it from a proposed change."},
+      {"q":"Q223","answer":"no","from":7,"evidence":"The proposed renewal of an existing direct assignment requires a prior active grant. K07 records a new binding with an empty prior state."},
+      {"q":"Q606","answer":"yes","from":8,"evidence":"R07 retains K07 and rejects only the renewal hypothesis for O07. Whether U07 exercised the new role is open."},
+      {"q":"approval","answer":"no","from":6,"evidence":"The complete C07 authorizes read-only access for U07 on P07 in this interval. It does not cover administrator role A07."},
+      {"q":"plan","answer":"yes","from":10,"evidence":"Review plan V07 identifies the T07/U07/A07/P07 assignment and proposes reviewing its effective permissions. No action is recorded."},
+      {"q":"handoff","answer":"yes","from":11,"evidence":"H07 retains J07, D07, B07, K07, R07, C07 and V07 with bounds, the refuted renewal, possible other approvals and open usage questions."}
+    ],
+    "conclusion":"A new direct administrator grant was committed. The cited ticket covers read access only. Effective privileges, actual use and any other authorization remain open.",
+    "gaps":[
+      {"after":2,"need":"When did the grantee gain effective permissions, over which resources, and which subsequent actions used them?","why":"Grantor, recipient, role and resource are only partly represented by principalId and identityAction. Q136 offers no explicit transition from assignment to the grantee’s effective access."},
+      {"after":10,"need":"Can other relevant authorizations be examined separately from the cited ticket, while retaining the mismatch?","why":"A negative answer for one record does not establish universal lack of permission. Approval has no direct follow-up to a second approval source."}
+    ]
+  },
+  {
+    "id":"08",
+    "title":"Activity under a dormant contractor account",
+    "trigger":"A portal reports contractor activity after offboarding. The identity dashboard shows 90 days of inactivity and the sponsor reports a contract extension.",
+    "scope":"Tenant T08, contractor identity C08, successful sign-in to portal P08, session S08, device claim D08 and report F08. 2026-11-08 16:00–16:20 UTC.",
+    "steps":[
+      {"q":"Q1","answer":"no","from":0,"evidence":"A completed search of dashboard export I08 found no T08/C08 sign-in to P08 in the interval. Feed continuity is uncertain."},
+      {"q":"Q589","answer":"no","from":1,"evidence":"Feed manifest M08 confirms the dashboard omitted P08 between 16:05 and 16:15. The inactivity label cannot exclude a sign-in."},
+      {"q":"Q8","answer":"yes","from":1,"evidence":"The portal’s own authentication journal J08 independently records a successful T08/C08 sign-in to P08 at 16:11, issuing S08."},
+      {"q":"Q150","answer":"yes","from":3,"evidence":"J08 verifies against the signed portal archive. Its completion code denotes a new successful login within the I08 feed gap."},
+      {"q":"Q233","answer":"yes","from":4,"evidence":"J08 meets the new session test for S08. It records initial issuance and no predecessor session or renewal event."},
+      {"q":"Q253","answer":"yes","from":5,"evidence":"B08 records J08’s exact T08/C08 sign-in, S08, P08 and interval, excludes T80/C08 using the tenant ID and marks the contractor’s current status disputed."},
+      {"q":"Q379","answer":"yes","from":6,"evidence":"Separate validated archive A08 ties the 16:12 F08 read to S08 through the portal’s signed request receipt, matching tenant, principal and issuance sequence."},
+      {"q":"Q425","answer":"no","from":7,"evidence":"The proposed source was retired device D08. Verified session device record V08 names D18, and inventory N08 establishes distinct device identities."},
+      {"q":"Q558","answer":"yes","from":8,"evidence":"R08 retains I08, M08, J08, B08, A08, V08 and N08 with bounds, the rejected D08 claim and conflicting offboarding H08 and sponsor E08 reports."}
+    ],
+    "conclusion":"The portal independently confirms a new session and related read despite the dashboard gap. The reported device is contradicted. The controller, true inactivity period and authorization remain unresolved.",
+    "gaps":[
+      {"after":4,"need":"Who controlled S08, and was C08 still assigned to this contractor at that time?","why":"Q150 cannot reach the controller check for this sign-in directly. The Q1 no branch lacks that check even after independent confirmation. Neither employment report identifies the person operating S08."},
+      {"after":5,"need":"Did reliable coverage establish prior inactivity, and did the assignment or entitlement change before this sign-in?","why":"The 90-day label has no reliable coverage basis. Contract validity, account assignment and observed use require separate time bounds."},
+      {"after":8,"need":"What changed in the number and scope of reports read, independently of the proposed device?","why":"Q425 no says to continue assessing effects. Its only exit is Q558, so a disproved source can prematurely end effect assessment."}
+    ]
+  }
+]

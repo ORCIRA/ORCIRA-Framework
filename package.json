@@ -12,7 +12,8 @@
     "validate:examples": "node core/v0.1.0-draft.1/scripts/validate-examples.mjs",
     "check:investigations": "node examples/investigations/v1/build.mjs --check && node examples/investigations/v2/build.mjs --check && node examples/investigations/v3/build.mjs --check",
     "check:dataset": "node scripts/build_dataset.mjs --check",
-    "check": "npm run check:schemas && npm test && npm run validate:examples && npm run check:investigations && npm run check:dataset"
+    "check": "npm run check:schemas && npm test && npm run validate:examples && npm run check:investigations && npm run check:dataset && npm run check:foundation",
+    "check:foundation": "python3 -B examples/investigations/v4/build.py --check && node --test examples/investigations/v4/*.test.mjs && python3 -B examples/investigations/v4/tests.py"
   },
   "devDependencies": {
     "ajv": "^8.20.0",

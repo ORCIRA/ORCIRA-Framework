@@ -1,7 +1,7 @@
 {
   "format": "tensor-current-dataset",
   "manifestVersion": 1,
-  "id": "urn:tensor:dataset:sha256:93244cb628ffd5d8a900352b51b55b774a272eed4c52af2d53677ebfe6f30c2f",
+  "id": "urn:tensor:dataset:sha256:b538f59bbd7ee14003735912ef1ee41a27e1ff59c24e72513e030b52d84f08db",
   "graphVersion": "0.20261016a",
   "graphSchemaVersion": "0.20260206e",
   "bindingVersion": "0.1.0-draft.1",
@@ -106,7 +106,7 @@
       "source": "drafts/core/event-profiles/catalog.json",
       "publicPath": "/graphs/working/event-profiles/catalog.json",
       "bytes": 32197,
-      "sha256": "b19d845e0158f85155fef9e736c206775905537fc3246d784ff30067045f3582"
+      "sha256": "1166c8423df3f6759847d788e8aebb0e888622532da2ebcff09fb267cd5f75b1"
     },
     {
       "source": "drafts/core/event-profiles/definitions.json",
@@ -124,7 +124,7 @@
       "source": "drafts/core/event-profiles/validation.json",
       "publicPath": "/graphs/working/event-profiles/validation.json",
       "bytes": 280547,
-      "sha256": "9981449833dfc16d7180318ee49f273510e4d0c367a5093e7526d1a65a60e3c3"
+      "sha256": "69bbb14e3d9a6d4784082bbc4e25cf0eee993b78672b17d67999e2b6b7c6405c"
     },
     {
       "source": "drafts/core/reviews/2026-10-16-contextual-routing/review.json",

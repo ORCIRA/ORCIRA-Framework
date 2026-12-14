@@ -1,0 +1,394 @@
+[
+  {
+    "id": "17",
+    "title": "Reported compromise of a public records portal",
+    "trigger": "A reporter says a public record was altered. The portal logged an accepted edit, but acceptance alone does not prove a write.",
+    "scope": "2026-11-09 09:00–09:10 UTC. Portal P17, request R17, record D17, session S17 and its sign-in by editor E17. Assess the proposed source device K17 separately.",
+    "steps": [
+      {
+        "q": "Q6",
+        "answer": "yes",
+        "from": 0,
+        "evidence": "Portal log A17 records P17 handling edit request R17 for D17 at 09:04 under S17."
+      },
+      {
+        "q": "Q85",
+        "answer": "yes",
+        "from": 1,
+        "evidence": "A17 passed origin, integrity and clock checks. The P17 schema confirms acceptance for processing, with no conflicting receipt."
+      },
+      {
+        "q": "Q190",
+        "answer": "yes",
+        "from": 2,
+        "evidence": "R17 entered the write queue. A17 records a new job J17 rather than a preview or a rejected submission."
+      },
+      {
+        "q": "Q279",
+        "answer": "yes",
+        "from": 3,
+        "evidence": "Scope ledger L17 links R17 to D17 and S17 in this window, excludes a distinct preview R18 by job ID and leaves other records unassessed."
+      },
+      {
+        "q": "Q345",
+        "answer": "yes",
+        "from": 4,
+        "evidence": "Independently verified store journal W17 shows a committed D17 revision at 09:05 matching R17 by unique job J17 and change digest."
+      },
+      {
+        "q": "Q430",
+        "answer": "unknown",
+        "from": 5,
+        "evidence": "Gateway G17 records several devices behind the same address. Its device field is missing for R17, leaving K17 unresolved."
+      },
+      {
+        "q": "Q601",
+        "answer": "yes",
+        "from": 6,
+        "evidence": "Ledger L17 retains the receipt, committed revision and interval separately from the unresolved client device and edit authority."
+      },
+      {
+        "q": "Q1",
+        "answer": "yes",
+        "from": 5,
+        "evidence": "Identity log I17 records editor E17 signing in to S17 at 09:02. The request named that session."
+      },
+      {
+        "q": "Q155",
+        "answer": "yes",
+        "from": 8,
+        "evidence": "I17 has an intact issuer audit chain and consistent UTC time. Its event code confirms successful sign-in, with no contrary record."
+      },
+      {
+        "q": "controller",
+        "answer": "unknown",
+        "from": 8,
+        "evidence": "I17 links E17 to S17. No independent evidence identifies the person in control at 09:04."
+      },
+      {
+        "q": "handoff",
+        "answer": "yes",
+        "from": 10,
+        "evidence": "Handoff H17 preserves A17, W17, I17, G17 and L17, the revised write finding, and open device, controller and authority questions."
+      }
+    ],
+    "conclusion": "The portal queued the edit and storage committed the matching change. The account signed in. Whether the edit was authorized or the portal was compromised remains open.",
+    "gaps": [
+      {
+        "after": 1,
+        "need": "Did this accepted operation commit, fail, or roll back on the named object?",
+        "why": "The generic relation can link W17, but the request-specific branch asks about a restricted report upload. A receipt alone cannot establish the final record state."
+      },
+      {
+        "after": 6,
+        "need": "Allow an independent effect assessment when the client device is unknown.",
+        "why": "The store documents a revision, but Q430 unknown leads only to Q601. The technical effect cannot be assessed through Q509 on this branch."
+      },
+      {
+        "after": 8,
+        "need": "Was E17 entitled to edit D17 at that time under the effective access rules?",
+        "why": "Neither sign-in nor control of S17 establishes object-level permission. No cloud change or external upload is in evidence."
+      }
+    ]
+  },
+  {
+    "id": "18",
+    "title": "Service slowdown during a public launch",
+    "trigger": "Checkout errors rose during a scheduled sale. Operations suspects denial of service. A launch surge or a backend fault could also account for the symptoms.",
+    "scope": "Checkout C18, 2026-11-12 12:00–12:10 UTC. Sample request R18, ingress G18 and worker W18. Compare all C18 checkout attempts with the same sale phase on 2026-11-05 12:00–12:10 UTC.",
+    "steps": [
+      {
+        "q": "Q6",
+        "answer": "yes",
+        "from": 0,
+        "evidence": "C18 recorded request R18 at 12:04 in application log A18."
+      },
+      {
+        "q": "Q85",
+        "answer": "yes",
+        "from": 1,
+        "evidence": "A18 passed provenance, completeness and clock checks. The service schema identifies a queue timeout with no contradictory completion."
+      },
+      {
+        "q": "Q190",
+        "answer": "yes",
+        "from": 2,
+        "evidence": "R18 exceeded the 2 s queue limit. A18 measured 3.4 s waiting and no handler start, excluding a completed slow handler for this request."
+      },
+      {
+        "q": "Q279",
+        "answer": "yes",
+        "from": 3,
+        "evidence": "Ledger L18 binds R18 and its C18 queue in this window, excludes a different route by service ID and leaves unsampled requests unclassified."
+      },
+      {
+        "q": "Q345",
+        "answer": "yes",
+        "from": 4,
+        "evidence": "Verified independent scheduler log S18 ties W18 queue expiry to R18 by unique admission ID, service and matching UTC start and end."
+      },
+      {
+        "q": "Q430",
+        "answer": "yes",
+        "from": 5,
+        "evidence": "Verified G18 dispatch and C18 intake agree on peer identity and handoff ID for R18. This identifies the immediate gateway and excludes direct intake."
+      },
+      {
+        "q": "Q509",
+        "answer": "yes",
+        "from": 6,
+        "evidence": "Matched C18 counters M18 show timeout rates of 2% (200/10,000) at baseline and 14% (2,800/20,000) in the observation window, with identical counting rules."
+      },
+      {
+        "q": "Q563",
+        "answer": "yes",
+        "from": 7,
+        "evidence": "L18 retains A18, S18, G18 and M18 with both intervals, the sample limit and competing explanations for the wider slowdown."
+      }
+    ],
+    "conclusion": "A checkout request expired in the queue and the service timeout rate rose by 12 percentage points. The records do not distinguish hostile demand from launch traffic or reduced capacity.",
+    "gaps": [
+      {
+        "after": 1,
+        "need": "Can an investigation start with a service, time window and affected request population, even without a request ID?",
+        "why": "Q6 needs one request. R18 allows this trace to start but cannot establish how representative its timeout was."
+      },
+      {
+        "after": 7,
+        "need": "How did demand composition, completed checkouts and available capacity compare with equivalent launches?",
+        "why": "The rate change measures symptoms. No branch compares these independent explanations across the full population or accounts for mixed causes."
+      },
+      {
+        "after": 7,
+        "need": "When did timeout rates return to baseline and remain there over a declared follow-up interval?",
+        "why": "Q509 records one comparison. No recovery check follows it, so the end and duration of disruption are unverified."
+      }
+    ]
+  },
+  {
+    "id": "19",
+    "title": "Unusual outbound connections from a managed laptop",
+    "trigger": "A usage alert flags a burst of connections from managed laptop H19 to unfamiliar storage. The file owner asks whether budget file B19 was sent. A routine backup is one proposed explanation.",
+    "scope": "2026-11-13 14:00–14:15 UTC. Trace connection F19 from H19 to storage D19, process instance P19 on H19 and possible delivery of budget file B19 to D19.",
+    "steps": [
+      {
+        "q": "Q3",
+        "answer": "no",
+        "from": 0,
+        "evidence": "A complete search of the available gateway export G19 found no F19 from H19 to D19. G19 lacks records from 14:05 to 14:10."
+      },
+      {
+        "q": "Q591",
+        "answer": "no",
+        "from": 1,
+        "evidence": "The G19 collection ledger confirms a five-minute outage inside the window. Its silence cannot exclude F19."
+      },
+      {
+        "q": "Q10",
+        "answer": "yes",
+        "from": 1,
+        "evidence": "A separately originating network sensor N19 recorded F19 from H19 to D19 at 14:07 during the G19 gap."
+      },
+      {
+        "q": "Q82",
+        "answer": "yes",
+        "from": 3,
+        "evidence": "N19 provenance, integrity, clock and endpoint mapping checks passed. Its completion code confirms a connection and G19 has no conflicting observation."
+      },
+      {
+        "q": "Q187",
+        "answer": "yes",
+        "from": 4,
+        "evidence": "F19 carried outbound data beyond setup. N19 recorded 8 MiB of application traffic from H19 to D19, excluding an empty connection."
+      },
+      {
+        "q": "Q283",
+        "answer": "yes",
+        "from": 5,
+        "evidence": "Ledger L19 includes H19, D19 and F19 within the window, excludes a namesake laptop by device ID and leaves the remaining burst unassessed."
+      },
+      {
+        "q": "Q356",
+        "answer": "yes",
+        "from": 6,
+        "evidence": "Verified independent host ledger K19 ties F19 to process P19 by both endpoints, connection ports and unique overlapping socket lifetime at 14:07."
+      },
+      {
+        "q": "Q439",
+        "answer": "no",
+        "from": 7,
+        "evidence": "K19 names a document sync client as F19 socket owner, contradicting the proposed backup agent as the direct owner."
+      },
+      {
+        "q": "Q560",
+        "answer": "yes",
+        "from": 8,
+        "evidence": "L19 preserves the G19 gap, N19 traffic, K19 ownership and rejected backup attribution with time bounds and open content questions."
+      },
+      {
+        "q": "Q2",
+        "answer": "yes",
+        "from": 7,
+        "evidence": "Host audit A19 records P19 executing on H19 from 14:06 to 14:09."
+      },
+      {
+        "q": "Q156",
+        "answer": "yes",
+        "from": 10,
+        "evidence": "A19 has an intact host audit chain and checked clock. Its start and exit events agree with K19 on the process instance."
+      },
+      {
+        "q": "Q214",
+        "answer": "no",
+        "from": 11,
+        "evidence": "The running image digest in A19 differs from the sole scheduled backup build and matches the inventoried document sync client."
+      },
+      {
+        "q": "Q604",
+        "answer": "yes",
+        "from": 12,
+        "evidence": "L19 retains both image digests and the P19 interval, refuting only the claim that this instance was the scheduled backup build."
+      },
+      {
+        "q": "delivery",
+        "answer": "unknown",
+        "from": 1,
+        "evidence": "N19 counts bytes without naming B19. No destination receipt or complete transfer trace for B19 is available."
+      },
+      {
+        "q": "handoff",
+        "answer": "yes",
+        "from": 14,
+        "evidence": "Case notes T19 link G19, N19, K19, A19 and L19, the revised connection finding and unresolved file, destination and wider burst questions."
+      }
+    ],
+    "conclusion": "Independent evidence confirms outbound data from a sync client despite the gateway gap. The backup explanation fails for F19. File B19 delivery and the purpose of the burst remain unknown.",
+    "gaps": [
+      {
+        "after": 4,
+        "need": "After independent validation, is the destination and activity covered by the specified sync approval register?",
+        "why": "Q3 no can recover through Q10 and Q82, but Q82 lacks the approval branch offered on Q3 yes. A missing gateway row should not decide which questions are available."
+      },
+      {
+        "after": 8,
+        "need": "Can outbound volume be compared with the laptop baseline after rejecting one proposed source?",
+        "why": "Q439 no goes to retention only. Rejecting the backup attribution leaves volume and wider impact independently measurable."
+      },
+      {
+        "after": 10,
+        "need": "Can a host file-read record link B19 to P19 and then to F19 within this interval?",
+        "why": "The process route cannot directly examine a local file read. Process ownership, a traffic count and even file presence would not establish which bytes were sent."
+      }
+    ]
+  },
+  {
+    "id": "20",
+    "title": "Third-party remote support outside the booked window",
+    "trigger": "A supplier support connection continued after maintenance hours. The ticket desk asks whether it was approved and whether anything changed.",
+    "scope": "2026-11-16 20:00–20:30 UTC. Supplier endpoint V20 to managed host H20, connection F20, support session S20 and account A20. Register R20 covers scheduled access. Compare H20 installed package count with 19:30–20:00 UTC that day.",
+    "steps": [
+      {
+        "q": "Q3",
+        "answer": "yes",
+        "from": 0,
+        "evidence": "Gateway G20 records F20 between supplier V20 and H20 from 20:06 to 20:18."
+      },
+      {
+        "q": "Q152",
+        "answer": "yes",
+        "from": 1,
+        "evidence": "G20 origin, integrity, clock and endpoint maps check out. The session close event confirms an established connection with no conflicting trace."
+      },
+      {
+        "q": "Q159",
+        "answer": "yes",
+        "from": 2,
+        "evidence": "F20 was bidirectional for 12 minutes. G20 recorded application traffic both ways, excluding a rejected attempt."
+      },
+      {
+        "q": "Q303",
+        "answer": "yes",
+        "from": 3,
+        "evidence": "Ledger L20 includes F20 and H20 in the window, excludes another ticket host by device ID and leaves downstream systems unassessed."
+      },
+      {
+        "q": "Q356",
+        "answer": "yes",
+        "from": 4,
+        "evidence": "Verified independent H20 session audit E20 links S20 to F20 by unique channel, peer and matching start and stop times."
+      },
+      {
+        "q": "Q439",
+        "answer": "yes",
+        "from": 5,
+        "evidence": "G20 records the unique peer device ID assigned to workstation V20 in D20. The proposed alternate relay has a different recorded ID."
+      },
+      {
+        "q": "Q506",
+        "answer": "no",
+        "from": 6,
+        "evidence": "Inventory I20 shows 142 installed packages on H20 at both interval ends under the same counting rule. The count did not change."
+      },
+      {
+        "q": "Q560",
+        "answer": "yes",
+        "from": 7,
+        "evidence": "L20 preserves G20, E20, D20 and I20 with bounds and the limits of a package count. Session activity remains open."
+      },
+      {
+        "q": "approval",
+        "answer": "no",
+        "from": 1,
+        "evidence": "A complete R20 search for V20 support on H20 found only a 19:00–20:00 UTC booking that day. No entry covers F20."
+      },
+      {
+        "q": "Q1",
+        "answer": "yes",
+        "from": 9,
+        "evidence": "Identity audit J20 records supplier account A20 signing in to S20 at 20:06."
+      },
+      {
+        "q": "Q155",
+        "answer": "yes",
+        "from": 10,
+        "evidence": "J20 provenance, integrity and clock checks passed. Its completed sign-in code agrees with E20 on account and session."
+      },
+      {
+        "q": "controller",
+        "answer": "unknown",
+        "from": 10,
+        "evidence": "Only the supplier account and workstation are identified. No independent operator record ties a person to S20."
+      },
+      {
+        "q": "plan",
+        "answer": "yes",
+        "from": 9,
+        "evidence": "Review note P20 proposes checking H20 session S20 against the separate emergency authorization ledger. This is a proposal only."
+      },
+      {
+        "q": "handoff",
+        "answer": "yes",
+        "from": 12,
+        "evidence": "Handoff T20 links L20, R20, J20 and P20 to S20. It tracks the schedule mismatch, unchanged count, unknown operator and pending exception review."
+      }
+    ],
+    "conclusion": "F20 took place outside the recorded booking. A20 signed in, but the operator and any emergency authorization remain unknown. An unchanged package count does not exclude other activity.",
+    "gaps": [
+      {
+        "after": 9,
+        "need": "Did any separately authorized exception cover the exact supplier, system, operation and time?",
+        "why": "An accurate negative against R20 settles only that register. The approval branch has no direct way to reconcile an emergency exception with the original finding."
+      },
+      {
+        "after": 12,
+        "need": "Which actions are tied to this support session, and which changed system state?",
+        "why": "With an unknown operator the available routes concern a mailbox rule or handoff. The session record permits further activity review even without a named human."
+      },
+      {
+        "after": 7,
+        "need": "Did relevant configuration, account or file state change during S20, including changes later reversed?",
+        "why": "An unchanged package count is compatible with other changes. Q506 goes directly to retention, so the analyst needs independent checks tied to S20."
+      }
+    ]
+  }
+]

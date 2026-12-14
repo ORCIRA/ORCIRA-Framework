@@ -26,7 +26,7 @@ The [original TENSOR address](https://tensor-standards.pages.dev) redirects to [
 
 ## Run the candidate
 
-Use Node.js 24 LTS (see `.node-version`). From this checkout:
+Use Node.js 24 LTS and Python 3.11 or later. Run these commands from the framework checkout.
 
 ```sh
 npm ci
@@ -43,6 +43,7 @@ The runtime is usable in Node and browsers without third-party runtime dependenc
 
 | Track | Current artifacts | Meaning |
 | --- | --- | --- |
+| Investigation draft | [4.0.0-draft.1](examples/investigations/v4/README.md) | Twenty fictional records on one definition. The Lab keeps its v3 pin. |
 | Current public graph | `0.20261016a` with 609 questions and 1,743 routes, unchanged schema `0.20260206e` | [Current routing review](drafts/core/reviews/2026-10-16-contextual-routing/README.md), 16 event profiles and 1,791 evidence scenarios. External review and independent exchange remain open |
 | Historical graph release | Graph/schema `0.20260206e`; 588 questions and 1,554 routes | Preserved definitions under their original release contract; archive only |
 | Founding proposal | `proposals/founding-core-v0.1.0/`; proposal `0.1.0` | Public purpose, logical contract, and proposed governance |
@@ -59,6 +60,7 @@ Legacy identifiers such as `Q12` are meaningful only with their source graph ver
 | `core/v0.1.0-draft.1/` | Executable candidate binding, schemas, examples, CLI, and check boundaries |
 | `proposals/founding-core-v0.1.0/` | Founding text; proposed requirements TC-01 through TC-38 |
 | `drafts/core/source/` | Editable legacy graph questions, edges, and entry nodes |
+| [`examples/investigations/v4/`](examples/investigations/v4/README.md) | Shared investigation draft with 20 Core-only histories, scope accounting and correction tests |
 | `examples/investigations/v3/` | Five records on the same pinned Core graph, independent Vendor mappings and Business response playbooks |
 | `examples/investigations/v2/` | Earlier per-case definitions and the response interpreter |
 | `releases/` | Existing immutable snapshots, release catalog, and checksums |

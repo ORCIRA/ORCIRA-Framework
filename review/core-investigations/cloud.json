@@ -1,0 +1,311 @@
+[
+  {
+    "id": "09",
+    "title": "Public storage setting and possible access",
+    "trigger": "An inventory alert flags a public read permission on a production archive.",
+    "scope": "Tenant Alder, archive A9, policy change P9, object O9 version 2, anonymous reads, 2026-04-09 10:00–10:30 UTC.",
+    "steps": [
+      {
+        "q": "Q4",
+        "answer": "yes",
+        "from": 0,
+        "evidence": "Audit event E9 records policy write P9 on Alder/A9 at 10:05."
+      },
+      {
+        "q": "Q153",
+        "answer": "yes",
+        "from": 1,
+        "evidence": "The signed E9 export verifies and its schema distinguishes completed writes from previews."
+      },
+      {
+        "q": "Q223",
+        "answer": "yes",
+        "from": 2,
+        "evidence": "E9 commits revision R9 with anonymous read allowed on O9 v2, replacing the private rule and excluding a preview."
+      },
+      {
+        "q": "Q256",
+        "answer": "yes",
+        "from": 3,
+        "evidence": "Scope sheet S9 cites E9 for Alder/A9/P9 in this window, excludes sibling A8 by ID and leaves O9 reader count open."
+      },
+      {
+        "q": "Q364",
+        "answer": "yes",
+        "from": 4,
+        "evidence": "Independent verified policy evaluation V9 at 10:06 applies Alder/A9 revision R9 to O9 v2 and permits anonymous reads after inherited controls."
+      },
+      {
+        "q": "receipt",
+        "answer": "yes",
+        "from": 1,
+        "evidence": "Receipt L9 names the Alder control log and its 10:00–10:30 UTC collection window."
+      },
+      {
+        "q": "production",
+        "answer": "yes",
+        "from": 1,
+        "evidence": "Dated inventory I9 lists Alder/A9 as production throughout this interval."
+      },
+      {
+        "q": "approval",
+        "answer": "no",
+        "from": 7,
+        "evidence": "The complete change register C9 contains no entry covering P9 on production archive A9 at 10:05."
+      },
+      {
+        "q": "handoff",
+        "answer": "yes",
+        "from": 8,
+        "evidence": "H9 indexes all branch records and the open anonymous-read question, with scope limits and no revisions."
+      }
+    ],
+    "conclusion": "P9 enabled public access to O9 v2 at the evaluation time. The register showed no matching approval. Whether anyone read it remains open.",
+    "gaps": [
+      {
+        "after": 5,
+        "need": "Can the existing object-read check start from effective access or a storage record without a sign-in?",
+        "why": "Only Q1 yes opens read. An anonymous request may have no identity action. V9 establishes permission at one instant and says nothing about completed reads or duration."
+      }
+    ]
+  },
+  {
+    "id": "10",
+    "title": "Workload read and suspected external delivery",
+    "trigger": "A data owner sees a report read followed by an outbound connection from the same workload.",
+    "scope": "Tenant Birch, workload W10 on node N10, run J10, report O10 v4 with digest D10, connection F10 to external receiver X10, 2026-04-10 11:00–11:20 UTC.",
+    "steps": [
+      {
+        "q": "Q1",
+        "answer": "yes",
+        "from": 0,
+        "evidence": "Identity event I10 records workload W10 signing in for run J10 at 11:01."
+      },
+      {
+        "q": "Q155",
+        "answer": "yes",
+        "from": 1,
+        "evidence": "The verified issuer export identifies I10 as a completed workload sign-in and binds J10 to W10."
+      },
+      {
+        "q": "controller",
+        "answer": "no",
+        "from": 1,
+        "evidence": "Signed scheduler and session records S10 establish unattended control of the J10 session for its lifetime."
+      },
+      {
+        "q": "read",
+        "answer": "yes",
+        "from": 1,
+        "evidence": "Storage receipt R10 records a completed W10/J10 read of Birch/O10 v4, digest D10, at 11:03."
+      },
+      {
+        "q": "Q3",
+        "answer": "yes",
+        "from": 4,
+        "evidence": "Flow record L10 identifies connection F10 from N10 to X10 at 11:04."
+      },
+      {
+        "q": "Q152",
+        "answer": "yes",
+        "from": 5,
+        "evidence": "Authenticated sensor log L10 and its field guide verify the endpoints, direction, interval and connection status."
+      },
+      {
+        "q": "Q159",
+        "answer": "unknown",
+        "from": 6,
+        "evidence": "L10 has no content identifier or job attribution to distinguish J10 report traffic from a concurrent job on N10."
+      },
+      {
+        "q": "Q598",
+        "answer": "yes",
+        "from": 7,
+        "evidence": "Gap record G10 preserves F10 and its endpoints and time while flagging the missing job and digest links."
+      },
+      {
+        "q": "approval",
+        "answer": "no",
+        "from": 4,
+        "evidence": "Complete ticket T10 permits W10 to read O10 v3 only, excluding the v4 read."
+      },
+      {
+        "q": "delivery",
+        "answer": "unknown",
+        "from": 5,
+        "evidence": "Receiver archive X10 lacks receipts for this window and L10 cannot identify D10 or confirm its arrival."
+      },
+      {
+        "q": "plan",
+        "answer": "yes",
+        "from": 9,
+        "evidence": "Draft P10 names workload W10 and proposes reviewing its access to O10 v4."
+      },
+      {
+        "q": "handoff",
+        "answer": "yes",
+        "from": 10,
+        "evidence": "H10 links all branch records including P10, retains both attribution and receipt gaps, and records no revisions."
+      }
+    ],
+    "conclusion": "J10 read version 4 outside the named ticket. N10 connected to X10. The evidence cannot tie F10 to J10 or establish that D10 arrived.",
+    "gaps": [
+      {
+        "after": 4,
+        "need": "Can the analyst check for delivery of the specific content directly from a completed read, even with no flow or approval record?",
+        "why": "The only leads from a positive read are Q3 and approval. Destination evidence can exist independently of both."
+      },
+      {
+        "after": 7,
+        "need": "Which workload produced this connection, and which content, if any, can be tied to it?",
+        "why": "Q159 can hold an open hypothesis, but job ownership and payload identity need separate findings. A shared host and close timestamps establish neither."
+      }
+    ]
+  },
+  {
+    "id": "11",
+    "title": "Unexpected app consent and later use",
+    "trigger": "A new SaaS consent appears shortly before the same app reads a document. Another grant already exists.",
+    "scope": "Tenant Cedar, app Atlas11, consent change C11 for grant G11, prior grant G8, request R11 to Docs11 for file F11, 2026-04-11 12:00–12:30 UTC.",
+    "steps": [
+      {
+        "q": "Q4",
+        "answer": "yes",
+        "from": 0,
+        "evidence": "Directory audit E11 records consent change C11 on the Cedar/Atlas11 registration at 12:02."
+      },
+      {
+        "q": "Q153",
+        "answer": "yes",
+        "from": 1,
+        "evidence": "The signed export and directory event dictionary validate E11 as the completed consent operation."
+      },
+      {
+        "q": "Q223",
+        "answer": "yes",
+        "from": 2,
+        "evidence": "E11 shows G11 progressed from pending to active with document-read permission for Cedar/Atlas11."
+      },
+      {
+        "q": "Q256",
+        "answer": "yes",
+        "from": 3,
+        "evidence": "Sheet S11 binds Cedar/Atlas11/C11 and the interval to E11, excludes a namesake app by ID and retains G8 as a possible basis for R11."
+      },
+      {
+        "q": "Q6",
+        "answer": "yes",
+        "from": 2,
+        "evidence": "Docs11 service log A11 records handling request R11 for F11 at 12:14."
+      },
+      {
+        "q": "Q85",
+        "answer": "yes",
+        "from": 5,
+        "evidence": "The authenticated A11 log and service schema confirm R11 reached Docs11 and identify session J11."
+      },
+      {
+        "q": "Q1",
+        "answer": "yes",
+        "from": 6,
+        "evidence": "Issuer event I11 records the Cedar/Atlas11 service principal signing in to session J11 at 12:12."
+      },
+      {
+        "q": "Q155",
+        "answer": "yes",
+        "from": 7,
+        "evidence": "Issuer signature and session schema verify the I11 sign-in and bind J11 to this tenant and app."
+      },
+      {
+        "q": "read",
+        "answer": "yes",
+        "from": 7,
+        "evidence": "Storage record D11 identifies a completed F11 read for Cedar/Atlas11 under J11 and R11 at 12:14."
+      },
+      {
+        "q": "Q364",
+        "answer": "unknown",
+        "from": 4,
+        "evidence": "Grant history V11 shows both G8 and G11 cover F11 at 12:14 and the validated R11 record omits the grant used."
+      },
+      {
+        "q": "Q599",
+        "answer": "yes",
+        "from": 10,
+        "evidence": "Gaps sheet U11 preserves C11, R11 and D11 with their times while isolating the absent request-to-grant decision."
+      },
+      {
+        "q": "approval",
+        "answer": "unknown",
+        "from": 1,
+        "evidence": "The Cedar review register for C11 was unavailable for the relevant interval."
+      },
+      {
+        "q": "handoff",
+        "answer": "yes",
+        "from": 12,
+        "evidence": "H11 cites each branch, lists both open questions and the G8 alternative, and records no revisions."
+      }
+    ],
+    "conclusion": "The new consent took effect and the app later read F11. It remains unknown which grant authorized R11 and whether the organization approved C11.",
+    "gaps": [
+      {
+        "after": 10,
+        "need": "Which effective grant, if any, did the authorization decision for this request actually use?",
+        "why": "Q364 can retain the uncertainty. It cannot lead from unknown to a separate grant-decision check. App identity, scope and timing fit both grants."
+      }
+    ]
+  },
+  {
+    "id": "12",
+    "title": "Reported cloud configuration change rejected",
+    "trigger": "A change notice claims audit retention was reduced. The primary export has a gap.",
+    "scope": "Tenant Delta, log store L12, retention write attempt C12, reported reduction from 90 to 7 days, 2026-04-12 13:00–13:15 UTC.",
+    "steps": [
+      {
+        "q": "Q4",
+        "answer": "no",
+        "from": 0,
+        "evidence": "The search of available Delta/L12 audit export A12 completed without C12. Its manifest lacks the 13:04–13:07 segment."
+      },
+      {
+        "q": "Q592",
+        "answer": "no",
+        "from": 1,
+        "evidence": "Manifest M12 confirms the gap spans the reported operation time, so the export cannot exclude C12."
+      },
+      {
+        "q": "Q11",
+        "answer": "yes",
+        "from": 1,
+        "evidence": "The independently generated control service journal J12 records Delta/L12 retention attempt C12 at 13:05."
+      },
+      {
+        "q": "Q83",
+        "answer": "yes",
+        "from": 3,
+        "evidence": "The signed service journal verifies independently of A12 and its outcome schema distinguishes rejection from commit."
+      },
+      {
+        "q": "Q188",
+        "answer": "no",
+        "from": 4,
+        "evidence": "J12 records final rejection of C12 before commit and an unchanged 90-day value, contradicting the claimed reduction by C12."
+      },
+      {
+        "q": "Q606",
+        "answer": "yes",
+        "from": 5,
+        "evidence": "Review R12 cites the rejected C12 result and retains the attempt while refuting only the claimed 7-day change by C12."
+      }
+    ],
+    "conclusion": "C12 was attempted and rejected. The primary export alone could not exclude it. This says nothing about other writes or the current retention setting.",
+    "gaps": [
+      {
+        "after": 6,
+        "need": "Can an analyst branch from a refuted change to an independent check of the effective setting at the reported time?",
+        "why": "Q606 ends that lead. A rejected operation settles only C12, and the setting could have changed through a different operation."
+      }
+    ]
+  }
+]

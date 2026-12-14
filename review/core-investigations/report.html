@@ -1,0 +1,118 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ORCIRA | Twenty investigations, one Core</title>
+<style>
+:root{--ink:#123239;--muted:#476469;--faint:#d1dfdb;--bg:#f7f9f6;--teal:#076a5c;--pale:#def4e9;--blue:#1b5575;--amber:#914809}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.53 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}main,.wrap{max-width:1100px;margin:auto;padding:0 clamp(16px,4vw,50px)}header{background:#0c3036;color:#f4fff9;padding:22px 0 0}
+.brand,.nav,.between,.row,.seg{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.between,.brand{justify-content:space-between}.brand strong{letter-spacing:.22em;font-size:16px}.brand small{color:#abd7cd}.eyebrow,small,.num{font:600 12px/1.5 ui-monospace,SFMono-Regular,monospace;letter-spacing:.035em}h1,h2,h3,p{margin:.35em 0 .65em}h1{font-size:clamp(32px,4.2vw,51px);letter-spacing:-.048em;line-height:1.08;font-weight:600;margin:32px 0 13px}h2{font-size:clamp(22px,3.5vw,32px);letter-spacing:-.033em;line-height:1.22}h3{font-size:19px;line-height:1.25;letter-spacing:-.02em}.nav{margin-top:22px;gap:20px}button,select,input{font:inherit;color:inherit;min-height:42px;background:white;border:1px solid var(--faint);border-radius:6px;padding:8px 12px;max-width:100%}button,select,summary{cursor:pointer}button:hover,summary:hover{background:#e7f5ee;color:var(--teal)}:focus-visible{outline:3px solid #c57815;outline-offset:2px}.nav button{border:0;border-bottom:3px solid transparent;border-radius:0;padding:10px 0;background:none;color:#bfdbd4;font-size:15px}.nav [aria-pressed=true]{color:white;border-color:#74e2bf}.deck{font-size:18px;color:#d3ece4;max-width:740px}.hero{max-width:850px;margin-top:26px}.stats{display:grid;grid-template-columns:repeat(4,1fr);border-block:1px solid var(--faint);margin:26px 0}.stat{padding:16px 15px 18px 0;font-size:14px;color:var(--muted)}.stat b{display:block;font-size:34px;color:var(--teal);letter-spacing:-.05em;font-weight:570;line-height:1.2}section{margin:28px 0}article{margin-bottom:30px}.muted,.hint,footer{color:var(--muted)}.hint{font-size:14px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px 32px}.rule{border-top:1px solid var(--faint);padding-top:12px}.box{border:1px solid var(--faint);padding:18px;border-radius:11px;background:#fff}.decision{background:#e1f2ec;border-left:4px solid #158866;padding:14px 18px;margin:18px 0}.decision p,.box p:last-child{margin:0}a,.eyebrow{color:var(--teal)}.ghost{color:var(--teal);font-weight:520}.go{background:var(--teal);color:white;border-color:var(--teal)}.seg{gap:0}.seg button{font-size:14px;border-radius:0}.seg button:first-child{border-radius:6px 0 0 6px}.seg button:last-child{border-radius:0 6px 6px 0}.seg [aria-pressed=true]{background:var(--ink);color:#fff}.flow{display:grid;grid-template-columns:1fr 42px 1fr 42px 1fr;align-items:center;gap:4px;margin:12px 0}.flow strong{font-weight:600;display:block}.flow div{padding:13px;border:1px solid #bcd7cd;background:#fff;border-radius:7px}.flow .hit{background:#d8f2e3;border-color:#8dc9b0}.flow span{text-align:center;font-size:24px;color:var(--teal)}.flow small{color:var(--teal)}.analysis{max-width:770px}.pivot{padding:7px 10px;text-align:left}.panel{margin:22px 0}.path{list-style:none;padding:0}.path li{border-bottom:1px solid var(--faint)}.path li.new{border-left:3px solid #0e8f6e;background:#ecf9f1}.path li.active{background:#e4f0fa}summary{padding:12px 8px;list-style:none;display:flex;gap:12px;align-items:center}summary::-webkit-details-marker{display:none}summary:after{content:'+';margin-left:auto;color:var(--muted)}details[open]>summary:after{content:'−'}.sid{min-width:30px;font-size:13px}.status{font:600 12px/1.37 ui-monospace,monospace;border-radius:4px;background:#edf2f4;color:var(--blue);padding:4px 6px}.yes{color:#04634c;background:var(--pale)}.unknown{color:var(--amber);background:#ffeed6}.parent{min-width:64px}.explain{padding:1px 14px 14px 50px;max-width:850px}.pair{display:grid;grid-template-columns:32% minmax(0,1fr);gap:20px}.results{max-height:600px;overflow:auto}.results button{background:transparent;text-align:left;width:100%;border:0;border-bottom:1px solid var(--faint);font-size:14px;border-radius:0}.results [aria-pressed=true]{background:var(--pale)}.results button:hover{background:#eaf2ee}.full{width:100%}#picker{flex:1;min-width:0}.slot{display:flex;gap:6px}.slot button{padding:8px}.tag{font:500 12px/1.5 ui-monospace,monospace;border:0;padding:5px 7px;min-height:32px;background:#e7eff0;color:var(--ink)}.tag.ext{background:var(--pale);color:var(--teal)}.tag.ret{background:#ffeed6;color:var(--amber)}.gap{padding:10px 0}.gap strong{display:block}.gap p{margin:4px 0}.row{gap:6px}footer{font-size:14px;margin:38px 0 70px;padding-top:16px;border-top:1px solid var(--faint)}.chart{font-size:14px;margin:14px 0;display:grid;grid-template-columns:minmax(100px,155px) 1fr 90px;gap:8px;align-items:center}.track{background:#dce6e3;height:11px;border-radius:2px}.track div{background:#167d68;height:100%;border-radius:2px}.num{color:var(--muted)}[hidden]{display:none!important}main{overflow-wrap:anywhere}
+@media(max-width:670px){.stats,.grid{grid-template-columns:1fr 1fr;gap:0 12px}.pair,.grid,.flow{grid-template-columns:1fr}.flow span{transform:rotate(90deg);line-height:.85}.results{max-height:176px}.brand small{font-size:11px}.deck{font-size:16px}.nav{gap:16px}.nav button{font-size:14px}.box{padding:13px}.explain{padding:5px 12px 14px}.path summary{gap:7px;flex-wrap:wrap}.path summary strong{order:5;width:100%}.path .parent{min-width:55px}.stat{padding:12px 0}.stat b{font-size:29px}.grid{gap:16px}.panel{margin:14px 0}.chart{grid-template-columns:120px 1fr 81px;font-size:13px}.seg{margin:5px 0}.slot{width:100%}select{font-size:15px}.brand{gap:6px}}
+@media print{header{background:white;color:var(--ink);padding:0}.brand small,.deck{color:var(--muted)}.nav,button,.noshow,footer{display:none}main,.wrap{padding:0}body{background:white;font-size:11pt}h1{font-size:28pt;margin-top:18px}h2{font-size:18pt}.grid{gap:14px}section{margin:18px 0}article,.box,.rule{break-inside:avoid}.printpage{break-before:page}.printpage h2{margin-top:0}.hint{font-size:10pt}.stat{padding:10px 0}.stats{margin:18px 0}.flow div{padding:8px}.flow strong{font-size:10pt}.decision{padding:10px}.deck{font-size:12pt}}
+@media print{body{font-size:10pt;line-height:1.36}.grid{gap:10px 22px}.hint{font-size:9.5pt}h3{font-size:13pt}section{margin:14px 0}.decision{margin:12px 0}.rule{padding-top:7px}.stats{margin:14px 0}.hero{margin-top:16px}.chart{margin:10px 0}}</style></head>
+<body><header><div class="wrap"><div class="brand"><strong>ORCIRA</strong><small>CORE REVIEW &nbsp; / &nbsp; 14 DEC 2026</small></div>
+<h1>Twenty investigations, one Core</h1><p class="deck">Can analysts follow the evidence when a lead fails, a log is missing or two explanations still fit?</p>
+<nav class="nav" aria-label="Review"><button data-tab="overview" aria-pressed="true">Findings</button><button data-tab="cases">20 investigations</button><button data-tab="graph">Questions</button></nav></div></header>
+<main><div id="overview">
+<section class="hero"><h2>Keep one graph. Let evidence open parallel leads.</h2>
+<p>Seven investigations shared the same identity validation step. The attachment, ransomware, software update and outbound traffic cases all followed the same process validation route. Those are reusable investigative questions. The problems arise when a finding blocks an unrelated inquiry or lets an analyst skip a necessary check.</p></section>
+<div class="stats">
+<div class="stat"><b>20 / 20</b>fictional cases replayed on both versions</div>
+<div class="stat"><b>218</b>original assessments across 94 questions</div>
+<div class="stat"><b>42</b>original routes shared by two or more cases</div>
+<div class="stat"><b>46</b>follow-up needs recorded, including overlaps</div></div>
+<section><div class="between"><h2>What breaks in practice</h2><button class="ghost" onclick="openCase(12)">Trace case 13 →</button></div>
+<p>In a suspected ransomware incident, 146 overwrites coincided with a drop from 100 to 8 successful reads per 100. Ruling out the scheduled converter tells us nothing about service availability. The 3.0.0 trace needed a separate start at Q505 to record that impact after the source finding.</p>
+<div class="flow"><div><small>Q426 · NO</small><strong>Converter ruled out</strong></div><span>→</span><div class="hit"><small>Q493 · YES · NEW ROUTE</small><strong>Availability changed</strong></div><span>→</span><div><small>RECOVERY · UNKNOWN</small><strong>No later sample</strong></div></div>
+<p class="hint">The local draft lets an analyst measure the effect after any source answer in all seven domains. The cause of the outage remains open.</p></section>
+<section><h2>How much of Core can an analyst reach?</h2>
+<div class="chart"><span>Primary starts</span><div class="track"><div style="width:18.39%"></div></div><b>114 / 620</b>
+<span>All fresh starts</span><div class="track"><div style="width:30.65%"></div></div><b>190 / 620</b>
+<span>Including resumes</span><div class="track"><div style="width:100%"></div></div><b>620 / 620</b></div>
+<p class="hint">Structural upper bounds for 3.0.0, allowing any answer. Each of Q1–Q7 reaches the same 114 questions. The other 506 have 1,215 routes into those 114 and zero back. The 374 advertised entries include 301 that require retained work. Those serve a purpose. Show their prerequisites and add a connection only where evidence supports one.</p></section>
+<section class="printpage"><h2>What I would change, in order</h2><div class="grid">
+<div class="rule"><small>01 &nbsp; / &nbsp; ROUTING</small><h3>Separate starts from resumptions</h3>Ask for the relevant past record before resuming. Require a reason, subject, time and evidence for each new branch. A loop needs new evidence or changed context. Retire the unresolved rule-to-controller loop. <button class="tag noshow" onclick="openNode('Q157')">Q157 →</button></div>
+<div class="rule"><small>02 &nbsp; / &nbsp; FINDINGS</small><h3>Separate the event from its effects</h3>Keep access, actual use, delivery and impact distinct. A public setting can lead to a read check without inventing an identity. One verified copy cannot establish that the other 239 reports were copied. <button class="tag noshow" onclick="openCase(8)">Case 09 →</button></div>
+<div class="rule"><small>03 &nbsp; / &nbsp; REVIEW</small><h3>Account for every open branch</h3>Removing an unresolved branch from a Lab handoff still passed the exchange check. Require a full list of leads and revisions. Recheck affected decisions after corrections. Preserve history and keep local responses pending until review. <button class="tag noshow" onclick="openNode('handoff')">Handoff →</button></div>
+<div class="rule"><small>04 &nbsp; / &nbsp; MEANING</small><h3>Preserve IDs before merging</h3>The 620 IDs have 454 distinct definitions under five semantic fields. Forty groups are strong alias candidates. Check rule references and profiles first. Keep the old IDs resolvable for replay. <button class="tag noshow" onclick="openNode('Q88')">Q88 →</button></div>
+</div></section>
+<section class="decision"><h3>Local draft 3.1.0-review.1</h3><p>The same cases took 254 assessments and 234 transitions. Each now starts at one of Q1–Q7, with 50 decisions opening parallel branches. The draft adds 13 questions and 120 guarded routes, retires one route and exposes resume requirements. Primary reach increases to 137 of 633. The cases exercised all 13 additions and 38 new routes. Test the other 82 before promotion, including the 39 new handoff options.</p></section>
+<p class="hint"><b>Of 46 follow-up needs, the draft covers 20, partly covers 12 and leaves 14 open.</b> This assesses whether a question can be asked. An answer of unknown can be correct. The largest remaining gaps concern complete inventories, event timelines and reconciling conflicting evidence.</p><section><h3>What the tests establish</h3><p class="hint">All 620 questions and 1,814 original routes were checked mechanically. The 20 original cases selected 120 distinct routes, including 95 inherited routes. Each version passed historical and current checks for its 20 records, with no Business or Vendor dependencies. The five original Lab histories also replayed. The attachment example still requires review in its current view. The tests establish record consistency. Synthetic observations cannot establish real evidence quality.</p>
+<p class="hint">A separate offline routing check accepted mismatched source question IDs on all 189 testable leads. The isolated correction rejected all mismatches and retained all 189 valid leads. The stricter handoff checks and routing patch are review tools. Neither is active in production.</p></section>
+<section><h3>How the cases were chosen</h3><p class="hint">Five groups cover mail, identity, cloud, endpoints and services. The cases combine common incident families with counterexamples for incomplete evidence, false alarms and disputed attribution. They are a coverage sample, with no claim to a global frequency ranking. <a href="https://cloud.google.com/blog/topics/threat-intelligence/m-trends-2026">Mandiant M-Trends 2026</a> and the <a href="https://www.verizon.com/about/news/breach-industry-wide-dbir-finds">2026 Verizon DBIR</a> inform the mix of initial access, human and third-party incidents. <a href="https://www.enisa.europa.eu/publications/enisa-threat-landscape-2025">ENISA’s threat landscape</a> provides a European perspective. <a href="https://csrc.nist.gov/pubs/sp/800/61/r3/final">NIST SP 800-61r3</a> provides incident response context. No standards conformance is claimed.</p></section>
+</div>
+<div id="cases" hidden><section><div class="slot"><button aria-label="Previous case" id="prev">←</button><select aria-label="Investigation" id="picker"></select><button aria-label="Next case" id="next">→</button></div><div id="caseBody"></div></section></div>
+<div id="graph" hidden><section><h2>Inspect a Core question</h2><p>Search both versions by ID, topic or question text. Select any route to follow its connection.</p><div class="pair"><aside><input class="full" id="search" type="search" placeholder="Find a question" aria-label="Find a question"><div id="results" class="results"></div></aside><div id="node"></div></div></section></div>
+<footer>ORCIRA &nbsp; / &nbsp; Local evaluation · 20 synthetic investigations · No live systems or policy actions · Core 3.0.0 compared with 3.1.0-review.1</footer></main>
+<script>
+const db=/*DATA*/null;
+const $=id=>document.getElementById(id);
+const esc=x=>String(x??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+let idx=12,mode='candidate',selected='Q426';
+const getNode=k=>db.nodes[k],title=k=>(getNode(k)[mode]||getNode(k).candidate).title;
+const num=n=>String(n).padStart(2,'0');
+function tab(id,move=true){
+ for(let x of document.querySelectorAll('[data-tab]')){
+  let shown=x.dataset.tab===id;x.setAttribute('aria-pressed',shown);$(x.dataset.tab).hidden=!shown;
+ }
+ if(move)document.querySelector('.nav').scrollIntoView({block:'start'});
+}
+document.querySelectorAll('[data-tab]').forEach(x=>x.onclick=()=>tab(x.dataset.tab));
+function openCase(i){idx=(i+20)%20;render();tab('cases')}
+$('picker').innerHTML=db.baseline.map((c,i)=>'<option value="'+i+'">'+c.id+' · '+esc(c.title)+'</option>').join('');
+$('prev').onclick=()=>openCase(idx-1);$('next').onclick=()=>openCase(idx+1);
+$('picker').onchange=e=>openCase(+e.target.value);
+function switchMode(m){mode=m;render();showNode()}
+function jump(i){
+ const el=$('s'+i);if(!el)return;
+ document.querySelectorAll('.active').forEach(x=>x.classList.remove('active'));
+ el.classList.add('active');el.querySelector('details').open=true;el.scrollIntoView({block:'center'});
+}
+function status(x){return '<span class="status '+x+'">'+esc(x.toUpperCase())+'</span>'}
+function render(){
+ const c=db[mode][idx],draft=mode==='candidate',steps=c.steps;
+ $('picker').value=idx;
+ let html='<article class="panel"><small class="eyebrow">CASE '+c.id+' &nbsp; / &nbsp; '+['MAIL','IDENTITY','CLOUD','ENDPOINT','SERVICES'][Math.floor(idx/4)]+'</small><h2>'+esc(c.title)+'</h2><p>'+esc(c.trigger)+'</p><p class="hint">'+esc(c.scope)+'</p><div class="decision"><h3>Supported conclusion</h3>'+esc(c.conclusion)+'</div></article>';
+ html+='<div class="between"><h3>Follow the evidence</h3><div class="seg"><button onclick="switchMode(\'baseline\')" aria-pressed="'+(!draft)+'">3.0.0</button><button onclick="switchMode(\'candidate\')" aria-pressed="'+draft+'">Review draft</button></div></div>';
+ html+='<p><b>'+(draft?'Change under test':'Proposed change')+'</b> · '+esc(db.candidate[idx].change)+'</p>';
+ html+='<p class="hint">'+steps.length+' assessments · '+(steps.filter(s=>!s.from).length===1?'1 start':'2 starts')+' · '+steps.filter(s=>s.answer==='unknown').length+' unknown. Each row shows its parent. Several rows with the same parent are parallel leads. '+(draft?'Green borders mark added or rerouted steps.':'')+'</p><ol class="path">';
+ steps.forEach((s,i)=>{
+  const q=getNode(s.q),parent=steps[s.from-1],changed=s.review||parent&&db.edges.some(e=>e[0]===parent.q&&e[1]===parent.answer&&e[2]===s.q&&e[3]==='review');
+  const binding=s.bindings?'<p class="hint">'+Object.entries(s.bindings).map(([k,v])=>esc(k)+' = '+esc(v)).join(' · ')+'</p>':'';
+  html+='<li id="s'+(i+1)+'" class="'+(changed?'new':'')+'"><details><summary><b class="sid">'+num(i+1)+'</b><span class="num parent">'+(parent?'from '+num(s.from):'start')+'</span>'+status(s.answer)+'<small>'+esc(s.q)+'</small><strong>'+esc(title(s.q))+'</strong></summary><div class="explain"><p><b>'+esc(q.prompt)+'</b></p><p>'+esc(s.evidence)+'</p><p class="hint">Criterion · '+esc(q.criteria[s.answer])+'</p>'+binding+'<div class="row">'+(parent?'<button class="tag" onclick="jump('+s.from+')">↑ '+esc(parent.q)+' · '+parent.answer+'</button>':'')+'<button class="tag" onclick="openNode(\''+s.q+'\')">Inspect '+esc(s.q)+' →</button>'+steps.map((x,j)=>x.from===i+1?'<button class="tag" onclick="jump('+(j+1)+')">↓ '+num(j+1)+' · '+esc(x.q)+'</button>':'').join('')+'</div></div></details></li>'
+ });
+ html+='</ol><h3>Follow-up needs identified on 3.0.0</h3><p class="hint">These observations motivated the draft. A new route can ask a question even when the evidence cannot answer it.</p>';
+ for(const g of c.gaps)html+='<div class="rule gap"><strong>'+esc(g.need)+'</strong><p>'+esc(g.why)+'</p><p><span class="status '+(g.status==='covered'?'yes':g.status==='open'?'unknown':'')+'">DRAFT · '+g.status.toUpperCase()+'</span> '+esc(g.note)+'</p><button class="tag" onclick="jump('+g.after+')">Review step '+num(g.after)+'</button></div>';
+ $('caseBody').innerHTML=html;
+}
+function openNode(k){selected=k;$('search').value='';showNode();tab('graph');$('results').scrollTop=$('chosen').offsetTop-$('results').offsetTop}
+function chosen(k){selected=k;showNode()}
+function results(){
+ const value=$('search').value.toLowerCase().trim();
+ const list=Object.keys(db.nodes).filter(k=>[k,title(k),getNode(k).prompt,getNode(k).domain].join(' ').toLowerCase().includes(value));
+ list.sort((a,b)=>Number(b.toLowerCase()===value)-Number(a.toLowerCase()===value));
+ $('results').innerHTML=list.map(k=>'<button '+(k===selected?'id="chosen"':'')+' aria-pressed="'+(k===selected)+'" onclick="chosen(\''+k+'\')"><b>'+esc(k)+'</b> · '+esc(title(k))+'</button>').join('')||'<p>No matching question</p>'
+}
+$('search').oninput=()=>{results();$('results').scrollTop=0};
+function showNode(){
+ const k=selected,q=getNode(k),a=q.candidate,b=q.baseline;
+ results();
+ let h='<div class="box"><small class="eyebrow">'+esc(k)+' &nbsp; / &nbsp; '+esc(q.domain.toUpperCase())+(b?'':' &nbsp; / &nbsp; ADDED')+'</small><h2>'+esc(a.title)+'</h2><p><b>'+esc(q.prompt)+'</b></p><p class="hint">Requires '+esc(q.fields.replaceAll(' ',', '))+'</p>';
+ if(q.requires)h+='<p class="hint">Evidence prerequisites · '+esc(q.requires)+'</p>';
+ for(let key of ['yes','no','unknown'])h+='<p>'+status(key)+' '+esc(q.criteria[key])+'</p>';
+ h+='</div><section><h3>Which investigations used it?</h3>';
+ for(let [label,v] of [['3.0.0',b],['Draft',a]]){
+  if(!v)continue;
+  h+='<p class="hint"><b>'+label+'</b> · '+v.entry+' · '+(v.primary?'reachable':'unreachable')+' from Q1–Q7</p><div class="row">'+(v.cases.map(id=>'<button class="tag" onclick="switchMode(\''+(v===b?'baseline':'candidate')+'\');openCase('+(Number(id)-1)+')">'+id+'</button>').join('')||'<span class="hint">No visits in this sample</span>')+'</div>';
+ }
+ h+='</section><h3>Connections</h3><p class="hint">+ added in draft &nbsp; / &nbsp; − retired in draft. Routes open separate questions. No answer carries over.</p>';
+ for(let answer of ['yes','no','unknown','inbound']){
+  const incoming=answer==='inbound';
+  const links=db.edges.filter(e=>incoming?e[2]===k:e[0]===k&&e[1]===answer);
+  h+='<div class="row rule" style="margin-bottom:12px"><small>'+answer.toUpperCase()+'</small>';
+  h+=links.map(e=>{
+   const next=incoming?e[0]:e[2],fresh=e[3]==='review',ret=e[3]==='removed';
+   return '<button class="tag '+(fresh?'ext':ret?'ret':'')+'" title="'+esc(title(next))+'" onclick="openNode(\''+next+'\')">'+(fresh?'+ ':ret?'− ':'')+esc(next)+(incoming?' · '+e[1]:'')+'</button>'
+  }).join('')||'<span class="hint">None</span>';h+='</div>'
+ }
+ $('node').innerHTML=h;
+}
+render();showNode();
+</script></body></html>

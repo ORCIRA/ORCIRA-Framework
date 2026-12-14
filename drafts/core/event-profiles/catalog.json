@@ -708,9 +708,9 @@
     "tests/legacy/test_event_profiles.py": "5174083c5f409da8f7616710e680eea0287929205d67f7f36ab2e6dbd63e4801",
     "tests/legacy/test_semantic_profiles.py": "a3b16205cfec051c779b2f56ba0a3aaa977ad1422395ca77ce5b9254bfd8d6b9",
     "tests/legacy/test_semantic_base.py": "842b3a4c79f13fe875b0712eff93308816e5ca5b092d03461c1c57c58f98565a",
-    "tests/legacy/test_semantic_routing.py": "a766ae936311b0466913d2ebb540a53e5380139658fe2078a7ce543221c34580",
+    "tests/legacy/test_semantic_routing.py": "2127fc57135cda374e628a7d721020b4f7353942a517a71f9bcf31b290e8bebb",
     "scripts/restored_evidence.py": "3389bdb86e90fa13f27a997e5ce8f885dde735bddaa9109f423033270d24629b",
-    "scripts/semantic_graph_review.py": "89f26ed10c33547eb4bfbfce100e9296371f73bf82f3446ef809439c013ea8ad",
+    "scripts/semantic_graph_review.py": "6854523e1d9fdb96480392e1126ad984d8f9cec3ffe3f4ee13dfbcea500f5ca8",
     "standards/graph-assurance-policy.md": "1ba4053a944fd197dafba67437ce78554da91aaf716e49a8587427ba54bf2807"
   }
 }

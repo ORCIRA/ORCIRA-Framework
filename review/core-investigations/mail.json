@@ -1,0 +1,106 @@
+[
+  {
+    "id": "01",
+    "title": "Suspicious attachment and a process launch",
+    "trigger": "A recipient reported an unexpected attachment. A workstation alert named a process and a possible outbound connection.",
+    "scope": "2026-10-01 09:00–09:30 UTC. Message M01 in mailbox B01, attachment A01, file F01 on host H01, process instance P01 and suspected flow C01 from H01 to destination D01.",
+    "steps": [
+      {"q":"Q5","answer":"yes","from":0,"evidence":"Mailbox journal J01 records final delivery of M01 to B01 at 09:02."},
+      {"q":"Q154","answer":"yes","from":1,"evidence":"Signed export E01 verifies J01 and its final delivery code against the mailbox event dictionary."},
+      {"q":"Q161","answer":"yes","from":2,"evidence":"J01 lists A01 as an attached part of the delivered M01 revision. A stripped copy would lack that part."},
+      {"q":"Q299","answer":"yes","from":3,"evidence":"Scope sheet S01 cites J01 for B01 and M01 in this window, excludes the stripped test copy by revision and leaves other recipients open."},
+      {"q":"Q323","answer":"yes","from":4,"evidence":"Verified client export X01 independently records saving M01 part A01 from B01 to F01 on H01 at 09:04, consistent with J01."},
+      {"q":"Q7","answer":"yes","from":5,"evidence":"Filesystem journal FJ01 records F01 on H01 at 09:04."},
+      {"q":"Q86","answer":"yes","from":6,"evidence":"Acquisition log L01 verifies the filesystem image and resolves FJ01 to a completed write on H01."},
+      {"q":"bytes","answer":"yes","from":1,"evidence":"Separate archive and disk receipts R01 and R02 give identical byte counts and SHA-256 digests for A01 and F01."},
+      {"q":"Q2","answer":"yes","from":8,"evidence":"Host audit HJ01 records a successful start of process instance P01 on H01 at 09:05."},
+      {"q":"Q156","answer":"yes","from":9,"evidence":"Signed host export HE01 verifies HJ01, the host clock and the start event code."},
+      {"q":"Q214","answer":"yes","from":10,"evidence":"HJ01 identifies the loaded image of P01 by F01 file identity and digest, excluding the viewer-only hypothesis."},
+      {"q":"Q268","answer":"yes","from":11,"evidence":"Scope sheet S02 binds H01 and P01 to this interval, excludes an earlier process by boot ID and marks other hosts unassessed."},
+      {"q":"Q348","answer":"yes","from":12,"evidence":"Independent verified image-load record IL01 ties the same P01 start on H01 to F01 by file identity, digest and launch time."},
+      {"q":"Q3","answer":"no","from":13,"evidence":"Completed search N01 of available gateway flows found no C01 from H01 to D01. The gateway missed 09:06–09:11."},
+      {"q":"Q591","answer":"no","from":14,"evidence":"Gateway collection log G01 confirms a five-minute outage covering the suspected time of C01."},
+      {"q":"Q10","answer":"unknown","from":14,"evidence":"Independent host flow archive NA01 lacks destination fields for this interval, so C01 cannot be matched."},
+      {"q":"Q598","answer":"yes","from":16,"evidence":"Gap record U01 retains the C01 endpoints, interval and both limitations alongside the separate confirmed launch."},
+      {"q":"plan","answer":"yes","from":9,"evidence":"Proposal PL01 names H01 and evidence preservation. It records no completed action."},
+      {"q":"handoff","answer":"yes","from":18,"evidence":"Review HO01 reconciles both scope sheets, all lead references and revisions, the open C01 gap and unresolved intent."}
+    ],
+    "conclusion": "Evidence links the delivered attachment to the image that ran on H01. The initiator, harmfulness and suspected communication remain unresolved.",
+    "gaps": [
+      {"after":1,"need":"Which parts were present in this delivered message revision, and which recipients received each revision?","why":"Q161 can test one declared hypothesis. It does not enumerate parts or preserve different copies as separate leads."},
+      {"after":8,"need":"For this exact file, was it previewed, opened or executed, on which system and by whom?","why":"The only affirmative route from bytes leads to Q2. A process start alone leaves the file relationship untested. This trace needed Q214 and Q348 to support it."},
+      {"after":13,"need":"What observed behavior or independent assessment supports or contradicts harmfulness for this exact artifact?","why":"Matching bytes and confirmed execution can both occur for legitimate software. A technical match alone cannot establish harm."}
+    ]
+  },
+  {
+    "id":"02",
+    "title":"Reported email link with uncertain interaction",
+    "trigger":"A recipient reported a message containing link L02. A web request appeared near delivery time, and an automated preview was possible.",
+    "scope":"2026-10-02 10:00–10:30 UTC. Message M02 in mailbox B02, link L02, request W02, and a possible sign-in by B02 owner U02 to application AP02.",
+    "steps":[
+      {"q":"Q5","answer":"yes","from":0,"evidence":"Mailbox journal J02 records delivery of M02 to B02 at 10:02."},
+      {"q":"Q154","answer":"yes","from":1,"evidence":"Signed receipt E02 validates J02 and identifies the event as final mailbox delivery."},
+      {"q":"Q161","answer":"yes","from":2,"evidence":"The delivered body retained with J02 contains active link L02 to AP02. The plain-text-only alternative fails inspection."},
+      {"q":"Q299","answer":"yes","from":3,"evidence":"Scope record S02 binds M02 and B02 to this interval, excludes a replay by message ID and lists other mailboxes as unassessed."},
+      {"q":"Q323","answer":"unknown","from":4,"evidence":"Web record W02 shows the L02 destination after delivery, but lacks a message-specific marker or client identity. A preview also fits."},
+      {"q":"Q600","answer":"yes","from":5,"evidence":"Record G02 preserves M02 delivery and the unresolved W02 association, interval and missing client evidence separately."},
+      {"q":"Q1","answer":"no","from":1,"evidence":"Search I02 of available sign-in records found no U02 sign-in to AP02 in this window. Mobile reporting was incomplete."},
+      {"q":"Q589","answer":"no","from":7,"evidence":"Collection report C02 confirms that AP02 mobile sign-ins were missing for part of the window."},
+      {"q":"Q8","answer":"unknown","from":7,"evidence":"Archive A02 contains only copies of I02. The independent AP02 authentication journal is unavailable."},
+      {"q":"Q596","answer":"yes","from":9,"evidence":"Record U02a retains the AP02 sign-in uncertainty, principal, window and coverage limits alongside confirmed delivery."},
+      {"q":"handoff","answer":"yes","from":7,"evidence":"Review H02 reconciles both lead histories and references, retaining the preview alternative and mobile coverage gap."}
+    ],
+    "conclusion":"M02 reached B02 with L02. The available records cannot establish a recipient click, its relation to W02, or whether U02 signed in to AP02.",
+    "gaps":[
+      {"after":3,"need":"Does the delivered link map to a specific request after accounting for any rewritten URL or redirect?","why":"The generic relationship test needs a supplied target. There is no direct lead from the delivered link to Q6 for the request."},
+      {"after":5,"need":"Did a person interact with the link, did a service preview it, or is the initiator unresolved?","why":"Q323 unknown only routes to retaining a gap. A matching destination and nearby timestamp cannot distinguish the initiator."},
+      {"after":7,"need":"Was any information submitted during the interaction, independent of a subsequent sign-in?","why":"An absent sign-in record cannot settle submission or user interaction. These require independent evidence."}
+    ]
+  },
+  {
+    "id":"03",
+    "title":"Disputed payment request from a familiar mailbox",
+    "trigger":"Accounts payable received changed payment instructions that the named sender disputes. The team suspects business email compromise.",
+    "scope":"2026-10-03 11:00–12:00 UTC. Message M03 in accounts payable mailbox B03, sender principal U03, mail sign-in session S03, invoice INV03 and proposed payment change R03.",
+    "steps":[
+      {"q":"Q5","answer":"yes","from":0,"evidence":"Journal J03 records M03 delivered to B03 at 11:08 and retains instructions R03 for INV03."},
+      {"q":"Q154","answer":"yes","from":1,"evidence":"Receipt E03 validates J03 integrity and the final delivery event against the mail audit dictionary."},
+      {"q":"Q161","answer":"yes","from":2,"evidence":"J03 shows internal authenticated submission for M03, excluding the competing external-ingress route for this copy."},
+      {"q":"Q299","answer":"yes","from":3,"evidence":"Scope note SC03 binds M03 and B03 to the hour, excludes the older invoice mail by ID and leaves other recipients unassessed."},
+      {"q":"Q323","answer":"yes","from":4,"evidence":"Independent verified submission audit A03 ties S03 to M03 by transport receipt, body digest and ordered submission and delivery times."},
+      {"q":"Q1","answer":"yes","from":5,"evidence":"Identity record I03 logs U03 signing into mail in session S03 at 11:02."},
+      {"q":"Q155","answer":"yes","from":6,"evidence":"Signed source receipt V03 verifies I03 and its successful sign-in code for U03 and S03."},
+      {"q":"controller","answer":"unknown","from":6,"evidence":"I03 identifies an account and device. The reported denial D03 conflicts with attribution to the account owner and no independent witness resolves it."},
+      {"q":"handoff","answer":"yes","from":8,"evidence":"Review H03 reconciles all lead references, bounds and revisions, retaining D03, disputed authority and the unresolved status of R03."}
+    ],
+    "conclusion":"The delivered request traces to a session for U03. Who controlled it, whether R03 was genuine, and whether any payment changed or settled remain unresolved.",
+    "gaps":[
+      {"after":1,"need":"What changed between the trusted instruction for INV03 and R03, and did an independently verified party confirm that exact change?","why":"Proving mail origin or session control cannot establish the validity of the payment request. Escalation rules belong in Business."},
+      {"after":5,"need":"Does an authoritative approval record cover R03 for this invoice, beneficiary, amount and interval?","why":"The existing approval question could test this with explicit bindings. The mail relationship lacks a direct route to it."},
+      {"after":8,"need":"What does the payment record show for R03, including any separate change, release, settlement or reversal?","why":"A disputed message does not establish a financial effect. The controller branch cannot resolve transaction status."}
+    ]
+  },
+  {
+    "id":"04",
+    "title":"New forwarding rule with a delivery gap",
+    "trigger":"A new forwarding rule appeared in a mailbox. The message trace ends before the destination records receipt.",
+    "scope":"2026-10-04 12:00–13:00 UTC. Principal U04, mail session S04, mailbox B04, rule R04 revision 1, change register CR04, message M04 and external destination D04.",
+    "steps":[
+      {"q":"Q1","answer":"yes","from":0,"evidence":"Identity audit I04 records U04 signing into mail in S04 at 12:03."},
+      {"q":"Q155","answer":"yes","from":1,"evidence":"Verified export E04 authenticates I04 and maps its event code to a successful sign-in."},
+      {"q":"controller","answer":"unknown","from":1,"evidence":"Only a device and account are linked to S04. Independent human attribution is unavailable."},
+      {"q":"mail-rule","answer":"yes","from":3,"evidence":"Mailbox audit A04 names S04 creating R04 revision 1 on B04 for D04 at 12:05, with the same unique session field and clock basis as I04."},
+      {"q":"approval","answer":"no","from":4,"evidence":"Complete scoped register CR04 contains no entry covering creation of R04 on B04 for D04 during this hour."},
+      {"q":"Q5","answer":"yes","from":1,"evidence":"Mailbox receipt J04 records M04 reaching B04 at 12:12 under the U04 account."},
+      {"q":"delivery","answer":"unknown","from":4,"evidence":"Trace T04 shows M04 queued for D04 at 12:13. The final trace segment and destination receipt are missing."},
+      {"q":"plan","answer":"yes","from":5,"evidence":"Proposal PL04 names R04 on B04 and a proposed pause pending review. It reports no execution."},
+      {"q":"handoff","answer":"yes","from":7,"evidence":"Review H04 matches all lead histories, references and revisions, preserving the CR04 scope, proposed pause and open receipt and controller questions."}
+    ],
+    "conclusion":"S04 created R04 and CR04 has no matching approval. M04 reached B04. The rule's role in queueing M04, external delivery and human control remain unresolved.",
+    "gaps":[
+      {"after":4,"need":"Was this rule revision active for M04 at delivery, and did it actually match and cause the forwarding attempt?","why":"Creation and a queued copy do not prove rule application. The current path jumps from creation to destination receipt."},
+      {"after":6,"need":"Which other messages matched R04 while it was active, and what evidence covers each destination?","why":"A single inbound delivery cannot bound all affected messages. There is no explicit join between the Q5 and rule leads."},
+      {"after":7,"need":"Can an independent destination record or a later complete trace resolve receipt of this specific copy?","why":"Delivery unknown leads only to handoff. Queueing cannot establish successful receipt or exclude it."}
+    ]
+  }
+]
