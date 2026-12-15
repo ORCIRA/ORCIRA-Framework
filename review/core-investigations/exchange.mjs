@@ -24,7 +24,7 @@ const cases = independent ? JSON.parse(readFileSync(process.argv[5], 'utf8')) : 
   .flatMap(name => JSON.parse(readFileSync(process.argv[5] ? join(process.argv[5], name + '.json') : new URL(name + '.json', import.meta.url))));
 if (independent) {
   assert.equal(new Set(cases.map(c => c.id)).size,cases.length);
-  for (const c of cases) assert(/^[a-z]+-[A-Z]$/.test(c.id));
+  for (const c of cases) assert(/^(?:[a-z]+-[A-Z]|level-(?:0[1-9][0-9]|00[1-9]|100))$/.test(c.id));
 } else assert.deepEqual(cases.map(c => c.id), Array.from({ length: 20 }, (_, i) => String(i + 1).padStart(2, '0')));
 
 // One case can have several independent subject contexts. Reuse identifiers
@@ -126,6 +126,17 @@ function buildRecord(c) {
   for (const s of steps) {
     const { n, question, answer, evidence, from, selections } = s;
     const { subjectBindings, metadata } = bindings(c, s, question);
+    if (s.resume) {
+      assert(independent && !from && core.version === '4.0.0-draft.5');
+      metadata.resume = {};
+      for (const [key, indexes] of Object.entries(s.resume)) {
+        assert(Array.isArray(indexes) && indexes.length);
+        metadata.resume[key] = indexes.map(i => {
+          assert(Number.isInteger(i) && i > 0 && i < n, 'Invalid resume reference');
+          return assessed[i-1];
+        });
+      }
+    }
     subjects.add(subjectBindings.subject);
     const timeContext = s.window ?? window;
     const targetInstanceId = add('QuestionInstance', 'instance-' + n, {
@@ -133,7 +144,7 @@ function buildRecord(c) {
       parameterBindings: { ...subjectBindings, window: timeContext },
       origin: from ? { kind:'transition', originDecisionId:id('decision-' + from),
         rationale:s.basis || 'Assess this selected lead on its own evidence.' } :
-        { kind:'entry', rationale:n === 1 ? c.trigger : 'Open a separate bounded lead. ' + question.prompt },
+        { kind:'entry', rationale:n === 1 ? c.trigger : s.q === 'handoff' ? 'Account for every lead in this case.' : 'Open a separate bounded lead. ' + question.prompt },
     });
     const ref = add('EvidenceReference', 'evidence-' + n, {
       description: evidence, source: { label:c.title + ' step ' + n, provenanceStatus:'Authored fictional observation' },
@@ -141,7 +152,8 @@ function buildRecord(c) {
     });
     const observation = add('Observation', 'observation-' + n, {
       statement:evidence, evidenceRefIds:[ref],
-      ...(s.packetRefs || s.proof ? { metadata:{
+      ...(s.packetRefs || s.proof || question.metadata.assessmentEvidence === 'visit-bound' ? { metadata:{
+        ...(question.metadata.assessmentEvidence === 'visit-bound' ? { examinedFor:targetInstanceId } : {}),
         ...(s.packetRefs ? { packetRefs:s.packetRefs } : {}),
         ...(s.proof ? { accounting:s.proof } : {}),
       } } : {}),

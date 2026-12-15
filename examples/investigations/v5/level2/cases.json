@@ -1,0 +1,4388 @@
+[
+  {
+    "rank": 1,
+    "title": "Temporary payroll access and a roster export",
+    "question": "Did the payroll service rely on temporary grant G17 for roster export E24?",
+    "steps": [
+      [
+        "Q6",
+        0,
+        "yes",
+        "Payroll journal P91 records Paybook handling roster export request E24 from account Clerk-4 at 08:41.",
+        "Paybook",
+        "E24"
+      ],
+      [
+        "Q1",
+        1,
+        "yes",
+        "Identity entry I37 records Clerk-4 activating temporary payroll grant G17 at 08:30.",
+        "Clerk-4",
+        "activate G17"
+      ],
+      [
+        "approval",
+        1,
+        "no",
+        "The complete signed ticket T11 permits Clerk-4 to review one pay adjustment between 08:30 and 09:00. It expressly excludes roster exports.",
+        "Clerk-4 roster export E24",
+        "T11"
+      ],
+      [
+        "grant-used",
+        1,
+        "yes",
+        "Verified authorization decision D19 lists G17 as the sole basis for allowing E24 on the payroll roster. It records the standing clerk role as insufficient.",
+        "G17",
+        "E24",
+        "payroll roster"
+      ]
+    ],
+    "gap": "Ticket T11 covers a narrower task. The evidence does not establish who controlled the account, intent, other approvals or receipt of the roster."
+  },
+  {
+    "rank": 2,
+    "title": "Recovery copy for a locked dispatch board",
+    "question": "Does recovery copy C6 contain a readable copy of dispatch board revision 31?",
+    "steps": [
+      [
+        "read",
+        0,
+        "yes",
+        "Cloud storage journal R81 records snapshot job J6 completing a read of dispatch board revision 31 at 08:14. The dispatch desk reported the board locked at 08:54.",
+        "dispatch board revision 31",
+        "snapshot job J6"
+      ],
+      [
+        "relation",
+        1,
+        "yes",
+        "The signed storage receipt for R81 and the independent backup ledger agree on job J6, the board identifier and unique intake reference B77. The ledger assigns B77 to C6 without identifying the stored revision.",
+        "R81",
+        "C6 intake B77",
+        "same backup intake",
+        "J6, board ID and B77"
+      ],
+      [
+        "recoverable",
+        2,
+        "no",
+        "An independent 09:18 recovery check read the only board entry in the verified C6 image. Its digest matches the signed revision 30 manifest and differs from revision 31.",
+        "dispatch board revision 31",
+        "C6",
+        "readable bytes matching revision 31"
+      ]
+    ],
+    "gap": "The check covers one revision in C6. It leaves other copies, the cause of the lockout, any initial access and any persistent access unresolved."
+  },
+  {
+    "rank": 3,
+    "title": "Unreadable invoices on the billing workstation",
+    "question": "Did the invoice utility replace readable originals with unreadable versions outside its scheduled archive job?",
+    "steps": [
+      [
+        "Q7",
+        0,
+        "yes",
+        "Workstation inventory F60 records invoice utility build 7 on Billing-3 at 08:22.",
+        "invoice utility build 7",
+        "Billing-3"
+      ],
+      [
+        "Q86",
+        1,
+        "yes",
+        "The collector signature and acquisition digest for F60 verify. Its device and file identifiers describe local bytes on Billing-3, distinct from the software catalog entry.",
+        "invoice utility build 7",
+        "Billing-3"
+      ],
+      [
+        "use",
+        2,
+        "yes",
+        "An independent system execution record X42 links the measured build 7 image to running process P42 on Billing-3 at 08:26.",
+        "invoice utility build 7",
+        "Billing-3",
+        "P42",
+        "execute utility image"
+      ],
+      [
+        "behavior",
+        3,
+        "yes",
+        "The file journal ties replacement of invoices 14 and 15 to P42. Verified reads failed on both previously readable originals, and the signed archive run log records only writes to a separate copy area by P12.",
+        "invoice utility build 7",
+        "Billing-3",
+        "replace both readable originals with unreadable versions",
+        "scheduled copy-only archive job"
+      ]
+    ],
+    "gap": "The test covers two invoices on one workstation. It cannot identify a ransomware family, prove a demand was made or establish recovery status."
+  },
+  {
+    "rank": 4,
+    "title": "Guest access after a folder policy change",
+    "question": "Could guests read the production bids folder under the controls in force at 09:05?",
+    "steps": [
+      [
+        "Q4",
+        0,
+        "yes",
+        "Tenant Cedar's change journal records operation O63 on the Bids folder at 08:57.",
+        "Cedar",
+        "Bids",
+        "O63"
+      ],
+      [
+        "production",
+        1,
+        "yes",
+        "The signed deployment inventory for 08:00 through 10:00 places that exact folder in the live purchasing service."
+      ],
+      [
+        "Q153",
+        1,
+        "yes",
+        "The journal signature and sequence verify. The source schema identifies O63 as a completed policy edit on Cedar's Bids resource.",
+        "Cedar",
+        "Bids",
+        "O63"
+      ],
+      [
+        "Q223",
+        3,
+        "yes",
+        "The test for a local guest permission was a new guest-read entry in O63's saved policy revision. The signed before and after records show that addition, excluding a display-only change.",
+        "Cedar",
+        "Bids",
+        "O63"
+      ],
+      [
+        "effective",
+        4,
+        "no",
+        "The verified 09:05 evaluation for guests on Bids includes all inherited and local controls. A mandatory tenant restriction overrode the local entry and denied guest reads.",
+        "Bids",
+        "guests",
+        "read allowed",
+        "09:05 UTC"
+      ]
+    ],
+    "gap": "The folder change was real. The assessment covers one access context and instant, leaving other principals, times and actual reads open."
+  },
+  {
+    "rank": 5,
+    "title": "A staff letter reaches the visitor desk",
+    "question": "Was the attachment delivered to the visitor desk identical to the restricted staff letter?",
+    "steps": [
+      [
+        "Q5",
+        0,
+        "yes",
+        "Mail receipt M72 places message N43 in the Visitor Desk mailbox at 08:10. Dispatch list D43 names the Staff Desk.",
+        "N43",
+        "Visitor Desk"
+      ],
+      [
+        "part",
+        1,
+        "yes",
+        "The authenticated delivered copy of N43, revision 2, contains attachment A9. Its display name is shared by two versions of the letter.",
+        "Visitor Desk",
+        "N43",
+        "revision 2",
+        "A9"
+      ],
+      [
+        "bytes",
+        2,
+        "yes",
+        "Independent acquisition receipts for A9 and the retained restricted letter L8 agree on all 81,024 bytes by size and SHA-256 digest.",
+        "A9"
+      ]
+    ],
+    "gap": "The dispatch list names the staff desk as the intended recipient. Delivery does not identify a reader or establish further distribution."
+  },
+  {
+    "rank": 6,
+    "title": "A price sheet briefly listed on the public catalog",
+    "question": "Did the public catalog ever list wholesale sheet W8 during the two-hour review?",
+    "steps": [
+      [
+        "Q6",
+        0,
+        "yes",
+        "Catalog journal J18 records the publishing service handling request P82 for wholesale sheet W8 at 08:44.",
+        "catalog publishing service",
+        "P82"
+      ],
+      [
+        "Q4",
+        1,
+        "yes",
+        "Tenant Birch's change ledger associates P82 with control operation O82 on index C52 at 08:45. The public and preview indexes have matching display names.",
+        "Birch",
+        "C52",
+        "O82"
+      ],
+      [
+        "production",
+        2,
+        "yes",
+        "The versioned deployment register identifies C52 as the production public catalog at 08:45 and identifies the preview index separately."
+      ],
+      [
+        "commit",
+        1,
+        "yes",
+        "The catalog's final transaction entry ties P82 to committed revision 52 adding W8 to public index C52 at 08:45.",
+        "P82",
+        "public index",
+        "revision 52 listing W8"
+      ],
+      [
+        "history",
+        4,
+        "yes",
+        "The signed publication history shows revision 52 going live at 08:47 and revision 53 withdrawing W8 at 08:51. The 08:00 and 10:00 snapshots both omit the sheet.",
+        "W8",
+        "public catalog listing",
+        "unlisted to listed",
+        "publication history"
+      ]
+    ],
+    "gap": "Catalog listing is established. The history cannot establish a download, the editor's intent or whether copies remain elsewhere."
+  },
+  {
+    "rank": 7,
+    "title": "A recovery contact change after a disputed sign-in",
+    "question": "Did the recovery contact change A14 belong to disputed session S44?",
+    "steps": [
+      [
+        "Q1",
+        0,
+        "yes",
+        "Identity log I44 records account Poppy signing in at 08:32 and receiving session S44.",
+        "Poppy",
+        "sign-in S44"
+      ],
+      [
+        "controller",
+        1,
+        "unknown",
+        "The owner's call report disputes S44. The login record identifies a shared desk device, with no independent observation of its user."
+      ],
+      [
+        "Q155",
+        1,
+        "yes",
+        "The original identity log signature and timestamp verify. Its event dictionary distinguishes issuance of S44 from an unsuccessful attempt.",
+        "Poppy",
+        "sign-in S44"
+      ],
+      [
+        "session-action",
+        3,
+        "no",
+        "The signed account-service receipt and independent session register bind change A14 to transaction U9 in session S58 at 08:49. Their unique transaction entries exclude S44.",
+        "S44",
+        "A14",
+        "account service"
+      ]
+    ],
+    "gap": "The owner disputes S44. The evidence does not identify its controller or establish credential theft, and the separate change's final status remains untested."
+  },
+  {
+    "rank": 8,
+    "title": "A missing tablet and two field surveys",
+    "question": "Does the fixed evidence packet establish whether each of the two final surveys reached the office vault?",
+    "steps": [
+      [
+        "Q3",
+        0,
+        "yes",
+        "The field gateway records transfer T33 from tablet Reed-8 to the office vault at 08:12. The field desk reported the tablet missing at 09:11.",
+        "Reed-8",
+        "office vault",
+        "T33"
+      ],
+      [
+        "Q82",
+        1,
+        "yes",
+        "The independently signed vault connection journal verifies both endpoint identities, T33 and the matching time. Its entry describes a connection, with no list of files.",
+        "Reed-8",
+        "office vault",
+        "T33"
+      ],
+      [
+        "received",
+        2,
+        "yes",
+        "Vault receipt V33 authenticates the version digest of final survey A, acceptance under T33 and the office vault destination.",
+        "survey A final",
+        "office vault",
+        "T33"
+      ],
+      [
+        "inventory",
+        3,
+        "unknown",
+        "The signed field manifest limits the batch to final surveys A and B. V33 covers A, but the second receipt page is missing and B's local queue entry has no outcome.",
+        "T33 field surveys",
+        "final versions in the field manifest",
+        "vault receipt status",
+        "field manifest and vault receipts"
+      ],
+      [
+        "sufficiency",
+        4,
+        "no",
+        "Sealed packet K33 lists the field manifest, the first receipt page and the local queue record as its complete batch evidence. B has neither proof of receipt nor a supported exclusion.",
+        "K33",
+        "final surveys A and B",
+        "known receipt disposition for each survey"
+      ]
+    ],
+    "gap": "Survey B remains unresolved. Core gap: no dedicated custody question tests whether the tablet was physically lost or later returned. No finding addresses local access."
+  },
+  {
+    "rank": 9,
+    "title": "Checkout delays during a traffic surge",
+    "question": "Did the extra traffic contribute to the increase in east-region checkout timeouts?",
+    "steps": [
+      [
+        "service-effect",
+        0,
+        "yes",
+        "Verified checkout counters for east-region customers show 8 of 2,000 requests timing out from 08:00 to 08:20 and 180 of 2,000 from 08:20 to 08:40. Both windows use the same five-second limit.",
+        "checkout",
+        "east customers",
+        "five-second timeout rate",
+        "08:00 to 08:20"
+      ],
+      [
+        "comparison",
+        1,
+        "yes",
+        "The regional audit used the same customer and timeout rules over both windows. East rose from 0.4% to 9%, while west stayed at 0.4% on 2,000 requests per window.",
+        "east and west customers",
+        "change in timeout rate",
+        "percentage points",
+        "08:00 to 08:20",
+        "matching twenty-minute windows and five-second limit"
+      ],
+      [
+        "recovery",
+        1,
+        "no",
+        "The audited east series shows 24 timeouts per 1,000 requests from 09:10 to 09:20. That violates the declared limit of 1% in every ten-minute block from 09:00 to 10:00.",
+        "checkout",
+        "east customers",
+        "five-second timeout rate",
+        "at most 1% per ten minutes",
+        "09:00 to 10:00"
+      ],
+      [
+        "contribution",
+        1,
+        "unknown",
+        "The east gateway reports more incoming traffic during the second window, including requests outside checkout. The payment provider reported delays, and retained counters cannot separate entrance queue time from payment time on affected requests.",
+        "east customers",
+        "increase in checkout timeouts",
+        "extra entrance traffic",
+        "payment service delay",
+        "location of delay on affected requests"
+      ]
+    ],
+    "gap": "The service impact and a missed recovery target are measurable. The cause, intent and full duration of the disruption remain open."
+  },
+  {
+    "rank": 10,
+    "title": "A disputed cross-team document request",
+    "question": "Did the archive complete a read of Team Iris's plan in Team Moss's request context?",
+    "steps": [
+      [
+        "Q6",
+        0,
+        "yes",
+        "Archive event A71 records the plan viewer handling request V22 for Iris plan 6 under the Moss workspace at 08:52.",
+        "plan viewer",
+        "V22"
+      ],
+      [
+        "Q85",
+        1,
+        "yes",
+        "The signed A71 original matches the collection receipt. Its processing code confirms that the viewer handled V22, while the response size includes the generic viewer page.",
+        "plan viewer",
+        "V22"
+      ],
+      [
+        "effective",
+        2,
+        "no",
+        "The historical access evaluator reconstructed all roles, exceptions and workspace restrictions at 08:52. It records a denial for Moss on Iris plan 6 in V22.",
+        "Iris plan 6",
+        "Moss request V22",
+        "read allowed",
+        "08:52 UTC"
+      ],
+      [
+        "read",
+        3,
+        "no",
+        "The authoritative archive trace covers every storage and cache read for V22 throughout the interval. It records a final refusal for Iris plan 6 and identifies the returned page as an empty viewer.",
+        "Iris plan 6",
+        "Moss request V22"
+      ]
+    ],
+    "gap": "The result covers the archive and this request only. It does not establish a software flaw, its use, or what other services returned."
+  },
+  {
+    "rank": 11,
+    "title": "A benefits message and an apparent click",
+    "question": "Did a person trigger request R18 through the benefits link in message M55?",
+    "steps": [
+      [
+        "Q5",
+        0,
+        "yes",
+        "Mailbox ledger D55 records delivery of benefits message M55 to the Studio mailbox at 08:06.",
+        "M55",
+        "Studio"
+      ],
+      [
+        "relation",
+        1,
+        "yes",
+        "The signed delivered copy and the independent request ledger share the unique reference for link L3 in M55 and request R18. The same reference survives both automated and manual openings.",
+        "M55 link L3",
+        "R18",
+        "request for the delivered link",
+        "unique message link reference"
+      ],
+      [
+        "interaction",
+        1,
+        "no",
+        "The mail preview service's signed job record identifies R18 and L3 in M55 as its unattended fetch at 08:06. Its client trace binds R18 exclusively to that job.",
+        "M55",
+        "L3",
+        "R18"
+      ]
+    ],
+    "gap": "Only R18 is explained. This finding does not cover other recipients, later interactions or the sender's purpose."
+  },
+  {
+    "rank": 12,
+    "title": "A sign-in notice and a disputed submission",
+    "question": "Did the destination accept an authentication submission during the interaction from notice N12?",
+    "steps": [
+      [
+        "Q5",
+        0,
+        "yes",
+        "Receipt D12 records delivery of sign-in notice N12 to the Oak mailbox at 08:28.",
+        "N12",
+        "Oak"
+      ],
+      [
+        "interaction",
+        1,
+        "yes",
+        "The signed client interaction record ties a pointer release on N12 link L4 to browser request R12 at 08:31. Its unique gesture reference differs from the separate preview request.",
+        "N12",
+        "L4",
+        "R12"
+      ],
+      [
+        "relation",
+        1,
+        "yes",
+        "The verified browser navigation record and independent destination ledger agree on the one-time visit reference and endpoint for R12 and interaction J48. Both place the visit at 08:31.",
+        "R12",
+        "J48",
+        "request opened this interaction",
+        "visit reference and destination"
+      ],
+      [
+        "submitted",
+        3,
+        "unknown",
+        "The destination receipt for J48 covers the landing page only. The acceptance journal is missing for the remainder of J48, and the client's form view cannot resolve acceptance.",
+        "J48",
+        "notice destination",
+        "authentication submission"
+      ]
+    ],
+    "gap": "A human visit is established. The evidence cannot establish acceptance, credential theft or a link to any later account activity."
+  },
+  {
+    "rank": 13,
+    "title": "A disputed change in the order database",
+    "question": "Did the quantity on order 418 change at any point during the review window?",
+    "steps": [
+      [
+        "Q6",
+        0,
+        "yes",
+        "Order application journal A63 records handling flagged request R63 against order 418 at 09:04.",
+        "order service",
+        "R63"
+      ],
+      [
+        "commit",
+        1,
+        "no",
+        "The database transaction log binds R63 to transaction T63 and records its final abort before the requested change from six units to sixty could commit.",
+        "T63",
+        "order 418",
+        "quantity from 6 to 60"
+      ],
+      [
+        "history",
+        2,
+        "yes",
+        "Verified row history shows a distinct transaction T78 changing order 418 from six units to eight at 09:16. T80 restored six at 09:18.",
+        "order 418",
+        "quantity",
+        "change in committed quantity",
+        "row history for order 418"
+      ]
+    ],
+    "gap": "The recorded change belongs to a separate transaction. The evidence does not establish the alleged database attack, the basis for the second change or access to other orders."
+  },
+  {
+    "rank": 14,
+    "title": "A demand letter with a purported private sample",
+    "question": "Did the demand letter's sample match the public training sheet available before the demand?",
+    "steps": [
+      [
+        "Q5",
+        0,
+        "yes",
+        "Mail log D14 records message M14 arriving in the Director mailbox at 09:23. The message claims to include the entire private ledger revision 9.",
+        "M14",
+        "Director"
+      ],
+      [
+        "part",
+        1,
+        "yes",
+        "The authenticated delivered inventory for M14 revision 1 lists exactly one sample, attachment A14, under the ledger's display name.",
+        "Director",
+        "M14",
+        "revision 1",
+        "A14"
+      ],
+      [
+        "bytes",
+        2,
+        "no",
+        "The signed acquisitions of A14 and retained private ledger revision 9 yield different SHA-256 digests and sizes of 4,112 and 43,608 bytes respectively.",
+        "A14"
+      ],
+      [
+        "relation",
+        1,
+        "yes",
+        "The independently signed public archive records training sheet H4 available at 08:15. Its SHA-256 digest and byte length match the authenticated A14 receipt from the 09:23 message.",
+        "A14",
+        "training sheet H4",
+        "identical content available before the demand",
+        "digest, byte length and publication time"
+      ]
+    ],
+    "gap": "The records cannot show where the sender got the sample, whether the sender also held private data or who wrote the demand."
+  },
+  {
+    "rank": 15,
+    "title": "A disputed transfer of the member register",
+    "question": "Did the outside records depot receive member register revision 12 in transfer T91?",
+    "steps": [
+      [
+        "Q2",
+        0,
+        "yes",
+        "The Juniper workstation's process journal E61 records export worker instance P61 running at 09:07.",
+        "Juniper",
+        "P61"
+      ],
+      [
+        "Q3",
+        1,
+        "yes",
+        "Gateway entry G91 records T91 from Juniper to the outside records depot at 09:09. The workstation transfer journal associates the same transfer reference with P61.",
+        "Juniper",
+        "outside records depot",
+        "T91"
+      ],
+      [
+        "Q82",
+        2,
+        "yes",
+        "The independent depot connection ledger has a verified signature and matching endpoint, transfer and clock records for T91. Its connection entry supplies no content digest.",
+        "Juniper",
+        "outside records depot",
+        "T91"
+      ],
+      [
+        "received",
+        3,
+        "yes",
+        "The depot's signed intake receipt names T91 and confirms storage at 09:10. Its accepted object digest and length match the independent source manifest for member register revision 12.",
+        "member register revision 12",
+        "outside records depot",
+        "T91"
+      ]
+    ],
+    "gap": "Receipt is established only for T91. Authorization, the operator and the reported mail, sign-in, software and network activity beyond this transfer remain unassessed."
+  },
+  {
+    "rank": 16,
+    "title": "A restricted report queued for an outside folder",
+    "question": "Did restricted staffing report S16 reach the contractor folder through upload U16?",
+    "steps": [
+      [
+        "Q6",
+        0,
+        "yes",
+        "File exchange ledger J16 records the sharing service handling upload U16 for the staffing team at 09:33.",
+        "sharing service",
+        "U16"
+      ],
+      [
+        "content",
+        1,
+        "yes",
+        "The preserved U16 request body identifies the digest of restricted report S16 and contractor folder F16. The effective directory lists F16 outside the internal set.",
+        "S16"
+      ],
+      [
+        "approval",
+        2,
+        "no",
+        "The full signed approval T16 covers the same staffing team and time but only the redacted summary for the internal planning folder. It excludes S16 and external recipients.",
+        "U16 upload of S16 to F16",
+        "T16"
+      ],
+      [
+        "delivery",
+        3,
+        "no",
+        "The complete U16 transfer history records final rejection before release and covers every retry through 10:00. The destination journal independently confirms refusal of S16 for U16.",
+        "S16"
+      ]
+    ],
+    "gap": "The request exceeded ticket T16's scope. This finding excludes delivery through U16 only and leaves the requester's intent and other transfers open."
+  },
+  {
+    "rank": 17,
+    "title": "Duplicate reservations after a booking update",
+    "question": "Did release 6 contribute to duplicate reservations for the morning booking group?",
+    "steps": [
+      [
+        "Q6",
+        0,
+        "yes",
+        "Booking journal B65 records the reservation service handling request R65 on release 6 at 08:37.",
+        "reservation service",
+        "R65"
+      ],
+      [
+        "commit",
+        1,
+        "yes",
+        "Reservation ledger L65 records the final commit of a second active reservation for the same seat under operation R65.",
+        "R65",
+        "seat allocation 65",
+        "second active reservation"
+      ],
+      [
+        "service-effect",
+        1,
+        "yes",
+        "The audited morning group rose from zero duplicate reservations per 500 accepted bookings at 08:00 to 08:30 to 15 per 500 at 08:30 to 09:00. Both periods count each duplicated seat request once.",
+        "reservation service",
+        "morning booking group",
+        "duplicate reservations per 500 accepted bookings",
+        "08:00 to 08:30"
+      ],
+      [
+        "comparison",
+        3,
+        "yes",
+        "Matched release logs use the same seat rule and half-hour windows. Both groups started at zero per 500, then the updated group reached 15 while the unchanged group stayed at zero per 500.",
+        "updated and unchanged morning groups",
+        "duplicate reservations",
+        "per 500 accepted bookings",
+        "08:00 to 08:30",
+        "matched booking volume and seat rule"
+      ],
+      [
+        "contribution",
+        3,
+        "yes",
+        "The deployment register places release 6 on the affected group at 08:30. Independent request and commit traces show one customer submission and two reservation commits inside release 6 for all 15 duplicates, excluding repeat submissions for those cases.",
+        "morning booking group",
+        "increase in duplicate reservations",
+        "release 6",
+        "repeat customer submissions",
+        "two commits within one release 6 request"
+      ]
+    ],
+    "gap": "The evidence links the excess duplicates to release 6 within the tested group. It leaves other contributors, the exact coding mistake and customer remediation open."
+  },
+  {
+    "rank": 18,
+    "title": "A supplier attachment on a design workstation",
+    "question": "Did process P18 execute the exact supplier attachment on Design-2?",
+    "steps": [
+      [
+        "Q5",
+        0,
+        "yes",
+        "The receiving ledger records delivery of supplier message S18 to the Design mailbox at 08:48 under receipt D18.",
+        "S18",
+        "Design"
+      ],
+      [
+        "part",
+        1,
+        "yes",
+        "The signed delivered copy of S18 revision 3 identifies attachment A18. The sender's earlier revision had a different part list.",
+        "Design",
+        "S18",
+        "revision 3",
+        "A18"
+      ],
+      [
+        "bytes",
+        2,
+        "yes",
+        "Independent acquisition receipts for A18 and file version F18 retained on Design-2 match in length and SHA-256 digest.",
+        "A18"
+      ],
+      [
+        "use",
+        3,
+        "no",
+        "The complete process trace for P18 on Design-2 binds F18 by digest to a final refusal before execution. The only completed operation on F18 was a metadata inspection.",
+        "F18",
+        "Design-2",
+        "P18",
+        "execute attachment"
+      ]
+    ],
+    "gap": "The execution finding is limited to P18 on Design-2. It leaves all other processes, communication, data collection and reported control changes open."
+  },
+  {
+    "rank": 19,
+    "title": "A supplier disputes a new payment instruction",
+    "question": "Did the payment office commit the beneficiary change in instruction I19 revision 4?",
+    "steps": [
+      [
+        "Q5",
+        0,
+        "yes",
+        "Receipt D19 records delivery of message M19 containing instruction I19 revision 4 to the Payments mailbox at 08:16.",
+        "M19",
+        "Payments"
+      ],
+      [
+        "difference",
+        1,
+        "yes",
+        "The verified supplier archive and signed delivered document use the same beneficiary fields. Revision 4 of I19 names a different beneficiary from trusted revision 3.",
+        "I19 revision 3",
+        "I19 revision 4",
+        "beneficiary name and account reference"
+      ],
+      [
+        "confirmation",
+        1,
+        "no",
+        "A recorded call at 08:39 to the independently registered supplier contact identifies the authorized representative of Linden Mill. The representative explicitly rejects the full beneficiary instruction I19 revision 4.",
+        "Linden Mill",
+        "I19",
+        "revision 4"
+      ],
+      [
+        "commit",
+        3,
+        "yes",
+        "The payment office's final ledger entry at 08:31 binds operation O19 to I19 revision 4 by document digest and records the new beneficiary committed to Linden Mill's supplier record.",
+        "O19",
+        "Linden Mill supplier record",
+        "I19 revision 4 beneficiary change"
+      ]
+    ],
+    "gap": "The supplier disputes the instruction. The ledger establishes a beneficiary change, while the sender's identity, any funds movement and any reversal remain untested."
+  },
+  {
+    "rank": 20,
+    "title": "Repeated sign-in failures and one success alert",
+    "question": "Did account Lark complete a sign-in to the staff portal during the review window?",
+    "steps": [
+      [
+        "Q1",
+        0,
+        "yes",
+        "The staff portal identity journal records a rejected sign-in attempt A20 by account Lark at 09:42 among 41 failures. Alert S20 claims a success at the same time.",
+        "Lark",
+        "portal sign-in attempt A20"
+      ],
+      [
+        "Q150",
+        1,
+        "yes",
+        "The independent identity authority's signed decision record matches A20, Lark and the portal time. The verified outcome field identifies a failed attempt.",
+        "Lark",
+        "portal sign-in attempt A20"
+      ],
+      [
+        "coverage",
+        2,
+        "yes",
+        "Collection and retention receipts cover all portal sign-in routes from 08:00 through 10:00. Clock checks, sequence reconciliation and the full query audit confirm that success and failure records are searchable for Lark.",
+        "portal identity authority",
+        "completed sign-in",
+        "Lark on all staff portal routes"
+      ],
+      [
+        "reconciled",
+        1,
+        "no",
+        "The complete authority ledger records final rejection for every Lark portal attempt and excludes any completed sign-in. Alert S20 and its dashboard copy both derive from A20's successful log ingestion, which the schema distinguishes from authentication.",
+        "Lark completed a portal sign-in",
+        "authority ledger, S20 and dashboard lineage",
+        "Lark on all staff portal routes"
+      ]
+    ],
+    "gap": "The records resolve sign-in completion for Lark on the portal only. They do not identify the requester or distinguish a deliberate guessing attempt from repeated user errors."
+  },
+  {
+    "rank": 21,
+    "title": "The inspection file on a shared tablet",
+    "question": "Does independent evidence identify a person who opened inspection file F21 on tablet T9 at 08:42?",
+    "steps": [
+      [
+        "Q7",
+        0,
+        "yes",
+        "Tablet inventory I21 lists inspection file F21 on T9 at 08:39. The depot register gives an 08:30 return deadline.",
+        "F21",
+        "T9"
+      ],
+      [
+        "Q86",
+        1,
+        "yes",
+        "The verified signature and device serial on I21 match T9. The inventory schema identifies a local copy of revision 4, distinct from a catalog link.",
+        "F21",
+        "T9"
+      ],
+      [
+        "use",
+        2,
+        "yes",
+        "An independent file audit ties viewer process P21 to completed open O21 at 08:42 on T9. Its content digest matches F21 revision 4.",
+        "F21 revision 4",
+        "T9",
+        "P21",
+        "open O21"
+      ],
+      [
+        "operator",
+        3,
+        "unknown",
+        "The checkout book assigns T9 to a two-person crew and the viewer recorded only a shared profile for O21. Neither record distinguishes the crew members or excludes automatic reopening.",
+        "O21",
+        "T9",
+        "crew checkout and viewer activity"
+      ]
+    ],
+    "gap": "Core gap: no dedicated custody question tests who physically held T9 after its return deadline. The file open alone leaves permission and intent unresolved."
+  },
+  {
+    "rank": 22,
+    "title": "A bid score override under review",
+    "question": "Did operation B22 commit the increase in bid 71’s score from 62 to 79 points?",
+    "steps": [
+      [
+        "Q1",
+        0,
+        "yes",
+        "Identity journal J22 records scorer account Panel4 signing in at 08:12 and receiving session S22.",
+        "Panel4",
+        "sign-in J22"
+      ],
+      [
+        "Q155",
+        1,
+        "yes",
+        "The original signed J22 entry verifies against the issuer archive. Its result code means a completed Panel4 sign-in with S22 issued at 08:12.",
+        "Panel4",
+        "sign-in J22"
+      ],
+      [
+        "session-action",
+        2,
+        "yes",
+        "The session ledger records S22 starting transaction TX22 at 08:30. The scoring service independently binds TX22 and S22 to the bid 71 override B22 at 08:31, with no other transaction using that reference.",
+        "S22",
+        "B22",
+        "Bid scoring"
+      ],
+      [
+        "approval",
+        1,
+        "no",
+        "The complete review ticket R22 allows Panel4 to inspect bid 71 scores during this shift and explicitly excludes score changes.",
+        "Panel4 bid 71 override B22",
+        "R22"
+      ],
+      [
+        "commit",
+        3,
+        "yes",
+        "The final bid register entry for B22 records revision 6 committed at 08:32, changing bid 71 from 62 to 79 points.",
+        "B22",
+        "bid 71",
+        "revision 6 score 79"
+      ]
+    ],
+    "gap": "Ticket R22 excludes score changes, and the session does not identify a person. Core gap: no dedicated question tests whether anyone offered or accepted a benefit in exchange for the change."
+  },
+  {
+    "rank": 23,
+    "title": "Retired drives with a missing disposal receipt",
+    "question": "Does snapshot D23 document a conclusive destruction result for every drive released in lot L8?",
+    "steps": [
+      [
+        "Q6",
+        0,
+        "yes",
+        "Asset desk journal A23 records the Retirement desk application handling lot release request L8 at 08:20.",
+        "Retirement desk",
+        "L8"
+      ],
+      [
+        "Q85",
+        1,
+        "yes",
+        "The verified export seal ties A23 to the retirement service. Its event dictionary identifies L8 as a processed release request, with final status recorded separately.",
+        "Retirement desk",
+        "L8"
+      ],
+      [
+        "commit",
+        1,
+        "yes",
+        "The asset register records L8 committed as release 3 of the disposal lot at 08:22, listing drive serials D1, D2 and D3.",
+        "L8",
+        "disposal lot L8",
+        "release 3"
+      ],
+      [
+        "inventory",
+        2,
+        "unknown",
+        "The signed release lists those three serials once each. Final processor receipts certify destruction of D1 and return of D2 intact, while the only record for D3 is a pickup slip.",
+        "lot L8",
+        "serials on release 3",
+        "physical destruction by the processor",
+        "release 3 and processor receipts"
+      ],
+      [
+        "sufficiency",
+        4,
+        "no",
+        "The complete index of snapshot D23 contains the two final receipts and only the pickup slip for D3. D2 has a known negative result, but D3 lacks the required final result.",
+        "D23",
+        "D1 D2 D3",
+        "final destruction or non-destruction evidence per serial"
+      ]
+    ],
+    "gap": "D3’s fate is unresolved. Core gap: no dedicated question tests physical destruction of an individual drive against its serial number."
+  },
+  {
+    "rank": 24,
+    "title": "An archive export attributed to a support exception",
+    "question": "Did the authorization decision for archive export X24 rely on the temporary support grant G24?",
+    "steps": [
+      [
+        "Q6",
+        0,
+        "yes",
+        "Archive service trace A24 records processing export request X24 for collection C4 at 08:45.",
+        "Archive service",
+        "X24"
+      ],
+      [
+        "Q85",
+        1,
+        "yes",
+        "The trace seal verifies against the original service journal and the event definition places X24 in the export handler for C4. A separate preview carries another request number.",
+        "Archive service",
+        "X24"
+      ],
+      [
+        "effective",
+        2,
+        "yes",
+        "The historical policy evaluation for the C4 export context at 08:45 includes all inherited restrictions and shows G24 eligible and active alongside a standing records role.",
+        "C4",
+        "X24 archive export",
+        "G24 eligible",
+        "08:45 UTC"
+      ],
+      [
+        "grant-used",
+        1,
+        "no",
+        "The verified final decision for X24 on C4 names the standing records role as its sole basis and explicitly marks G24 unused.",
+        "G24",
+        "X24",
+        "C4"
+      ]
+    ],
+    "gap": "Eligibility and use differ here. The decision leaves the business purpose, any product defect and the result of the export untested."
+  },
+  {
+    "rank": 25,
+    "title": "A quote that resembles an internal price sheet",
+    "question": "Do the records establish that quote K25 drew its prices from the restricted sheet P25?",
+    "steps": [
+      [
+        "Q1",
+        0,
+        "yes",
+        "Access journal J25 records a completed sign-in by Estimator8 to the costing workspace at 08:10 under session S25.",
+        "Estimator8",
+        "sign-in J25"
+      ],
+      [
+        "read",
+        1,
+        "yes",
+        "The cloud object audit records a completed read of P25 revision 2 under S25 in the costing workspace at 08:17.",
+        "P25 revision 2",
+        "costing workspace S25"
+      ],
+      [
+        "approval",
+        2,
+        "yes",
+        "Ticket E25 permits Estimator8 to read revision 2 of P25 for internal estimating from 08:00 through 09:00. It says nothing about quoting.",
+        "Estimator8 internal estimating read P25 revision 2",
+        "E25"
+      ],
+      [
+        "relation",
+        2,
+        "unknown",
+        "The independent quote archive shows K25 at 09:12 contains the same two rates as P25, but a public rate card also carries both values. K25 has no source reference or distinguishing adjustment.",
+        "P25 revision 2",
+        "K25",
+        "price derivation",
+        "unique rate combination or source reference"
+      ]
+    ],
+    "gap": "Ticket E25 covers internal estimating. The read and timing leave the source of the quoted figures open. Core gap: no dedicated question tests whether someone used information from memory."
+  },
+  {
+    "rank": 26,
+    "title": "A payment demand names a payroll ledger",
+    "question": "Can the verified recovery copy C26 supply a readable instance of payroll ledger revision 11?",
+    "steps": [
+      [
+        "Q5",
+        0,
+        "yes",
+        "Mailbox journal M26 records demand note N26 delivered to the payroll desk at 09:06. It claims the current payroll ledger is unreadable and names revision 11.",
+        "N26",
+        "payroll desk"
+      ],
+      [
+        "relation",
+        1,
+        "yes",
+        "The authenticated note includes ledger reference L26 and the unique revision 11 close number. The independently sealed payroll register assigns that pair only to the 08:50 close of L26.",
+        "N26 ledger reference",
+        "L26 revision 11",
+        "same referenced ledger version",
+        "ledger reference and unique close number"
+      ],
+      [
+        "recoverable",
+        2,
+        "no",
+        "The independent 09:24 recovery audit covers every entry in verified copy C26. Its only L26 entry reads successfully and matches the sealed digest for revision 10, which differs from revision 11.",
+        "L26 revision 11",
+        "C26",
+        "readable content matching the revision 11 digest"
+      ]
+    ],
+    "gap": "This check excludes one copy for one revision. It does not establish the live ledger's condition, the cause of any loss, the sender's involvement or the availability of other copies."
+  },
+  {
+    "rank": 27,
+    "title": "A disputed consultant assignment for shortlist review",
+    "question": "Was account Review2 assigned or delegated to consultant C27 for shortlist review at 09:18?",
+    "steps": [
+      [
+        "Q1",
+        0,
+        "yes",
+        "Identity history H27 records account Review2 signing in to the selection workspace at 09:04 with session S27.",
+        "Review2",
+        "workspace sign-in H27"
+      ],
+      [
+        "read",
+        1,
+        "yes",
+        "The workspace storage journal confirms the completed read of shortlist SL27 revision 3 by Review2 in S27 at 09:18.",
+        "SL27 revision 3",
+        "selection workspace S27"
+      ],
+      [
+        "controller",
+        1,
+        "unknown",
+        "The workstation booking lists two reviewers for this shift. The session receipt identifies only Review2 and does not record which reviewer controlled S27."
+      ],
+      [
+        "Q150",
+        1,
+        "yes",
+        "The workspace gateway independently registered the successful Review2 sign-in at 09:04. Its intact signed audit and event definitions confirm the same S27 issuance and workspace as H27.",
+        "Review2",
+        "workspace sign-in H27"
+      ],
+      [
+        "assignment",
+        4,
+        "no",
+        "The complete effective assignment and delegation history reserves Review2 for two named staff throughout the interval. It explicitly bars consultants and excludes C27 from both rosters at 09:18.",
+        "Review2",
+        "C27",
+        "shortlist review at 09:18",
+        "assignment or delegation"
+      ]
+    ],
+    "gap": "The records leave control of S27 unresolved and do not show that C27 saw the shortlist. Core gap: no dedicated question tests whether someone used earlier knowledge of its contents."
+  },
+  {
+    "rank": 28,
+    "title": "A delivered attachment and unreadable project files",
+    "question": "Did attachment A28 revision 3 make active project documents on Desk8 unreadable during its observed run?",
+    "steps": [
+      [
+        "Q5",
+        0,
+        "yes",
+        "Delivery ledger D28 records message M28 revision 2 in the project mailbox at 08:22.",
+        "M28",
+        "project mailbox"
+      ],
+      [
+        "part",
+        1,
+        "yes",
+        "The authenticated mailbox copy of revision 2 lists A28 revision 3 in its complete attachment inventory.",
+        "project mailbox",
+        "M28",
+        "revision 2",
+        "A28 revision 3"
+      ],
+      [
+        "bytes",
+        2,
+        "yes",
+        "Independent mail and device acquisition receipts show equal sizes and matching SHA-256 digests for A28 revision 3 and the retained copy on Desk8.",
+        "A28 revision 3"
+      ],
+      [
+        "use",
+        3,
+        "yes",
+        "A separate host execution audit identifies the retained digest as the exact image run to completion by process P28 on Desk8 from 08:38 to 08:41.",
+        "A28 revision 3",
+        "Desk8",
+        "P28",
+        "execution"
+      ],
+      [
+        "behavior",
+        4,
+        "yes",
+        "The file journal attributes replacement of three active project documents to P28 alone. Independent reader checks passed immediately before and failed immediately after each replacement, while scheduled archiving wrote to a separate copy set.",
+        "A28 revision 3",
+        "Desk8",
+        "replacement makes active project documents unreadable",
+        "routine archival of separate copies"
+      ]
+    ],
+    "gap": "The records support harm to those three documents. They leave the launch initiator, any deception, recovery prospects and the extent of damage beyond Desk8 untested."
+  },
+  {
+    "rank": 29,
+    "title": "A restricted report sent toward an outside archive",
+    "question": "Did restricted report R29 reach the outside archive named in request X29?",
+    "steps": [
+      [
+        "Q6",
+        0,
+        "yes",
+        "Reporting audit A29 records the reporting service handling request X29 from the audit workspace at 08:55.",
+        "Reporting service",
+        "X29"
+      ],
+      [
+        "grant-used",
+        1,
+        "yes",
+        "The verified authorization decision for X29 names the audit export grant G29 as the deciding grant for R29.",
+        "G29",
+        "X29",
+        "R29"
+      ],
+      [
+        "content",
+        1,
+        "yes",
+        "The retained request body names the exact R29 revision 5 digest and an upload to Archive9. The dated destination register classifies Archive9 as external.",
+        "R29 revision 5"
+      ],
+      [
+        "approval",
+        3,
+        "no",
+        "The complete outbound register for the audit workspace lists only an internal filing approval for this revision. Its full interval search excludes approval of X29 to Archive9.",
+        "X29 upload R29 revision 5 to Archive9",
+        "audit outbound register"
+      ],
+      [
+        "delivery",
+        4,
+        "unknown",
+        "The transport journal for X29 ends with a queued item for Archive9. The downstream receipt archive is missing 08:56 through 09:15, leaving the outcome for R29 revision 5 unresolved.",
+        "R29 revision 5"
+      ]
+    ],
+    "gap": "The export grant and the transfer register answer separate questions. The available records establish neither external receipt nor the identity or intent of the requester."
+  },
+  {
+    "rank": 30,
+    "title": "Intermittent failures at the returns desk",
+    "question": "Can the first ten consecutive minutes without a failed print be established after the spike?",
+    "steps": [
+      [
+        "service-effect",
+        0,
+        "yes",
+        "The verified returns counter shows 0 failed prints in 200 attempts on the same four desks from 08:00 to 08:20 and 36 in 200 from 08:20 to 08:40. Both periods count each original job once.",
+        "Receipt printing",
+        "returns desks 1 to 4",
+        "failed original prints per 200 jobs",
+        "08:00 to 08:20"
+      ],
+      [
+        "comparison",
+        1,
+        "yes",
+        "The independent job ledger covers the same 08:20 to 08:40 period for four matched exchange desks. Their 2 failures per 200 original jobs differ from the returns desks' 36 per 200 under the same counting rule.",
+        "returns and exchange desks",
+        "failed original prints",
+        "per 200 jobs",
+        "exchange desks 08:20 to 08:40",
+        "equal job counts and synchronized intervals"
+      ],
+      [
+        "recovery",
+        1,
+        "no",
+        "The follow-up register shows one failed original job among ten at 08:46 on the returns desks. This breaks the zero-failure requirement for every minute of 08:40 to 09:00.",
+        "Receipt printing",
+        "returns desks 1 to 4",
+        "failed original prints per minute",
+        "zero failures each active minute",
+        "08:40 to 09:00"
+      ],
+      [
+        "stable",
+        1,
+        "yes",
+        "The complete minute ledger records ten original jobs each minute, with at least one failure in each minute from 08:20 through 08:46. The first ten consecutive zero-failure minutes run from 08:47 up to 08:57.",
+        "Receipt printing",
+        "failed original prints per minute",
+        "returns desks 1 to 4",
+        "08:00 to 08:20",
+        "zero failures per active minute",
+        "10 minutes"
+      ]
+    ],
+    "gap": "A later qualifying interval can coexist with a failed earlier follow-up. Neither the comparison nor the recovery time identifies the malfunction or proves lasting repair."
+  },
+  {
+    "rank": 31,
+    "title": "Application records inside a diagnostic bundle",
+    "question": "Did the support archive receive order snapshot V31 as part of transfer T31?",
+    "steps": [
+      [
+        "Q2",
+        0,
+        "yes",
+        "Host journal H31 shows diagnostics process P31 running on Till7 at 08:28.",
+        "Till7",
+        "P31"
+      ],
+      [
+        "Q6",
+        1,
+        "yes",
+        "The Orders application records handling diagnostic request D31 from process P31 on Till7 at 08:29. Its bundle index identifies order snapshot V31 alongside performance counters.",
+        "Orders application",
+        "D31"
+      ],
+      [
+        "Q3",
+        1,
+        "yes",
+        "The host connection ledger assigns transfer T31 from Till7 to the support archive to process P31 at 08:32.",
+        "Till7",
+        "support archive",
+        "T31"
+      ],
+      [
+        "Q82",
+        3,
+        "yes",
+        "The archive's independently signed ingress record verifies against its collection manifest. Its transfer definition and clock agree on the Till7 connection T31 at 08:32, without identifying bundle members.",
+        "Till7",
+        "support archive",
+        "T31"
+      ],
+      [
+        "received",
+        4,
+        "yes",
+        "The support archive's authenticated unpacking receipt for T31 lists an accepted member whose digest and size match the orders application's sealed V31 index entry.",
+        "V31",
+        "support archive",
+        "T31"
+      ]
+    ],
+    "gap": "Receipt establishes the presence of order data in this transfer. Whether the collection was approved, why the snapshot was included and who viewed it remain open."
+  },
+  {
+    "rank": 32,
+    "title": "A check for live checkout data in diagnostic output",
+    "question": "Did utility U32 revision 6 retain live checkout data in its diagnostic output on Register5?",
+    "steps": [
+      [
+        "Q7",
+        0,
+        "yes",
+        "Register5 inventory I32 records a local copy of the diagnostic utility U32 at 09:03.",
+        "U32",
+        "Register5"
+      ],
+      [
+        "Q86",
+        1,
+        "yes",
+        "The inventory signature verifies against Register5's device register. The entry marks U32 as locally present and gives the release digest for revision 6.",
+        "U32",
+        "Register5"
+      ],
+      [
+        "use",
+        2,
+        "yes",
+        "A separately collected process audit matches the release digest to P32 on Register5 and records completion of the diagnostic run at 09:09.",
+        "U32 revision 6",
+        "Register5",
+        "P32",
+        "diagnostic run"
+      ],
+      [
+        "behavior",
+        3,
+        "no",
+        "The complete output audit for P32 accounts for every saved record as a match to the synthetic calibration set. Independent source labels and the verified run manifest exclude live checkout records from the entire output.",
+        "U32 revision 6",
+        "Register5",
+        "retention of live checkout data in diagnostic output",
+        "synthetic calibration run"
+      ]
+    ],
+    "gap": "Only the saved output of this run is covered. The test leaves transient access to memory and other executions unresolved."
+  },
+  {
+    "rank": 33,
+    "title": "A dispatch notice names a disputed depot",
+    "question": "Did the dispatch register release shipment S33 under the disputed depot revision?",
+    "steps": [
+      [
+        "Q5",
+        0,
+        "yes",
+        "Dispatch mailbox journal J33 records delivery of routing notice M33 for shipment S33 at 08:16.",
+        "M33",
+        "dispatch desk"
+      ],
+      [
+        "difference",
+        1,
+        "yes",
+        "The signed booking and authenticated delivered notice use the same depot codes. For S33 the destination changes from North in revision 2 to South in revision 3, with the shipment number unchanged.",
+        "S33 revision 2",
+        "S33 revision 3",
+        "depot and shipment number"
+      ],
+      [
+        "confirmation",
+        1,
+        "no",
+        "A separate recorded verification through the carrier's registered desk identifies dispatcher D33. D33 explicitly rejected the South instruction for shipment S33 revision 3 at 08:33.",
+        "dispatcher D33",
+        "S33 routing instruction",
+        "revision 3"
+      ],
+      [
+        "stage",
+        1,
+        "no",
+        "The complete dispatch register records S33 revision 3 rejected before release and closed at 08:35. Its only release for S33 belongs to revision 4.",
+        "S33",
+        "revision 3",
+        "released",
+        "dispatch register"
+      ]
+    ],
+    "gap": "The notice differed from the booking and revision 3 never reached release. The reason for the discrepancy and the shipment's physical destination are unverified."
+  },
+  {
+    "rank": 34,
+    "title": "A demand links a sign-in to a records export",
+    "question": "Did the export action E34 belong to the sign-in session S34 named in the demand?",
+    "steps": [
+      [
+        "Q5",
+        0,
+        "yes",
+        "The records mailbox received demand M34 at 09:18 according to delivery journal D34. It attributes export E34 to session S34 on the clerk account.",
+        "M34",
+        "records mailbox"
+      ],
+      [
+        "Q1",
+        1,
+        "yes",
+        "The identity ledger records the clerk account signing in at 08:12 and starting session S34.",
+        "clerk account",
+        "08:12 sign-in"
+      ],
+      [
+        "controller",
+        2,
+        "unknown",
+        "Device enrollment associates S34 with a pooled terminal. The shift list and account record do not identify the person controlling that session."
+      ],
+      [
+        "Q155",
+        2,
+        "yes",
+        "The original ledger seal verifies against the identity archive. Its sign-in schema and timestamp confirm successful issuance of S34 to the clerk account at 08:12.",
+        "clerk account",
+        "08:12 sign-in"
+      ],
+      [
+        "session-action",
+        4,
+        "no",
+        "The records service and independent session audit bind E34 to unique transaction TX34 in a distinct clerk session S39 at 08:50. The verified session history closes S34 at 08:28.",
+        "S34",
+        "E34",
+        "Records service"
+      ]
+    ],
+    "gap": "The demand's session claim is contradicted. That leaves any credential theft, the person using S39, export delivery and the sender's identity unresolved."
+  },
+  {
+    "rank": 35,
+    "title": "A disputed help desk request",
+    "question": "Did the account service accept a request to change the recovery contact in interaction I35?",
+    "steps": [
+      [
+        "Q5",
+        0,
+        "yes",
+        "The help desk journal records message M35 delivered to its requests mailbox at 09:11. The message claims to speak for staff member W35 about interaction I35.",
+        "M35",
+        "requests mailbox"
+      ],
+      [
+        "confirmation",
+        1,
+        "no",
+        "The independently authenticated staff liaison transcript records W35 explicitly rejecting the full recovery contact instruction C35 revision 2 in M35.",
+        "W35",
+        "C35",
+        "revision 2"
+      ],
+      [
+        "relation",
+        1,
+        "yes",
+        "The authenticated message copy and the separate desk intake journal agree on the unique interaction reference I35, instruction C35 and revision 2. This identifies the disputed instruction without identifying its author.",
+        "M35 instruction",
+        "I35",
+        "same instruction",
+        "interaction reference and instruction revision"
+      ],
+      [
+        "submitted",
+        3,
+        "yes",
+        "The account service's signed intake receipt R35 records acceptance of a recovery contact change submission for I35 at 09:14. The receipt covers intake only.",
+        "I35",
+        "Account service",
+        "recovery contact change"
+      ]
+    ],
+    "gap": "The evidence does not settle who submitted the request, whether any sign-in involved stolen credentials or whether the account was changed."
+  },
+  {
+    "rank": 36,
+    "title": "An unexpected remote support connection",
+    "question": "Did the maintenance register cover the read-only warehouse console status check in C36 at 08:48?",
+    "steps": [
+      [
+        "Q2",
+        0,
+        "yes",
+        "The warehouse console's process ledger records support service process P36 running at 08:46.",
+        "Warehouse console",
+        "P36"
+      ],
+      [
+        "Q156",
+        1,
+        "yes",
+        "The original ledger signature verifies against the console inventory. The event dictionary identifies P36 as executing at 08:46, distinct from its earlier installation record.",
+        "Warehouse console",
+        "P36"
+      ],
+      [
+        "Q3",
+        2,
+        "yes",
+        "The console log records exchange C36 between the support relay and the warehouse console at 08:48 under P36. The console audit identifies a read-only status check within C36.",
+        "Support relay",
+        "Warehouse console",
+        "C36"
+      ],
+      [
+        "Q82",
+        3,
+        "yes",
+        "The separately generated relay journal has a verified collection signature. Its event type and synchronized timestamps confirm the same connected endpoints, exchange C36 and time.",
+        "Support relay",
+        "Warehouse console",
+        "C36"
+      ],
+      [
+        "approval",
+        4,
+        "yes",
+        "The maintenance register names the relay, warehouse console, exchange C36 and the observed read-only status check. The entry authorizes that scope from 08:40 to 09:00.",
+        "C36 warehouse console status check",
+        "maintenance register"
+      ]
+    ],
+    "gap": "The approval covers the observed status check. It leaves other activity, the software’s capabilities and any unrecorded access unassessed."
+  },
+  {
+    "rank": 37,
+    "title": "Typing assistance or a record of typed text",
+    "question": "Did component K37 revision 2 preserve typed text beyond the editing session on Desk3?",
+    "steps": [
+      [
+        "Q7",
+        0,
+        "yes",
+        "Desk3's component register lists the input assistance file K37 locally present at 08:07.",
+        "K37",
+        "Desk3"
+      ],
+      [
+        "Q86",
+        1,
+        "yes",
+        "The signed register matches Desk3's asset identity and the file receipt identifies installed revision 2 by digest. Its status code denotes verified presence.",
+        "K37",
+        "Desk3"
+      ],
+      [
+        "use",
+        2,
+        "yes",
+        "The independent runtime log records editor process P37 completing a load of the same revision 2 digest on Desk3 at 08:13.",
+        "K37 revision 2",
+        "Desk3",
+        "P37",
+        "component load"
+      ],
+      [
+        "operator",
+        3,
+        "no",
+        "The signed startup job and independent console record show the load completed automatically before interactive sign-in. They place that operation entirely within an unattended startup job.",
+        "component load at 08:13",
+        "Desk3",
+        "startup job and console record"
+      ],
+      [
+        "behavior",
+        3,
+        "unknown",
+        "The editing journal reports input events but records counts alone. A storage audit gap across the 09:10 session close leaves text retention indistinguishable from transient typing assistance.",
+        "K37 revision 2",
+        "Desk3",
+        "typed text retained past session close",
+        "transient typing assistance"
+      ]
+    ],
+    "gap": "The component loaded unattended. That finding leaves later data retention, any recipient and the purpose of the activity unresolved."
+  },
+  {
+    "rank": 38,
+    "title": "A draft guide appears in the public catalog",
+    "question": "Was draft guide V38 read through the anonymous catalog during the review window?",
+    "steps": [
+      [
+        "Q4",
+        0,
+        "yes",
+        "The control journal for tenant T38 lists publication operation P38 on the guide collection at 08:24.",
+        "T38",
+        "guide collection",
+        "P38"
+      ],
+      [
+        "production",
+        1,
+        "yes",
+        "The dated service inventory assigns this collection to the production catalog throughout the review window."
+      ],
+      [
+        "Q153",
+        1,
+        "yes",
+        "The original journal seal verifies against tenant T38's audit archive. Its event definition identifies P38 as a publication operation on the guide collection.",
+        "T38",
+        "guide collection",
+        "P38"
+      ],
+      [
+        "Q223",
+        3,
+        "yes",
+        "The test for publication of a draft requires a completed listing change identifying draft V38. The validated P38 record contains that item and final listing state, excluding a preview-only event.",
+        "T38",
+        "guide collection",
+        "P38"
+      ],
+      [
+        "effective",
+        4,
+        "yes",
+        "The catalog's historical evaluation at 08:30 accounts for collection controls, inherited restrictions and item exceptions. It confirms anonymous read permission for V38 at that instant.",
+        "V38",
+        "anonymous catalog",
+        "read permitted",
+        "08:30 UTC"
+      ],
+      [
+        "read",
+        5,
+        "no",
+        "The complete authoritative delivery and storage history covers direct and cached anonymous catalog reads from 08:00 through 10:00. It identifies listing views only and excludes completed reads of V38 in that context.",
+        "V38",
+        "anonymous catalog"
+      ]
+    ],
+    "gap": "The affirmative publication and permission findings do not establish readership. Other access contexts, the publisher's intent and why the setting applied remain open."
+  },
+  {
+    "rank": 39,
+    "title": "An unlisted drawing in the visitor portal",
+    "question": "Did the R39 response deliver restricted drawing D39 revision 8 to the portal visitor?",
+    "steps": [
+      [
+        "Q6",
+        0,
+        "yes",
+        "The portal's application journal lists visitor request R39 against the unlisted drawing D39 at 09:25.",
+        "Visitor portal",
+        "R39"
+      ],
+      [
+        "Q85",
+        1,
+        "yes",
+        "The archived journal signature verifies and its schema ties R39 to the visitor handler for drawing D39. A success entry describes handling alone.",
+        "Visitor portal",
+        "R39"
+      ],
+      [
+        "effective",
+        2,
+        "no",
+        "The verified historical policy evaluation at 09:25 covers the visitor role, inherited restrictions and drawing exceptions. It records an effective denial of access to the full drawing.",
+        "D39",
+        "visitor request R39",
+        "full drawing read permitted",
+        "09:25 UTC"
+      ],
+      [
+        "read",
+        3,
+        "yes",
+        "The cloud storage audit binds a completed full read of D39 revision 8 to the portal's service context for R39 at 09:25. The reader in that audit is the portal service.",
+        "D39 revision 8",
+        "portal service handling R39"
+      ],
+      [
+        "received",
+        4,
+        "no",
+        "The complete response trace for R39 accounts for every part delivered to the visitor. Its only body matches the generic access notice byte for byte and excludes drawing D39 revision 8.",
+        "D39 revision 8",
+        "portal visitor",
+        "R39 response"
+      ]
+    ],
+    "gap": "The service and visitor have distinct access contexts. This trace resolves one response and leaves any other requests, product defect or visitor intent unassessed."
+  },
+  {
+    "rank": 40,
+    "title": "A demand claims responsibility for failed bookings",
+    "question": "Did request B40 contribute to the observed rise in failed bookings by delaying the booking queue?",
+    "steps": [
+      [
+        "Q6",
+        0,
+        "yes",
+        "The booking journal records the reservations service handling request B40 at 09:21. A demand in the 09:45 support archive alleges that B40 caused the outage.",
+        "Reservations service",
+        "B40"
+      ],
+      [
+        "service-effect",
+        1,
+        "yes",
+        "The verified reservations counters for the same twelve desks show 2 failures in 300 original bookings from 08:30 to 09:00 and 62 in 300 from 09:00 to 09:30. Both intervals exclude retries.",
+        "Reservations service",
+        "twelve booking desks",
+        "failed original bookings per 300",
+        "08:30 to 09:00"
+      ],
+      [
+        "comparison",
+        2,
+        "no",
+        "A second ledger splits the affected period into two matched six-desk groups, each with 150 original bookings. Both report 31 failures under the same clock and retry rule.",
+        "east and west booking desks",
+        "failed original bookings",
+        "per 150 jobs",
+        "west desks 09:00 to 09:30",
+        "matched groups with retries excluded"
+      ],
+      [
+        "contribution",
+        2,
+        "no",
+        "The synchronized queue ledger places all 62 failures before 09:18 and records no queue delays for the rest of the period. The independent admission trace first places B40 at 09:21, too late to delay any failed job.",
+        "twelve booking desks",
+        "09:00 to 09:30 increase in failed bookings",
+        "B40",
+        "unrelated processing interruption",
+        "B40 must precede and delay affected jobs in the queue"
+      ]
+    ],
+    "gap": "The timing excludes the asserted contribution from B40. The actual cause, any software defect, the sender's identity and the rest of the demand remain unresolved."
+  },
+  {
+    "rank": 41,
+    "title": "A benefits attachment and a flagged connection",
+    "question": "Did process P41 load the attachment delivered with benefits notice M41 on Desk41?",
+    "steps": [
+      [
+        "Q5",
+        0,
+        "yes",
+        "Mailbox journal J41 records benefits notice M41 delivered to Staff41 at 08:03.",
+        "M41",
+        "Staff41"
+      ],
+      [
+        "part",
+        1,
+        "yes",
+        "The signed mailbox copy of M41 revision 2 lists the benefits form as part A41.",
+        "Staff41",
+        "M41",
+        "revision 2",
+        "A41"
+      ],
+      [
+        "bytes",
+        2,
+        "yes",
+        "Independent mailbox and device receipts report the same byte length and SHA-256 digest for A41 and retained file F41 on Desk41.",
+        "A41"
+      ],
+      [
+        "Q2",
+        3,
+        "yes",
+        "Process ledger E41 lists viewer instance P41 running on Desk41 from 08:06 to 08:10.",
+        "Desk41",
+        "P41"
+      ],
+      [
+        "Q3",
+        4,
+        "yes",
+        "Gateway entry C41 records a flagged connection from Desk41 to Relay41 at 08:07. It has no process field.",
+        "Desk41",
+        "Relay41",
+        "C41"
+      ],
+      [
+        "use",
+        3,
+        "no",
+        "The complete file audit for P41 on Desk41 records a rejected load of F41 and only one successful load, of a different form with a different digest.",
+        "F41",
+        "Desk41",
+        "P41",
+        "load"
+      ]
+    ],
+    "gap": "The connection has no verified owner. Neither the sign-in concern nor the reports of scanning and remote control were tested."
+  },
+  {
+    "rank": 42,
+    "title": "A reader registration request from a loan terminal",
+    "question": "Did exception E42 cover the 08:24 request under account Admin42 to register reader R42 from loan terminal L42?",
+    "steps": [
+      [
+        "Q1",
+        0,
+        "yes",
+        "Access log A42 records account Admin42 signing into the equipment console from terminal L42 at 08:19 and receiving session S42.",
+        "Admin42",
+        "console sign-in A42"
+      ],
+      [
+        "Q155",
+        1,
+        "yes",
+        "The identity service signature and clock check pass for A42. Its event definition confirms a completed sign-in, consistent with session S42.",
+        "Admin42",
+        "console sign-in A42"
+      ],
+      [
+        "assignment",
+        2,
+        "yes",
+        "The effective duty roster assigns Admin42 to technician Vale for reader registration from 08:00 to 09:00.",
+        "Admin42",
+        "Vale",
+        "reader registration",
+        "direct duty assignment"
+      ],
+      [
+        "Q4",
+        1,
+        "yes",
+        "Fleet42 control record O42 lists a registration request for reader R42 by Admin42 in S42 at 08:24. The device certificate identifies L42 as the console.",
+        "Fleet42",
+        "R42",
+        "O42"
+      ],
+      [
+        "approval",
+        4,
+        "no",
+        "The complete signed exception E42 covers Admin42 registering R42 during this shift exclusively from terminal L24. The asset register distinguishes L24 from L42.",
+        "Admin42 registering R42 from L42 at 08:24",
+        "E42"
+      ]
+    ],
+    "gap": "The duty assignment does not identify who used the terminal. Other exceptions and the registration outcome remain untested."
+  },
+  {
+    "rank": 43,
+    "title": "A disputed demand to release a deposit",
+    "question": "Did operation O43 commit release of deposit D43 under instruction I43 revision 3?",
+    "steps": [
+      [
+        "Q5",
+        0,
+        "yes",
+        "Delivery receipt M43 places a message claiming to be from the project sponsor in Escrow43 at 08:11. It demands release of D43 under I43 revision 3 and threatens disclosure of project records.",
+        "M43",
+        "Escrow43"
+      ],
+      [
+        "Q1",
+        1,
+        "yes",
+        "The account cited in M43 appears in identity record A43, which shows Sponsor43 signing in at 08:15. The record does not identify the writer.",
+        "Sponsor43",
+        "sign-in A43"
+      ],
+      [
+        "confirmation",
+        1,
+        "no",
+        "The contract directory independently identifies project sponsor Rowan and a registered contact number. In recorded call V43 to that number, Rowan explicitly rejected the full text of I43 revision 3.",
+        "Rowan",
+        "I43",
+        "revision 3"
+      ],
+      [
+        "commit",
+        3,
+        "unknown",
+        "The deposit register links queue receipt O43 at 08:21 to D43 and I43 revision 3. Its final posting pages from 08:20 through 10:00 are unavailable.",
+        "O43",
+        "D43",
+        "release under I43 revision 3"
+      ]
+    ],
+    "gap": "The denial concerns the instruction only. The message author, control of the account and possession of project records remain unresolved."
+  },
+  {
+    "rank": 44,
+    "title": "A records copy on a shared checkout station",
+    "question": "Can the completed copy of archive A44 version 7 on Station44 be attributed to a particular person?",
+    "steps": [
+      [
+        "Q7",
+        0,
+        "yes",
+        "Station44 storage manifest M44 records archive A44 version 7 on the local source volume at 09:01.",
+        "A44 version 7",
+        "Station44"
+      ],
+      [
+        "Q86",
+        1,
+        "yes",
+        "The device signature and volume identifier on M44 verify against the asset register. The entry describes a resident file with a recorded digest, consistent with the volume snapshot.",
+        "A44 version 7",
+        "Station44"
+      ],
+      [
+        "use",
+        2,
+        "yes",
+        "Independent storage receipt C44 and the process audit identify copy operation O44 from Station44 to the shared checkout media. They agree on the version digest and completion by P44 at 09:06.",
+        "A44 version 7",
+        "Station44",
+        "P44",
+        "copy to checkout media"
+      ],
+      [
+        "operator",
+        3,
+        "unknown",
+        "The checkout ledger assigns the shared media to two custodians, and the console journal records only a team account for O44. Neither record distinguishes either custodian from a scheduled copy.",
+        "O44",
+        "Station44",
+        "checkout ledger and console journal"
+      ]
+    ],
+    "gap": "The completed copy leaves authority and onward distribution unresolved. Core gap: no dedicated custody question tests who physically held the checkout media afterward."
+  },
+  {
+    "rank": 45,
+    "title": "Guest access after a sharing change",
+    "question": "Was catalog K45 version 5 read through guest context G45 during the investigation window?",
+    "steps": [
+      [
+        "Q4",
+        0,
+        "yes",
+        "Tenant T45 change journal O45 records a sharing update to catalog K45 at 08:34.",
+        "T45",
+        "K45",
+        "O45"
+      ],
+      [
+        "Q153",
+        1,
+        "yes",
+        "The original journal signature and sequence verify for O45. The event dictionary and revision log agree that this is a saved update to K45.",
+        "T45",
+        "K45",
+        "O45"
+      ],
+      [
+        "Q223",
+        2,
+        "yes",
+        "The test for a broader local rule is a new guest entry in the saved reader list. The verified before and after lists for O45 show G45 added, excluding a display-only rename.",
+        "T45",
+        "K45",
+        "O45"
+      ],
+      [
+        "effective",
+        3,
+        "no",
+        "The historical decision at 08:36 evaluates all applicable rules for G45 on K45 version 5. An inherited restriction overrides the local entry and denies reading.",
+        "K45 version 5",
+        "G45",
+        "read permitted",
+        "08:36 UTC"
+      ],
+      [
+        "read",
+        4,
+        "no",
+        "The complete authoritative access ledger covers every route to K45 version 5 for G45 from 08:00 to 10:00. Its two attempts both ended in denial before any read.",
+        "K45 version 5",
+        "G45"
+      ]
+    ],
+    "gap": "The result covers one version and one guest context. It does not resolve access through other identities or the purpose of the change."
+  },
+  {
+    "rank": 46,
+    "title": "A sign-in near a loss of access to project files",
+    "question": "Did operation O46 replacing project bundle Bundle46 belong to the disputed sign-in session S46?",
+    "steps": [
+      [
+        "Q6",
+        0,
+        "yes",
+        "Drive service log D46 records handling replacement O46 for the project bundle at 09:12 under account Editor46.",
+        "Drive46",
+        "O46"
+      ],
+      [
+        "commit",
+        1,
+        "yes",
+        "The drive journal records O46 committing revision 9 to Bundle46 at 09:13. A subsequent read check reports the new revision unreadable.",
+        "O46",
+        "Bundle46",
+        "revision 9"
+      ],
+      [
+        "Q1",
+        1,
+        "yes",
+        "Identity ledger A46 records a disputed sign-in by Editor46 creating S46 at 09:08.",
+        "Editor46",
+        "sign-in A46"
+      ],
+      [
+        "Q150",
+        3,
+        "yes",
+        "An independently signed access broker receipt verifies against its issuer and confirms the same account, sign-in time and newly issued S46. Its event definition excludes a session renewal.",
+        "Editor46",
+        "sign-in A46"
+      ],
+      [
+        "session-action",
+        4,
+        "no",
+        "The drive transaction receipt and independent session ledger bind O46 to a different concurrent session S47 by its unique transaction reference. S46 and S47 have distinct issuance records.",
+        "S46",
+        "O46",
+        "Drive46"
+      ]
+    ],
+    "gap": "The account match does not identify an operator. Credential theft, the cause of unreadability and recovery options remain unresolved."
+  },
+  {
+    "rank": 47,
+    "title": "Failed document previews during a storage incident",
+    "question": "Did unreadable source files contribute to the rise in failed previews for the east queue?",
+    "steps": [
+      [
+        "Q6",
+        0,
+        "yes",
+        "Preview47 request ledger R47 shows the east worker handling a document preview at 08:32 and returning a source-read error.",
+        "Preview47",
+        "R47"
+      ],
+      [
+        "service-effect",
+        1,
+        "yes",
+        "Verified counters for the east queue show 2 failed previews per 200 jobs from 08:00 to 08:20 and 42 per 200 from 08:20 to 08:40. Both intervals count one final result per job.",
+        "Preview47",
+        "east queue",
+        "failed previews per 200 jobs",
+        "08:00 to 08:20 UTC"
+      ],
+      [
+        "comparison",
+        2,
+        "yes",
+        "The job registry matches two east batches by document type and size in 08:20 to 08:40. Failures were 40 of 100 for the affected volume and 2 of 100 for the other volume under the same counting rule.",
+        "east queue by storage volume",
+        "failed previews",
+        "per 100 jobs",
+        "other volume during 08:20 to 08:40 UTC",
+        "matched type, size and interval"
+      ],
+      [
+        "contribution",
+        2,
+        "yes",
+        "Storage checks record unreadable versions from 08:19 onward. Independent job traces link 38 failed previews to those exact versions and show each ending at a failed source read before rendering began, excluding renderer delay for those failures.",
+        "east queue",
+        "increased preview failures",
+        "unreadable source versions",
+        "renderer delay",
+        "version match and terminal read failure before rendering"
+      ]
+    ],
+    "gap": "Four of the 42 failures remain unexplained. The evidence does not establish why the source versions were unreadable or whether a software flaw was involved."
+  },
+  {
+    "rank": 48,
+    "title": "A disputed reply on a flagged channel",
+    "question": "Did Workstation48 receive reply B48 revision 4 in exchange X48?",
+    "steps": [
+      [
+        "Q3",
+        0,
+        "yes",
+        "Gateway record X48 shows a reply from Relay48 to Workstation48 at 08:57 with the same length as B48 revision 4.",
+        "Relay48",
+        "Workstation48",
+        "X48"
+      ],
+      [
+        "Q82",
+        1,
+        "yes",
+        "The receiving device independently records X48 from Relay48 at 08:57. Its verified device signature, clock and event definition establish an incoming exchange and agree with the gateway.",
+        "Relay48",
+        "Workstation48",
+        "X48"
+      ],
+      [
+        "received",
+        2,
+        "unknown",
+        "The receiver retained only a byte count for X48. The relay catalog lists two distinct replies of that length, and its export omits the delivered version and digest.",
+        "B48 revision 4",
+        "Workstation48",
+        "X48"
+      ]
+    ],
+    "gap": "The exchange alone cannot establish remote control, use of a particular reply or the identity of the sender."
+  },
+  {
+    "rank": 49,
+    "title": "A restricted attachment sent to a review group",
+    "question": "Does packet P49 establish whether restricted table version 6 reached each address on the M49 expansion list?",
+    "steps": [
+      [
+        "Q5",
+        0,
+        "yes",
+        "Mailbox ledger J49 records delivery of group message M49 to Box49A at 08:49.",
+        "M49",
+        "Box49A"
+      ],
+      [
+        "part",
+        1,
+        "yes",
+        "The authenticated delivered copy of M49 revision 1 in Box49A contains attachment T49.",
+        "Box49A",
+        "M49",
+        "revision 1",
+        "T49"
+      ],
+      [
+        "bytes",
+        2,
+        "yes",
+        "Independent records from the mailbox archive and restricted table register agree on the size and SHA-256 digest of T49 and retained table version 6.",
+        "T49"
+      ],
+      [
+        "inventory",
+        1,
+        "unknown",
+        "The signed expansion list for M49 contains Box49A, Box49B and Box49C only. Delivery traces show receipt of table version 6 at Box49A, final rejection before delivery at Box49B and only a queue receipt for Box49C.",
+        "review group M49",
+        "distinct addresses at expansion",
+        "delivery of table version 6",
+        "expansion list and recipient traces"
+      ],
+      [
+        "sufficiency",
+        4,
+        "no",
+        "The complete index of evidence packet P49 includes the Box49A and Box49B findings but only the queue receipt for Box49C. That fails the requirement for a known delivery result for each recipient.",
+        "P49",
+        "Box49A, Box49B and Box49C",
+        "supported delivery or exclusion per recipient"
+      ]
+    ],
+    "gap": "Delivery to Box49C remains unknown. The list shows the addresses used. It does not establish the intended recipients, who opened the table or whether distribution was authorized."
+  },
+  {
+    "rank": 50,
+    "title": "An external report request under a senior account",
+    "question": "Did the report service rely on senior export grant G50 for request R50?",
+    "steps": [
+      [
+        "Q6",
+        0,
+        "yes",
+        "Reports50 intake record R50 shows the service handling a request from the senior analyst account at 09:25.",
+        "Reports50",
+        "R50"
+      ],
+      [
+        "content",
+        1,
+        "yes",
+        "The preserved R50 body specifies uploading restricted forecast F50 revision 8 and gives its registered digest. The destination register confirms the named folder is external.",
+        "F50 revision 8"
+      ],
+      [
+        "approval",
+        2,
+        "unknown",
+        "The approval index points to an exception for forecast work, but its missing annex defines the covered destinations. The index alone cannot resolve R50.",
+        "external upload of F50 revision 8 under R50",
+        "forecast exception register"
+      ],
+      [
+        "grant-used",
+        1,
+        "no",
+        "The verified decision record for R50 on F50 revision 8 identifies the project grant as its sole basis. It explicitly records G50 as ineligible for this destination.",
+        "G50",
+        "R50",
+        "F50 revision 8"
+      ]
+    ],
+    "gap": "The decision leaves transfer, control of the account, intent and the scope of the exception unresolved. Core gap: no dedicated question tests whether someone used remembered forecast information."
+  },
+  {
+    "rank": 51,
+    "title": "A large media transfer during working hours",
+    "question": "Did permit P51 cover the observed media stream from Lab51 to Screen51 at 09:10?",
+    "steps": [
+      [
+        "Q3",
+        0,
+        "yes",
+        "Network accounting entry N51 records an unusually large stream from Lab51 to Screen51 at 09:10 during a media review.",
+        "Lab51",
+        "Screen51",
+        "N51"
+      ],
+      [
+        "Q82",
+        1,
+        "yes",
+        "Screen51 independently logged receipt of stream N51 from Lab51. The signed local record passes its clock check and identifies active playback of review reel V51, consistent with the source record.",
+        "Lab51",
+        "Screen51",
+        "N51"
+      ],
+      [
+        "approval",
+        2,
+        "yes",
+        "The signed event register lists permit P51 for Lab51 streaming V51 to Screen51 from 09:00 to 09:30. The observed stream falls within its audience and bandwidth limits.",
+        "Lab51 streaming reel V51 to Screen51 at 09:10",
+        "P51"
+      ]
+    ],
+    "gap": "The permit covers this stream only. It gives no basis to classify other traffic or identify individual viewers."
+  },
+  {
+    "rank": 52,
+    "title": "A disputed form linked from a travel notice",
+    "question": "Did the travel service accept a profile submission during interaction I52?",
+    "steps": [
+      [
+        "Q5",
+        0,
+        "yes",
+        "Receipt J52 records travel notice M52 with link L52 delivered to DeskMail52 at 08:27.",
+        "M52",
+        "DeskMail52"
+      ],
+      [
+        "interaction",
+        1,
+        "yes",
+        "The client gesture log ties a user click on L52 in M52 to request R52. The browser journal assigns the automated preview a different request identifier.",
+        "M52",
+        "L52",
+        "R52"
+      ],
+      [
+        "relation",
+        1,
+        "yes",
+        "The authenticated client record and independent service arrival log agree on a unique navigation reference, request R52 and destination. They map that visit to travel interaction I52 at 08:29.",
+        "R52",
+        "I52",
+        "request opened interaction",
+        "unique navigation reference and destination"
+      ],
+      [
+        "submitted",
+        3,
+        "no",
+        "Travel52's complete history for I52 records one profile submission rejected at validation and closure without acceptance. The service accounts for all submission attempts in this interaction.",
+        "I52",
+        "Travel52",
+        "profile submission"
+      ]
+    ],
+    "gap": "The click and rejection say nothing about collection elsewhere. Interception, exploitation and persistent access were not assessed."
+  },
+  {
+    "rank": 53,
+    "title": "A forwarded staff message under a delegated account",
+    "question": "Did external mailbox E53 receive staff message M53 revision 2 in forwarding attempt F53?",
+    "steps": [
+      [
+        "Q1",
+        0,
+        "yes",
+        "Identity ledger A53 shows delegate account D53 signing in at 08:42 and opening session S53.",
+        "D53",
+        "sign-in A53"
+      ],
+      [
+        "controller",
+        1,
+        "unknown",
+        "The access record identifies a shared workstation. The duty roster lists two eligible delegates without an independent record of who controlled S53."
+      ],
+      [
+        "mail-rule",
+        2,
+        "yes",
+        "The mailbox audit records creation of forwarding rule R53 revision 1 at 08:45 under S53. The identity and mailbox ledgers use the same unique session identifier and show the change within its lifetime.",
+        "S53"
+      ],
+      [
+        "rule-match",
+        3,
+        "yes",
+        "A signed evaluation names active R53 revision 1 as the match for M53 revision 2. Queue receipt F53 carries that evaluation reference and names E53 as the destination.",
+        "R53 revision 1",
+        "M53 revision 2",
+        "E53"
+      ],
+      [
+        "received",
+        4,
+        "no",
+        "The complete F53 trace and destination refusal agree that E53 rejected M53 revision 2 before accepting any content. The terminal record closes F53 with no retries.",
+        "M53 revision 2",
+        "E53",
+        "F53"
+      ]
+    ],
+    "gap": "Other attempts, the rule creator’s identity and authority for the change remain open."
+  },
+  {
+    "rank": 54,
+    "title": "Application data found in a diagnostic archive",
+    "question": "Did the response to request R54 supply the record stored as diagnostic entry D54?",
+    "steps": [
+      [
+        "Q6",
+        0,
+        "yes",
+        "Cloud case service Case54 records handling request R54 for case C54 at 09:14 in journal J54.",
+        "Case54",
+        "R54"
+      ],
+      [
+        "Q85",
+        1,
+        "yes",
+        "The signed original J54 passes integrity and clock checks. Its event definition and the transaction index agree that Case54 handled R54 under review context V54.",
+        "Case54",
+        "R54"
+      ],
+      [
+        "effective",
+        2,
+        "yes",
+        "The verified historical policy evaluation for R54 includes all inherited and local controls and grants V54 read access to C54 version 11 at 09:14.",
+        "C54 version 11",
+        "V54",
+        "read permitted",
+        "09:14 UTC"
+      ],
+      [
+        "read",
+        3,
+        "yes",
+        "The cloud record store logs a completed read of C54 version 11 for V54 under R54. Its response receipt records digest H54 and a unique response reference Z54.",
+        "C54 version 11",
+        "V54"
+      ],
+      [
+        "relation",
+        4,
+        "yes",
+        "The independently signed archive intake record attributes D54 to response Z54 at 09:15 and verifies digest H54. The service receipt confirms Z54 was issued only for R54, distinguishing other reads of the same version.",
+        "R54",
+        "D54",
+        "response supplied archive entry",
+        "unique response reference and digest"
+      ]
+    ],
+    "gap": "The copy is established. The evidence leaves open whether collection was authorized, whether a defect was involved and whether anyone retrieved the archive."
+  },
+  {
+    "rank": 55,
+    "title": "A threat message and a reported link visit",
+    "question": "Did a person initiate request R55 through link L55 in demand M55?",
+    "steps": [
+      [
+        "Q5",
+        0,
+        "yes",
+        "Mailbox receipt J55 records a demand threatening release of records delivered as M55 to Claims55 at 09:20. The retained message identifies link L55.",
+        "M55",
+        "Claims55"
+      ],
+      [
+        "Q1",
+        1,
+        "yes",
+        "Identity record A55 shows the mailbox account signing in at 09:22, close to the reported link visit.",
+        "Claims55",
+        "sign-in A55"
+      ],
+      [
+        "controller",
+        2,
+        "unknown",
+        "The identity receipt identifies an account and registered device. The shared desk roster cannot identify who controlled the session at 09:22."
+      ],
+      [
+        "interaction",
+        1,
+        "no",
+        "The preview service’s signed job journal maps L55 in M55 to automated fetch R55. The independent destination receipt carries the same unique preview request reference.",
+        "M55",
+        "L55",
+        "R55"
+      ]
+    ],
+    "gap": "The finding excludes a human initiator for R55 only. Other visits, credential misuse and the sender’s claim to hold records remain unverified."
+  },
+  {
+    "rank": 56,
+    "title": "An input recorder or a shortcut helper",
+    "question": "Did helper H56 version 3 retain ordinary typing outside the accessibility test pane on Kiosk56?",
+    "steps": [
+      [
+        "Q7",
+        0,
+        "yes",
+        "Kiosk56 inventory I56 lists helper H56 version 3 at 08:50 during the accessibility trial.",
+        "H56 version 3",
+        "Kiosk56"
+      ],
+      [
+        "Q86",
+        1,
+        "yes",
+        "The device signature on I56 verifies against the kiosk register. The local storage snapshot confirms its digest and the inventory schema identifies an installed file.",
+        "H56 version 3",
+        "Kiosk56"
+      ],
+      [
+        "use",
+        2,
+        "yes",
+        "The independent runtime audit records process P56 on Kiosk56 loading the exact H56 version 3 digest successfully at 08:53.",
+        "H56 version 3",
+        "Kiosk56",
+        "P56",
+        "load helper"
+      ],
+      [
+        "behavior",
+        3,
+        "unknown",
+        "The trial monitor attributes input events to H56 but retains neither the active pane nor a record of stored input. The counts are also compatible with the approved shortcut helper.",
+        "H56 version 3",
+        "Kiosk56",
+        "retention of ordinary typing outside the trial pane",
+        "approved shortcut handling inside the pane"
+      ]
+    ],
+    "gap": "Input counts cannot resolve retention. The separate reports of network scanning, remote control and persistent access were not tested."
+  },
+  {
+    "rank": 57,
+    "title": "A collection disappeared and returned",
+    "question": "Did collection C57 enter a deleted state between 08:00 and 10:00 despite appearing in both endpoint snapshots?",
+    "steps": [
+      [
+        "Q2",
+        0,
+        "yes",
+        "Host journal H57 records catalog worker process P57 running on Node57 at 08:58.",
+        "Node57",
+        "P57"
+      ],
+      [
+        "Q6",
+        1,
+        "yes",
+        "The worker trace names request R57, and the catalog service logs handling that request for collection C57 at 08:59.",
+        "Catalog57",
+        "R57"
+      ],
+      [
+        "commit",
+        2,
+        "yes",
+        "The authoritative catalog journal ties R57 to a committed deletion of C57 at revision 18 at 09:00.",
+        "R57",
+        "C57",
+        "deletion revision 18"
+      ],
+      [
+        "history",
+        3,
+        "yes",
+        "The ordered lifecycle register shows C57 active at revision 17, deleted at 18 and restored at 19 by 09:24. The active snapshots at 08:00 and 10:00 are consistent with that intervening deletion.",
+        "C57",
+        "collection lifecycle",
+        "entry into deleted state",
+        "catalog lifecycle register"
+      ]
+    ],
+    "gap": "The register proves logical deletion. It does not establish physical destruction, malicious intent or completeness of the restored contents."
+  },
+  {
+    "rank": 58,
+    "title": "A recovery copy for a file named in a demand",
+    "question": "Does recovery copy B58 contain a readable instance of ledger version 12 referenced in demand M58?",
+    "steps": [
+      [
+        "Q5",
+        0,
+        "yes",
+        "Mail receipt J58 places demand M58 in Accounts58 at 08:37. The message claims a ledger was destroyed and names export reference E58.",
+        "M58",
+        "Accounts58"
+      ],
+      [
+        "relation",
+        1,
+        "yes",
+        "The authenticated delivered text and independent export register agree on E58 and the edition fingerprint. The register maps that pair uniquely to ledger L58 version 12.",
+        "M58",
+        "L58 version 12",
+        "message references edition",
+        "export reference and edition fingerprint"
+      ],
+      [
+        "relation",
+        2,
+        "yes",
+        "The independent backup catalog and export manifest bind copy B58 to ledger L58 by its permanent object identifier and archive location. The catalog describes only the ledger, without an edition.",
+        "L58",
+        "B58",
+        "backup of same ledger",
+        "permanent object identifier and archive location"
+      ],
+      [
+        "recoverable",
+        3,
+        "no",
+        "An independent read test at 09:20 succeeds for B58, but its only ledger has the verified digest of version 11. The complete copy inventory excludes version 12.",
+        "L58 version 12",
+        "B58",
+        "readable ledger matching version 12 digest"
+      ]
+    ],
+    "gap": "Other recovery copies remain untested. The reference in the demand does not prove possession, destruction, encryption or a link to a phishing event."
+  },
+  {
+    "rank": 59,
+    "title": "A revised distribution request sent by email",
+    "question": "Did request T59 revision 4 reach the completed mailing stage during the review window?",
+    "steps": [
+      [
+        "Q5",
+        0,
+        "yes",
+        "Mail journal J59 records request T59 revision 4 delivered as message M59 to the publications mailbox at 09:03.",
+        "M59",
+        "Publications59"
+      ],
+      [
+        "difference",
+        1,
+        "yes",
+        "The signed approval copy of T59 revision 3 and authenticated delivered revision 4 use the same audience field. Revision 4 adds the external subscribers group.",
+        "T59 revision 3",
+        "T59 revision 4",
+        "recipient groups"
+      ],
+      [
+        "confirmation",
+        1,
+        "unknown",
+        "The editor’s separate confirmation receipt refers only to T59 revision 3. The reply supporting revision 4 came through the disputed thread.",
+        "Editor59",
+        "T59",
+        "revision 4"
+      ],
+      [
+        "stage",
+        1,
+        "yes",
+        "The publishing register records completion of the mailing stage for T59 revision 4 at 09:18. Its stage definition requires dispatch of the entire job and does not certify recipient acceptance.",
+        "T59",
+        "revision 4",
+        "mailing completed",
+        "publishing register"
+      ]
+    ],
+    "gap": "Dispatch does not establish delivery to individual subscribers. The editor’s approval of the changed audience remains unverified."
+  },
+  {
+    "rank": 60,
+    "title": "Intermittent failures after scheduled maintenance",
+    "question": "Can the north booking desks’ first 15 minutes of sustained recovery after the 08:30 rise in timeouts be identified by 10:00?",
+    "steps": [
+      [
+        "Q4",
+        0,
+        "yes",
+        "Cloud control journal O60 records a maintenance change on booking pool P60 in tenant T60 at 08:30.",
+        "T60",
+        "P60",
+        "O60"
+      ],
+      [
+        "production",
+        1,
+        "yes",
+        "The signed service inventory effective at 08:30 lists P60 as the production pool serving the north booking desks."
+      ],
+      [
+        "Q6",
+        1,
+        "yes",
+        "The Booking60 service trace records request R60 from a north desk handled by P60 at 08:32 with a timeout.",
+        "Booking60",
+        "R60"
+      ],
+      [
+        "service-effect",
+        3,
+        "yes",
+        "Verified north desk counters show 1 timeout per 300 attempts from 08:15 to 08:30 and 30 per 300 from 08:30 to 08:45. Both use the same timeout definition and desk roster.",
+        "Booking60",
+        "north desks",
+        "timeout rate",
+        "08:15 to 08:30 UTC"
+      ],
+      [
+        "recovery",
+        4,
+        "no",
+        "The prespecified follow-up requires at most 1% timeouts in every five-minute bin from 08:45 to 09:15. The verified 08:50 to 08:55 bin has 4 timeouts in 100 attempts.",
+        "Booking60",
+        "north desks",
+        "timeout rate",
+        "at most 1 percent per five minutes",
+        "08:45 to 09:15 UTC"
+      ],
+      [
+        "stable",
+        4,
+        "yes",
+        "All three verified five-minute bins from 08:30 to 08:45 exceed 1% timeouts, followed by 0%, 4%, 1%, 0% and 1% in consecutive bins of 100 north desk attempts. The first three consecutive bins at or below 1% run from 08:55 to 09:10.",
+        "Booking60",
+        "timeout rate",
+        "north desks",
+        "08:15 to 08:30 UTC",
+        "at most 1 percent per five-minute bin",
+        "15 minutes"
+      ]
+    ],
+    "gap": "The 08:50 spike rules out recovery throughout the longer follow-up period. The timing does not establish that maintenance caused the rise in timeouts."
+  },
+  {
+    "rank": 61,
+    "title": "Flagged comment on the public notice board",
+    "question": "Did the browser execute the flagged part of comment C14 in the page returned for view V28?",
+    "steps": [
+      [
+        "Q6",
+        0,
+        "yes",
+        "Board journal B12 records Notice Board handling view V28 at 08:11 for the public edition.",
+        "Notice Board",
+        "V28"
+      ],
+      [
+        "Q85",
+        1,
+        "yes",
+        "The signed original of B12 matches its collection receipt. The event dictionary identifies the final page response, distinct from the editor preview.",
+        "Notice Board",
+        "V28"
+      ],
+      [
+        "Q190",
+        2,
+        "yes",
+        "The inclusion test requires the flagged passage in the completed response. The response manifest in B12 identifies that exact passage from C14 in the page body and rules out a replacement notice.",
+        "Notice Board",
+        "V28"
+      ],
+      [
+        "Q279",
+        3,
+        "yes",
+        "Scope sheet S14 covers 08:00–10:00 and includes Notice Board view V28 on display D4. The view ledger separates editor preview V27, and other displays remain unassessed.",
+        "Notice Board",
+        "V28"
+      ],
+      [
+        "Q345",
+        4,
+        "no",
+        "The independently signed browser trace for D4 matches B12 by page digest, navigation and time. Its complete rendering record for V28 shows the flagged passage only as inert text through page close and excludes execution of that passage.",
+        "Notice Board",
+        "V28"
+      ]
+    ],
+    "gap": "The result applies to one rendering of C14. Other viewers, other versions and the origin of the comment remain unexamined."
+  },
+  {
+    "rank": 62,
+    "title": "Invoice attachment and missing draft records",
+    "question": "Did the delivered invoice component remove live drafts from Cedar Desk during the observed run?",
+    "steps": [
+      [
+        "Q5",
+        0,
+        "yes",
+        "Mail receipt M18 records delivery of invoice message Pine-8 to the Orders mailbox at 08:05.",
+        "Pine-8",
+        "Orders"
+      ],
+      [
+        "part",
+        1,
+        "yes",
+        "The authenticated inventory of delivered revision R2 lists invoice component A4 in Orders.",
+        "Orders",
+        "Pine-8",
+        "R2",
+        "A4"
+      ],
+      [
+        "bytes",
+        2,
+        "yes",
+        "The mail archive and independent Cedar Desk collection receipts report identical sizes and SHA-256 digests for A4 and retained file F4 version 2.",
+        "A4"
+      ],
+      [
+        "use",
+        3,
+        "yes",
+        "A separate system loader record ties the digest of F4 version 2 to a completed load by process P16 on Cedar Desk at 08:13.",
+        "F4 version 2",
+        "Cedar Desk",
+        "P16",
+        "load"
+      ],
+      [
+        "behavior",
+        4,
+        "yes",
+        "The component trace assigns removal transaction D84 to F4 version 2 in P16. The independent draft ledger confirms D84 removed two live drafts, both outside the expired scratch files covered by routine cleanup.",
+        "F4 version 2",
+        "Cedar Desk",
+        "removal of live drafts",
+        "expired scratch file cleanup"
+      ]
+    ],
+    "gap": "The evidence does not establish who initiated the run, whether the drafts have recovery copies or whether the reported communications, downloads or persistent access occurred."
+  },
+  {
+    "rank": 63,
+    "title": "A local copy of the archived roster",
+    "question": "Did process P39 on Elm Station copy the contents of roster revision R6 into bundle B9?",
+    "steps": [
+      [
+        "Q2",
+        0,
+        "yes",
+        "Elm Station execution record E90 identifies process P39 running at 08:32 under boot B2.",
+        "Elm Station",
+        "P39"
+      ],
+      [
+        "Q156",
+        1,
+        "yes",
+        "The original host journal passes its integrity check against collection receipt J90. Its lifecycle fields identify a running process in boot B2 and distinguish an earlier use of the process number.",
+        "Elm Station",
+        "P39"
+      ],
+      [
+        "Q214",
+        2,
+        "yes",
+        "The test for local collection requires P39 to write a nonempty bundle. E90 records completion of a 46,218-byte write to B9, ruling out an empty catalog entry.",
+        "Elm Station",
+        "P39"
+      ],
+      [
+        "Q268",
+        3,
+        "yes",
+        "The 08:00–10:00 scope record pairs Elm Station and P39 in boot B2 with bundle B9. The boot ledger excludes the prior process instance and marks activity on peer systems unresolved.",
+        "Elm Station",
+        "P39"
+      ],
+      [
+        "Q348",
+        4,
+        "yes",
+        "The verified host trace binds P39's completed read of R6 and subsequent B9 write to one copy transaction at 08:33. An independent archive comparison verifies the full R6 bytes inside that output, excluding a filename-only index.",
+        "Elm Station",
+        "P39"
+      ]
+    ],
+    "gap": "A local copy establishes neither an external transfer nor the purpose or approval of this collection."
+  },
+  {
+    "rank": 64,
+    "title": "Recovery of the ledger named in a demand",
+    "question": "Does the designated recovery copy Vault-3 contain a readable copy of the disputed ledger revision L19?",
+    "steps": [
+      [
+        "Q5",
+        0,
+        "yes",
+        "Receipt T40 records delivery of demand note D17 to Accounts at 09:02. The note identifies a ledger and claims its loss.",
+        "D17",
+        "Accounts"
+      ],
+      [
+        "relation",
+        1,
+        "yes",
+        "The signed D17 archive and a separately maintained ledger catalog agree on the unique book number, revision L19 and full digest quoted in the note. The identifiers distinguish this edition from L18.",
+        "D17 reference",
+        "ledger L19",
+        "identifies edition",
+        "book number, revision and digest"
+      ],
+      [
+        "recoverable",
+        2,
+        "no",
+        "The independent 09:24 read test covers the complete verified Vault-3 copy. Its only ledger opens as L18 and fails the L19 version and byte comparison.",
+        "ledger L19",
+        "Vault-3",
+        "readable byte match for L19"
+      ]
+    ],
+    "gap": "Other copies and the live ledger are untested. The demand does not establish destruction, encryption or the sender's responsibility."
+  },
+  {
+    "rank": 65,
+    "title": "Dispatch of the survey archive",
+    "question": "Did the outside exchange receive survey archive A22 revision 5 in transfer X25?",
+    "steps": [
+      [
+        "Q2",
+        0,
+        "yes",
+        "Workstation activity record H2 places process P25 on Finch Desk at 08:44 during the survey dispatch review.",
+        "Finch Desk",
+        "P25"
+      ],
+      [
+        "Q3",
+        1,
+        "yes",
+        "The workstation transfer journal records X25 from Finch Desk to Outside Exchange at 08:46 and identifies P25 as the local process.",
+        "Finch Desk",
+        "Outside Exchange",
+        "X25"
+      ],
+      [
+        "Q82",
+        2,
+        "yes",
+        "A separate exchange gateway receipt has a valid source signature and synchronized clock. Its connection fields confirm both endpoints and the unique X25 exchange at 08:46.",
+        "Finch Desk",
+        "Outside Exchange",
+        "X25"
+      ],
+      [
+        "received",
+        3,
+        "yes",
+        "The destination's signed storage receipt for X25 records successful receipt at Outside Exchange. Its byte count and strong digest match the independently cataloged A22 revision 5.",
+        "A22 revision 5",
+        "Outside Exchange",
+        "X25"
+      ]
+    ],
+    "gap": "Receipt alone does not identify a human operator, establish a policy breach or show that the receiving party opened the archive."
+  },
+  {
+    "rank": 66,
+    "title": "External forwarding from a delegated mailbox",
+    "question": "Did the external filing desk receive benefits summary B32 during the review window?",
+    "steps": [
+      [
+        "Q1",
+        0,
+        "yes",
+        "Identity ledger I66 records a successful sign-in by benefits-delegate at 08:16 that opened session S66.",
+        "benefits-delegate",
+        "sign-in opening S66"
+      ],
+      [
+        "controller",
+        1,
+        "unknown",
+        "The attendance sheet lists two delegates on duty. The session record identifies their shared account and terminal without distinguishing the operator."
+      ],
+      [
+        "mail-rule",
+        2,
+        "yes",
+        "The mailbox change log binds creation of rule F7 at 08:19 to the same unique session S66. Both systems define the field as the originating sign-in session.",
+        "S66"
+      ],
+      [
+        "approval",
+        3,
+        "no",
+        "The complete benefits exception register for this period covers F7's account only for internal filing. No entry covers forwarding benefits summaries to the external filing desk.",
+        "benefits-delegate forwarding benefits summaries externally under F7",
+        "benefits exception register"
+      ],
+      [
+        "delivery",
+        4,
+        "unknown",
+        "The queue lists summary B32 for the external filing desk under F7, but its final status is missing. The available destination records stop before the attempt.",
+        "benefits summary B32"
+      ]
+    ],
+    "gap": "Only the named exception was checked. The queue names F7 but does not show whether F7 triggered the attempt, whether B32 arrived or who controlled the account."
+  },
+  {
+    "rank": 67,
+    "title": "Equipment exception for a visiting scanner",
+    "question": "Did exception E12 cover use of scanner S9 on Intake Desk for the observed digitization job?",
+    "steps": [
+      [
+        "Q2",
+        0,
+        "yes",
+        "Intake Desk's device journal J55 records scan process P67 running a digitization job at 09:10.",
+        "Intake Desk",
+        "P67"
+      ],
+      [
+        "Q6",
+        1,
+        "yes",
+        "Intake application log A67 records handling job request J12 from P67. The job receipt names scanner serial S9, Intake Desk and exception E12.",
+        "Intake",
+        "J12"
+      ],
+      [
+        "approval",
+        2,
+        "no",
+        "The complete signed E12 equipment exception permits digitization at Intake Desk during the shift only with scanner serial S6. It explicitly excludes substitute devices, including S9.",
+        "S9 digitization at Intake Desk for J12",
+        "equipment exception E12"
+      ]
+    ],
+    "gap": "The exception's scope is resolved. Any separate equipment approvals, custody of S9 and the contents of the job remain unexamined."
+  },
+  {
+    "rank": 68,
+    "title": "Revised supplier payment instructions",
+    "question": "Did supplier Blue Lantern independently confirm revision 4 of instruction I81?",
+    "steps": [
+      [
+        "Q5",
+        0,
+        "yes",
+        "The payables delivery register records message M68 carrying revised instructions in mailbox AP-East at 08:43.",
+        "M68",
+        "AP-East"
+      ],
+      [
+        "difference",
+        1,
+        "yes",
+        "The authenticated contract archive and sealed M68 copy preserve revisions 3 and 4 of I81 in the same format. Their beneficiary fields differ while the invoice reference is unchanged.",
+        "I81 revision 3",
+        "I81 revision 4",
+        "beneficiary and invoice reference"
+      ],
+      [
+        "confirmation",
+        1,
+        "no",
+        "A 09:08 verification record from Blue Lantern's independently registered supplier portal identifies the authorized signatory. The signatory expressly disavows the full I81 revision 4 attached to that record.",
+        "Blue Lantern",
+        "I81",
+        "revision 4"
+      ]
+    ],
+    "gap": "The rejection does not establish who produced the revision, whether anyone acted on it or whether funds moved."
+  },
+  {
+    "rank": 69,
+    "title": "Passenger list on a missing field tablet",
+    "question": "Was a local copy of passenger list L31 revision 2 present on the missing tablet T8 during the review window?",
+    "steps": [
+      [
+        "Q7",
+        0,
+        "yes",
+        "Custody report C69 lists tablet T8 as missing throughout the window. Its device inventory row D13 records passenger list L31 revision 2 as locally stored at 08:26.",
+        "L31 revision 2",
+        "T8"
+      ],
+      [
+        "Q86",
+        1,
+        "yes",
+        "The signed device journal matches D13 and the custody register's hardware identifier for T8. The inventory schema defines the local flag as completed storage of file bytes, distinct from an online reference.",
+        "L31 revision 2",
+        "T8"
+      ],
+      [
+        "reconciled",
+        2,
+        "yes",
+        "A separate storage audit confirms the local L31 revision 2 digest on T8 at 08:26. The empty dashboard is a filtered copy of D13 that omits missing devices, so its blank result does not contradict the original.",
+        "local presence of L31 revision 2",
+        "D13, storage audit and dashboard",
+        "T8 during the review window"
+      ]
+    ],
+    "gap": "The custody report and local file evidence do not show who held the tablet, whether anyone viewed the list or why it was stored there. Core gap: no dedicated question tests who physically held the missing tablet."
+  },
+  {
+    "rank": 70,
+    "title": "A statement addressed to a retired branch mailbox",
+    "question": "Did the retired branch mailbox receive the December statement revision 3 in the attempt attributed to rule R70?",
+    "steps": [
+      [
+        "Q1",
+        0,
+        "yes",
+        "The directory audit records branch-clerk signing in at 08:04 and receiving session S70.",
+        "branch-clerk",
+        "sign-in opening S70"
+      ],
+      [
+        "mail-rule",
+        1,
+        "yes",
+        "The mail audit binds creation of forwarding rule R70 revision 1 at 08:06 to S70. The originating session field maps uniquely to this directory sign-in.",
+        "S70"
+      ],
+      [
+        "rule-match",
+        2,
+        "yes",
+        "The authenticated evaluation for statement message M70 identifies active R70 revision 1 and the retired branch mailbox. The queue record links that match to forwarding attempt T70 at 08:31.",
+        "R70 revision 1",
+        "M70",
+        "retired branch mailbox"
+      ],
+      [
+        "received",
+        3,
+        "no",
+        "The complete destination trace for T70 records final rejection before any content was accepted. Its matching sender manifest identifies December statement revision 3 and rules out another leg or retry in T70.",
+        "December statement revision 3",
+        "retired branch mailbox",
+        "T70"
+      ]
+    ],
+    "gap": "The trace excludes receipt in this attempt only. The intended routing policy, other messages and any separate deliveries remain untested."
+  },
+  {
+    "rank": 71,
+    "title": "Clustered sign-in failures and a bulk rewrite",
+    "question": "Did bulk rewrite W71 belong to session S19, the successful sign-in under review after the failures?",
+    "steps": [
+      [
+        "Q1",
+        0,
+        "yes",
+        "Directory ledger D71 records the records-desk account opening session S19 at 08:58. The same ledger lists sixteen rejected sign-ins for that account between 08:50 and 08:57.",
+        "records-desk",
+        "successful sign-in opening S19"
+      ],
+      [
+        "Q155",
+        1,
+        "yes",
+        "D71 matches the signed directory export and its verified clock. The event type and unique session field distinguish the successful sign-in from the rejected attempts.",
+        "records-desk",
+        "successful sign-in opening S19"
+      ],
+      [
+        "session-action",
+        2,
+        "no",
+        "The independent storage journal for W71 and directory transaction ledger both bind the 09:03 rewrite to a different active session, S12. Their unique transaction reference excludes S19 despite the shared account.",
+        "S19",
+        "W71",
+        "Records Store"
+      ]
+    ],
+    "gap": "The failed sign-ins do not identify a common actor. The purpose of W71, the condition of the rewritten files and any connection to a ransom demand remain open."
+  },
+  {
+    "rank": 72,
+    "title": "Document conversion failures and a reported memory fault",
+    "question": "Did the reported memory fault contribute to the increase in failed conversions on the east worker pool?",
+    "steps": [
+      [
+        "Q6",
+        0,
+        "yes",
+        "Format Desk journal J72 records the east worker pool handling conversion request C72 at 08:42. A diagnostic report flags a memory fault in the same pool.",
+        "Format Desk",
+        "C72"
+      ],
+      [
+        "service-effect",
+        1,
+        "yes",
+        "Validated completion counters for the same east workers show 2 failures in 200 conversions during 08:10–08:30 and 29 in 200 during 08:30–08:50. Both intervals count one final outcome per job.",
+        "Format Desk",
+        "east workers",
+        "failed conversions per 200 jobs",
+        "08:10–08:30"
+      ],
+      [
+        "comparison",
+        2,
+        "yes",
+        "The matched job audit uses the same format mix, windows and final-outcome rule on each pool. Failures rose by 27 per 200 jobs in the east and by 1 per 200 in the west.",
+        "east and west worker pools",
+        "change in failed conversions",
+        "failures per 200 jobs",
+        "08:10–08:30",
+        "matched format mix and equal 20-minute intervals"
+      ],
+      [
+        "contribution",
+        2,
+        "unknown",
+        "The fault report lacks worker and job identifiers, so it cannot tie a fault to a failed conversion before completion. Capacity records also show queue saturation, and the job audit cannot distinguish these explanations.",
+        "east workers",
+        "increase in failed conversions",
+        "reported memory fault",
+        "queue saturation",
+        "worker and job match with fault preceding failed completion"
+      ]
+    ],
+    "gap": "The observed rate change does not establish the type or cause of the fault, successful exploitation or the time of sustained recovery."
+  },
+  {
+    "rank": 73,
+    "title": "A demand citing an exposed planning file",
+    "question": "Does the sample cited in demand D73 match the planning file version read through the guest share?",
+    "steps": [
+      [
+        "effective",
+        0,
+        "yes",
+        "The verified 08:37 access evaluation for the Planning share resolves inherited rules, local permissions and exceptions. It confirms that guest context G73 had read access to plan P8 revision 6.",
+        "plan P8 revision 6",
+        "guest G73 on Planning",
+        "read allowed",
+        "08:37 UTC"
+      ],
+      [
+        "read",
+        1,
+        "yes",
+        "The cloud storage service records completed read R73 of P8 revision 6 by guest G73 through Planning at 08:37 and identifies the exact object digest.",
+        "plan P8 revision 6",
+        "guest G73 on Planning"
+      ],
+      [
+        "relation",
+        2,
+        "no",
+        "The independently archived full sample attached to D73 has a verified digest and edition mark matching P8 revision 4. Both differ from the version identified by the signed R73 record.",
+        "D73 sample",
+        "R73 object",
+        "same complete file version",
+        "edition mark and full digest"
+      ]
+    ],
+    "gap": "The sample's source remains unknown. The records do not establish that the guest setting violated policy or that the sender controlled G73."
+  },
+  {
+    "rank": 74,
+    "title": "An out-of-catalog document request",
+    "question": "Was staff document D74 revision 2 read in the cloud storage context for public catalog request C74?",
+    "steps": [
+      [
+        "Q6",
+        0,
+        "yes",
+        "Catalog log L74 records Public Shelf handling document request C74 at 09:15. The index flags a potential mismatch between the public entry and the staff collection.",
+        "Public Shelf",
+        "C74"
+      ],
+      [
+        "Q85",
+        1,
+        "yes",
+        "The sealed L74 export agrees with the signed application journal. The event definition and routing receipt identify an actual request handled by Public Shelf and a unique cloud storage context K74.",
+        "Public Shelf",
+        "C74"
+      ],
+      [
+        "effective",
+        2,
+        "unknown",
+        "The historical policy archive for K74 lacks the staff collection's inherited settings at 09:15. The current catalog policy cannot establish the effective permission then.",
+        "D74 revision 2",
+        "C74 storage context K74",
+        "read permitted",
+        "09:15 UTC"
+      ],
+      [
+        "read",
+        3,
+        "yes",
+        "A separate storage completion record identifies D74 revision 2, context K74 and unique request C74 at 09:15. The completed byte read is distinct from looking up the document name.",
+        "D74 revision 2",
+        "C74 storage context K74"
+      ]
+    ],
+    "gap": "The storage read does not resolve the routing mechanism, the policy in effect or whether the requester received any document bytes."
+  },
+  {
+    "rank": 75,
+    "title": "A document invitation and a disputed recovery change",
+    "question": "Did request W75 commit the proposed change from seven recovery copies to one for the Studio library?",
+    "steps": [
+      [
+        "Q5",
+        0,
+        "yes",
+        "Mailbox receipt B75 records invitation M75 delivered to Studio Lead at 08:18.",
+        "M75",
+        "Studio Lead"
+      ],
+      [
+        "interaction",
+        1,
+        "no",
+        "The mail preview service's signed fetch receipt and the client audit bind request V75 for link L2 in M75 to an automated preview. The receipt excludes a human gesture for V75.",
+        "M75",
+        "L2",
+        "V75"
+      ],
+      [
+        "Q1",
+        1,
+        "yes",
+        "The directory audit records the Studio Lead account signing in at 08:36 and opening session S75. The record contains no link to the invitation.",
+        "Studio Lead",
+        "sign-in opening S75"
+      ],
+      [
+        "Q150",
+        3,
+        "yes",
+        "A separate identity broker's signed receipt confirms the same unique sign-in transaction, account and session at 08:36. Its event definition identifies successful authentication.",
+        "Studio Lead",
+        "sign-in opening S75"
+      ],
+      [
+        "session-action",
+        4,
+        "yes",
+        "The library service audit and identity session ledger agree that unique transaction W75 came from S75 at 08:45 while the session was active.",
+        "S75",
+        "W75",
+        "Library Service"
+      ],
+      [
+        "commit",
+        5,
+        "unknown",
+        "The library queue acknowledges W75's proposed reduction from seven copies to one. The final change journal has a gap covering the decision and neither commit nor rejection is recorded elsewhere.",
+        "W75",
+        "Studio library",
+        "reduce recovery copies from seven to one"
+      ]
+    ],
+    "gap": "The preview resolves one request only. Other interactions, control of S75, credential loss and any damage to library data remain unresolved."
+  },
+  {
+    "rank": 76,
+    "title": "Input monitoring on a shared reception terminal",
+    "question": "Did the loaded accessibility component record typed text outside its own panel during the observed session?",
+    "steps": [
+      [
+        "Q7",
+        0,
+        "yes",
+        "Reception terminal T76's software inventory F76 records assistance component A76 version 8 present at 08:55.",
+        "A76 version 8",
+        "T76"
+      ],
+      [
+        "Q86",
+        1,
+        "yes",
+        "The signed original of F76 matches the acquisition receipt and device serial for T76. The inventory digest identifies an installed local file, separate from the update catalog.",
+        "A76 version 8",
+        "T76"
+      ],
+      [
+        "use",
+        2,
+        "yes",
+        "An independent runtime receipt identifies the exact digest of A76 version 8 and records process P76 completing its load on T76 at 09:01.",
+        "A76 version 8",
+        "T76",
+        "P76",
+        "load"
+      ],
+      [
+        "behavior",
+        3,
+        "no",
+        "The complete privacy audit for this run from 09:01 to 09:17 records only panel shortcut counts for A76. Its source and output classifications exclude collection of typed text from other applications for the whole run.",
+        "A76 version 8",
+        "T76",
+        "recording typed text outside the panel",
+        "counting panel shortcuts"
+      ]
+    ],
+    "gap": "Only the observed component and run were assessed. The result does not explain the disputed sign-in, establish how account access arose or address other software."
+  },
+  {
+    "rank": 77,
+    "title": "Temporary administrator rights and a payroll export",
+    "question": "Did the payroll service rely on temporary administrator grant G77 to authorize export E77?",
+    "steps": [
+      [
+        "Q1",
+        0,
+        "yes",
+        "Identity register I77 records a successful sign-in by payroll-review at 08:21 and issuance of session S77.",
+        "payroll-review",
+        "sign-in opening S77"
+      ],
+      [
+        "Q4",
+        1,
+        "yes",
+        "Cloud audit A77 records tenant Orchard activating grant G77 on Payroll Archive at 08:24 for payroll-review. The operation is recorded as change C77.",
+        "Orchard",
+        "Payroll Archive",
+        "C77"
+      ],
+      [
+        "Q6",
+        2,
+        "yes",
+        "The payroll application journal records handling export E77 for Payroll Archive at 08:31 under the same account. Its reference to decision D77 distinguishes the request from an earlier export.",
+        "Payroll Service",
+        "E77"
+      ],
+      [
+        "grant-used",
+        3,
+        "no",
+        "The signed authorization decision D77 lists the complete set of grants relied on for E77 against Payroll Archive. It names standing reporting grant G12 alone and explicitly marks G77 unused.",
+        "G77",
+        "E77",
+        "Payroll Archive"
+      ]
+    ],
+    "gap": "This decision does not identify who controlled the account, whether the export was approved or whether any exported material reached a destination."
+  },
+  {
+    "rank": 78,
+    "title": "A quarantined attachment amid multiple alerts",
+    "question": "Did process P78 on Ash Desk load the attachment delivered to the Rota mailbox?",
+    "steps": [
+      [
+        "Q5",
+        0,
+        "yes",
+        "The delivery log records message M78 arriving in the Rota mailbox at 08:09 alongside the day's staffing notices.",
+        "M78",
+        "Rota"
+      ],
+      [
+        "part",
+        1,
+        "yes",
+        "The signed mailbox archive of delivered revision 3 lists part A78. The earlier sender copy is outside this comparison.",
+        "Rota",
+        "M78",
+        "revision 3",
+        "A78"
+      ],
+      [
+        "bytes",
+        2,
+        "yes",
+        "Independent mailbox and endpoint receipts report identical length and SHA-256 digest for A78 and retained file F78 revision 1 on Ash Desk.",
+        "A78"
+      ],
+      [
+        "use",
+        3,
+        "no",
+        "The authoritative load history for P78 on Ash Desk covers the entire interval. It records the sole request for F78 revision 1 blocked by quarantine before completion and excludes a successful load.",
+        "F78 revision 1",
+        "Ash Desk",
+        "P78",
+        "load"
+      ]
+    ],
+    "gap": "Other processes and files were not assessed. The blocked request does not resolve the separate reports of downloads, monitoring, control changes, communications or data transfer."
+  },
+  {
+    "rank": 79,
+    "title": "An invitation and an unexplained support connection",
+    "question": "Did opening the delivered invitation in interaction I79 initiate support connection C79?",
+    "steps": [
+      [
+        "Q5",
+        0,
+        "yes",
+        "The mail system records invitation M79 delivered to the Workshop mailbox at 09:02 in receipt R79.",
+        "M79",
+        "Workshop"
+      ],
+      [
+        "relation",
+        1,
+        "yes",
+        "The authenticated mailbox copy and a separate client journal agree on M79's unique revision identifier, part digest and mailbox. The client records that exact invitation opened during I79 at 09:06.",
+        "M79 delivered invitation",
+        "I79",
+        "opened in interaction",
+        "revision identifier, part digest and mailbox"
+      ],
+      [
+        "relation",
+        2,
+        "unknown",
+        "The network journal records support connection C79 from the same workstation at 09:07, but lacks an originating operation reference. A scheduled support visit overlaps, and the matching times cannot link C79 specifically to I79.",
+        "I79",
+        "C79",
+        "opening initiated connection",
+        "unique originating operation and connection record"
+      ]
+    ],
+    "gap": "The initiator, authorization and function of the support connection remain unresolved. The invitation's presence does not establish persistent access."
+  },
+  {
+    "rank": 80,
+    "title": "Contents of a case review bundle",
+    "question": "Does evidence snapshot S80 establish whether each of the two required data sources was copied into bundle B80?",
+    "steps": [
+      [
+        "Q2",
+        0,
+        "yes",
+        "Larch Station journal H80 records process P80 running at 09:21 during the case review.",
+        "Larch Station",
+        "P80"
+      ],
+      [
+        "Q6",
+        1,
+        "yes",
+        "Case Viewer log V80 records handling request R80 from P80 to assemble bundle B80 from a live form and a stored exhibit.",
+        "Case Viewer",
+        "R80"
+      ],
+      [
+        "Q85",
+        2,
+        "yes",
+        "The signed application export matches collection receipt K80 and the workstation job reference. The event dictionary identifies a handled assembly request and distinguishes it from a completed bundle.",
+        "Case Viewer",
+        "R80"
+      ],
+      [
+        "inventory",
+        3,
+        "unknown",
+        "The complete R80 manifest names exactly live form F9 revision 2 and stored exhibit E6 revision 5. The retained B80 segment matches the form bytes, but the segment covering the exhibit is missing.",
+        "R80 source pair",
+        "each distinct revision listed in the R80 manifest",
+        "copied into B80",
+        "R80 manifest and retained B80 segments"
+      ],
+      [
+        "sufficiency",
+        4,
+        "no",
+        "The complete index for frozen snapshot S80 confirms that the missing exhibit segment has no substitute receipt or exclusion record. The form has a known result, but the exhibit fails the requirement for a supported yes or no finding.",
+        "S80",
+        "F9 revision 2 and E6 revision 5",
+        "known copy disposition for each source in B80"
+      ]
+    ],
+    "gap": "The snapshot fails the evidence requirement while the exhibit's actual inclusion remains unknown. The form copy alone establishes neither malicious collection nor external disclosure."
+  },
+  {
+    "rank": 81,
+    "title": "A dispatch report in an outbound queue",
+    "question": "Did the outside archive receive revision 6 of the restricted dispatch report?",
+    "steps": [
+      [
+        "Q6",
+        0,
+        "yes",
+        "Dispatch job record J41 shows the application handling export request E41 for the dispatch desk at 08:24.",
+        "Dispatch",
+        "E41"
+      ],
+      [
+        "content",
+        1,
+        "yes",
+        "The archived E41 body requests upload of digest D6 to Gray Pier Archive. The report catalog binds D6 to restricted dispatch report revision 6, and the destination register places Gray Pier Archive outside the internal network.",
+        "dispatch report revision 6"
+      ],
+      [
+        "approval",
+        2,
+        "unknown",
+        "Permit P41 for the dispatch desk refers to an annex listing allowed reports and destinations. The annex is missing from the permit file.",
+        "Dispatch desk export of revision 6 to Gray Pier Archive at 08:24",
+        "permit P41"
+      ],
+      [
+        "delivery",
+        2,
+        "yes",
+        "Gray Pier Archive's authenticated intake receipt G83 records successful storage of the report with digest D6 under request E41 at 08:27.",
+        "dispatch report revision 6 digest D6"
+      ]
+    ],
+    "gap": "Receipt confirms arrival. The collection method, involvement of any unauthorized software and the scope of the permit remain unresolved."
+  },
+  {
+    "rank": 82,
+    "title": "A loan tablet received a customer list",
+    "question": "Did the equipment exception cover the copy of list L9 to tablet Bay 14?",
+    "steps": [
+      [
+        "read",
+        0,
+        "yes",
+        "Cloud object audit OA52 records a completed read of customer list L9 revision 2 by the field desk in job Copy52 at 09:03.",
+        "customer list L9 revision 2",
+        "field desk job Copy52"
+      ],
+      [
+        "Q3",
+        1,
+        "yes",
+        "Gateway record GT52 shows transfer T52 from the field desk relay to tablet Bay 14 at 09:04. It carries job reference Copy52.",
+        "field desk relay",
+        "tablet Bay 14",
+        "T52"
+      ],
+      [
+        "received",
+        2,
+        "yes",
+        "The tablet's signed storage receipt B14-9 for T52 at 09:05 matches the catalog digest of L9 revision 2 and the device serial for Bay 14.",
+        "customer list L9 revision 2",
+        "tablet Bay 14",
+        "T52"
+      ],
+      [
+        "approval",
+        2,
+        "no",
+        "The complete equipment exception EX52 permits the field desk to copy L9 only to Bay 12 during this shift. The asset register confirms Bay 14 has a distinct serial.",
+        "field desk copying L9 revision 2 to Bay 14 at 09:05",
+        "equipment exception EX52"
+      ]
+    ],
+    "gap": "Only EX52 was assessed. Other authority, the device operator and any onward disclosure remain open."
+  },
+  {
+    "rank": 83,
+    "title": "Pressure to release a reserved shipment",
+    "question": "Did the warehouse release shipment H17 under revision 3 of the disputed instruction?",
+    "steps": [
+      [
+        "Q5",
+        0,
+        "yes",
+        "Mailbox journal MJ7 records delivery of message M17 to the release desk at 08:11. It urges immediate release of H17 under instruction R17 revision 3.",
+        "M17",
+        "release desk"
+      ],
+      [
+        "confirmation",
+        1,
+        "no",
+        "The separate recorded callback C17 used the consignee's established contact and verified its delegate. At 08:25 the delegate explicitly rejected R17 revision 3 for shipment H17.",
+        "consignee delegate",
+        "R17",
+        "revision 3"
+      ],
+      [
+        "stage",
+        1,
+        "no",
+        "The complete warehouse history WH17 ties shipment H17 to instruction R17 revision 3 and records cancellation of that release at 08:31. The shipment remained in reserved custody from 08:00 to 10:00.",
+        "H17",
+        "R17 revision 3",
+        "warehouse release",
+        "WH17"
+      ]
+    ],
+    "gap": "The consignee's rejection and the warehouse decision are separately documented. Neither the sender's identity nor the reason for cancellation is established."
+  },
+  {
+    "rank": 84,
+    "title": "An extra digit on a stock count",
+    "question": "Did bin B4 return from 440 units to 44 during the review period?",
+    "steps": [
+      [
+        "Q6",
+        0,
+        "yes",
+        "Stock desk journal J84 records the application handling request K84 to enter 440 units for bin B4 at 09:10. The signed count sheet lists 44.",
+        "Stock desk",
+        "K84"
+      ],
+      [
+        "commit",
+        1,
+        "yes",
+        "Inventory ledger entry I842 identifies K84 as the committed update of B4 to 440 units at 09:11.",
+        "K84",
+        "bin B4",
+        "set count to 440"
+      ],
+      [
+        "history",
+        2,
+        "yes",
+        "The ordered bin history BH4 records the 440 balance at 09:11 and a separate correction to 44 at 09:16 under K85.",
+        "bin B4",
+        "stock count",
+        "440 to 44 units",
+        "BH4"
+      ]
+    ],
+    "gap": "The reversal is documented. The records do not distinguish typing, import or calculation error, or show whether anyone used the interim count."
+  },
+  {
+    "rank": 85,
+    "title": "A rise in rejected bookings after a settings change",
+    "question": "Did the newly active booking limit contribute to the higher rejection rate for ferry reservations?",
+    "steps": [
+      [
+        "Q4",
+        0,
+        "yes",
+        "Control journal CJ8 records operation L8 changing the ferry reservation limit on the Harbor tenant at 08:30.",
+        "Harbor",
+        "ferry reservation limit",
+        "L8"
+      ],
+      [
+        "Q6",
+        1,
+        "yes",
+        "The booking service recorded handling settings refresh RF8 for change L8 at 08:31 in its configuration diary BD8.",
+        "booking service",
+        "RF8"
+      ],
+      [
+        "service-effect",
+        2,
+        "yes",
+        "The audited booking register counts one outcome per distinct ferry reservation. Rejections rose from 4 of 200 during 08:00 to 08:20 to 38 of 200 during 08:40 to 09:00.",
+        "booking service",
+        "ferry reservations",
+        "rejections per distinct reservation",
+        "08:00 to 08:20"
+      ],
+      [
+        "contribution",
+        3,
+        "yes",
+        "Decision receipts DR8 tie 29 of the 38 rejections solely to the new limit active since 08:32. Signed comparisons for those same reservations on the unchanged build show acceptance under the prior limit, ruling out a build change for those differences.",
+        "ferry reservations",
+        "higher rejection rate from 08:40 to 09:00",
+        "limit L8",
+        "change in booking software build",
+        "same reservations and build with only the active limit changed"
+      ]
+    ],
+    "gap": "The evidence isolates a contribution for 29 reservations. It leaves the intended limit, other rejections and any latent programming defect unresolved."
+  },
+  {
+    "rank": 86,
+    "title": "A success flag in a run of rejected sign-ins",
+    "question": "Did the ticket office accept a sign-in for clerk N6 between 08:00 and 10:00?",
+    "steps": [
+      [
+        "Q1",
+        0,
+        "yes",
+        "The ticket office identity journal lists 26 sign-in attempts for clerk N6, including attempt A86 at 08:43. A dashboard marks A86 successful.",
+        "clerk N6",
+        "sign-in attempt A86"
+      ],
+      [
+        "Q155",
+        1,
+        "yes",
+        "The signed journal segment containing N6 attempt A86 matches its custody manifest. Its event dictionary identifies A86 as a completed sign-in attempt and separates processing status from the access decision.",
+        "clerk N6",
+        "sign-in attempt A86"
+      ],
+      [
+        "reconciled",
+        1,
+        "no",
+        "The complete decision register covering every ticket office sign-in route from 08:00 to 10:00 records only denials for N6, including A86. The dashboard copied the journal's processing status, which means the check finished.",
+        "accepted ticket office sign-in for N6",
+        "identity journal, dashboard mapping and decision register",
+        "all ticket office sign-in routes for N6"
+      ]
+    ],
+    "gap": "This excludes accepted sign-ins in scope. The origin of the attempts and the separate concern about a software fault remain untested."
+  },
+  {
+    "rank": 87,
+    "title": "A print desk session after failed sign-ins",
+    "question": "Does independent evidence identify the person controlling print desk session S87 at 09:22?",
+    "steps": [
+      [
+        "Q1",
+        0,
+        "yes",
+        "Print desk identity record ID87 shows account P7 signing in at 09:21 and opening session S87. The same account appears on six earlier denials.",
+        "account P7",
+        "sign-in opening S87"
+      ],
+      [
+        "Q150",
+        1,
+        "yes",
+        "The print server's independently generated admission receipt PS87 verifies against its signed archive. It identifies a new interactive sign-in for P7 opening S87 at 09:21.",
+        "account P7",
+        "sign-in opening S87"
+      ],
+      [
+        "controller",
+        2,
+        "unknown",
+        "The 09:22 console log links S87 only to a shared workstation. The duty roster puts two operators on shift and the handover sheet omits the console assignment."
+      ]
+    ],
+    "gap": "Both receipts identify account P7 and session S87. They leave the person controlling the session, credential ownership and any connection to the earlier denials unresolved."
+  },
+  {
+    "rank": 88,
+    "title": "A private fragment in a public page review",
+    "question": "Did the public renderer read revision 5 of the private rate sheet from the archive for request P88?",
+    "steps": [
+      [
+        "Q6",
+        0,
+        "yes",
+        "The page service journal records the public renderer handling P88 at 08:54. A display report flags a fragment resembling revision 5 of the private rate sheet.",
+        "page service",
+        "P88"
+      ],
+      [
+        "Q85",
+        1,
+        "yes",
+        "The signed journal matches the original collection receipt. The service dictionary identifies the P88 entry as an actual render job and gives its unique cloud context C88.",
+        "page service",
+        "P88"
+      ],
+      [
+        "effective",
+        2,
+        "no",
+        "The archive's verified historical evaluation for C88 at 08:54 resolves inherited rules and exceptions to a final denial of read access to rate sheet revision 5.",
+        "rate sheet revision 5",
+        "renderer context C88",
+        "read permitted",
+        "08:54 UTC"
+      ],
+      [
+        "read",
+        3,
+        "no",
+        "The complete object history for revision 5 across all replicas from 08:00 to 10:00 records one rejected lookup in C88 and excludes a completed read in that context.",
+        "rate sheet revision 5",
+        "renderer context C88"
+      ]
+    ],
+    "gap": "The object's history cannot settle the origin of the displayed text. Cached copies, other render jobs and any underlying software fault remain untested."
+  },
+  {
+    "rank": 89,
+    "title": "A notice link with an unexpected destination",
+    "question": "Did a person initiate request V89 through the link in the delivered notice?",
+    "steps": [
+      [
+        "Q5",
+        0,
+        "yes",
+        "The help desk mailbox ledger records notice M89 delivered at 09:01 with link L89. A destination report associates request V89 with an unexpected landing page.",
+        "M89",
+        "help desk"
+      ],
+      [
+        "relation",
+        1,
+        "yes",
+        "The signed mailbox copy and the independent link service journal bind L89 to V89 through the same unique notice reference and link revision at 09:02. The service records a destination change on that visit.",
+        "M89 link L89",
+        "V89",
+        "request through delivered link",
+        "unique notice reference and link revision"
+      ],
+      [
+        "interaction",
+        1,
+        "no",
+        "The preview service's authenticated activity receipt PV9 identifies V89 as its automatic preview of M89 link L89 at 09:02. The request identifier is unique to that preview.",
+        "M89",
+        "L89",
+        "V89"
+      ]
+    ],
+    "gap": "A preview explains this visit. Other visits, authorization for the destination change and any software defect remain unexamined."
+  },
+  {
+    "rank": 90,
+    "title": "A disputed grant on a records request",
+    "question": "Did the records service rely on temporary grant G90 for request D90?",
+    "steps": [
+      [
+        "Q1",
+        0,
+        "yes",
+        "Identity register IR90 records a successful sign-in by records account R9 at 08:36. The account owner disputes using it that morning.",
+        "records account R9",
+        "sign-in IR90"
+      ],
+      [
+        "Q4",
+        1,
+        "yes",
+        "Cove tenant audit entry CA90 records operation O90 adding temporary grant G90 for R9 on the index at 08:39. The entry does not identify the sign-in behind the change.",
+        "Cove",
+        "records index",
+        "O90"
+      ],
+      [
+        "Q6",
+        2,
+        "yes",
+        "Service journal SJ90 identifies an index request D90 handled for account R9 by the records service at 08:41.",
+        "records service",
+        "D90"
+      ],
+      [
+        "grant-used",
+        3,
+        "unknown",
+        "The preserved authorization receipt for D90 lists G90 and standing grant G32 as eligible for the index. A missing decision detail leaves the grant actually used unresolved.",
+        "G90",
+        "D90",
+        "records index"
+      ]
+    ],
+    "gap": "Eligibility does not establish use. The sign-in, grant change and request have no verified common operator, and neither credential theft nor a software defect is established."
+  },
+  {
+    "rank": 91,
+    "title": "A disputed benefits renewal notice",
+    "question": "Did the forms service accept an account verification submission during visit V91?",
+    "steps": [
+      [
+        "Q5",
+        0,
+        "yes",
+        "Mailbox receipt MB91 records delivery of renewal message M91 to the benefits desk at 08:13. The sender claims to represent the plan office.",
+        "M91",
+        "benefits desk"
+      ],
+      [
+        "Q1",
+        1,
+        "yes",
+        "Identity journal IJ91 records a benefits portal sign-in for desk account B1 at 08:23. The receipt carries no message or visit reference.",
+        "desk account B1",
+        "benefits portal sign-in IJ91"
+      ],
+      [
+        "relation",
+        1,
+        "yes",
+        "The authenticated M91 archive and an independently signed visitor record agree on a unique invitation reference and revision. The visitor record ties that invitation to visit V91 at 08:18.",
+        "M91 invitation",
+        "visit V91",
+        "visit associated with invitation",
+        "unique invitation reference and revision"
+      ],
+      [
+        "submitted",
+        3,
+        "yes",
+        "The forms service's separate acceptance register records account verification receipt F91 for visit V91 at 08:19. Only the submission class and receipt reference are retained.",
+        "V91",
+        "forms service",
+        "account verification"
+      ]
+    ],
+    "gap": "The evidence does not identify the sender or submitter, disclose the submitted values or link the later sign-in to this visit. Credential theft remains unproven."
+  },
+  {
+    "rank": 92,
+    "title": "A background component and a copy of a case note",
+    "question": "Did component Reed revision 4 save case note text outside the case application on desk D2?",
+    "steps": [
+      [
+        "Q7",
+        0,
+        "yes",
+        "The 08:08 file census on desk D2 records Reed revision 4 as file RF4.",
+        "RF4",
+        "desk D2"
+      ],
+      [
+        "Q86",
+        1,
+        "yes",
+        "The signed census verifies against the disk snapshot manifest. Its local file entry for RF4 carries the digest of Reed revision 4 and an allocated location on D2.",
+        "RF4",
+        "desk D2"
+      ],
+      [
+        "Q2",
+        2,
+        "yes",
+        "The independent runtime journal on D2 records process RP2 starting at 08:15 under run number 177.",
+        "desk D2",
+        "RP2 run 177"
+      ],
+      [
+        "use",
+        2,
+        "yes",
+        "The operating system's image history records a completed load of the verified RF4 digest by RP2 run 177 on D2 at 08:15.",
+        "Reed revision 4",
+        "desk D2",
+        "RP2 run 177",
+        "load component"
+      ],
+      [
+        "behavior",
+        4,
+        "yes",
+        "The component audit attributes a completed save outside the case application to Reed revision 4 on D2 at 08:17. The saved field matches the case note text digest, while the approved diagnostic format contains only counters.",
+        "Reed revision 4",
+        "desk D2",
+        "save case note text outside the case application",
+        "diagnostic counters only"
+      ]
+    ],
+    "gap": "The observed save does not establish remote control, an external transfer, the operator or intent."
+  },
+  {
+    "rank": 93,
+    "title": "A package transfer with a familiar filename",
+    "question": "Did the studio workstation receive package Alder revision 9 in transfer T93?",
+    "steps": [
+      [
+        "Q3",
+        0,
+        "yes",
+        "Studio gateway record GW93 shows transfer T93 from the package store to studio workstation W3 at 09:33. The filename matches several Alder revisions.",
+        "package store",
+        "studio workstation W3",
+        "T93"
+      ],
+      [
+        "Q82",
+        1,
+        "yes",
+        "W3 independently recorded T93 in its signed inbound journal. The journal seal verifies and its event definition confirms an established connection to the same store at 09:33.",
+        "package store",
+        "studio workstation W3",
+        "T93"
+      ],
+      [
+        "received",
+        2,
+        "no",
+        "The complete T93 receiver manifest closes at 09:34 with exactly one object. Its verified digest matches revision 8 and differs from revision 9 in the package catalog.",
+        "Alder revision 9",
+        "studio workstation W3",
+        "T93"
+      ]
+    ],
+    "gap": "The manifest excludes revision 9 for this transfer only. It does not establish which program requested the package, whether it ran or whether either version is harmful."
+  },
+  {
+    "rank": 94,
+    "title": "A burst of matching mail across the rota",
+    "question": "Does evidence packet S94 establish a delivery outcome for every mailbox on the rota?",
+    "steps": [
+      [
+        "Q5",
+        0,
+        "yes",
+        "Mailbox record MB94 shows delivery of bulk notice M94 to the dawn desk at 08:05. The notice bears batch reference B94.",
+        "M94",
+        "dawn desk"
+      ],
+      [
+        "inventory",
+        1,
+        "unknown",
+        "The signed B94 rota lists only dawn, noon and dusk. Final mail receipts confirm dawn delivery and noon rejection, but the dusk trace ends with a queue entry at 09:48.",
+        "B94 rota mailboxes",
+        "each distinct mailbox named on the signed B94 rota",
+        "delivery or final exclusion",
+        "B94 rota and mail receipts"
+      ],
+      [
+        "sufficiency",
+        2,
+        "no",
+        "The sealed packet S94 contains the rota and a checked list of all three receipt files through 10:00. Dusk has no final disposition in the packet, so the requirement for three known results fails.",
+        "S94",
+        "dawn, noon and dusk mailboxes",
+        "known delivery disposition for each B94 mailbox"
+      ]
+    ],
+    "gap": "Dusk delivery remains unknown. The packet says nothing about the sending program, recipient consent or addresses outside the rota."
+  },
+  {
+    "rank": 95,
+    "title": "Access to a sealed bid during a desk rotation",
+    "question": "Did the duty register delegate account A5 to reviewer Fenn for sealed bid review at 08:42?",
+    "steps": [
+      [
+        "Q1",
+        0,
+        "yes",
+        "Bid office authentication receipt BA95 records account A5 signing in at 08:39. A shift note names Fenn as a possible substitute.",
+        "account A5",
+        "bid office sign-in BA95"
+      ],
+      [
+        "read",
+        1,
+        "yes",
+        "Cloud bid store receipt BR95 records a completed read of sealed bid 51 revision 2 under account A5 in the review workspace at 08:42.",
+        "sealed bid 51 revision 2",
+        "account A5 in review workspace"
+      ],
+      [
+        "Q155",
+        1,
+        "yes",
+        "The sign-in journal's custody seal verifies. The BA95 entry records an accepted sign-in for the bid office's local A5 identity, distinguished from an account with the same display name in procurement.",
+        "account A5",
+        "bid office sign-in BA95"
+      ],
+      [
+        "assignment",
+        3,
+        "no",
+        "The complete effective duty and substitution registers for the bid office at 08:42 reserve A5 bid review for reviewer Tern. Fenn's delegation covers only public notice checks.",
+        "account A5",
+        "reviewer Fenn",
+        "sealed bid review at 08:42",
+        "delegation"
+      ]
+    ],
+    "gap": "The duty registers exclude this delegation. They cannot identify who read the bid, how anyone learned its contents or whether information was later shared. Core gap: no dedicated question tests whether anyone used remembered bid details."
+  },
+  {
+    "rank": 96,
+    "title": "A privileged file read on a loaned terminal",
+    "question": "Did a person perform the 09:12 read of the allocation register on terminal L6?",
+    "steps": [
+      [
+        "Q7",
+        0,
+        "yes",
+        "Loan terminal L6's local inventory records allocation register file AR6 at 09:07. The loan sheet lists a supervisor as custodian.",
+        "AR6",
+        "terminal L6"
+      ],
+      [
+        "Q86",
+        1,
+        "yes",
+        "The original inventory signature and capture time verify against the custody log. The local file entry resolves to allocation register revision 12 by volume and digest.",
+        "AR6",
+        "terminal L6"
+      ],
+      [
+        "use",
+        2,
+        "yes",
+        "An independent file audit records process PR6 on L6 completing a privileged read of the same revision 12 digest under operation R96 at 09:12.",
+        "allocation register revision 12",
+        "terminal L6",
+        "PR6",
+        "read"
+      ],
+      [
+        "operator",
+        3,
+        "no",
+        "The scheduler's signed run history identifies R96 as an automatic integrity check by PR6. The separate terminal audit confirms unattended execution from start to finish with interactive control disabled.",
+        "R96",
+        "terminal L6",
+        "scheduler history and terminal control audit"
+      ]
+    ],
+    "gap": "The result concerns the read itself. The origin of the schedule, the custodian's knowledge and any other use of the register remain open. Core gap: no dedicated question tests physical custody of the terminal or use of remembered information."
+  },
+  {
+    "rank": 97,
+    "title": "A supplier score change under review",
+    "question": "Did operation O97 commit the disputed increase in supplier score from 62 to 82?",
+    "steps": [
+      [
+        "Q1",
+        0,
+        "yes",
+        "Procurement identity entry I97 records account Judge7 opening session S97 at 08:51. A review memo raises a concern about the supplier score.",
+        "Judge7",
+        "sign-in opening S97"
+      ],
+      [
+        "Q155",
+        1,
+        "yes",
+        "The signed I97 entry matches the preserved identity export. Its event code denotes a new authenticated session for Judge7 in the procurement workspace.",
+        "Judge7",
+        "sign-in opening S97"
+      ],
+      [
+        "session-action",
+        2,
+        "no",
+        "The verified session register and scoring service journal both assign O97's unique transaction TR97 at 09:02 to session S98. S97 is a separate session under the same account.",
+        "S97",
+        "O97",
+        "scoring service"
+      ],
+      [
+        "commit",
+        3,
+        "yes",
+        "The authoritative scoring ledger records O97 changing supplier card C7 from 62 to 82 at 09:03 with final status committed.",
+        "O97",
+        "supplier card C7",
+        "score from 62 to 82"
+      ]
+    ],
+    "gap": "The account spans two sessions. The records do not identify the operator or establish improper use of knowledge, authority or an inducement. Core gap: no dedicated question tests use of remembered details or an exchange of benefits for the change."
+  },
+  {
+    "rank": 98,
+    "title": "Two versions of a delegation letter",
+    "question": "Did the spending cap or delegate differ between the filed letter and the copy delivered to payments?",
+    "steps": [
+      [
+        "Q5",
+        0,
+        "yes",
+        "The payments mailbox journal records delivery of message M98 at 09:13 carrying delegation letter DL8 revision 4 for a spending override.",
+        "M98",
+        "payments mailbox"
+      ],
+      [
+        "confirmation",
+        1,
+        "unknown",
+        "The independent director's office register records confirmation of DL8 revision 3 at 08:17. It contains no confirmation or rejection of the full revision 4 instruction.",
+        "director's office",
+        "DL8",
+        "revision 4"
+      ],
+      [
+        "difference",
+        1,
+        "yes",
+        "The signed filing receipt authenticates revision 3 and the sealed delivery archive preserves revision 4 as received. On the same form and currency, the cap rises from 500 to 5,000 and the delegate remains Vale.",
+        "DL8 filed revision 3",
+        "DL8 delivered revision 4",
+        "spending cap and delegate"
+      ]
+    ],
+    "gap": "The comparison establishes a change in the cap. It cannot establish authorship, forgery, acceptance of the new limit or use of the override."
+  },
+  {
+    "rank": 99,
+    "title": "An editor launch on a design workstation",
+    "question": "Did the software permit cover use of the editor edition on the design workstation?",
+    "steps": [
+      [
+        "Q2",
+        0,
+        "yes",
+        "The design workstation D9 records process PR99 starting at 08:46 in execution entry EX99.",
+        "design workstation D9",
+        "PR99"
+      ],
+      [
+        "Q156",
+        1,
+        "yes",
+        "EX99 matches the signed workstation export and identifies a completed process start on D9. The recorded image digest matches the catalog entry for the Slate editor edition.",
+        "design workstation D9",
+        "PR99"
+      ],
+      [
+        "Q6",
+        2,
+        "yes",
+        "The Slate editor's job journal records handling document request J99 on D9 at 08:47. Its run reference matches the one assigned to PR99.",
+        "Slate editor",
+        "J99"
+      ],
+      [
+        "approval",
+        3,
+        "no",
+        "The complete software permit SW99 covers D9 for the whole shift but expressly confines use to the Slate viewer edition. The catalog lists the editor as a separate product.",
+        "Slate editor use on D9 at 08:47",
+        "software permit SW99"
+      ]
+    ],
+    "gap": "The result applies to SW99. Other permits, the installer and the contents or disposition of the document are unexamined."
+  },
+  {
+    "rank": 100,
+    "title": "An alternate release route during maintenance",
+    "question": "Did maintenance exception MX4 cover the duty desk’s alternate release of live timetable revision 19?",
+    "steps": [
+      [
+        "Q4",
+        0,
+        "yes",
+        "The transit tenant's control journal records an alternate release operation REL4 on timetable board TB4 at 09:24.",
+        "transit tenant",
+        "timetable board TB4",
+        "REL4"
+      ],
+      [
+        "production",
+        1,
+        "yes",
+        "The signed service inventory maps TB4 to the live passenger timetable from 08:00 to 10:00. The rehearsal board has a separate asset identifier."
+      ],
+      [
+        "Q6",
+        1,
+        "yes",
+        "The timetable publisher's job record P4 shows it handling request ALT4 for REL4 from the duty desk at 09:24.",
+        "timetable publisher",
+        "ALT4"
+      ],
+      [
+        "commit",
+        3,
+        "yes",
+        "The publication ledger shows ALT4 committed revision 19 to TB4 at 09:25 and retained revision 18 as its predecessor.",
+        "ALT4",
+        "timetable board TB4",
+        "publish revision 19"
+      ],
+      [
+        "approval",
+        2,
+        "yes",
+        "The signed exception register entry MX4 expressly permits the duty desk to release revision 19 by the alternate route on live board TB4 between 09:15 and 09:30.",
+        "duty desk alternate release of revision 19 to live TB4 from 09:24 to 09:25",
+        "maintenance exception MX4"
+      ]
+    ],
+    "gap": "MX4 covers this specific release. The register does not settle who operated the desk, compliance with unrelated requirements or whether passengers saw the update."
+  }
+]

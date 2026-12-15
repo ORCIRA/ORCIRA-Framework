@@ -1,0 +1,166 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,"><title>ORCIRA · Core qualification</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eff3f4;color:#132e40;font:16px/1.5 system-ui,sans-serif}main{max-width:1080px;margin:auto;padding:30px 24px}section{padding:36px 44px;margin:0 0 22px;background:white;border-radius:12px}h1,h2,h3,p{margin:0 0 12px}h1,h2{font-size:clamp(28px,4vw,44px);line-height:1.12;letter-spacing:-.04em;text-wrap:balance}h2{font-size:32px}h3{font-size:20px;line-height:1.3;margin-top:22px}p{max-width:87ch}a{color:#126167;text-underline-offset:3px}header,.inline,.head,.bar{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap}header{margin-bottom:24px;border-bottom:1px solid #c8d6db;padding-bottom:12px}.k,header,b.tag{font:650 12px/1.45 ui-monospace,monospace;letter-spacing:.075em;text-transform:uppercase;color:#08726e}.logo{display:inline-flex;gap:10px;align-items:center;font:850 17px system-ui;letter-spacing:.1em;color:#102d41}.logo svg{width:30px;height:30px}.lede{font-size:18px;line-height:1.5;margin:17px 0;color:#365565}.small,small{font-size:14px;color:#465f6b}.pop{padding:18px 22px;border-radius:8px;margin:20px 0 0;background:#e3f4ee;color:#124d4b}.warn{background:#fff2d9;color:#724200}.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:22px 0}.metrics div{border-top:3px solid #19857d;padding-top:8px}.metrics strong{font-size:30px;display:block;letter-spacing:-.03em}.track{height:13px;border-radius:3px;background:#e6edef;overflow:hidden}.track i{display:block;background:#19857d;height:100%}.bar{font-weight:600;font-size:14px;margin:10px 0 5px}.pairs{display:grid;grid-template-columns:1fr 1fr;gap:8px 30px}table{width:100%;border-collapse:collapse;font-size:15px;text-align:left}th,td{border-bottom:1px solid #dde6e8;padding:9px 5px;vertical-align:top}th{font-size:13px;color:#455e6b}td:first-child{font-weight:620}td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}code{font-size:12px;overflow-wrap:anywhere}.jump{margin:22px 0 0;display:flex;gap:20px;flex-wrap:wrap}button,select,input{font:inherit;padding:10px 12px;border:1px solid #adbec5;border-radius:6px;max-width:100%;background:#fff;color:inherit;min-width:0}button{cursor:pointer;font-weight:620}button:hover,button[aria-pressed=true]{background:#14374b;color:white}button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid #187ec8;outline-offset:2px}.filters{display:flex;gap:8px;margin:16px 0 10px;flex-wrap:wrap}.filters input{flex:1 1 230px}.filters select{flex:1 1 145px}.row{border-top:1px solid #dbe4e7;padding:13px 0}summary{cursor:pointer}summary span{display:inline-flex;justify-content:space-between;align-items:baseline;gap:6px 14px;width:calc(100% - 26px);vertical-align:top;flex-wrap:wrap}summary strong{flex:1 1 62%;line-height:1.4}summary small{display:block;margin:5px 0 0 21px}.case{background:#f3f7f7;border-radius:8px;padding:20px;margin-top:12px;overflow-wrap:anywhere}.case p{margin-top:10px}.step{position:relative;border-left:2px solid #9abfbf;padding:4px 0 14px 18px;margin-left:5px}.step:before{content:'';position:absolute;left:-6px;top:11px;width:10px;height:10px;background:#15817b;border-radius:50%}.step:last-child{border-left-color:transparent}.step details{font-size:14px;color:#3a5662}.answer{font-size:13px;color:#036860;background:#ddf2eb;border-radius:4px;padding:3px 7px;white-space:nowrap}.unknown{background:#ffe5af;color:#724200}.no{background:#e4edf6;color:#23516f}.route{font:600 14px ui-monospace,monospace;padding:8px;margin:3px}.case h3{margin-top:6px}.picker{width:100%}.muted{color:#54707b}#totals,#qcount{margin:12px 0}footer{margin-top:18px;overflow-wrap:anywhere;line-height:1.55}section{scroll-margin-top:12px}
+@media(max-width:680px){main{padding:9px}section{padding:23px 16px}.metrics{grid-template-columns:1fr;gap:10px}.metrics div{display:flex;align-items:center;gap:16px}.metrics strong{font-size:23px;min-width:85px}.pairs{display:block}h2{font-size:27px}.case{padding:14px 12px}.step{padding-left:12px}td,th{padding:7px 3px;font-size:13px}.jump{gap:12px}.lede{font-size:16px}.filters select{flex-basis:100%}.case button{white-space:normal;overflow-wrap:anywhere}.case{margin-left:-5px;margin-right:-5px}summary span{width:calc(100% - 24px)}}
+@media screen and (max-width:480px){
+#samples table:first-of-type,#samples table:first-of-type tbody{display:block}
+#samples thead{position:absolute;clip-path:inset(100%);width:1px;height:1px;overflow:hidden}
+#samples table:first-of-type tbody tr{display:grid;grid-template-columns:1fr 1fr;column-gap:14px;border-top:1px solid #b8caca;margin:12px 0}
+#samples table:first-of-type td:first-child{grid-column:span 2;font-size:15px}
+#samples td.num{display:flex;align-items:baseline;justify-content:space-between;gap:5px}
+#samples td.num::before{color:#415e68;font-size:12px}
+#samples td:nth-child(2).num::before{content:"Cases"}#samples td:nth-child(3).num::before{content:"Questions"}
+#samples td:nth-child(4).num::before{content:"Transitions"}#samples td:nth-child(5).num::before{content:"Unknowns"}
+}
+@page{size:A4;margin:15mm}
+@media print{body{background:#fff;font-size:10pt;line-height:1.42;print-color-adjust:exact;-webkit-print-color-adjust:exact}main{padding:0}.interactive,.jump{display:none}section{padding:0;margin:0;border-radius:0}.first{break-after:page}header{margin-bottom:17px}h1{font-size:28pt}h2{font-size:23pt}h3{font-size:14pt;margin:17px 0 7px}.lede{font-size:12pt;margin:11px 0}.metrics{margin:15px 0}.metrics strong{font-size:21pt}th,td{padding:6px 4px;font-size:10pt}.small,small,footer,code{font-size:9pt}.pop{padding:14px;margin-top:12px}.bar{font-size:10pt}.track{height:11px}.k,header{font-size:9pt}footer{margin-top:12px}a{color:inherit}}
+</style>
+<main>
+<section class="first"><header><span class="logo"><svg viewBox="0 0 36 36" aria-hidden="true"><path d="M3 10L18 3 33 10 18 17Z M3 18L18 25 33 18 M3 26L18 33 33 26 M3 10V26M33 10V26M18 17V33" fill="none" stroke="#13857c" stroke-width="2"/><g fill="#112f43"><circle cx="3" cy="10" r="3"/><circle cx="18" cy="17" r="3"/><circle cx="33" cy="10" r="3"/><circle cx="18" cy="25" r="3"/><circle cx="3" cy="26" r="3"/><circle cx="33" cy="26" r="3"/></g></svg>ORCIRA</span>Core review / 4.0.0-draft.5 / 01</header>
+<h1>One graph, 120 investigations</h1>
+<p class="lede">All 120 synthetic cases passed on the same Core. Together they exercised just 20% of the questions and 13% of the transitions. Keep the IDs stable and test where analysts need help finding the next question.</p>
+<div class="metrics"><div><strong>607 / 607</strong>questions reachable</div><div><strong>1,922 / 1,922</strong>transitions exercised</div><div><strong>91 / 91</strong>branch stops handed off</div></div>
+<p class="small">These totals include generated structural tests. Each question has a supported way in. No single investigation is expected to visit them all.</p>
+<h3>What changed</h3>
+<table><tbody>
+<tr><td>First visits</td><td>158 questions previously required their own prior answer. They now accept direct evidence for the current visit after matching and validation. This also opens 94 downstream questions.</td></tr>
+<tr><td>Case handoff</td><td>After the selected leads have answers, one inventory can retain all findings, references and unknowns. A stopped branch cannot close the incident.</td></tr>
+<tr><td>Reusable text</td><td>127 question templates reproduce all 607 previous question definitions exactly. A change to the shared wording is reviewable in one place.</td></tr>
+<tr><td>Similar IDs</td><td>Keep all three pairs. Q505 and Q515 have distinct historical references. Q235 and Q291 must move with Q315 and Q371 to preserve their routes.</td></tr>
+<tr><td>Release checks</td><td>The local check repeats the math, rejects both wrong answers for each transition and rebuilds both case sets. It checks the exact draft and expected results.</td></tr>
+</tbody></table>
+<h3>How far can an investigation go?</h3>
+<div class="bar">Seven primary starts, following transitions <span>152 / 607</span></div><div class="track"><i style="width:25.04%"></i></div>
+<div class="bar">All 67 fresh starts, following transitions <span>217 / 607</span></div><div class="track"><i style="width:35.75%"></i></div>
+<div class="bar">Previous draft, including supported resumes <span>355 / 607</span></div><div class="track"><i style="width:58.48%"></i></div>
+<div class="bar">This draft, including supported resumes <span>607 / 607</span></div><div class="track"><i style="width:100%"></i></div>
+<div class="pop"><b>Why it matters</b><br>207 questions have no directed path to handoff. That is fine for a narrow line of inquiry. The case can still transfer with an explicit record of what remains open. A handoff alone cannot start an investigation.</div>
+<nav class="jump"><a href="#samples">See replay results</a><a href="#cases">Explore cases</a><a href="#graph">Inspect the graph</a></nav>
+</section>
+<section id="samples"><header><span class="logo">ORCIRA</span>Evidence and limits / 02</header>
+<h2>Most of the work reused familiar questions</h2>
+<p class="lede">Level 2 reused 55 of its 58 questions. The three additions tested request content, contribution to an effect and whether the evidence supported a complete answer.</p>
+<table><thead><tr><th>Case set</th><th class="num">Cases</th><th class="num">Questions</th><th class="num">Transitions</th><th class="num">Unknowns</th></tr></thead>
+<tbody><tr><td>Original</td><td class="num">20</td><td class="num">119</td><td class="num">204</td><td class="num">89</td></tr>
+<tr><td>Level 2</td><td class="num">100</td><td class="num">58</td><td class="num">92</td><td class="num">32</td></tr>
+<tr><td>Combined</td><td class="num">120</td><td class="num">122</td><td class="num">244</td><td class="num">121</td></tr></tbody></table>
+<p class="small">Questions and transitions count distinct IDs. Unknowns count assessment visits. Two separate examples exercise deeper resumes and are excluded from the table.</p>
+<div class="pairs"><div><h3>Level 1 · Preserve history</h3><p>All 312 assessments, 292 selections and 46 follow-up checks survived replay. The correction test changed one inventory member and required review of four dependent entries.</p></div>
+<div><h3>Level 2 · Broaden the sample</h3><p>100 cases took 83 distinct routes and produced 92 distinct question and answer histories. The final substantive judgments were 34 yes, 50 no and 16 unknown. In 31 cases at least one finding remained open.</p></div></div>
+<h3>Four questions still need a scope decision</h3>
+<p>12 cases raise related issues beyond the selected digital finding. Some cases raise more than one. Preserve the uncertainty and consider a separate profile for physical assets.</p>
+<table><tbody><tr><td>Who held the device?</td><td>8, 21, 44, 69, 96</td></tr><tr><td>Was the specific drive destroyed?</td><td>23</td></tr><tr><td>Was a benefit exchanged?</td><td>22, 97</td></tr><tr><td>Was remembered information used?</td><td>25, 27, 50, 95, 96, 97</td></tr></tbody></table>
+<div class="pop warn"><b>What to test next</b><br>Give independent analysts unfamiliar evidence without a suggested route. Measure whether they find the right question, justify the answer and agree on what remains unknown. The 120 cases stayed within the primary region. They cannot justify pruning the other 455 questions.</div>
+<footer class="small"><b>How the 100 were chosen</b><br>We ranked combinations of named actions in 5,664 eligible public reports from 1995 through 2026. The first 100 of 366 combinations account for 5,353 reports (94.5%). Twenty combinations tied at three reports for 17 places. Alphabetical order broke the tie. All 747 reports at rank 2 came from 2023. Public reporting and year concentration limit generalization. Each replay uses fictional observations and one bounded question. It cannot establish real-world accuracy or resolve every reported action.<br><br>
+Adapted counts from <a href="@@SOURCE@@">VERIS Community Database contributors</a> under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. &nbsp; 14 December 2026<br>Core SHA-256 <code>@@PIN@@</code></footer>
+</section>
+<section id="cases" class="interactive">
+<header>Case explorer <a href="#graph">Go to graph</a></header>
+<h2>What did the evidence show?</h2><p>Open a case to see which earlier answer led to each step. A handoff records the work. Its own answer is separate from the finding.</p>
+<div class="filters">
+<select id="group" aria-label="Case set"><option>Level 2</option><option>Original 20</option><option>Resumes</option></select>
+<input type="search" id="search" placeholder="Rank, topic, question ID or text" aria-label="Search cases">
+<select id="filter" aria-label="Filter cases"><option value="">All findings</option><option value="unknown">Final unknown</option><option value="yes">Final yes</option><option value="no">Final no</option><option value="open">Any unknown</option><option value="scope">Scope gaps</option></select>
+<button id="reset">Reset</button></div>
+<div class="small" id="totals" aria-live="polite"></div><div id="list"></div>
+</section>
+<section id="graph" class="interactive">
+<header>Core explorer <a href="#cases">Return to cases</a></header><h2>Inspect a question</h2>
+<p>Choose a question, then follow an answer to see the available next questions. A proposed route supplies no evidence by itself.</p>
+<div class="filters"><input type="search" id="find" placeholder="Q235, folder, host…" aria-label="Search Core">
+<select id="band" aria-label="Question group"><option value="">All groups</option><option>Primary</option><option>Focused</option><option>Resume</option><option value="FirstVisit">Restored first visits</option><option>Downstream</option><option value="unused">Unvisited in the 120</option></select><button id="back">Back</button><button id="clear">Clear</button></div>
+<div class="small" id="qcount" aria-live="polite"></div>
+<select class="picker" id="node" aria-label="Choose a Core question"></select>
+<div id="detail" aria-live="polite"></div></section>
+</main>
+<script type="application/json" id="data">@@DATA@@</script>
+<script>
+const $=id=>document.getElementById(id),{items,edges,cases}=JSON.parse($('data').textContent);
+const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const usage={}, incoming={};
+for(const c of cases) for(const q of new Set(c.steps.map(s=>s.q))) (usage[q]??=[]).push(c);
+for(const [q,links] of Object.entries(edges)) for(const [a,t] of links) (incoming[t]??=[]).push([q,a]);
+const badge=a=>'<b class="answer '+a+'">'+a.toUpperCase()+'</b>';
+const route=(q,label=q)=>'<button class="route" data-q="'+esc(q)+'">'+esc(label)+'</button>';
+const sectionName={Primary:'Primary',Focused:'Focused',Resume:'Resume',FirstVisit:'Restored first visit',Downstream:'Downstream'};
+function review(c){
+ const info=c.rank?'<p><b>'+esc(c.trigger)+'</b> '+badge(c.answer)+'</p><p>'+esc(c.gap)+'</p><p class="small">Reports by year · '+Object.entries(c.years).map(([y,n])=>y+' ('+n+')').join(', ')+'</p>':'<p>'+esc(c.conclusion)+'</p>';
+ return '<div class="case">'+info+'<h3>Recorded steps</h3>'+c.steps.map((s,i)=>{
+  const refs=s.refs.join(', ')||'None';
+  const reason=s.parent?'From step '+s.parent:s.q==='handoff'?'Case review':s.refs.length?'Resume from '+refs:'Start';
+  return '<div class="step"><div class="k">'+(i+1)+' · '+reason+'</div>'+route(s.q)+' '+badge(s.answer)+
+   '<p><b>'+esc(items[s.q].prompt)+'</b></p><p>'+esc(s.evidence)+'</p><details><summary>Scope, inputs and criterion</summary><p>'+
+   esc(Object.entries(s.scope).map(([k,v])=>k+' = '+v).join(' · '))+'</p>'+esc(s.window.start)+' to '+esc(s.window.end)+
+   '<p>Prior assessments used · '+refs+'</p>'+esc(items[s.q][s.answer])+'</details></div>';
+ }).join('')+'</div>';
+}
+function showCases(){
+ const group=$('group').value,f=$('filter'),query=$('search').value.trim().toLowerCase();
+ for(const opt of f.options) opt.disabled=group!=='Level 2'&&!['','open'].includes(opt.value);
+ if(f.selectedOptions[0]?.disabled)f.value='';
+ const displayed=cases.filter(c=>c.level===group&&(!query||String(c.rank)===query||c.id.toLowerCase()===query||
+   (!/^\d+$/.test(query)&&[c.title,c.trigger,c.conclusion,...c.actions??[],...c.limits??[],...c.steps.map(s=>s.q)].join(' ').toLowerCase().includes(query)))&&
+   (!f.value||c.answer===f.value||f.value==='open'&&c.steps.some(s=>s.answer==='unknown')||f.value==='scope'&&c.limits?.length));
+ $('totals').textContent=displayed.length+' cases shown · '+(group==='Level 2'?'Counts are source reports. Findings are fictional.':'These examples are outside the 100 ranked cases.');
+ $('list').replaceChildren();
+ for(const c of displayed){
+  const d=document.createElement('details');d.className='row';d.id=c.id;
+  d.innerHTML='<summary><span><strong>'+esc((c.rank?'#'+c.rank:c.id)+' · '+c.title)+'</strong>'+
+    (c.answer?badge(c.answer):'<b class="tag">'+c.steps.length+' steps</b>')+'</span><small>'+
+    (c.rank?c.count+' reports · '+esc(c.actions.join(' + '))+(c.limits.length?' · Scope gap':''):esc(c.trigger))+'</small></summary>';
+  d.addEventListener('toggle',()=>{if(d.open&&!d.querySelector('.case'))d.insertAdjacentHTML('beforeend',review(c))});
+  $('list').append(d);
+ }
+}
+function resetCases(group='Level 2'){
+ $('group').value=group;$('search').value='';$('filter').value='';showCases();
+}
+for(const id of ['search','group','filter'])$(id).addEventListener('input',showCases);
+$('reset').onclick=()=>resetCases();
+const stack=[];
+function draw(){
+ const q=$('node').value,item=items[q],used=usage[q]||[];
+ $('back').disabled=!stack.length;
+ if(!item){$('detail').replaceChildren();return}
+ const count=used.filter(c=>c.level!=='Resumes').length;
+ const extra=used.length-count;
+ const follow=(edges[q]||[]),prev=incoming[q]||[];
+ const start=item.entry==='Case review'?'All selected leads need separate assessments and a complete inventory.':
+   item.entry==='Resume'?'Example prior findings · '+esc(item.witness)+'. Match the subjects and the time interval.':item.entry==='Fresh'?'Can start a new lead.':'Enter from a selected transition.';
+ $('detail').innerHTML='<div class="case"><p class="k">'+esc(item.domain)+' · '+sectionName[item.tier]+' · '+esc(item.entry)+'</p><h3>'+esc(q)+' · '+esc(item.prompt)+'</h3><p>'+start+'</p>'+
+  ['yes','no','unknown'].map(a=>'<p>'+badge(a)+' '+esc(item[a])+'</p>'+follow.filter(x=>x[0]===a).map(x=>route(x[1])).join('')).join('')+
+  (!follow.length?'<p>This branch stops here. Case inventory is separate.</p>':'')+
+  '<details><summary>Incoming transitions ('+prev.length+')</summary>'+prev.map(([id,a])=>route(id,id+' · '+a)).join('')+'</details>'+
+  '<p><b>Visited in '+count+' of the 120 cases</b> · '+extra+' additional examples</p>'+
+  used.map(c=>'<button class="route" data-id="'+esc(c.id)+'">'+esc(c.rank?'#'+c.rank:c.id)+'</button>').join('')+'</div>';
+}
+function update(target){
+ const query=$('find').value.trim().toLowerCase(),band=$('band').value;
+ const ids=Object.keys(items).filter(q=> (!band||items[q].tier===band||band==='unused'&&!(usage[q]||[]).some(c=>c.level!=='Resumes'))&&
+  [q,items[q].domain,items[q].prompt].join(' ').toLowerCase().includes(query));
+ $('node').replaceChildren(...ids.map(q=>new Option(q+' · '+items[q].prompt,q)));
+ $('node').disabled=!ids.length;
+ $('qcount').textContent=ids.length+' of 607 questions';
+ const best=target||ids.find(q=>q.toLowerCase()===query);
+ if(best&&ids.includes(best))$('node').value=best;
+ draw();
+}
+function go(q){$('band').value='';$('find').value='';update(q)}
+$('find').oninput=$('band').onchange=()=>update();
+$('node').onchange=draw;
+$('back').onclick=()=>go(stack.pop());
+$('clear').onclick=()=>{stack.length=0;go('Q235')};
+document.addEventListener('click',e=>{
+ const {q,id}=e.target.dataset;
+ if(q){
+  if($('node').value)stack.push($('node').value);
+  go(q);$('graph').scrollIntoView();$('node').focus({preventScroll:true});
+ }
+ if(id){
+  const c=cases.find(c=>c.id===id);resetCases(c.level);
+  $(id).open=true;$(id).scrollIntoView();$(id).querySelector('summary').focus({preventScroll:true});
+ }
+});
+showCases();go('Q235');
+</script></html>

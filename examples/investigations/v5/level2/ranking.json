@@ -1,0 +1,4878 @@
+{
+  "source": "https://github.com/vz-risk/VCDB/tree/2c5d47e91c646725835bc9f7bec5b810627561ad",
+  "revision": "2c5d47e91c646725835bc9f7bec5b810627561ad",
+  "attribution": "VERIS Community Database contributors. Adapted counts under CC BY-SA 4.0.",
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "validatedDigest": "664b069cf5260207cef0acc4a0dca5f415c3bae9354b8b3c46529802f8e91147",
+  "counts": {
+    "files": 11730,
+    "ids": 11525,
+    "outOfScopeOrUnspecified": 5711,
+    "repeatedIdsExcluded": 36,
+    "statusExcluded": 114
+  },
+  "byYear": {
+    "1995": 1,
+    "1998": 1,
+    "2000": 1,
+    "2001": 3,
+    "2002": 2,
+    "2003": 8,
+    "2004": 12,
+    "2005": 14,
+    "2006": 11,
+    "2007": 33,
+    "2008": 46,
+    "2009": 52,
+    "2010": 135,
+    "2011": 213,
+    "2012": 531,
+    "2013": 716,
+    "2014": 386,
+    "2015": 416,
+    "2016": 406,
+    "2017": 310,
+    "2018": 192,
+    "2019": 247,
+    "2020": 235,
+    "2021": 117,
+    "2022": 78,
+    "2023": 810,
+    "2024": 79,
+    "2025": 189,
+    "2026": 420
+  },
+  "eligible": 5664,
+  "patterns": 366,
+  "top100": 5353,
+  "cutoff": 3,
+  "tiesAtCutoff": 20,
+  "aboveCutoff": 83,
+  "ranking": [
+    {
+      "rank": 1,
+      "actions": [
+        "misuse/Privilege abuse"
+      ],
+      "count": 869,
+      "years": {
+        "1995": 1,
+        "1998": 1,
+        "2001": 1,
+        "2002": 1,
+        "2003": 2,
+        "2004": 5,
+        "2005": 8,
+        "2006": 5,
+        "2007": 12,
+        "2008": 20,
+        "2009": 21,
+        "2010": 48,
+        "2011": 105,
+        "2012": 117,
+        "2013": 153,
+        "2014": 87,
+        "2015": 113,
+        "2016": 58,
+        "2017": 44,
+        "2018": 15,
+        "2019": 14,
+        "2020": 6,
+        "2021": 1,
+        "2022": 2,
+        "2024": 2,
+        "2025": 5,
+        "2026": 22
+      }
+    },
+    {
+      "rank": 2,
+      "actions": [
+        "hacking/Backdoor",
+        "hacking/Exploit vuln",
+        "malware/Backdoor",
+        "malware/Ransomware"
+      ],
+      "count": 747,
+      "years": {
+        "2023": 747
+      }
+    },
+    {
+      "rank": 3,
+      "actions": [
+        "malware/Ransomware"
+      ],
+      "count": 460,
+      "years": {
+        "2013": 2,
+        "2015": 8,
+        "2016": 41,
+        "2017": 37,
+        "2018": 18,
+        "2019": 51,
+        "2020": 60,
+        "2021": 49,
+        "2022": 26,
+        "2023": 24,
+        "2024": 24,
+        "2025": 39,
+        "2026": 81
+      }
+    },
+    {
+      "rank": 4,
+      "actions": [
+        "error/Misconfiguration"
+      ],
+      "count": 349,
+      "years": {
+        "2007": 1,
+        "2009": 1,
+        "2010": 1,
+        "2011": 4,
+        "2012": 10,
+        "2013": 17,
+        "2014": 11,
+        "2015": 23,
+        "2016": 24,
+        "2017": 29,
+        "2018": 21,
+        "2019": 65,
+        "2020": 79,
+        "2021": 16,
+        "2022": 9,
+        "2023": 4,
+        "2024": 9,
+        "2025": 17,
+        "2026": 8
+      }
+    },
+    {
+      "rank": 5,
+      "actions": [
+        "error/Misdelivery"
+      ],
+      "count": 334,
+      "years": {
+        "2001": 1,
+        "2005": 1,
+        "2008": 2,
+        "2009": 1,
+        "2010": 15,
+        "2011": 23,
+        "2012": 58,
+        "2013": 62,
+        "2014": 32,
+        "2015": 32,
+        "2016": 31,
+        "2017": 19,
+        "2018": 17,
+        "2019": 10,
+        "2020": 6,
+        "2021": 3,
+        "2022": 3,
+        "2024": 1,
+        "2025": 2,
+        "2026": 15
+      }
+    },
+    {
+      "rank": 6,
+      "actions": [
+        "error/Publishing error"
+      ],
+      "count": 333,
+      "years": {
+        "2004": 1,
+        "2005": 1,
+        "2006": 1,
+        "2007": 3,
+        "2008": 4,
+        "2009": 4,
+        "2010": 11,
+        "2011": 14,
+        "2012": 39,
+        "2013": 58,
+        "2014": 28,
+        "2015": 36,
+        "2016": 39,
+        "2017": 29,
+        "2018": 19,
+        "2019": 8,
+        "2020": 15,
+        "2021": 4,
+        "2022": 3,
+        "2023": 3,
+        "2024": 3,
+        "2025": 2,
+        "2026": 8
+      }
+    },
+    {
+      "rank": 7,
+      "actions": [
+        "hacking/Use of stolen creds"
+      ],
+      "count": 247,
+      "years": {
+        "2000": 1,
+        "2006": 1,
+        "2007": 1,
+        "2010": 4,
+        "2011": 4,
+        "2012": 19,
+        "2013": 19,
+        "2014": 6,
+        "2015": 7,
+        "2016": 9,
+        "2017": 11,
+        "2018": 13,
+        "2019": 15,
+        "2020": 10,
+        "2021": 7,
+        "2022": 8,
+        "2023": 6,
+        "2024": 4,
+        "2025": 63,
+        "2026": 39
+      }
+    },
+    {
+      "rank": 8,
+      "actions": [
+        "error/Loss"
+      ],
+      "count": 171,
+      "years": {
+        "2006": 1,
+        "2007": 2,
+        "2008": 4,
+        "2009": 1,
+        "2010": 30,
+        "2011": 14,
+        "2012": 31,
+        "2013": 30,
+        "2014": 18,
+        "2015": 17,
+        "2016": 8,
+        "2017": 3,
+        "2018": 3,
+        "2019": 2,
+        "2020": 3,
+        "2022": 1,
+        "2025": 1,
+        "2026": 2
+      }
+    },
+    {
+      "rank": 9,
+      "actions": [
+        "hacking/DoS"
+      ],
+      "count": 161,
+      "years": {
+        "2001": 1,
+        "2002": 1,
+        "2010": 1,
+        "2011": 1,
+        "2012": 11,
+        "2013": 51,
+        "2014": 58,
+        "2015": 14,
+        "2016": 14,
+        "2017": 4,
+        "2020": 1,
+        "2021": 1,
+        "2022": 1,
+        "2023": 1,
+        "2026": 1
+      }
+    },
+    {
+      "rank": 10,
+      "actions": [
+        "hacking/Exploit vuln"
+      ],
+      "count": 112,
+      "years": {
+        "2008": 1,
+        "2012": 5,
+        "2013": 6,
+        "2014": 6,
+        "2015": 2,
+        "2016": 7,
+        "2017": 5,
+        "2018": 5,
+        "2019": 2,
+        "2020": 5,
+        "2021": 2,
+        "2022": 5,
+        "2023": 3,
+        "2024": 14,
+        "2025": 12,
+        "2026": 32
+      }
+    },
+    {
+      "rank": 11,
+      "actions": [
+        "social/Phishing"
+      ],
+      "count": 110,
+      "years": {
+        "2012": 2,
+        "2013": 7,
+        "2014": 8,
+        "2015": 17,
+        "2016": 18,
+        "2017": 30,
+        "2018": 11,
+        "2019": 7,
+        "2023": 1,
+        "2024": 1,
+        "2025": 1,
+        "2026": 7
+      }
+    },
+    {
+      "rank": 12,
+      "actions": [
+        "hacking/Use of stolen creds",
+        "social/Phishing"
+      ],
+      "count": 108,
+      "years": {
+        "2008": 1,
+        "2013": 7,
+        "2014": 8,
+        "2015": 2,
+        "2016": 9,
+        "2017": 16,
+        "2018": 14,
+        "2019": 11,
+        "2020": 4,
+        "2021": 3,
+        "2022": 4,
+        "2023": 2,
+        "2024": 4,
+        "2025": 5,
+        "2026": 18
+      }
+    },
+    {
+      "rank": 13,
+      "actions": [
+        "hacking/Exploit vuln",
+        "hacking/SQLi"
+      ],
+      "count": 95,
+      "years": {
+        "2007": 1,
+        "2008": 1,
+        "2009": 1,
+        "2011": 1,
+        "2012": 21,
+        "2013": 30,
+        "2014": 9,
+        "2015": 13,
+        "2016": 13,
+        "2019": 1,
+        "2020": 3,
+        "2021": 1
+      }
+    },
+    {
+      "rank": 14,
+      "actions": [
+        "social/Extortion"
+      ],
+      "count": 91,
+      "years": {
+        "2007": 1,
+        "2012": 1,
+        "2013": 4,
+        "2014": 1,
+        "2019": 1,
+        "2021": 1,
+        "2024": 3,
+        "2025": 11,
+        "2026": 68
+      }
+    },
+    {
+      "rank": 15,
+      "actions": [
+        "hacking/Brute force",
+        "hacking/Use of stolen creds",
+        "malware/Backdoor",
+        "malware/Brute force",
+        "malware/C2",
+        "malware/Capture stored data",
+        "malware/Downloader",
+        "malware/Exploit vuln",
+        "malware/Export data",
+        "malware/Scan network",
+        "malware/Spyware/Keylogger",
+        "social/Phishing"
+      ],
+      "count": 88,
+      "years": {
+        "2012": 88
+      }
+    },
+    {
+      "rank": 16,
+      "actions": [
+        "misuse/Data mishandling"
+      ],
+      "count": 78,
+      "years": {
+        "2008": 2,
+        "2009": 1,
+        "2010": 3,
+        "2011": 2,
+        "2012": 11,
+        "2013": 12,
+        "2014": 4,
+        "2015": 10,
+        "2016": 7,
+        "2017": 6,
+        "2018": 5,
+        "2019": 8,
+        "2020": 5,
+        "2022": 1,
+        "2025": 1
+      }
+    },
+    {
+      "rank": 17,
+      "actions": [
+        "error/Programming error"
+      ],
+      "count": 60,
+      "years": {
+        "2011": 2,
+        "2012": 2,
+        "2013": 8,
+        "2014": 2,
+        "2015": 6,
+        "2016": 3,
+        "2017": 3,
+        "2018": 7,
+        "2019": 5,
+        "2020": 4,
+        "2021": 7,
+        "2022": 1,
+        "2024": 2,
+        "2025": 2,
+        "2026": 6
+      }
+    },
+    {
+      "rank": 18,
+      "actions": [
+        "malware/Backdoor",
+        "malware/C2",
+        "malware/Capture stored data",
+        "malware/Disable controls",
+        "malware/Downloader",
+        "malware/Rootkit",
+        "social/Phishing"
+      ],
+      "count": 60,
+      "years": {
+        "2013": 60
+      }
+    },
+    {
+      "rank": 19,
+      "actions": [
+        "social/Pretexting"
+      ],
+      "count": 54,
+      "years": {
+        "2010": 2,
+        "2011": 3,
+        "2012": 1,
+        "2013": 9,
+        "2015": 4,
+        "2016": 8,
+        "2017": 3,
+        "2018": 5,
+        "2019": 4,
+        "2020": 1,
+        "2022": 1,
+        "2025": 3,
+        "2026": 10
+      }
+    },
+    {
+      "rank": 20,
+      "actions": [
+        "hacking/Brute force"
+      ],
+      "count": 46,
+      "years": {
+        "2012": 11,
+        "2013": 11,
+        "2014": 5,
+        "2015": 4,
+        "2016": 3,
+        "2017": 3,
+        "2018": 2,
+        "2019": 2,
+        "2020": 1,
+        "2021": 1,
+        "2022": 1,
+        "2026": 2
+      }
+    },
+    {
+      "rank": 21,
+      "actions": [
+        "misuse/Possession abuse"
+      ],
+      "count": 42,
+      "years": {
+        "2011": 1,
+        "2012": 1,
+        "2013": 15,
+        "2014": 3,
+        "2015": 10,
+        "2016": 6,
+        "2017": 1,
+        "2019": 3,
+        "2021": 1,
+        "2026": 1
+      }
+    },
+    {
+      "rank": 22,
+      "actions": [
+        "misuse/Privilege abuse",
+        "social/Bribery"
+      ],
+      "count": 42,
+      "years": {
+        "2004": 1,
+        "2005": 1,
+        "2007": 2,
+        "2008": 2,
+        "2009": 1,
+        "2011": 3,
+        "2012": 3,
+        "2013": 6,
+        "2014": 5,
+        "2015": 4,
+        "2016": 9,
+        "2017": 2,
+        "2018": 3
+      }
+    },
+    {
+      "rank": 23,
+      "actions": [
+        "error/Disposal error"
+      ],
+      "count": 41,
+      "years": {
+        "2008": 2,
+        "2010": 2,
+        "2011": 7,
+        "2012": 10,
+        "2013": 7,
+        "2014": 7,
+        "2015": 3,
+        "2016": 1,
+        "2017": 1,
+        "2022": 1
+      }
+    },
+    {
+      "rank": 24,
+      "actions": [
+        "hacking/Abuse of functionality",
+        "hacking/Exploit vuln"
+      ],
+      "count": 38,
+      "years": {
+        "2009": 1,
+        "2012": 4,
+        "2013": 5,
+        "2014": 6,
+        "2015": 5,
+        "2016": 2,
+        "2017": 2,
+        "2018": 2,
+        "2019": 3,
+        "2020": 2,
+        "2022": 1,
+        "2023": 1,
+        "2025": 1,
+        "2026": 3
+      }
+    },
+    {
+      "rank": 25,
+      "actions": [
+        "misuse/Knowledge abuse"
+      ],
+      "count": 35,
+      "years": {
+        "2003": 1,
+        "2005": 1,
+        "2007": 1,
+        "2009": 1,
+        "2011": 2,
+        "2012": 3,
+        "2013": 6,
+        "2014": 2,
+        "2015": 3,
+        "2016": 4,
+        "2017": 4,
+        "2018": 5,
+        "2019": 2
+      }
+    },
+    {
+      "rank": 26,
+      "actions": [
+        "malware/Ransomware",
+        "social/Extortion"
+      ],
+      "count": 28,
+      "years": {
+        "2014": 1,
+        "2015": 1,
+        "2016": 3,
+        "2017": 1,
+        "2025": 4,
+        "2026": 18
+      }
+    },
+    {
+      "rank": 27,
+      "actions": [
+        "misuse/Knowledge abuse",
+        "misuse/Privilege abuse"
+      ],
+      "count": 28,
+      "years": {
+        "2003": 1,
+        "2006": 1,
+        "2007": 1,
+        "2008": 1,
+        "2009": 1,
+        "2011": 3,
+        "2012": 16,
+        "2016": 1,
+        "2018": 1,
+        "2020": 1,
+        "2024": 1
+      }
+    },
+    {
+      "rank": 28,
+      "actions": [
+        "malware/Ransomware",
+        "social/Phishing"
+      ],
+      "count": 26,
+      "years": {
+        "2014": 1,
+        "2015": 1,
+        "2016": 10,
+        "2017": 2,
+        "2018": 2,
+        "2019": 2,
+        "2020": 6,
+        "2024": 1,
+        "2025": 1
+      }
+    },
+    {
+      "rank": 29,
+      "actions": [
+        "misuse/Data mishandling",
+        "misuse/Privilege abuse"
+      ],
+      "count": 26,
+      "years": {
+        "2003": 1,
+        "2005": 1,
+        "2007": 1,
+        "2009": 1,
+        "2011": 4,
+        "2012": 2,
+        "2014": 1,
+        "2015": 4,
+        "2016": 3,
+        "2017": 3,
+        "2018": 1,
+        "2026": 4
+      }
+    },
+    {
+      "rank": 30,
+      "actions": [
+        "error/Malfunction"
+      ],
+      "count": 23,
+      "years": {
+        "2007": 1,
+        "2011": 1,
+        "2012": 1,
+        "2013": 13,
+        "2014": 2,
+        "2015": 1,
+        "2016": 3,
+        "2018": 1
+      }
+    },
+    {
+      "rank": 31,
+      "actions": [
+        "malware/Capture app data"
+      ],
+      "count": 20,
+      "years": {
+        "2011": 1,
+        "2012": 1,
+        "2013": 2,
+        "2014": 3,
+        "2015": 2,
+        "2016": 2,
+        "2017": 2,
+        "2018": 3,
+        "2023": 2,
+        "2024": 1,
+        "2026": 1
+      }
+    },
+    {
+      "rank": 32,
+      "actions": [
+        "malware/RAM scraper"
+      ],
+      "count": 17,
+      "years": {
+        "2013": 1,
+        "2014": 4,
+        "2015": 4,
+        "2016": 5,
+        "2017": 2,
+        "2018": 1
+      }
+    },
+    {
+      "rank": 33,
+      "actions": [
+        "error/Gaffe"
+      ],
+      "count": 16,
+      "years": {
+        "2010": 2,
+        "2011": 2,
+        "2012": 4,
+        "2013": 3,
+        "2014": 1,
+        "2015": 2,
+        "2017": 1,
+        "2019": 1
+      }
+    },
+    {
+      "rank": 34,
+      "actions": [
+        "hacking/Use of stolen creds",
+        "social/Extortion"
+      ],
+      "count": 15,
+      "years": {
+        "2023": 2,
+        "2024": 1,
+        "2025": 1,
+        "2026": 11
+      }
+    },
+    {
+      "rank": 35,
+      "actions": [
+        "hacking/Use of stolen creds",
+        "social/Pretexting"
+      ],
+      "count": 14,
+      "years": {
+        "2013": 1,
+        "2015": 1,
+        "2020": 5,
+        "2022": 1,
+        "2025": 2,
+        "2026": 4
+      }
+    },
+    {
+      "rank": 36,
+      "actions": [
+        "malware/Backdoor"
+      ],
+      "count": 14,
+      "years": {
+        "2010": 1,
+        "2012": 3,
+        "2013": 4,
+        "2015": 2,
+        "2016": 1,
+        "2017": 1,
+        "2019": 1,
+        "2021": 1
+      }
+    },
+    {
+      "rank": 37,
+      "actions": [
+        "malware/Spyware/Keylogger"
+      ],
+      "count": 14,
+      "years": {
+        "2010": 1,
+        "2012": 1,
+        "2013": 4,
+        "2014": 4,
+        "2015": 2,
+        "2017": 2
+      }
+    },
+    {
+      "rank": 38,
+      "actions": [
+        "error/Misconfiguration",
+        "error/Publishing error"
+      ],
+      "count": 12,
+      "years": {
+        "2013": 3,
+        "2014": 1,
+        "2016": 1,
+        "2017": 4,
+        "2018": 1,
+        "2019": 2
+      }
+    },
+    {
+      "rank": 39,
+      "actions": [
+        "hacking/Exploit vuln",
+        "hacking/Forced browsing"
+      ],
+      "count": 12,
+      "years": {
+        "2011": 2,
+        "2013": 1,
+        "2015": 2,
+        "2016": 3,
+        "2017": 2,
+        "2018": 1,
+        "2026": 1
+      }
+    },
+    {
+      "rank": 40,
+      "actions": [
+        "hacking/Exploit vuln",
+        "social/Extortion"
+      ],
+      "count": 11,
+      "years": {
+        "2022": 1,
+        "2024": 3,
+        "2025": 2,
+        "2026": 5
+      }
+    },
+    {
+      "rank": 41,
+      "actions": [
+        "hacking/Use of stolen creds",
+        "malware/Backdoor",
+        "malware/C2",
+        "malware/Scan network",
+        "social/Phishing"
+      ],
+      "count": 11,
+      "years": {
+        "2009": 11
+      }
+    },
+    {
+      "rank": 42,
+      "actions": [
+        "misuse/Privilege abuse",
+        "misuse/Unapproved hardware"
+      ],
+      "count": 11,
+      "years": {
+        "2006": 1,
+        "2011": 1,
+        "2012": 1,
+        "2013": 2,
+        "2014": 1,
+        "2015": 2,
+        "2016": 1,
+        "2018": 1,
+        "2026": 1
+      }
+    },
+    {
+      "rank": 43,
+      "actions": [
+        "hacking/Use of stolen creds",
+        "social/Extortion",
+        "social/Pretexting"
+      ],
+      "count": 10,
+      "years": {
+        "2017": 1,
+        "2026": 9
+      }
+    },
+    {
+      "rank": 44,
+      "actions": [
+        "misuse/Possession abuse",
+        "misuse/Privilege abuse"
+      ],
+      "count": 10,
+      "years": {
+        "2004": 2,
+        "2007": 1,
+        "2008": 1,
+        "2011": 1,
+        "2013": 1,
+        "2016": 3,
+        "2017": 1
+      }
+    },
+    {
+      "rank": 45,
+      "actions": [
+        "hacking/Exploit misconfig"
+      ],
+      "count": 9,
+      "years": {
+        "2019": 1,
+        "2020": 2,
+        "2021": 2,
+        "2022": 1,
+        "2026": 3
+      }
+    },
+    {
+      "rank": 46,
+      "actions": [
+        "hacking/Use of stolen creds",
+        "malware/Ransomware"
+      ],
+      "count": 9,
+      "years": {
+        "2016": 2,
+        "2017": 1,
+        "2019": 1,
+        "2020": 1,
+        "2021": 1,
+        "2024": 1,
+        "2026": 2
+      }
+    },
+    {
+      "rank": 47,
+      "actions": [
+        "hacking/Exploit vuln",
+        "malware/Ransomware"
+      ],
+      "count": 8,
+      "years": {
+        "2020": 1,
+        "2021": 1,
+        "2022": 1,
+        "2023": 4,
+        "2026": 1
+      }
+    },
+    {
+      "rank": 48,
+      "actions": [
+        "malware/C2"
+      ],
+      "count": 8,
+      "years": {
+        "2012": 1,
+        "2013": 2,
+        "2014": 1,
+        "2015": 2,
+        "2016": 1,
+        "2017": 1
+      }
+    },
+    {
+      "rank": 49,
+      "actions": [
+        "misuse/Data mishandling",
+        "misuse/Email misuse"
+      ],
+      "count": 8,
+      "years": {
+        "2007": 1,
+        "2012": 1,
+        "2013": 1,
+        "2015": 1,
+        "2016": 4
+      }
+    },
+    {
+      "rank": 50,
+      "actions": [
+        "misuse/Data mishandling",
+        "misuse/Knowledge abuse",
+        "misuse/Privilege abuse"
+      ],
+      "count": 8,
+      "years": {
+        "2011": 1,
+        "2012": 6,
+        "2015": 1
+      }
+    },
+    {
+      "rank": 51,
+      "actions": [
+        "misuse/Net misuse"
+      ],
+      "count": 8,
+      "years": {
+        "2009": 1,
+        "2010": 1,
+        "2013": 1,
+        "2014": 1,
+        "2017": 2,
+        "2018": 1,
+        "2019": 1
+      }
+    },
+    {
+      "rank": 52,
+      "actions": [
+        "hacking/AitM",
+        "hacking/Exploit vuln",
+        "malware/Backdoor",
+        "social/Phishing"
+      ],
+      "count": 7,
+      "years": {
+        "2010": 7
+      }
+    },
+    {
+      "rank": 53,
+      "actions": [
+        "misuse/Email misuse",
+        "misuse/Privilege abuse"
+      ],
+      "count": 7,
+      "years": {
+        "2013": 3,
+        "2014": 1,
+        "2015": 3
+      }
+    },
+    {
+      "rank": 54,
+      "actions": [
+        "hacking/Exploit vuln",
+        "malware/Capture app data"
+      ],
+      "count": 6,
+      "years": {
+        "2012": 1,
+        "2013": 4,
+        "2019": 1
+      }
+    },
+    {
+      "rank": 55,
+      "actions": [
+        "hacking/Use of stolen creds",
+        "social/Extortion",
+        "social/Phishing"
+      ],
+      "count": 6,
+      "years": {
+        "2023": 1,
+        "2026": 5
+      }
+    },
+    {
+      "rank": 56,
+      "actions": [
+        "malware/Backdoor",
+        "malware/C2",
+        "malware/Scan network",
+        "malware/Spyware/Keylogger"
+      ],
+      "count": 6,
+      "years": {
+        "2014": 6
+      }
+    },
+    {
+      "rank": 57,
+      "actions": [
+        "malware/Destroy data"
+      ],
+      "count": 6,
+      "years": {
+        "2012": 2,
+        "2013": 1,
+        "2014": 3
+      }
+    },
+    {
+      "rank": 58,
+      "actions": [
+        "malware/Destroy data",
+        "malware/Ransomware",
+        "social/Extortion",
+        "social/Phishing"
+      ],
+      "count": 6,
+      "years": {
+        "2013": 4,
+        "2014": 2
+      }
+    },
+    {
+      "rank": 59,
+      "actions": [
+        "misuse/Email misuse"
+      ],
+      "count": 6,
+      "years": {
+        "2013": 1,
+        "2014": 1,
+        "2015": 2,
+        "2017": 1,
+        "2021": 1
+      }
+    },
+    {
+      "rank": 60,
+      "actions": [
+        "error/Maintenance error"
+      ],
+      "count": 5,
+      "years": {
+        "2013": 1,
+        "2016": 2,
+        "2019": 1,
+        "2020": 1
+      }
+    },
+    {
+      "rank": 61,
+      "actions": [
+        "hacking/Exploit vuln",
+        "hacking/XSS"
+      ],
+      "count": 5,
+      "years": {
+        "2013": 1,
+        "2014": 2,
+        "2015": 1,
+        "2020": 1
+      }
+    },
+    {
+      "rank": 62,
+      "actions": [
+        "malware/Backdoor",
+        "malware/C2",
+        "malware/Destroy data",
+        "malware/Downloader",
+        "social/Phishing"
+      ],
+      "count": 5,
+      "years": {
+        "2013": 5
+      }
+    },
+    {
+      "rank": 63,
+      "actions": [
+        "malware/Capture stored data"
+      ],
+      "count": 5,
+      "years": {
+        "2012": 2,
+        "2015": 1,
+        "2016": 1,
+        "2019": 1
+      }
+    },
+    {
+      "rank": 64,
+      "actions": [
+        "malware/Destroy data",
+        "malware/Ransomware",
+        "social/Extortion"
+      ],
+      "count": 5,
+      "years": {
+        "2013": 4,
+        "2014": 1
+      }
+    },
+    {
+      "rank": 65,
+      "actions": [
+        "malware/Export data"
+      ],
+      "count": 5,
+      "years": {
+        "2012": 1,
+        "2015": 2,
+        "2019": 1,
+        "2021": 1
+      }
+    },
+    {
+      "rank": 66,
+      "actions": [
+        "misuse/Data mishandling",
+        "misuse/Email misuse",
+        "misuse/Privilege abuse"
+      ],
+      "count": 5,
+      "years": {
+        "2015": 1,
+        "2016": 2,
+        "2018": 1,
+        "2023": 1
+      }
+    },
+    {
+      "rank": 67,
+      "actions": [
+        "misuse/Unapproved hardware"
+      ],
+      "count": 5,
+      "years": {
+        "2014": 1,
+        "2019": 1,
+        "2022": 1,
+        "2025": 1,
+        "2026": 1
+      }
+    },
+    {
+      "rank": 68,
+      "actions": [
+        "social/Forgery"
+      ],
+      "count": 5,
+      "years": {
+        "2004": 1,
+        "2011": 1,
+        "2015": 3
+      }
+    },
+    {
+      "rank": 69,
+      "actions": [
+        "error/Loss",
+        "misuse/Data mishandling"
+      ],
+      "count": 4,
+      "years": {
+        "2009": 1,
+        "2012": 1,
+        "2014": 1,
+        "2016": 1
+      }
+    },
+    {
+      "rank": 70,
+      "actions": [
+        "error/Misconfiguration",
+        "error/Misdelivery"
+      ],
+      "count": 4,
+      "years": {
+        "2012": 1,
+        "2013": 2,
+        "2019": 1
+      }
+    },
+    {
+      "rank": 71,
+      "actions": [
+        "hacking/Brute force",
+        "malware/Ransomware"
+      ],
+      "count": 4,
+      "years": {
+        "2015": 1,
+        "2018": 2,
+        "2020": 1
+      }
+    },
+    {
+      "rank": 72,
+      "actions": [
+        "hacking/Buffer overflow",
+        "hacking/Exploit vuln"
+      ],
+      "count": 4,
+      "years": {
+        "2014": 3,
+        "2015": 1
+      }
+    },
+    {
+      "rank": 73,
+      "actions": [
+        "hacking/Exploit misconfig",
+        "social/Extortion"
+      ],
+      "count": 4,
+      "years": {
+        "2026": 4
+      }
+    },
+    {
+      "rank": 74,
+      "actions": [
+        "hacking/Exploit vuln",
+        "hacking/Path traversal"
+      ],
+      "count": 4,
+      "years": {
+        "2013": 1,
+        "2014": 1,
+        "2016": 1,
+        "2017": 1
+      }
+    },
+    {
+      "rank": 75,
+      "actions": [
+        "hacking/Use of stolen creds",
+        "malware/Ransomware",
+        "social/Phishing"
+      ],
+      "count": 4,
+      "years": {
+        "2020": 1,
+        "2021": 1,
+        "2022": 1,
+        "2023": 1
+      }
+    },
+    {
+      "rank": 76,
+      "actions": [
+        "hacking/Use of stolen creds",
+        "malware/Spyware/Keylogger"
+      ],
+      "count": 4,
+      "years": {
+        "2007": 1,
+        "2008": 1,
+        "2011": 1,
+        "2012": 1
+      }
+    },
+    {
+      "rank": 77,
+      "actions": [
+        "hacking/Use of stolen creds",
+        "misuse/Privilege abuse"
+      ],
+      "count": 4,
+      "years": {
+        "2004": 1,
+        "2010": 1,
+        "2013": 2
+      }
+    },
+    {
+      "rank": 78,
+      "actions": [
+        "malware/Backdoor",
+        "malware/C2",
+        "malware/Capture stored data",
+        "malware/Disable controls",
+        "malware/Downloader",
+        "malware/Export data",
+        "malware/Spyware/Keylogger",
+        "social/Phishing"
+      ],
+      "count": 4,
+      "years": {
+        "2013": 4
+      }
+    },
+    {
+      "rank": 79,
+      "actions": [
+        "malware/Backdoor",
+        "social/Phishing"
+      ],
+      "count": 4,
+      "years": {
+        "2014": 1,
+        "2015": 2,
+        "2018": 1
+      }
+    },
+    {
+      "rank": 80,
+      "actions": [
+        "malware/Capture app data",
+        "malware/Capture stored data"
+      ],
+      "count": 4,
+      "years": {
+        "2014": 1,
+        "2015": 1,
+        "2016": 2
+      }
+    },
+    {
+      "rank": 81,
+      "actions": [
+        "malware/Capture app data",
+        "malware/Export data"
+      ],
+      "count": 4,
+      "years": {
+        "2014": 1,
+        "2017": 1,
+        "2019": 1,
+        "2022": 1
+      }
+    },
+    {
+      "rank": 82,
+      "actions": [
+        "misuse/Data mishandling",
+        "misuse/Unapproved hardware"
+      ],
+      "count": 4,
+      "years": {
+        "2012": 1,
+        "2013": 2,
+        "2017": 1
+      }
+    },
+    {
+      "rank": 83,
+      "actions": [
+        "social/Influence"
+      ],
+      "count": 4,
+      "years": {
+        "2012": 1,
+        "2016": 2,
+        "2018": 1
+      }
+    },
+    {
+      "rank": 84,
+      "actions": [
+        "error/Data entry error"
+      ],
+      "count": 3,
+      "years": {
+        "2013": 1,
+        "2014": 1,
+        "2017": 1
+      }
+    },
+    {
+      "rank": 85,
+      "actions": [
+        "error/Misconfiguration",
+        "error/Programming error"
+      ],
+      "count": 3,
+      "years": {
+        "2015": 1,
+        "2019": 1,
+        "2026": 1
+      }
+    },
+    {
+      "rank": 86,
+      "actions": [
+        "hacking/Brute force",
+        "hacking/Exploit vuln"
+      ],
+      "count": 3,
+      "years": {
+        "2021": 1,
+        "2023": 1,
+        "2024": 1
+      }
+    },
+    {
+      "rank": 87,
+      "actions": [
+        "hacking/Brute force",
+        "hacking/Use of stolen creds"
+      ],
+      "count": 3,
+      "years": {
+        "2014": 1,
+        "2017": 1,
+        "2020": 1
+      }
+    },
+    {
+      "rank": 88,
+      "actions": [
+        "hacking/Exploit vuln",
+        "hacking/SSI injection"
+      ],
+      "count": 3,
+      "years": {
+        "2008": 1,
+        "2012": 1,
+        "2014": 1
+      }
+    },
+    {
+      "rank": 89,
+      "actions": [
+        "hacking/Exploit vuln",
+        "hacking/URL redirector abuse"
+      ],
+      "count": 3,
+      "years": {
+        "2014": 1,
+        "2016": 1,
+        "2018": 1
+      }
+    },
+    {
+      "rank": 90,
+      "actions": [
+        "hacking/Exploit vuln",
+        "hacking/Use of stolen creds"
+      ],
+      "count": 3,
+      "years": {
+        "2026": 3
+      }
+    },
+    {
+      "rank": 91,
+      "actions": [
+        "hacking/Use of stolen creds",
+        "social/Phishing",
+        "social/Pretexting"
+      ],
+      "count": 3,
+      "years": {
+        "2017": 1,
+        "2021": 1,
+        "2026": 1
+      }
+    },
+    {
+      "rank": 92,
+      "actions": [
+        "malware/Backdoor",
+        "malware/Capture app data"
+      ],
+      "count": 3,
+      "years": {
+        "2013": 3
+      }
+    },
+    {
+      "rank": 93,
+      "actions": [
+        "malware/Downloader"
+      ],
+      "count": 3,
+      "years": {
+        "2013": 3
+      }
+    },
+    {
+      "rank": 94,
+      "actions": [
+        "malware/Spam"
+      ],
+      "count": 3,
+      "years": {
+        "2012": 1,
+        "2013": 2
+      }
+    },
+    {
+      "rank": 95,
+      "actions": [
+        "misuse/Data mishandling",
+        "misuse/Knowledge abuse"
+      ],
+      "count": 3,
+      "years": {
+        "2012": 1,
+        "2014": 1,
+        "2015": 1
+      }
+    },
+    {
+      "rank": 96,
+      "actions": [
+        "misuse/Knowledge abuse",
+        "misuse/Possession abuse",
+        "misuse/Privilege abuse"
+      ],
+      "count": 3,
+      "years": {
+        "2012": 1,
+        "2015": 2
+      }
+    },
+    {
+      "rank": 97,
+      "actions": [
+        "misuse/Knowledge abuse",
+        "misuse/Privilege abuse",
+        "social/Bribery"
+      ],
+      "count": 3,
+      "years": {
+        "2009": 1,
+        "2011": 1,
+        "2013": 1
+      }
+    },
+    {
+      "rank": 98,
+      "actions": [
+        "misuse/Privilege abuse",
+        "social/Forgery"
+      ],
+      "count": 3,
+      "years": {
+        "2012": 1,
+        "2013": 1,
+        "2016": 1
+      }
+    },
+    {
+      "rank": 99,
+      "actions": [
+        "misuse/Unapproved software"
+      ],
+      "count": 3,
+      "years": {
+        "2007": 1,
+        "2009": 1,
+        "2013": 1
+      }
+    },
+    {
+      "rank": 100,
+      "actions": [
+        "misuse/Unapproved workaround"
+      ],
+      "count": 3,
+      "years": {
+        "2013": 3
+      }
+    },
+    {
+      "rank": 101,
+      "actions": [
+        "social/Forgery",
+        "social/Pretexting"
+      ],
+      "count": 3,
+      "years": {
+        "2013": 2,
+        "2026": 1
+      }
+    },
+    {
+      "rank": 102,
+      "actions": [
+        "social/Influence",
+        "social/Pretexting"
+      ],
+      "count": 3,
+      "years": {
+        "2014": 1,
+        "2015": 1,
+        "2016": 1
+      }
+    },
+    {
+      "rank": 103,
+      "actions": [
+        "social/Phishing",
+        "social/Pretexting"
+      ],
+      "count": 3,
+      "years": {
+        "2015": 1,
+        "2019": 1,
+        "2026": 1
+      }
+    },
+    {
+      "rank": 104,
+      "actions": [
+        "error/Classification error"
+      ],
+      "count": 2,
+      "years": {
+        "2015": 1,
+        "2020": 1
+      }
+    },
+    {
+      "rank": 105,
+      "actions": [
+        "error/Malfunction",
+        "error/Misconfiguration"
+      ],
+      "count": 2,
+      "years": {
+        "2013": 2
+      }
+    },
+    {
+      "rank": 106,
+      "actions": [
+        "error/Malfunction",
+        "error/Programming error"
+      ],
+      "count": 2,
+      "years": {
+        "2013": 1,
+        "2015": 1
+      }
+    },
+    {
+      "rank": 107,
+      "actions": [
+        "error/Misconfiguration",
+        "hacking/Abuse of functionality",
+        "hacking/Exploit vuln"
+      ],
+      "count": 2,
+      "years": {
+        "2015": 1,
+        "2016": 1
+      }
+    },
+    {
+      "rank": 108,
+      "actions": [
+        "error/Misconfiguration",
+        "hacking/Exploit misconfig"
+      ],
+      "count": 2,
+      "years": {
+        "2023": 1,
+        "2024": 1
+      }
+    },
+    {
+      "rank": 109,
+      "actions": [
+        "error/Misconfiguration",
+        "hacking/Exploit vuln"
+      ],
+      "count": 2,
+      "years": {
+        "2018": 1,
+        "2019": 1
+      }
+    },
+    {
+      "rank": 110,
+      "actions": [
+        "error/Misconfiguration",
+        "hacking/Exploit vuln",
+        "hacking/Forced browsing"
+      ],
+      "count": 2,
+      "years": {
+        "2017": 1,
+        "2018": 1
+      }
+    },
+    {
+      "rank": 111,
+      "actions": [
+        "error/Misdelivery",
+        "error/Publishing error"
+      ],
+      "count": 2,
+      "years": {
+        "2011": 1,
+        "2017": 1
+      }
+    },
+    {
+      "rank": 112,
+      "actions": [
+        "hacking/Abuse of functionality",
+        "hacking/Exploit vuln",
+        "hacking/Forced browsing"
+      ],
+      "count": 2,
+      "years": {
+        "2013": 1,
+        "2026": 1
+      }
+    },
+    {
+      "rank": 113,
+      "actions": [
+        "hacking/Brute force",
+        "hacking/Exploit vuln",
+        "hacking/SQLi"
+      ],
+      "count": 2,
+      "years": {
+        "2012": 1,
+        "2014": 1
+      }
+    },
+    {
+      "rank": 114,
+      "actions": [
+        "hacking/Brute force",
+        "hacking/Use of stolen creds",
+        "misuse/Privilege abuse"
+      ],
+      "count": 2,
+      "years": {
+        "2003": 2
+      }
+    },
+    {
+      "rank": 115,
+      "actions": [
+        "hacking/Cryptanalysis",
+        "hacking/Exploit vuln",
+        "hacking/Use of stolen creds"
+      ],
+      "count": 2,
+      "years": {
+        "2005": 1,
+        "2012": 1
+      }
+    },
+    {
+      "rank": 116,
+      "actions": [
+        "hacking/DoS",
+        "hacking/Exploit vuln"
+      ],
+      "count": 2,
+      "years": {
+        "2019": 1,
+        "2024": 1
+      }
+    },
+    {
+      "rank": 117,
+      "actions": [
+        "hacking/DoS",
+        "social/Extortion"
+      ],
+      "count": 2,
+      "years": {
+        "2014": 1,
+        "2015": 1
+      }
+    },
+    {
+      "rank": 118,
+      "actions": [
+        "hacking/DoS",
+        "social/Phishing"
+      ],
+      "count": 2,
+      "years": {
+        "2016": 1,
+        "2026": 1
+      }
+    },
+    {
+      "rank": 119,
+      "actions": [
+        "hacking/Exploit vuln",
+        "hacking/Forced browsing",
+        "malware/Ransomware"
+      ],
+      "count": 2,
+      "years": {
+        "2014": 2
+      }
+    },
+    {
+      "rank": 120,
+      "actions": [
+        "hacking/Exploit vuln",
+        "malware/Capture stored data"
+      ],
+      "count": 2,
+      "years": {
+        "2015": 1,
+        "2019": 1
+      }
+    },
+    {
+      "rank": 121,
+      "actions": [
+        "hacking/Use of stolen creds",
+        "malware/Destroy data"
+      ],
+      "count": 2,
+      "years": {
+        "2025": 2
+      }
+    },
+    {
+      "rank": 122,
+      "actions": [
+        "hacking/Use of stolen creds",
+        "malware/Spyware/Keylogger",
+        "social/Phishing"
+      ],
+      "count": 2,
+      "years": {
+        "2010": 1,
+        "2015": 1
+      }
+    },
+    {
+      "rank": 123,
+      "actions": [
+        "malware/Adware"
+      ],
+      "count": 2,
+      "years": {
+        "2013": 1,
+        "2016": 1
+      }
+    },
+    {
+      "rank": 124,
+      "actions": [
+        "malware/Backdoor",
+        "malware/Capture app data",
+        "malware/Export data",
+        "malware/Spyware/Keylogger",
+        "social/Phishing"
+      ],
+      "count": 2,
+      "years": {
+        "2013": 2
+      }
+    },
+    {
+      "rank": 125,
+      "actions": [
+        "malware/Capture stored data",
+        "social/Phishing"
+      ],
+      "count": 2,
+      "years": {
+        "2014": 2
+      }
+    },
+    {
+      "rank": 126,
+      "actions": [
+        "malware/Click fraud and cryptocurrency mining"
+      ],
+      "count": 2,
+      "years": {
+        "2013": 2
+      }
+    },
+    {
+      "rank": 127,
+      "actions": [
+        "malware/Packet sniffer"
+      ],
+      "count": 2,
+      "years": {
+        "2007": 1,
+        "2009": 1
+      }
+    },
+    {
+      "rank": 128,
+      "actions": [
+        "malware/Ransomware",
+        "social/Extortion",
+        "social/Phishing"
+      ],
+      "count": 2,
+      "years": {
+        "2015": 1,
+        "2016": 1
+      }
+    },
+    {
+      "rank": 129,
+      "actions": [
+        "malware/Spam",
+        "social/Phishing"
+      ],
+      "count": 2,
+      "years": {
+        "2016": 2
+      }
+    },
+    {
+      "rank": 130,
+      "actions": [
+        "misuse/Data mishandling",
+        "misuse/Privilege abuse",
+        "misuse/Unapproved software"
+      ],
+      "count": 2,
+      "years": {
+        "2012": 1,
+        "2018": 1
+      }
+    },
+    {
+      "rank": 131,
+      "actions": [
+        "misuse/Data mishandling",
+        "misuse/Unapproved workaround"
+      ],
+      "count": 2,
+      "years": {
+        "2013": 1,
+        "2016": 1
+      }
+    },
+    {
+      "rank": 132,
+      "actions": [
+        "misuse/Illicit content"
+      ],
+      "count": 2,
+      "years": {
+        "2015": 1,
+        "2018": 1
+      }
+    },
+    {
+      "rank": 133,
+      "actions": [
+        "misuse/Knowledge abuse",
+        "misuse/Possession abuse"
+      ],
+      "count": 2,
+      "years": {
+        "2013": 1,
+        "2014": 1
+      }
+    },
+    {
+      "rank": 134,
+      "actions": [
+        "misuse/Knowledge abuse",
+        "social/Bribery"
+      ],
+      "count": 2,
+      "years": {
+        "2012": 1,
+        "2016": 1
+      }
+    },
+    {
+      "rank": 135,
+      "actions": [
+        "misuse/Possession abuse",
+        "misuse/Privilege abuse",
+        "misuse/Unapproved hardware"
+      ],
+      "count": 2,
+      "years": {
+        "2014": 2
+      }
+    },
+    {
+      "rank": 136,
+      "actions": [
+        "misuse/Possession abuse",
+        "misuse/Unapproved hardware",
+        "social/Bribery"
+      ],
+      "count": 2,
+      "years": {
+        "2014": 1,
+        "2015": 1
+      }
+    },
+    {
+      "rank": 137,
+      "actions": [
+        "misuse/Possession abuse",
+        "social/Forgery"
+      ],
+      "count": 2,
+      "years": {
+        "2011": 1,
+        "2016": 1
+      }
+    },
+    {
+      "rank": 138,
+      "actions": [
+        "misuse/Possession abuse",
+        "social/Influence"
+      ],
+      "count": 2,
+      "years": {
+        "2011": 1,
+        "2012": 1
+      }
+    },
+    {
+      "rank": 139,
+      "actions": [
+        "misuse/Privilege abuse",
+        "misuse/Unapproved software"
+      ],
+      "count": 2,
+      "years": {
+        "2025": 1,
+        "2026": 1
+      }
+    },
+    {
+      "rank": 140,
+      "actions": [
+        "misuse/Privilege abuse",
+        "misuse/Unapproved workaround"
+      ],
+      "count": 2,
+      "years": {
+        "2010": 1,
+        "2013": 1
+      }
+    },
+    {
+      "rank": 141,
+      "actions": [
+        "misuse/Privilege abuse",
+        "social/Influence"
+      ],
+      "count": 2,
+      "years": {
+        "2016": 2
+      }
+    },
+    {
+      "rank": 142,
+      "actions": [
+        "misuse/Snap picture"
+      ],
+      "count": 2,
+      "years": {
+        "2020": 1,
+        "2026": 1
+      }
+    },
+    {
+      "rank": 143,
+      "actions": [
+        "error/Capacity shortage"
+      ],
+      "count": 1,
+      "years": {
+        "2016": 1
+      }
+    },
+    {
+      "rank": 144,
+      "actions": [
+        "error/Capacity shortage",
+        "error/Programming error"
+      ],
+      "count": 1,
+      "years": {
+        "2020": 1
+      }
+    },
+    {
+      "rank": 145,
+      "actions": [
+        "error/Data entry error",
+        "error/Malfunction",
+        "error/Misconfiguration"
+      ],
+      "count": 1,
+      "years": {
+        "2015": 1
+      }
+    },
+    {
+      "rank": 146,
+      "actions": [
+        "error/Disposal error",
+        "error/Loss"
+      ],
+      "count": 1,
+      "years": {
+        "2017": 1
+      }
+    },
+    {
+      "rank": 147,
+      "actions": [
+        "error/Disposal error",
+        "error/Misdelivery"
+      ],
+      "count": 1,
+      "years": {
+        "2017": 1
+      }
+    },
+    {
+      "rank": 148,
+      "actions": [
+        "error/Gaffe",
+        "misuse/Data mishandling"
+      ],
+      "count": 1,
+      "years": {
+        "2006": 1
+      }
+    },
+    {
+      "rank": 149,
+      "actions": [
+        "error/Malfunction",
+        "error/Publishing error"
+      ],
+      "count": 1,
+      "years": {
+        "2014": 1
+      }
+    },
+    {
+      "rank": 150,
+      "actions": [
+        "error/Malfunction",
+        "hacking/DoS"
+      ],
+      "count": 1,
+      "years": {
+        "2015": 1
+      }
+    },
+    {
+      "rank": 151,
+      "actions": [
+        "error/Malfunction",
+        "malware/Ransomware"
+      ],
+      "count": 1,
+      "years": {
+        "2015": 1
+      }
+    },
+    {
+      "rank": 152,
+      "actions": [
+        "error/Misconfiguration",
+        "error/Misdelivery",
+        "error/Publishing error"
+      ],
+      "count": 1,
+      "years": {
+        "2013": 1
+      }
+    },
+    {
+      "rank": 153,
+      "actions": [
+        "error/Misconfiguration",
+        "hacking/Use of stolen creds"
+      ],
+      "count": 1,
+      "years": {
+        "2014": 1
+      }
+    },
+    {
+      "rank": 154,
+      "actions": [
+        "error/Misconfiguration",
+        "malware/Backdoor"
+      ],
+      "count": 1,
+      "years": {
+        "2014": 1
+      }
+    },
+    {
+      "rank": 155,
+      "actions": [
+        "error/Misconfiguration",
+        "malware/Ransomware"
+      ],
+      "count": 1,
+      "years": {
+        "2016": 1
+      }
+    },
+    {
+      "rank": 156,
+      "actions": [
+        "error/Misdelivery",
+        "error/Programming error"
+      ],
+      "count": 1,
+      "years": {
+        "2013": 1
+      }
+    },
+    {
+      "rank": 157,
+      "actions": [
+        "error/Misdelivery",
+        "misuse/Privilege abuse"
+      ],
+      "count": 1,
+      "years": {
+        "2016": 1
+      }
+    },
+    {
+      "rank": 158,
+      "actions": [
+        "error/Misdelivery",
+        "social/Extortion"
+      ],
+      "count": 1,
+      "years": {
+        "2026": 1
+      }
+    },
+    {
+      "rank": 159,
+      "actions": [
+        "error/Misdelivery",
+        "social/Phishing"
+      ],
+      "count": 1,
+      "years": {
+        "2017": 1
+      }
+    },
+    {
+      "rank": 160,
+      "actions": [
+        "error/Misinformation"
+      ],
+      "count": 1,
+      "years": {
+        "2019": 1
+      }
+    },
+    {
+      "rank": 161,
+      "actions": [
+        "error/Programming error",
+        "error/Publishing error",
+        "hacking/Exploit vuln"
+      ],
+      "count": 1,
+      "years": {
+        "2015": 1
+      }
+    },
+    {
+      "rank": 162,
+      "actions": [
+        "error/Programming error",
+        "hacking/Abuse of functionality",
+        "hacking/Exploit vuln"
+      ],
+      "count": 1,
+      "years": {
+        "2012": 1
+      }
+    },
+    {
+      "rank": 163,
+      "actions": [
+        "error/Programming error",
+        "hacking/Exploit vuln",
+        "hacking/Forced browsing"
+      ],
+      "count": 1,
+      "years": {
+        "2013": 1
+      }
+    },
+    {
+      "rank": 164,
+      "actions": [
+        "error/Publishing error",
+        "malware/Ransomware"
+      ],
+      "count": 1,
+      "years": {
+        "2017": 1
+      }
+    },
+    {
+      "rank": 165,
+      "actions": [
+        "error/Publishing error",
+        "misuse/Net misuse"
+      ],
+      "count": 1,
+      "years": {
+        "2013": 1
+      }
+    },
+    {
+      "rank": 166,
+      "actions": [
+        "hacking/Abuse of functionality",
+        "hacking/Brute force",
+        "hacking/Exploit vuln",
+        "hacking/Use of stolen creds",
+        "malware/Adminware",
+        "malware/Backdoor",
+        "social/Phishing"
+      ],
+      "count": 1,
+      "years": {
+        "2012": 1
+      }
+    },
+    {
+      "rank": 167,
+      "actions": [
+        "hacking/Abuse of functionality",
+        "hacking/Cryptanalysis",
+        "hacking/Exploit vuln",
+        "hacking/Use of stolen creds"
+      ],
+      "count": 1,
+      "years": {
+        "2012": 1
+      }
+    },
+    {
+      "rank": 168,
+      "actions": [
+        "hacking/Abuse of functionality",
+        "hacking/Exploit vuln",
+        "hacking/Use of stolen creds"
+      ],
+      "count": 1,
+      "years": {
+        "2023": 1
+      }
+    },
+    {
+      "rank": 169,
+      "actions": [
+        "hacking/Abuse of functionality",
+        "hacking/Exploit vuln",
+        "malware/Capture app data",
+        "malware/Export data"
+      ],
+      "count": 1,
+      "years": {
+        "2019": 1
+      }
+    },
+    {
+      "rank": 170,
+      "actions": [
+        "hacking/Abuse of functionality",
+        "hacking/Exploit vuln",
+        "malware/Spyware/Keylogger"
+      ],
+      "count": 1,
+      "years": {
+        "2012": 1
+      }
+    },
+    {
+      "rank": 171,
+      "actions": [
+        "hacking/Abuse of functionality",
+        "hacking/Exploit vuln",
+        "social/Propaganda"
+      ],
+      "count": 1,
+      "years": {
+        "2014": 1
+      }
+    },
+    {
+      "rank": 172,
+      "actions": [
+        "hacking/AitM",
+        "hacking/Exploit vuln"
+      ],
+      "count": 1,
+      "years": {
+        "2013": 1
+      }
+    },
+    {
+      "rank": 173,
+      "actions": [
+        "hacking/Backdoor",
+        "hacking/Use of stolen creds",
+        "malware/Backdoor",
+        "malware/Capture stored data",
+        "malware/Downloader",
+        "malware/RAT",
+        "malware/Trojan",
+        "social/Phishing"
+      ],
+      "count": 1,
+      "years": {
+        "2026": 1
+      }
+    },
+    {
+      "rank": 174,
+      "actions": [
+        "hacking/Backdoor",
+        "hacking/Use of stolen creds",
+        "malware/Password dumper"
+      ],
+      "count": 1,
+      "years": {
+        "2026": 1
+      }
+    },
+    {
+      "rank": 175,
+      "actions": [
+        "hacking/Backdoor",
+        "malware/Backdoor",
+        "malware/Downloader",
+        "malware/Exploit misconfig",
+        "malware/RAT",
+        "malware/Ransomware",
+        "malware/Trojan",
+        "social/Phishing"
+      ],
+      "count": 1,
+      "years": {
+        "2017": 1
+      }
+    },
+    {
+      "rank": 176,
+      "actions": [
+        "hacking/Brute force",
+        "hacking/Exploit misconfig"
+      ],
+      "count": 1,
+      "years": {
+        "2021": 1
+      }
+    },
+    {
+      "rank": 177,
+      "actions": [
+        "hacking/Brute force",
+        "hacking/Exploit vuln",
+        "hacking/Path traversal",
+        "malware/Backdoor",
+        "malware/Spam"
+      ],
+      "count": 1,
+      "years": {
+        "2026": 1
+      }
+    },
+    {
+      "rank": 178,
+      "actions": [
+        "hacking/Brute force",
+        "malware/Backdoor"
+      ],
+      "count": 1,
+      "years": {
+        "2012": 1
+      }
+    },
+    {
+      "rank": 179,
+      "actions": [
+        "hacking/Brute force",
+        "malware/Capture app data",
+        "malware/Spyware/Keylogger"
+      ],
+      "count": 1,
+      "years": {
+        "2018": 1
+      }
+    },
+    {
+      "rank": 180,
+      "actions": [
+        "hacking/Brute force",
+        "misuse/Privilege abuse"
+      ],
+      "count": 1,
+      "years": {
+        "2011": 1
+      }
+    },
+    {
+      "rank": 181,
+      "actions": [
+        "hacking/Brute force",
+        "social/Extortion"
+      ],
+      "count": 1,
+      "years": {
+        "2017": 1
+      }
+    },
+    {
+      "rank": 182,
+      "actions": [
+        "hacking/Brute force",
+        "social/Phishing"
+      ],
+      "count": 1,
+      "years": {
+        "2016": 1
+      }
+    },
+    {
+      "rank": 183,
+      "actions": [
+        "hacking/Buffer overflow",
+        "hacking/Exploit vuln",
+        "malware/Ransomware"
+      ],
+      "count": 1,
+      "years": {
+        "2017": 1
+      }
+    },
+    {
+      "rank": 184,
+      "actions": [
+        "hacking/DoS",
+        "hacking/Exploit vuln",
+        "hacking/Mail command injection"
+      ],
+      "count": 1,
+      "years": {
+        "2014": 1
+      }
+    },
+    {
+      "rank": 185,
+      "actions": [
+        "hacking/DoS",
+        "hacking/Exploit vuln",
+        "hacking/SQLi"
+      ],
+      "count": 1,
+      "years": {
+        "2016": 1
+      }
+    },
+    {
+      "rank": 186,
+      "actions": [
+        "hacking/DoS",
+        "social/Baiting"
+      ],
+      "count": 1,
+      "years": {
+        "2012": 1
+      }
+    },
+    {
+      "rank": 187,
+      "actions": [
+        "hacking/Evade Defenses",
+        "hacking/Exploit vuln"
+      ],
+      "count": 1,
+      "years": {
+        "2026": 1
+      }
+    },
+    {
+      "rank": 188,
+      "actions": [
+        "hacking/Evade Defenses",
+        "hacking/Exploit vuln",
+        "malware/Ransomware"
+      ],
+      "count": 1,
+      "years": {
+        "2021": 1
+      }
+    },
+    {
+      "rank": 189,
+      "actions": [
+        "hacking/Exploit misconfig",
+        "hacking/Exploit vuln"
+      ],
+      "count": 1,
+      "years": {
+        "2021": 1
+      }
+    },
+    {
+      "rank": 190,
+      "actions": [
+        "hacking/Exploit misconfig",
+        "hacking/Exploit vuln",
+        "malware/Backdoor"
+      ],
+      "count": 1,
+      "years": {
+        "2026": 1
+      }
+    },
+    {
+      "rank": 191,
+      "actions": [
+        "hacking/Exploit misconfig",
+        "hacking/Use of stolen creds"
+      ],
+      "count": 1,
+      "years": {
+        "2025": 1
+      }
+    },
+    {
+      "rank": 192,
+      "actions": [
+        "hacking/Exploit vuln",
+        "hacking/Forced browsing",
+        "hacking/OS commanding",
+        "hacking/Use of stolen creds"
+      ],
+      "count": 1,
+      "years": {
+        "2016": 1
+      }
+    },
+    {
+      "rank": 193,
+      "actions": [
+        "hacking/Exploit vuln",
+        "hacking/Integer overflows"
+      ],
+      "count": 1,
+      "years": {
+        "2025": 1
+      }
+    },
+    {
+      "rank": 194,
+      "actions": [
+        "hacking/Exploit vuln",
+        "hacking/OS commanding"
+      ],
+      "count": 1,
+      "years": {
+        "2017": 1
+      }
+    },
+    {
+      "rank": 195,
+      "actions": [
+        "hacking/Exploit vuln",
+        "hacking/OS commanding",
+        "malware/Adminware",
+        "malware/Click fraud and cryptocurrency mining",
+        "malware/Password dumper"
+      ],
+      "count": 1,
+      "years": {
+        "2017": 1
+      }
+    },
+    {
+      "rank": 196,
+      "actions": [
+        "hacking/Exploit vuln",
+        "hacking/OS commanding",
+        "misuse/Data mishandling"
+      ],
+      "count": 1,
+      "years": {
+        "2017": 1
+      }
+    },
+    {
+      "rank": 197,
+      "actions": [
+        "hacking/Exploit vuln",
+        "hacking/Path traversal",
+        "misuse/Net misuse"
+      ],
+      "count": 1,
+      "years": {
+        "2014": 1
+      }
+    },
+    {
+      "rank": 198,
+      "actions": [
+        "hacking/Exploit vuln",
+        "hacking/Reverse engineering"
+      ],
+      "count": 1,
+      "years": {
+        "2015": 1
+      }
+    },
+    {
+      "rank": 199,
+      "actions": [
+        "hacking/Exploit vuln",
+        "hacking/SQLi",
+        "hacking/Use of stolen creds",
+        "malware/Backdoor"
+      ],
+      "count": 1,
+      "years": {
+        "2012": 1
+      }
+    },
+    {
+      "rank": 200,
+      "actions": [
+        "hacking/Exploit vuln",
+        "hacking/SQLi",
+        "hacking/XSS"
+      ],
+      "count": 1,
+      "years": {
+        "2016": 1
+      }
+    },
+    {
+      "rank": 201,
+      "actions": [
+        "hacking/Exploit vuln",
+        "hacking/SQLi",
+        "malware/Backdoor",
+        "malware/C2",
+        "malware/Capture stored data",
+        "malware/Disable controls",
+        "malware/Export data",
+        "malware/Packet sniffer",
+        "malware/Rootkit"
+      ],
+      "count": 1,
+      "years": {
+        "2012": 1
+      }
+    },
+    {
+      "rank": 202,
+      "actions": [
+        "hacking/Exploit vuln",
+        "hacking/SQLi",
+        "malware/Capture stored data"
+      ],
+      "count": 1,
+      "years": {
+        "2008": 1
+      }
+    },
+    {
+      "rank": 203,
+      "actions": [
+        "hacking/Exploit vuln",
+        "hacking/SQLi",
+        "malware/Packet sniffer",
+        "malware/Spyware/Keylogger"
+      ],
+      "count": 1,
+      "years": {
+        "2007": 1
+      }
+    },
+    {
+      "rank": 204,
+      "actions": [
+        "hacking/Exploit vuln",
+        "hacking/SQLi",
+        "social/Extortion"
+      ],
+      "count": 1,
+      "years": {
+        "2026": 1
+      }
+    },
+    {
+      "rank": 205,
+      "actions": [
+        "hacking/Exploit vuln",
+        "hacking/SQLi",
+        "social/Phishing"
+      ],
+      "count": 1,
+      "years": {
+        "2014": 1
+      }
+    },
+    {
+      "rank": 206,
+      "actions": [
+        "hacking/Exploit vuln",
+        "hacking/SQLi",
+        "social/Scam"
+      ],
+      "count": 1,
+      "years": {
+        "2013": 1
+      }
+    },
+    {
+      "rank": 207,
+      "actions": [
+        "hacking/Exploit vuln",
+        "hacking/SSI injection",
+        "malware/Ransomware"
+      ],
+      "count": 1,
+      "years": {
+        "2016": 1
+      }
+    },
+    {
+      "rank": 208,
+      "actions": [
+        "hacking/Exploit vuln",
+        "hacking/Session fixation"
+      ],
+      "count": 1,
+      "years": {
+        "2014": 1
+      }
+    },
+    {
+      "rank": 209,
+      "actions": [
+        "hacking/Exploit vuln",
+        "hacking/Session prediction",
+        "hacking/Session replay"
+      ],
+      "count": 1,
+      "years": {
+        "2013": 1
+      }
+    },
+    {
+      "rank": 210,
+      "actions": [
+        "hacking/Exploit vuln",
+        "hacking/Use of stolen creds",
+        "hacking/XSS",
+        "malware/Backdoor",
+        "malware/Capture stored data",
+        "malware/Password dumper",
+        "social/Phishing"
+      ],
+      "count": 1,
+      "years": {
+        "2013": 1
+      }
+    },
+    {
+      "rank": 211,
+      "actions": [
+        "hacking/Exploit vuln",
+        "hacking/Use of stolen creds",
+        "social/Extortion"
+      ],
+      "count": 1,
+      "years": {
+        "2025": 1
+      }
+    },
+    {
+      "rank": 212,
+      "actions": [
+        "hacking/Exploit vuln",
+        "malware/Backdoor"
+      ],
+      "count": 1,
+      "years": {
+        "2019": 1
+      }
+    },
+    {
+      "rank": 213,
+      "actions": [
+        "hacking/Exploit vuln",
+        "malware/Backdoor",
+        "malware/Capture app data"
+      ],
+      "count": 1,
+      "years": {
+        "2013": 1
+      }
+    },
+    {
+      "rank": 214,
+      "actions": [
+        "hacking/Exploit vuln",
+        "malware/Backdoor",
+        "malware/Capture app data",
+        "malware/Capture stored data",
+        "malware/Client-side attack",
+        "malware/Password dumper",
+        "malware/Spyware/Keylogger"
+      ],
+      "count": 1,
+      "years": {
+        "2019": 1
+      }
+    },
+    {
+      "rank": 215,
+      "actions": [
+        "hacking/Exploit vuln",
+        "malware/Backdoor",
+        "malware/Capture stored data",
+        "malware/Export data",
+        "malware/RAT",
+        "malware/Trojan"
+      ],
+      "count": 1,
+      "years": {
+        "2023": 1
+      }
+    },
+    {
+      "rank": 216,
+      "actions": [
+        "hacking/Exploit vuln",
+        "malware/Backdoor or C2"
+      ],
+      "count": 1,
+      "years": {
+        "2020": 1
+      }
+    },
+    {
+      "rank": 217,
+      "actions": [
+        "hacking/Exploit vuln",
+        "malware/Backdoor or C2",
+        "malware/Capture app data",
+        "malware/Capture stored data",
+        "malware/Export data"
+      ],
+      "count": 1,
+      "years": {
+        "2023": 1
+      }
+    },
+    {
+      "rank": 218,
+      "actions": [
+        "hacking/Exploit vuln",
+        "malware/Exploit vuln"
+      ],
+      "count": 1,
+      "years": {
+        "2025": 1
+      }
+    },
+    {
+      "rank": 219,
+      "actions": [
+        "hacking/Exploit vuln",
+        "malware/Export data"
+      ],
+      "count": 1,
+      "years": {
+        "2026": 1
+      }
+    },
+    {
+      "rank": 220,
+      "actions": [
+        "hacking/Exploit vuln",
+        "malware/Ransomware",
+        "social/Phishing"
+      ],
+      "count": 1,
+      "years": {
+        "2025": 1
+      }
+    },
+    {
+      "rank": 221,
+      "actions": [
+        "hacking/Exploit vuln",
+        "malware/Ransomware",
+        "social/Pretexting"
+      ],
+      "count": 1,
+      "years": {
+        "2021": 1
+      }
+    },
+    {
+      "rank": 222,
+      "actions": [
+        "hacking/Exploit vuln",
+        "misuse/Privilege abuse"
+      ],
+      "count": 1,
+      "years": {
+        "2026": 1
+      }
+    },
+    {
+      "rank": 223,
+      "actions": [
+        "hacking/Exploit vuln",
+        "social/Extortion",
+        "social/Pretexting"
+      ],
+      "count": 1,
+      "years": {
+        "2026": 1
+      }
+    },
+    {
+      "rank": 224,
+      "actions": [
+        "hacking/Profile host"
+      ],
+      "count": 1,
+      "years": {
+        "2015": 1
+      }
+    },
+    {
+      "rank": 225,
+      "actions": [
+        "hacking/Profile host",
+        "hacking/Use of stolen creds"
+      ],
+      "count": 1,
+      "years": {
+        "2017": 1
+      }
+    },
+    {
+      "rank": 226,
+      "actions": [
+        "hacking/Profile host",
+        "malware/C2",
+        "malware/Export data"
+      ],
+      "count": 1,
+      "years": {
+        "2017": 1
+      }
+    },
+    {
+      "rank": 227,
+      "actions": [
+        "hacking/Prompt injection"
+      ],
+      "count": 1,
+      "years": {
+        "2026": 1
+      }
+    },
+    {
+      "rank": 228,
+      "actions": [
+        "hacking/Scan network",
+        "hacking/Use of stolen creds",
+        "malware/Ransomware"
+      ],
+      "count": 1,
+      "years": {
+        "2023": 1
+      }
+    },
+    {
+      "rank": 229,
+      "actions": [
+        "hacking/Use of stolen creds",
+        "malware/Adminware",
+        "malware/C2",
+        "malware/RAM scraper"
+      ],
+      "count": 1,
+      "years": {
+        "2017": 1
+      }
+    },
+    {
+      "rank": 230,
+      "actions": [
+        "hacking/Use of stolen creds",
+        "malware/Adminware",
+        "malware/Capture app data",
+        "malware/Capture stored data",
+        "malware/Packet sniffer",
+        "misuse/Possession abuse",
+        "misuse/Privilege abuse"
+      ],
+      "count": 1,
+      "years": {
+        "2019": 1
+      }
+    },
+    {
+      "rank": 231,
+      "actions": [
+        "hacking/Use of stolen creds",
+        "malware/Adminware",
+        "malware/Password dumper",
+        "malware/Scan network"
+      ],
+      "count": 1,
+      "years": {
+        "2025": 1
+      }
+    },
+    {
+      "rank": 232,
+      "actions": [
+        "hacking/Use of stolen creds",
+        "malware/Adminware",
+        "misuse/Knowledge abuse",
+        "misuse/Possession abuse",
+        "misuse/Privilege abuse"
+      ],
+      "count": 1,
+      "years": {
+        "2015": 1
+      }
+    },
+    {
+      "rank": 233,
+      "actions": [
+        "hacking/Use of stolen creds",
+        "malware/Backdoor"
+      ],
+      "count": 1,
+      "years": {
+        "2014": 1
+      }
+    },
+    {
+      "rank": 234,
+      "actions": [
+        "hacking/Use of stolen creds",
+        "malware/Backdoor",
+        "malware/C2",
+        "malware/Capture stored data",
+        "malware/Downloader",
+        "malware/Password dumper",
+        "social/Phishing"
+      ],
+      "count": 1,
+      "years": {
+        "2013": 1
+      }
+    },
+    {
+      "rank": 235,
+      "actions": [
+        "hacking/Use of stolen creds",
+        "malware/Backdoor",
+        "malware/C2",
+        "malware/Capture stored data",
+        "malware/Export data",
+        "malware/RAT",
+        "malware/Trojan",
+        "social/Pretexting"
+      ],
+      "count": 1,
+      "years": {
+        "2026": 1
+      }
+    },
+    {
+      "rank": 236,
+      "actions": [
+        "hacking/Use of stolen creds",
+        "malware/Backdoor",
+        "malware/Capture app data",
+        "malware/Export data"
+      ],
+      "count": 1,
+      "years": {
+        "2016": 1
+      }
+    },
+    {
+      "rank": 237,
+      "actions": [
+        "hacking/Use of stolen creds",
+        "malware/Backdoor",
+        "malware/Capture stored data",
+        "malware/RAT",
+        "malware/Spyware/Keylogger",
+        "malware/Trojan",
+        "social/Pretexting"
+      ],
+      "count": 1,
+      "years": {
+        "2026": 1
+      }
+    },
+    {
+      "rank": 238,
+      "actions": [
+        "hacking/Use of stolen creds",
+        "malware/Backdoor",
+        "malware/Spyware/Keylogger"
+      ],
+      "count": 1,
+      "years": {
+        "2012": 1
+      }
+    },
+    {
+      "rank": 239,
+      "actions": [
+        "hacking/Use of stolen creds",
+        "malware/Backdoor or C2",
+        "malware/Spyware/Keylogger"
+      ],
+      "count": 1,
+      "years": {
+        "2015": 1
+      }
+    },
+    {
+      "rank": 240,
+      "actions": [
+        "hacking/Use of stolen creds",
+        "malware/C2",
+        "malware/Exploit vuln"
+      ],
+      "count": 1,
+      "years": {
+        "2015": 1
+      }
+    },
+    {
+      "rank": 241,
+      "actions": [
+        "hacking/Use of stolen creds",
+        "malware/Capture app data"
+      ],
+      "count": 1,
+      "years": {
+        "2016": 1
+      }
+    },
+    {
+      "rank": 242,
+      "actions": [
+        "hacking/Use of stolen creds",
+        "malware/Capture app data",
+        "malware/Capture stored data"
+      ],
+      "count": 1,
+      "years": {
+        "2014": 1
+      }
+    },
+    {
+      "rank": 243,
+      "actions": [
+        "hacking/Use of stolen creds",
+        "malware/Capture app data",
+        "malware/Capture stored data",
+        "malware/Export data"
+      ],
+      "count": 1,
+      "years": {
+        "2024": 1
+      }
+    },
+    {
+      "rank": 244,
+      "actions": [
+        "hacking/Use of stolen creds",
+        "malware/Capture app data",
+        "malware/Export data"
+      ],
+      "count": 1,
+      "years": {
+        "2025": 1
+      }
+    },
+    {
+      "rank": 245,
+      "actions": [
+        "hacking/Use of stolen creds",
+        "malware/Capture stored data",
+        "malware/Exploit vuln"
+      ],
+      "count": 1,
+      "years": {
+        "2022": 1
+      }
+    },
+    {
+      "rank": 246,
+      "actions": [
+        "hacking/Use of stolen creds",
+        "malware/Client-side attack",
+        "social/Forgery"
+      ],
+      "count": 1,
+      "years": {
+        "2012": 1
+      }
+    },
+    {
+      "rank": 247,
+      "actions": [
+        "hacking/Use of stolen creds",
+        "malware/Disable controls"
+      ],
+      "count": 1,
+      "years": {
+        "2016": 1
+      }
+    },
+    {
+      "rank": 248,
+      "actions": [
+        "hacking/Use of stolen creds",
+        "malware/Export data",
+        "malware/RAM scraper"
+      ],
+      "count": 1,
+      "years": {
+        "2013": 1
+      }
+    },
+    {
+      "rank": 249,
+      "actions": [
+        "hacking/Use of stolen creds",
+        "malware/Password dumper",
+        "social/Extortion"
+      ],
+      "count": 1,
+      "years": {
+        "2026": 1
+      }
+    },
+    {
+      "rank": 250,
+      "actions": [
+        "hacking/Use of stolen creds",
+        "malware/RAM scraper"
+      ],
+      "count": 1,
+      "years": {
+        "2015": 1
+      }
+    },
+    {
+      "rank": 251,
+      "actions": [
+        "hacking/Use of stolen creds",
+        "malware/Spyware/Keylogger",
+        "misuse/Data mishandling"
+      ],
+      "count": 1,
+      "years": {
+        "2013": 1
+      }
+    },
+    {
+      "rank": 252,
+      "actions": [
+        "hacking/Use of stolen creds",
+        "misuse/Knowledge abuse"
+      ],
+      "count": 1,
+      "years": {
+        "2017": 1
+      }
+    },
+    {
+      "rank": 253,
+      "actions": [
+        "hacking/Use of stolen creds",
+        "misuse/Knowledge abuse",
+        "misuse/Net misuse",
+        "social/Phishing"
+      ],
+      "count": 1,
+      "years": {
+        "2019": 1
+      }
+    },
+    {
+      "rank": 254,
+      "actions": [
+        "hacking/Use of stolen creds",
+        "misuse/Knowledge abuse",
+        "misuse/Possession abuse"
+      ],
+      "count": 1,
+      "years": {
+        "2016": 1
+      }
+    },
+    {
+      "rank": 255,
+      "actions": [
+        "hacking/Use of stolen creds",
+        "misuse/Privilege abuse",
+        "social/Bribery"
+      ],
+      "count": 1,
+      "years": {
+        "2017": 1
+      }
+    },
+    {
+      "rank": 256,
+      "actions": [
+        "hacking/Use of stolen creds",
+        "misuse/Unapproved hardware"
+      ],
+      "count": 1,
+      "years": {
+        "2012": 1
+      }
+    },
+    {
+      "rank": 257,
+      "actions": [
+        "hacking/Use of stolen creds",
+        "social/Elicitation"
+      ],
+      "count": 1,
+      "years": {
+        "2010": 1
+      }
+    },
+    {
+      "rank": 258,
+      "actions": [
+        "hacking/Use of stolen creds",
+        "social/Forgery",
+        "social/Pretexting"
+      ],
+      "count": 1,
+      "years": {
+        "2016": 1
+      }
+    },
+    {
+      "rank": 259,
+      "actions": [
+        "hacking/Use of stolen creds",
+        "social/Influence"
+      ],
+      "count": 1,
+      "years": {
+        "2021": 1
+      }
+    },
+    {
+      "rank": 260,
+      "actions": [
+        "hacking/Use of stolen creds",
+        "social/Phishing",
+        "social/Pretexting",
+        "social/Prompt bombing"
+      ],
+      "count": 1,
+      "years": {
+        "2022": 1
+      }
+    },
+    {
+      "rank": 261,
+      "actions": [
+        "hacking/Use of stolen creds",
+        "social/Scam"
+      ],
+      "count": 1,
+      "years": {
+        "2019": 1
+      }
+    },
+    {
+      "rank": 262,
+      "actions": [
+        "hacking/Use of stolen creds",
+        "social/Spam"
+      ],
+      "count": 1,
+      "years": {
+        "2016": 1
+      }
+    },
+    {
+      "rank": 263,
+      "actions": [
+        "malware/Adware",
+        "social/Scam"
+      ],
+      "count": 1,
+      "years": {
+        "2017": 1
+      }
+    },
+    {
+      "rank": 264,
+      "actions": [
+        "malware/Backdoor",
+        "malware/C2"
+      ],
+      "count": 1,
+      "years": {
+        "2018": 1
+      }
+    },
+    {
+      "rank": 265,
+      "actions": [
+        "malware/Backdoor",
+        "malware/C2",
+        "malware/Capture app data",
+        "malware/Export data",
+        "malware/RAM scraper",
+        "malware/RAT",
+        "malware/Ransomware",
+        "malware/Trojan"
+      ],
+      "count": 1,
+      "years": {
+        "2019": 1
+      }
+    },
+    {
+      "rank": 266,
+      "actions": [
+        "malware/Backdoor",
+        "malware/Capture app data",
+        "malware/Capture stored data",
+        "malware/Password dumper",
+        "malware/Spyware/Keylogger"
+      ],
+      "count": 1,
+      "years": {
+        "2019": 1
+      }
+    },
+    {
+      "rank": 267,
+      "actions": [
+        "malware/Backdoor",
+        "malware/Capture app data",
+        "social/Phishing"
+      ],
+      "count": 1,
+      "years": {
+        "2011": 1
+      }
+    },
+    {
+      "rank": 268,
+      "actions": [
+        "malware/Backdoor",
+        "malware/Disable controls",
+        "malware/Spyware/Keylogger",
+        "social/Phishing"
+      ],
+      "count": 1,
+      "years": {
+        "2010": 1
+      }
+    },
+    {
+      "rank": 269,
+      "actions": [
+        "malware/Backdoor",
+        "malware/Downloader"
+      ],
+      "count": 1,
+      "years": {
+        "2013": 1
+      }
+    },
+    {
+      "rank": 270,
+      "actions": [
+        "malware/Backdoor",
+        "malware/Downloader",
+        "malware/Password dumper",
+        "malware/Spyware/Keylogger"
+      ],
+      "count": 1,
+      "years": {
+        "2011": 1
+      }
+    },
+    {
+      "rank": 271,
+      "actions": [
+        "malware/Backdoor",
+        "malware/Downloader",
+        "social/Phishing"
+      ],
+      "count": 1,
+      "years": {
+        "2013": 1
+      }
+    },
+    {
+      "rank": 272,
+      "actions": [
+        "malware/Backdoor",
+        "malware/Exploit vuln",
+        "malware/Export data",
+        "malware/Scan network",
+        "malware/Spyware/Keylogger",
+        "social/Phishing"
+      ],
+      "count": 1,
+      "years": {
+        "2015": 1
+      }
+    },
+    {
+      "rank": 273,
+      "actions": [
+        "malware/Backdoor",
+        "malware/Password dumper"
+      ],
+      "count": 1,
+      "years": {
+        "2014": 1
+      }
+    },
+    {
+      "rank": 274,
+      "actions": [
+        "malware/Backdoor",
+        "malware/RAT",
+        "malware/Ransomware",
+        "malware/Trojan",
+        "social/Phishing"
+      ],
+      "count": 1,
+      "years": {
+        "2019": 1
+      }
+    },
+    {
+      "rank": 275,
+      "actions": [
+        "malware/Backdoor",
+        "malware/RAT",
+        "malware/Trojan",
+        "social/Phishing"
+      ],
+      "count": 1,
+      "years": {
+        "2025": 1
+      }
+    },
+    {
+      "rank": 276,
+      "actions": [
+        "malware/Backdoor",
+        "malware/Ransomware",
+        "social/Phishing"
+      ],
+      "count": 1,
+      "years": {
+        "2020": 1
+      }
+    },
+    {
+      "rank": 277,
+      "actions": [
+        "malware/Backdoor",
+        "malware/Spyware/Keylogger"
+      ],
+      "count": 1,
+      "years": {
+        "2016": 1
+      }
+    },
+    {
+      "rank": 278,
+      "actions": [
+        "malware/Backdoor",
+        "malware/Spyware/Keylogger",
+        "social/Phishing"
+      ],
+      "count": 1,
+      "years": {
+        "2016": 1
+      }
+    },
+    {
+      "rank": 279,
+      "actions": [
+        "malware/Backdoor",
+        "misuse/Knowledge abuse",
+        "misuse/Privilege abuse"
+      ],
+      "count": 1,
+      "years": {
+        "2013": 1
+      }
+    },
+    {
+      "rank": 280,
+      "actions": [
+        "malware/Backdoor",
+        "misuse/Privilege abuse"
+      ],
+      "count": 1,
+      "years": {
+        "2010": 1
+      }
+    },
+    {
+      "rank": 281,
+      "actions": [
+        "malware/Backdoor or C2"
+      ],
+      "count": 1,
+      "years": {
+        "2015": 1
+      }
+    },
+    {
+      "rank": 282,
+      "actions": [
+        "malware/Backdoor or C2",
+        "malware/Export data",
+        "social/Extortion"
+      ],
+      "count": 1,
+      "years": {
+        "2020": 1
+      }
+    },
+    {
+      "rank": 283,
+      "actions": [
+        "malware/Backdoor or C2",
+        "malware/Ransomware",
+        "social/Phishing"
+      ],
+      "count": 1,
+      "years": {
+        "2023": 1
+      }
+    },
+    {
+      "rank": 284,
+      "actions": [
+        "malware/C2",
+        "malware/Capture app data",
+        "malware/Capture stored data"
+      ],
+      "count": 1,
+      "years": {
+        "2022": 1
+      }
+    },
+    {
+      "rank": 285,
+      "actions": [
+        "malware/C2",
+        "malware/Capture app data",
+        "social/Phishing"
+      ],
+      "count": 1,
+      "years": {
+        "2012": 1
+      }
+    },
+    {
+      "rank": 286,
+      "actions": [
+        "malware/C2",
+        "malware/Capture stored data"
+      ],
+      "count": 1,
+      "years": {
+        "2012": 1
+      }
+    },
+    {
+      "rank": 287,
+      "actions": [
+        "malware/C2",
+        "malware/DoS"
+      ],
+      "count": 1,
+      "years": {
+        "2021": 1
+      }
+    },
+    {
+      "rank": 288,
+      "actions": [
+        "malware/C2",
+        "malware/Export data"
+      ],
+      "count": 1,
+      "years": {
+        "2013": 1
+      }
+    },
+    {
+      "rank": 289,
+      "actions": [
+        "malware/C2",
+        "malware/Spyware/Keylogger",
+        "social/Phishing"
+      ],
+      "count": 1,
+      "years": {
+        "2012": 1
+      }
+    },
+    {
+      "rank": 290,
+      "actions": [
+        "malware/Capture app data",
+        "malware/Disable controls",
+        "malware/Export data"
+      ],
+      "count": 1,
+      "years": {
+        "2015": 1
+      }
+    },
+    {
+      "rank": 291,
+      "actions": [
+        "malware/Capture app data",
+        "malware/Downloader"
+      ],
+      "count": 1,
+      "years": {
+        "2015": 1
+      }
+    },
+    {
+      "rank": 292,
+      "actions": [
+        "malware/Capture app data",
+        "malware/Export data",
+        "malware/Packet sniffer"
+      ],
+      "count": 1,
+      "years": {
+        "2012": 1
+      }
+    },
+    {
+      "rank": 293,
+      "actions": [
+        "malware/Capture app data",
+        "malware/RAM scraper"
+      ],
+      "count": 1,
+      "years": {
+        "2018": 1
+      }
+    },
+    {
+      "rank": 294,
+      "actions": [
+        "malware/Capture app data",
+        "malware/Spyware/Keylogger"
+      ],
+      "count": 1,
+      "years": {
+        "2016": 1
+      }
+    },
+    {
+      "rank": 295,
+      "actions": [
+        "malware/Capture stored data",
+        "malware/Export data"
+      ],
+      "count": 1,
+      "years": {
+        "2014": 1
+      }
+    },
+    {
+      "rank": 296,
+      "actions": [
+        "malware/Capture stored data",
+        "malware/Packet sniffer"
+      ],
+      "count": 1,
+      "years": {
+        "2012": 1
+      }
+    },
+    {
+      "rank": 297,
+      "actions": [
+        "malware/Capture stored data",
+        "malware/RAM scraper"
+      ],
+      "count": 1,
+      "years": {
+        "2016": 1
+      }
+    },
+    {
+      "rank": 298,
+      "actions": [
+        "malware/Click fraud and cryptocurrency mining",
+        "malware/Cryptocurrency mining"
+      ],
+      "count": 1,
+      "years": {
+        "2017": 1
+      }
+    },
+    {
+      "rank": 299,
+      "actions": [
+        "malware/Client-side attack"
+      ],
+      "count": 1,
+      "years": {
+        "2013": 1
+      }
+    },
+    {
+      "rank": 300,
+      "actions": [
+        "malware/Client-side attack",
+        "malware/Exploit vuln"
+      ],
+      "count": 1,
+      "years": {
+        "2013": 1
+      }
+    },
+    {
+      "rank": 301,
+      "actions": [
+        "malware/Disable controls",
+        "malware/Ransomware"
+      ],
+      "count": 1,
+      "years": {
+        "2016": 1
+      }
+    },
+    {
+      "rank": 302,
+      "actions": [
+        "malware/DoS"
+      ],
+      "count": 1,
+      "years": {
+        "2013": 1
+      }
+    },
+    {
+      "rank": 303,
+      "actions": [
+        "malware/Downloader",
+        "malware/RAM scraper"
+      ],
+      "count": 1,
+      "years": {
+        "2013": 1
+      }
+    },
+    {
+      "rank": 304,
+      "actions": [
+        "malware/Downloader",
+        "malware/Ransomware",
+        "social/Phishing"
+      ],
+      "count": 1,
+      "years": {
+        "2020": 1
+      }
+    },
+    {
+      "rank": 305,
+      "actions": [
+        "malware/Downloader",
+        "social/Forgery"
+      ],
+      "count": 1,
+      "years": {
+        "2014": 1
+      }
+    },
+    {
+      "rank": 306,
+      "actions": [
+        "malware/Exploit vuln",
+        "malware/Ransomware"
+      ],
+      "count": 1,
+      "years": {
+        "2021": 1
+      }
+    },
+    {
+      "rank": 307,
+      "actions": [
+        "malware/Export data",
+        "malware/RAM scraper"
+      ],
+      "count": 1,
+      "years": {
+        "2017": 1
+      }
+    },
+    {
+      "rank": 308,
+      "actions": [
+        "malware/Export data",
+        "malware/Ransomware"
+      ],
+      "count": 1,
+      "years": {
+        "2014": 1
+      }
+    },
+    {
+      "rank": 309,
+      "actions": [
+        "malware/Modify data"
+      ],
+      "count": 1,
+      "years": {
+        "2025": 1
+      }
+    },
+    {
+      "rank": 310,
+      "actions": [
+        "malware/Password dumper"
+      ],
+      "count": 1,
+      "years": {
+        "2015": 1
+      }
+    },
+    {
+      "rank": 311,
+      "actions": [
+        "malware/RAM scraper",
+        "malware/Spyware/Keylogger"
+      ],
+      "count": 1,
+      "years": {
+        "2003": 1
+      }
+    },
+    {
+      "rank": 312,
+      "actions": [
+        "malware/RAM scraper",
+        "social/Phishing"
+      ],
+      "count": 1,
+      "years": {
+        "2016": 1
+      }
+    },
+    {
+      "rank": 313,
+      "actions": [
+        "malware/Ransomware",
+        "malware/Trojan"
+      ],
+      "count": 1,
+      "years": {
+        "2021": 1
+      }
+    },
+    {
+      "rank": 314,
+      "actions": [
+        "malware/Ransomware",
+        "malware/Worm",
+        "social/Phishing"
+      ],
+      "count": 1,
+      "years": {
+        "2014": 1
+      }
+    },
+    {
+      "rank": 315,
+      "actions": [
+        "malware/Spyware/Keylogger",
+        "misuse/Data mishandling",
+        "misuse/Privilege abuse",
+        "social/Pretexting"
+      ],
+      "count": 1,
+      "years": {
+        "2026": 1
+      }
+    },
+    {
+      "rank": 316,
+      "actions": [
+        "malware/Spyware/Keylogger",
+        "misuse/Privilege abuse"
+      ],
+      "count": 1,
+      "years": {
+        "2014": 1
+      }
+    },
+    {
+      "rank": 317,
+      "actions": [
+        "malware/Spyware/Keylogger",
+        "misuse/Privilege abuse",
+        "social/Bribery"
+      ],
+      "count": 1,
+      "years": {
+        "2012": 1
+      }
+    },
+    {
+      "rank": 318,
+      "actions": [
+        "malware/Spyware/Keylogger",
+        "social/Phishing"
+      ],
+      "count": 1,
+      "years": {
+        "2013": 1
+      }
+    },
+    {
+      "rank": 319,
+      "actions": [
+        "malware/Spyware/Keylogger",
+        "social/Pretexting"
+      ],
+      "count": 1,
+      "years": {
+        "2013": 1
+      }
+    },
+    {
+      "rank": 320,
+      "actions": [
+        "malware/Worm"
+      ],
+      "count": 1,
+      "years": {
+        "2018": 1
+      }
+    },
+    {
+      "rank": 321,
+      "actions": [
+        "malware/Worm",
+        "social/Phishing"
+      ],
+      "count": 1,
+      "years": {
+        "2016": 1
+      }
+    },
+    {
+      "rank": 322,
+      "actions": [
+        "misuse/Data mishandling",
+        "misuse/Knowledge abuse",
+        "misuse/Possession abuse"
+      ],
+      "count": 1,
+      "years": {
+        "2016": 1
+      }
+    },
+    {
+      "rank": 323,
+      "actions": [
+        "misuse/Data mishandling",
+        "misuse/Knowledge abuse",
+        "misuse/Possession abuse",
+        "misuse/Privilege abuse"
+      ],
+      "count": 1,
+      "years": {
+        "2016": 1
+      }
+    },
+    {
+      "rank": 324,
+      "actions": [
+        "misuse/Data mishandling",
+        "misuse/Knowledge abuse",
+        "misuse/Possession abuse",
+        "misuse/Unapproved hardware",
+        "social/Bribery"
+      ],
+      "count": 1,
+      "years": {
+        "2011": 1
+      }
+    },
+    {
+      "rank": 325,
+      "actions": [
+        "misuse/Data mishandling",
+        "misuse/Knowledge abuse",
+        "misuse/Privilege abuse",
+        "misuse/Unapproved hardware"
+      ],
+      "count": 1,
+      "years": {
+        "2012": 1
+      }
+    },
+    {
+      "rank": 326,
+      "actions": [
+        "misuse/Data mishandling",
+        "misuse/Knowledge abuse",
+        "misuse/Unapproved software"
+      ],
+      "count": 1,
+      "years": {
+        "2021": 1
+      }
+    },
+    {
+      "rank": 327,
+      "actions": [
+        "misuse/Data mishandling",
+        "misuse/Knowledge abuse",
+        "social/Bribery"
+      ],
+      "count": 1,
+      "years": {
+        "2012": 1
+      }
+    },
+    {
+      "rank": 328,
+      "actions": [
+        "misuse/Data mishandling",
+        "misuse/Net misuse"
+      ],
+      "count": 1,
+      "years": {
+        "2020": 1
+      }
+    },
+    {
+      "rank": 329,
+      "actions": [
+        "misuse/Data mishandling",
+        "misuse/Net misuse",
+        "misuse/Privilege abuse"
+      ],
+      "count": 1,
+      "years": {
+        "2017": 1
+      }
+    },
+    {
+      "rank": 330,
+      "actions": [
+        "misuse/Data mishandling",
+        "misuse/Possession abuse"
+      ],
+      "count": 1,
+      "years": {
+        "2013": 1
+      }
+    },
+    {
+      "rank": 331,
+      "actions": [
+        "misuse/Data mishandling",
+        "misuse/Possession abuse",
+        "misuse/Privilege abuse"
+      ],
+      "count": 1,
+      "years": {
+        "2017": 1
+      }
+    },
+    {
+      "rank": 332,
+      "actions": [
+        "misuse/Data mishandling",
+        "misuse/Possession abuse",
+        "misuse/Privilege abuse",
+        "social/Influence"
+      ],
+      "count": 1,
+      "years": {
+        "2015": 1
+      }
+    },
+    {
+      "rank": 333,
+      "actions": [
+        "misuse/Data mishandling",
+        "misuse/Privilege abuse",
+        "misuse/Unapproved hardware"
+      ],
+      "count": 1,
+      "years": {
+        "2021": 1
+      }
+    },
+    {
+      "rank": 334,
+      "actions": [
+        "misuse/Data mishandling",
+        "misuse/Privilege abuse",
+        "misuse/Unapproved workaround"
+      ],
+      "count": 1,
+      "years": {
+        "2015": 1
+      }
+    },
+    {
+      "rank": 335,
+      "actions": [
+        "misuse/Data mishandling",
+        "misuse/Unapproved hardware",
+        "misuse/Unapproved workaround"
+      ],
+      "count": 1,
+      "years": {
+        "2014": 1
+      }
+    },
+    {
+      "rank": 336,
+      "actions": [
+        "misuse/Data mishandling",
+        "social/Bribery"
+      ],
+      "count": 1,
+      "years": {
+        "2009": 1
+      }
+    },
+    {
+      "rank": 337,
+      "actions": [
+        "misuse/Data mishandling",
+        "social/Pretexting"
+      ],
+      "count": 1,
+      "years": {
+        "2016": 1
+      }
+    },
+    {
+      "rank": 338,
+      "actions": [
+        "misuse/Email misuse",
+        "misuse/Knowledge abuse",
+        "misuse/Net misuse",
+        "misuse/Privilege abuse"
+      ],
+      "count": 1,
+      "years": {
+        "2011": 1
+      }
+    },
+    {
+      "rank": 339,
+      "actions": [
+        "misuse/Email misuse",
+        "misuse/Knowledge abuse",
+        "misuse/Possession abuse",
+        "misuse/Privilege abuse",
+        "misuse/Snap picture",
+        "social/Bribery"
+      ],
+      "count": 1,
+      "years": {
+        "2015": 1
+      }
+    },
+    {
+      "rank": 340,
+      "actions": [
+        "misuse/Email misuse",
+        "misuse/Knowledge abuse",
+        "misuse/Privilege abuse"
+      ],
+      "count": 1,
+      "years": {
+        "2012": 1
+      }
+    },
+    {
+      "rank": 341,
+      "actions": [
+        "misuse/Email misuse",
+        "misuse/Net misuse",
+        "misuse/Privilege abuse"
+      ],
+      "count": 1,
+      "years": {
+        "2019": 1
+      }
+    },
+    {
+      "rank": 342,
+      "actions": [
+        "misuse/Email misuse",
+        "misuse/Unapproved hardware",
+        "misuse/Unapproved workaround"
+      ],
+      "count": 1,
+      "years": {
+        "2012": 1
+      }
+    },
+    {
+      "rank": 343,
+      "actions": [
+        "misuse/Illicit content",
+        "misuse/Knowledge abuse",
+        "misuse/Privilege abuse",
+        "social/Bribery"
+      ],
+      "count": 1,
+      "years": {
+        "2017": 1
+      }
+    },
+    {
+      "rank": 344,
+      "actions": [
+        "misuse/Illicit content",
+        "misuse/Net misuse"
+      ],
+      "count": 1,
+      "years": {
+        "2020": 1
+      }
+    },
+    {
+      "rank": 345,
+      "actions": [
+        "misuse/Illicit content",
+        "misuse/Privilege abuse"
+      ],
+      "count": 1,
+      "years": {
+        "2012": 1
+      }
+    },
+    {
+      "rank": 346,
+      "actions": [
+        "misuse/Knowledge abuse",
+        "misuse/Net misuse",
+        "misuse/Privilege abuse"
+      ],
+      "count": 1,
+      "years": {
+        "2012": 1
+      }
+    },
+    {
+      "rank": 347,
+      "actions": [
+        "misuse/Knowledge abuse",
+        "misuse/Net misuse",
+        "misuse/Privilege abuse",
+        "misuse/Unapproved hardware"
+      ],
+      "count": 1,
+      "years": {
+        "2025": 1
+      }
+    },
+    {
+      "rank": 348,
+      "actions": [
+        "misuse/Knowledge abuse",
+        "misuse/Net misuse",
+        "social/Bribery"
+      ],
+      "count": 1,
+      "years": {
+        "2008": 1
+      }
+    },
+    {
+      "rank": 349,
+      "actions": [
+        "misuse/Knowledge abuse",
+        "misuse/Possession abuse",
+        "misuse/Privilege abuse",
+        "social/Forgery"
+      ],
+      "count": 1,
+      "years": {
+        "2004": 1
+      }
+    },
+    {
+      "rank": 350,
+      "actions": [
+        "misuse/Net misuse",
+        "misuse/Privilege abuse"
+      ],
+      "count": 1,
+      "years": {
+        "2013": 1
+      }
+    },
+    {
+      "rank": 351,
+      "actions": [
+        "misuse/Net misuse",
+        "misuse/Unapproved workaround"
+      ],
+      "count": 1,
+      "years": {
+        "2013": 1
+      }
+    },
+    {
+      "rank": 352,
+      "actions": [
+        "misuse/Possession abuse",
+        "misuse/Privilege abuse",
+        "misuse/Unapproved hardware",
+        "misuse/Unapproved workaround",
+        "social/Extortion"
+      ],
+      "count": 1,
+      "years": {
+        "2008": 1
+      }
+    },
+    {
+      "rank": 353,
+      "actions": [
+        "misuse/Possession abuse",
+        "misuse/Privilege abuse",
+        "social/Forgery"
+      ],
+      "count": 1,
+      "years": {
+        "2013": 1
+      }
+    },
+    {
+      "rank": 354,
+      "actions": [
+        "misuse/Possession abuse",
+        "misuse/Unapproved hardware"
+      ],
+      "count": 1,
+      "years": {
+        "2015": 1
+      }
+    },
+    {
+      "rank": 355,
+      "actions": [
+        "misuse/Possession abuse",
+        "misuse/Unapproved hardware",
+        "social/Forgery",
+        "social/Pretexting"
+      ],
+      "count": 1,
+      "years": {
+        "2012": 1
+      }
+    },
+    {
+      "rank": 356,
+      "actions": [
+        "misuse/Privilege abuse",
+        "misuse/Snap picture"
+      ],
+      "count": 1,
+      "years": {
+        "2019": 1
+      }
+    },
+    {
+      "rank": 357,
+      "actions": [
+        "misuse/Privilege abuse",
+        "misuse/Unapproved hardware",
+        "misuse/Unapproved software"
+      ],
+      "count": 1,
+      "years": {
+        "2015": 1
+      }
+    },
+    {
+      "rank": 358,
+      "actions": [
+        "misuse/Privilege abuse",
+        "misuse/Unapproved hardware",
+        "social/Bribery",
+        "social/Extortion"
+      ],
+      "count": 1,
+      "years": {
+        "2013": 1
+      }
+    },
+    {
+      "rank": 359,
+      "actions": [
+        "misuse/Privilege abuse",
+        "social/Bribery",
+        "social/Pretexting"
+      ],
+      "count": 1,
+      "years": {
+        "2013": 1
+      }
+    },
+    {
+      "rank": 360,
+      "actions": [
+        "social/Baiting",
+        "social/Influence",
+        "social/Phishing"
+      ],
+      "count": 1,
+      "years": {
+        "2012": 1
+      }
+    },
+    {
+      "rank": 361,
+      "actions": [
+        "social/Elicitation",
+        "social/Pretexting"
+      ],
+      "count": 1,
+      "years": {
+        "2015": 1
+      }
+    },
+    {
+      "rank": 362,
+      "actions": [
+        "social/Extortion",
+        "social/Pretexting"
+      ],
+      "count": 1,
+      "years": {
+        "2026": 1
+      }
+    },
+    {
+      "rank": 363,
+      "actions": [
+        "social/Influence",
+        "social/Phishing"
+      ],
+      "count": 1,
+      "years": {
+        "2014": 1
+      }
+    },
+    {
+      "rank": 364,
+      "actions": [
+        "social/Influence",
+        "social/Propaganda"
+      ],
+      "count": 1,
+      "years": {
+        "2015": 1
+      }
+    },
+    {
+      "rank": 365,
+      "actions": [
+        "social/Propaganda"
+      ],
+      "count": 1,
+      "years": {
+        "2017": 1
+      }
+    },
+    {
+      "rank": 366,
+      "actions": [
+        "social/Spam"
+      ],
+      "count": 1,
+      "years": {
+        "2017": 1
+      }
+    }
+  ]
+}

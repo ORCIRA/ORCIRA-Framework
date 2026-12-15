@@ -44,6 +44,21 @@
         "readerVisits": 362,
         "replayedCyberHistoriesOnFinalDefinition": 18,
         "authoredAlternatives": 2
+      },
+      "coreQualification": {
+        "version": "4.0.0-draft.5",
+        "sha256": "1aacd8c89992c1caacf57a8fd785014206f138491d965f90867c9a1b3c16acb2",
+        "questions": 607,
+        "transitions": 1922,
+        "structuralNegativeControls": 5810,
+        "branchStopsWithInventory": 91,
+        "originalCases": 20,
+        "level2Cases": 100,
+        "distinctLevel2Routes": 83,
+        "combinedQuestionIds": 122,
+        "combinedTransitionIds": 244,
+        "additionalResumeExamples": 2,
+        "pythonTests": 17
       }
     },
     {
@@ -101,7 +116,8 @@
     "No invitations or formal review window have been initiated.",
     "The 16 October answer/context repair is author reviewed. Independent external review of these new routes remains pending.",
     "The v4 investigation draft is evaluated against authored cases. It is separate from the current v3 Lab examples. Its cases select 204 distinct routes.",
-    "Blind trials replay frozen AI submissions. Same-model readers, synthetic cases and an adapter-generated handoff index cannot establish field performance. In the last two repeated cases, 20 answers matched and 19 links passed the narrower reviewer screen."
+    "Blind trials replay frozen AI submissions. Same-model readers, synthetic cases and an adapter-generated handoff index cannot establish field performance. In the last two repeated cases, 20 answers matched and 19 links passed the narrower reviewer screen.",
+    "The 100 additional cases use fictional evidence for bounded decisions selected from a public VCDB frequency ranking. Their authored histories and the original twenty stay within the primary region. Cases, structural probes and the two supplementary resumes measure different properties."
   ],
   "reproduction": {
     "standaloneArchive": "Use the standalone instructions in the review brief to verify the archive and repeat the Node checks.",

@@ -1,0 +1,266 @@
+{
+  "version": "4.0.0-draft.5",
+  "sha256": "1aacd8c89992c1caacf57a8fd785014206f138491d965f90867c9a1b3c16acb2",
+  "rankingSha256": "70cfa79db6185136d1515d748f83d0b010cb3fbe883e22c1a3a4050c87fbe8b4",
+  "casesSha256": "a1e1b132457996253ee2563e250e731fd266a78fbe05c0c578edb65a1328a4df",
+  "templatesSha256": "95000feeebcef8d2032adc59d3701edfecb64d6dde2d0a7d14b4fe03edcca2c6",
+  "topology": {
+    "totals": {
+      "primary": {
+        "nodes": 152,
+        "routes": 653,
+        "terminals": 29,
+        "possible": 117,
+        "strategy": 48,
+        "forced": 28,
+        "alwaysStops": 67
+      },
+      "fresh": {
+        "nodes": 217,
+        "routes": 848,
+        "terminals": 29,
+        "possible": 182,
+        "strategy": 48,
+        "forced": 28,
+        "alwaysStops": 67
+      },
+      "prior": {
+        "nodes": 355,
+        "routes": 1218,
+        "terminals": 46,
+        "possible": 299,
+        "strategy": 48,
+        "forced": 28,
+        "alwaysStops": 88
+      },
+      "strict": {
+        "nodes": 607,
+        "routes": 1922,
+        "terminals": 92,
+        "possible": 400,
+        "strategy": 48,
+        "forced": 28,
+        "alwaysStops": 246
+      },
+      "definition": {
+        "nodes": 607,
+        "routes": 1922,
+        "terminals": 92,
+        "possible": 400,
+        "strategy": 48,
+        "forced": 28,
+        "alwaysStops": 246
+      },
+      "blocked": {
+        "nodes": 0,
+        "routes": 0,
+        "terminals": 0,
+        "possible": 0,
+        "strategy": 0,
+        "forced": 0,
+        "alwaysStops": 0
+      },
+      "starts": {
+        "nodes": 67,
+        "routes": 322,
+        "terminals": 0,
+        "possible": 67,
+        "strategy": 10,
+        "forced": 1,
+        "alwaysStops": 1
+      },
+      "newlyReachable": {
+        "nodes": 252,
+        "routes": 704,
+        "terminals": 46,
+        "possible": 101,
+        "strategy": 0,
+        "forced": 0,
+        "alwaysStops": 158
+      }
+    },
+    "entries": 336,
+    "fresh": 67,
+    "resumes": 269,
+    "firstVisits": 158,
+    "visitBound": 230,
+    "pairs": 1587,
+    "isolates": [
+      "Q525",
+      "Q526",
+      "Q527",
+      "Q530",
+      "Q537",
+      "Q540",
+      "Q542",
+      "Q544",
+      "Q547",
+      "Q548",
+      "Q549",
+      "Q576",
+      "Q583",
+      "Q584",
+      "Q586"
+    ],
+    "weak": [
+      592,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "components": 526,
+    "largestSingleFresh": 156,
+    "singleRootMaxScopedUpper": 546
+  },
+  "structuralTests": {
+    "version": "4.0.0-draft.5",
+    "sha256": "1aacd8c89992c1caacf57a8fd785014206f138491d965f90867c9a1b3c16acb2",
+    "positive": {
+      "singleFreshRouteChecks": 1922,
+      "firstVisit": 158,
+      "stopsWithCaseReview": 91,
+      "bundles": 230,
+      "distinctQuestions": 607,
+      "distinctEntries": 336,
+      "distinctTransitions": 1922
+    },
+    "negative": {
+      "guardMismatch": 3844,
+      "wrongRole": 316,
+      "missingMatching": 158,
+      "missingValidation": 158,
+      "missingEvidence": 158,
+      "wrongVisit": 158,
+      "wrongTime": 158,
+      "missingMethod": 158,
+      "unboundTransition": 72,
+      "omittedResumeInput": 269,
+      "wrongSubject": 269,
+      "bareStops": 91,
+      "emptyCase": 1
+    }
+  },
+  "additionalExamples": 2,
+  "original": {
+    "questions": 607,
+    "routes": 1922,
+    "primaryReach": 152,
+    "aliasedQuestions": 41,
+    "groups": 39,
+    "aliasedRoutes": 139,
+    "steps": 312,
+    "outcomes": {
+      "yes": 192,
+      "no": 31,
+      "unknown": 89
+    },
+    "selections": 292,
+    "parallel": 57,
+    "joins": 48,
+    "usedQuestions": 119,
+    "usedRoutes": 204,
+    "sharedQuestions": 72,
+    "sharedRoutes": 43,
+    "gapChecks": 46,
+    "previous": {
+      "partial": 12,
+      "open": 14,
+      "covered": 20
+    },
+    "outcomeControls": 294
+  },
+  "level2": {
+    "sha256": "1aacd8c89992c1caacf57a8fd785014206f138491d965f90867c9a1b3c16acb2",
+    "ranking": {
+      "eligible": 5664,
+      "patterns": 366,
+      "reportsInTop100": 5353,
+      "recentReports": 688,
+      "recentPatterns": 75,
+      "recentInOriginal100": 650,
+      "currentWindowOverlap": 39,
+      "recentLeader": 3,
+      "recentLeaderCount": 144
+    },
+    "replays": 100,
+    "decisions": {
+      "yes": 34,
+      "no": 50,
+      "unknown": 16
+    },
+    "casesWithUnknown": 31,
+    "distinctRoutes": 83,
+    "casesWithAdditionalScope": 12,
+    "limits": {
+      "Physical custody": [
+        8,
+        21,
+        44,
+        69,
+        96
+      ],
+      "Inducement": [
+        22,
+        97
+      ],
+      "Physical disposal": [
+        23
+      ],
+      "Use of remembered information": [
+        25,
+        27,
+        50,
+        95,
+        96,
+        97
+      ]
+    },
+    "coverage": {
+      "questions": {
+        "original": 119,
+        "level2": 58,
+        "both": 55,
+        "additional": 3,
+        "combined": 122,
+        "reusedInLevel2": 51
+      },
+      "transitions": {
+        "original": 204,
+        "level2": 92,
+        "both": 52,
+        "additional": 40,
+        "combined": 244,
+        "reusedInLevel2": 62
+      },
+      "outcomes": {
+        "original": 148,
+        "level2": 89,
+        "both": 47,
+        "additional": 42,
+        "combined": 190,
+        "reusedInLevel2": 67
+      }
+    },
+    "assessments": 513,
+    "answers": {
+      "yes": 408,
+      "no": 73,
+      "unknown": 32
+    },
+    "selections": 313,
+    "parallel": 51,
+    "distinctAnswerHistories": 92
+  }
+}
