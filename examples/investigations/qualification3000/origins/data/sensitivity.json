@@ -1,0 +1,20 @@
+{
+  "opening": {
+    "n": 26,
+    "anticipated": 7,
+    "discovered": 13,
+    "missing": 6
+  },
+  "later": {
+    "n": 36,
+    "anticipated": 3,
+    "discovered": 26,
+    "missing": 7
+  },
+  "unresolved": {
+    "n": 1,
+    "anticipated": 0,
+    "discovered": 0,
+    "missing": 1
+  }
+}

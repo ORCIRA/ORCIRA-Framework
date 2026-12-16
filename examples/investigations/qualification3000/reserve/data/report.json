@@ -1,0 +1,96 @@
+{
+  "admitted": 0,
+  "flow": {
+    "after_confirmed": 19024,
+    "after_dates_ok": 19024,
+    "after_principal": 19024,
+    "after_prior": 8628,
+    "after_published": 53434,
+    "archived": 54854,
+    "direct_prior": 10316,
+    "prior_flags_nonexclusive": {
+      "CA": 5235,
+      "VCDB": 2342,
+      "WA": 2070,
+      "earlier_reference": 4822
+    },
+    "with_body": 642,
+    "with_timeline": 775
+  },
+  "holdout_reserved": 0,
+  "pools": {
+    "dates_only": {
+      "all": 123,
+      "events": 140,
+      "files": 145,
+      "largest": 8,
+      "nonsingleton": 7,
+      "org": 140,
+      "shortfall": 377,
+      "urls": 123
+    },
+    "primary": {
+      "all": 119,
+      "events": 133,
+      "files": 138,
+      "largest": 8,
+      "nonsingleton": 7,
+      "org": 133,
+      "shortfall": 381,
+      "urls": 119
+    },
+    "primary_body": {
+      "all": 98,
+      "events": 103,
+      "files": 103,
+      "largest": 3,
+      "nonsingleton": 4,
+      "org": 103,
+      "shortfall": 402,
+      "urls": 98
+    },
+    "strict": {
+      "all": 82,
+      "events": 87,
+      "files": 87,
+      "largest": 3,
+      "nonsingleton": 4,
+      "org": 87,
+      "shortfall": 418,
+      "urls": 82
+    },
+    "three_domains": {
+      "all": 92,
+      "events": 104,
+      "files": 107,
+      "largest": 8,
+      "nonsingleton": 7,
+      "org": 104,
+      "shortfall": 408,
+      "urls": 92
+    },
+    "two_domains": {
+      "all": 518,
+      "events": 799,
+      "files": 830,
+      "largest": 230,
+      "nonsingleton": 39,
+      "org": 774,
+      "shortfall": 0,
+      "urls": 532
+    },
+    "two_references": {
+      "all": 529,
+      "events": 810,
+      "files": 845,
+      "largest": 230,
+      "nonsingleton": 42,
+      "org": 785,
+      "shortfall": 0,
+      "urls": 543
+    }
+  },
+  "primary_register": "2655c4652c334686ced72dc1e05ec23eb0038f09e0ca3e64bfbd296e91b9073f",
+  "source": "d7d26bfc189a3492539e2e078040243487738d2b",
+  "usable_evidence_verified": 0
+}

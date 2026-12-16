@@ -1,0 +1,211 @@
+{
+  "blocks": [
+    {
+      "n": 10,
+      "retained": 1,
+      "later": 8,
+      "later_kept": 1,
+      "unknown": 9,
+      "unknown_kept": 1,
+      "flip": 10,
+      "flip_kept": 1,
+      "twice": 3,
+      "twice_kept": 1,
+      "lower": 1,
+      "lower_kept": 0
+    },
+    {
+      "n": 10,
+      "retained": 0,
+      "later": 3,
+      "later_kept": 0,
+      "unknown": 6,
+      "unknown_kept": 0,
+      "flip": 9,
+      "flip_kept": 0,
+      "twice": 2,
+      "twice_kept": 0,
+      "lower": 0,
+      "lower_kept": 0
+    },
+    {
+      "n": 10,
+      "retained": 1,
+      "later": 6,
+      "later_kept": 0,
+      "unknown": 4,
+      "unknown_kept": 1,
+      "flip": 10,
+      "flip_kept": 1,
+      "twice": 1,
+      "twice_kept": 0,
+      "lower": 0,
+      "lower_kept": 0
+    },
+    {
+      "n": 10,
+      "retained": 0,
+      "later": 5,
+      "later_kept": 0,
+      "unknown": 3,
+      "unknown_kept": 0,
+      "flip": 10,
+      "flip_kept": 0,
+      "twice": 2,
+      "twice_kept": 0,
+      "lower": 1,
+      "lower_kept": 0
+    },
+    {
+      "n": 10,
+      "retained": 1,
+      "later": 6,
+      "later_kept": 0,
+      "unknown": 4,
+      "unknown_kept": 0,
+      "flip": 10,
+      "flip_kept": 1,
+      "twice": 4,
+      "twice_kept": 1,
+      "lower": 1,
+      "lower_kept": 0
+    },
+    {
+      "n": 10,
+      "retained": 0,
+      "later": 5,
+      "later_kept": 0,
+      "unknown": 4,
+      "unknown_kept": 0,
+      "flip": 10,
+      "flip_kept": 0,
+      "twice": 3,
+      "twice_kept": 0,
+      "lower": 0,
+      "lower_kept": 0
+    },
+    {
+      "n": 10,
+      "retained": 0,
+      "later": 7,
+      "later_kept": 0,
+      "unknown": 6,
+      "unknown_kept": 0,
+      "flip": 9,
+      "flip_kept": 0,
+      "twice": 2,
+      "twice_kept": 0,
+      "lower": 2,
+      "lower_kept": 0
+    },
+    {
+      "n": 10,
+      "retained": 1,
+      "later": 6,
+      "later_kept": 0,
+      "unknown": 5,
+      "unknown_kept": 1,
+      "flip": 10,
+      "flip_kept": 1,
+      "twice": 4,
+      "twice_kept": 1,
+      "lower": 1,
+      "lower_kept": 0
+    },
+    {
+      "n": 10,
+      "retained": 0,
+      "later": 4,
+      "later_kept": 0,
+      "unknown": 7,
+      "unknown_kept": 0,
+      "flip": 10,
+      "flip_kept": 0,
+      "twice": 3,
+      "twice_kept": 0,
+      "lower": 3,
+      "lower_kept": 0
+    },
+    {
+      "n": 10,
+      "retained": 0,
+      "later": 4,
+      "later_kept": 0,
+      "unknown": 7,
+      "unknown_kept": 0,
+      "flip": 10,
+      "flip_kept": 0,
+      "twice": 2,
+      "twice_kept": 0,
+      "lower": 0,
+      "lower_kept": 0
+    }
+  ],
+  "features": {
+    "later": {
+      "present": 54,
+      "present_kept": 1,
+      "absent": 46,
+      "absent_kept": 3,
+      "share_kept": 0.25,
+      "difference_pp": -4.669887278582931,
+      "undefined": 0,
+      "range_pp": [
+        -13.043478260869565,
+        2.5
+      ]
+    },
+    "unknown": {
+      "present": 55,
+      "present_kept": 3,
+      "absent": 45,
+      "absent_kept": 1,
+      "share_kept": 0.75,
+      "difference_pp": 3.2323232323232323,
+      "undefined": 0,
+      "range_pp": [
+        -3.9272426622571306,
+        10.204081632653061
+      ]
+    },
+    "flip": {
+      "present": 98,
+      "present_kept": 4,
+      "absent": 2,
+      "absent_kept": 0,
+      "share_kept": 1.0,
+      "difference_pp": 4.081632653061225,
+      "undefined": 1090,
+      "range_pp": [
+        1.0309278350515463,
+        7.07070707070707
+      ]
+    },
+    "twice": {
+      "present": 26,
+      "present_kept": 3,
+      "absent": 74,
+      "absent_kept": 1,
+      "share_kept": 0.75,
+      "difference_pp": 10.187110187110187,
+      "undefined": 0,
+      "range_pp": [
+        0.0,
+        19.28120446818844
+      ]
+    },
+    "lower": {
+      "present": 9,
+      "present_kept": 0,
+      "absent": 91,
+      "absent_kept": 4,
+      "share_kept": 0.0,
+      "difference_pp": -4.395604395604396,
+      "undefined": 2,
+      "range_pp": [
+        -7.6923076923076925,
+        -1.1111111111111112
+      ]
+    }
+  }
+}

@@ -1,0 +1,182 @@
+[
+  {
+    "token": "64310793e7",
+    "answers": [
+      {
+        "a": "unknown",
+        "refs": [
+          "E3",
+          "E4"
+        ],
+        "action": "agree"
+      },
+      {
+        "a": "no",
+        "refs": [
+          "E4",
+          "E5"
+        ],
+        "action": "agree"
+      },
+      {
+        "a": "yes",
+        "refs": [
+          "E1",
+          "E4"
+        ],
+        "action": "agree"
+      }
+    ],
+    "ease": 4,
+    "friction": "The handwritten F14 slip conflicts with the kiosk’s direct serial reading."
+  },
+  {
+    "token": "ed0572a008",
+    "answers": [
+      {
+        "a": "yes",
+        "refs": [
+          "E4"
+        ],
+        "action": "agree"
+      },
+      {
+        "a": "unknown",
+        "refs": [
+          "E5",
+          "E6"
+        ],
+        "action": "agree"
+      },
+      {
+        "a": "no",
+        "refs": [
+          "E3"
+        ],
+        "action": "agree"
+      }
+    ],
+    "ease": 4,
+    "friction": "The recorder was offline at the 08:35 restart. The ledger gives later successes only."
+  },
+  {
+    "token": "d55a545472",
+    "answers": [
+      {
+        "a": "no",
+        "refs": [
+          "E1",
+          "E5"
+        ],
+        "action": "agree"
+      },
+      {
+        "a": "yes",
+        "refs": [
+          "E2",
+          "E4"
+        ],
+        "action": "agree"
+      },
+      {
+        "a": "unknown",
+        "refs": [
+          "E1",
+          "E6"
+        ],
+        "action": "agree"
+      }
+    ],
+    "ease": 4,
+    "friction": "RP-882 excludes the archive copy displayed to P13."
+  },
+  {
+    "token": "f95c35a306",
+    "answers": [
+      {
+        "a": "yes",
+        "refs": [
+          "E5"
+        ],
+        "action": "agree"
+      },
+      {
+        "a": "no",
+        "refs": [
+          "E2",
+          "E3"
+        ],
+        "action": "agree"
+      },
+      {
+        "a": "unknown",
+        "refs": [
+          "E6"
+        ],
+        "action": "agree"
+      }
+    ],
+    "ease": 5,
+    "friction": "The gateway label refers to the next service. The mailbox journal records quarantine."
+  },
+  {
+    "token": "696f5d78d3",
+    "answers": [
+      {
+        "a": "unknown",
+        "refs": [
+          "E5",
+          "E6"
+        ],
+        "action": "agree"
+      },
+      {
+        "a": "yes",
+        "refs": [
+          "E4"
+        ],
+        "action": "agree"
+      },
+      {
+        "a": "no",
+        "refs": [
+          "E1",
+          "E4"
+        ],
+        "action": "agree"
+      }
+    ],
+    "ease": 4,
+    "friction": "Analytics cover only the initial V-36 viewport and contain no V-39 display record."
+  },
+  {
+    "token": "b9c9c75a9f",
+    "answers": [
+      {
+        "a": "yes",
+        "refs": [
+          "E1",
+          "E2",
+          "E5"
+        ],
+        "action": "agree"
+      },
+      {
+        "a": "no",
+        "refs": [
+          "E3"
+        ],
+        "action": "agree"
+      },
+      {
+        "a": "unknown",
+        "refs": [
+          "E6"
+        ],
+        "action": "agree"
+      }
+    ],
+    "ease": 4,
+    "friction": "The receiver’s stored digest identifies the full export despite the pending sender acknowledgment."
+  }
+]

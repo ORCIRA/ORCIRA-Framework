@@ -1,0 +1,29 @@
+[
+  {
+    "token": "8eb74d2c1c",
+    "answers": [
+      "no",
+      "yes",
+      "unknown"
+    ],
+    "note": "Recording resumed without resolving whether P15’s 10:04 request displayed 621."
+  },
+  {
+    "token": "b2255daa69",
+    "answers": [
+      "no",
+      "yes",
+      "unknown"
+    ],
+    "note": "The summary explicitly leaves P15’s 10:04 request for 621 unresolved."
+  },
+  {
+    "token": "fdc4dab29a",
+    "answers": [
+      "no",
+      "yes",
+      "unknown"
+    ],
+    "note": "The recording gap leaves display or denial of P15’s 10:04 request for 621 unresolved."
+  }
+]

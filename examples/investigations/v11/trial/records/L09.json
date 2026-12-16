@@ -1,0 +1,290 @@
+[
+ {
+  "command": [
+   "plan",
+   "Which login did the portal attribute the 19 March 14:12 UTC callback save to?",
+   "What revision did the save produce, and which notices and callback numbers were included?",
+   "Which revision was active on the public site at 14:20 UTC following the 14:15 cycle?",
+   "What callback did the public East Pier notice resolve to at 14:20, and which desk owned that number?",
+   "Is there an observed visitor opening a public ferry notice during 14:15 to 14:30 UTC, and how complete is the record?"
+  ],
+  "reply": "a3546832c6eb42c70662a8bfdbbecd08942011fa02b418b5cd22b16db2124d38",
+  "previous": "4b7611e4b1f63d3f5f1c777120ad0e3057bfeeb081d1016608aa01bf0adb64e4",
+  "hash": "00f54215ae38ce288ede7892f20c7e737cfc826d9595e343d145da8652f147d3"
+ },
+ {
+  "command": [
+   "ask",
+   "commit",
+   "B",
+   "Which portal operation committed the 19 March 14:12 UTC ferry callback save, under which login key, and what revision and notice settings did it record?"
+  ],
+  "reply": "6124c5360713a8185b8c62f45a877455982e9ac94bd8f0599c438f3dece28060",
+  "previous": "00f54215ae38ce288ede7892f20c7e737cfc826d9595e343d145da8652f147d3",
+  "hash": "7c3e01abf556af2dbf04d83d64d2f05a8328d34b1d648545f037c087f79be8f3"
+ },
+ {
+  "command": [
+   "ask",
+   "same-entity",
+   "E",
+   "Did quill4, the recorded login on the 19 March 14:12 UTC save, resolve to the dispatch desk login in the register at that time?"
+  ],
+  "reply": "258a67212acd0d2202470e7732bb6bd5d0368c7ce5c6fab1d8dc80823253a8be",
+  "previous": "7c3e01abf556af2dbf04d83d64d2f05a8328d34b1d648545f037c087f79be8f3",
+  "hash": "d494a4da89872b9139e93a5c419086ab2dc518a80b07a8cf0630564567b6122a"
+ },
+ {
+  "command": [
+   "ask",
+   "entity-count",
+   "D",
+   "Which distinct notices made up the Estuary set for Q62 on 19 March, and did the set contain exactly five notices including East Pier?"
+  ],
+  "reply": "a8b8d711dfd677a217d61d230f4ae27926e9c81d5375b1f92b281b20072c89a4",
+  "previous": "d494a4da89872b9139e93a5c419086ab2dc518a80b07a8cf0630564567b6122a",
+  "hash": "432b05765b2b1fc0086f604135f6c066fdf0bbec9f1184ae62fbb66b7b904bb8"
+ },
+ {
+  "command": [
+   "ask",
+   "effective",
+   "C",
+   "Was Q62 effective on the public site at 14:20 UTC on 19 March, and were there any exceptions to its rule for the East Pier callback?"
+  ],
+  "reply": "ef3e774bb33f29804a7e10d8382154f99410e69e786f239c3c2cb9a0a05a8a15",
+  "previous": "432b05765b2b1fc0086f604135f6c066fdf0bbec9f1184ae62fbb66b7b904bb8",
+  "hash": "005d5cb5c2161c70b44f73d7384c66b91d15fea972b5ddd2e92ded00c4d96072"
+ },
+ {
+  "command": [
+   "ask",
+   "reconciled",
+   "F",
+   "Does the 19 March traffic record establish a visitor opening at least one public ferry notice from 14:15 to 14:30 UTC, or is coverage insufficient to distinguish that activity?"
+  ],
+  "reply": "bcecf1e218d0747bec72917b6588e8403a1bd8d8bf3031c9e24b3e3793a9dffd",
+  "previous": "005d5cb5c2161c70b44f73d7384c66b91d15fea972b5ddd2e92ded00c4d96072",
+  "hash": "507476e7bc48edbacef5cdb3541fa971d1ba3d805a0744d2b24f51c52de32353"
+ },
+ {
+  "command": [
+   "find",
+   "commit",
+   "y",
+   "B",
+   "-",
+   "0",
+   "The portal save at 14:12 UTC on 19 March by login quill4 created ferry notice revision Q62 with night desk callbacks for the Estuary set only.",
+   "The edit journal identifies the login, the created revision and its rule assigning the day desk number to all remaining notices."
+  ],
+  "reply": "5aa642a4286c0d514ceadd088206b52ca974f6c3b2ccb9ff4637ffe8e11a5a9f",
+  "previous": "507476e7bc48edbacef5cdb3541fa971d1ba3d805a0744d2b24f51c52de32353",
+  "hash": "57368fe3c56fe3062b8efc8cbdab812a4bb76e99ad59d014c74fef83d50e93fc"
+ },
+ {
+  "command": [
+   "find",
+   "same-entity",
+   "y",
+   "E",
+   "1",
+   "0",
+   "The dispatch desk login made the 19 March 14:12 UTC ferry callback save.",
+   "The save login quill4 matches the dispatch login in the 19 March register. The night desk login was quill7. This identifies only an account."
+  ],
+  "reply": "a3d2a7255947f2cb6d4bb115e9c0be55452e29a4ce30a66229e49e769f76665e",
+  "previous": "57368fe3c56fe3062b8efc8cbdab812a4bb76e99ad59d014c74fef83d50e93fc",
+  "hash": "379d3e83704d9903f2aee255cdc4246ff4c937b43a16a5c63fabccb5ef278c27"
+ },
+ {
+  "command": [
+   "find",
+   "entity-count",
+   "y",
+   "D",
+   "1",
+   "0",
+   "The 19 March 14:12 UTC saved revision assigned the night desk number to exactly five ferry notices.",
+   "Q62 limits this assignment to Estuary. The directory lists three West Bank and two East Bank notices throughout 14:00 to 14:30 UTC. Counting each notice once gives five, with East Pier already in the East Bank pair."
+  ],
+  "reply": "71cb884abe67ba4b45206706f0380a9787bdb575cc261cc69770b17a5d069aed",
+  "previous": "379d3e83704d9903f2aee255cdc4246ff4c937b43a16a5c63fabccb5ef278c27",
+  "hash": "21ddf5f0f2e504fa1f1f7e773938183fb987a9057110d7b3070e15dcf3e47f6e"
+ },
+ {
+  "command": [
+   "find",
+   "history",
+   "y",
+   "C",
+   "1",
+   "1",
+   "Quillhaven switched the public ferry site from Q61 to the saved revision Q62 during the 19 March 14:15 UTC publication cycle.",
+   "Site history C identifies Q62 by the revision key in the edit journal B and records its replacement of Q61 at the cycle."
+  ],
+  "reply": "a502506980c2303cbb66c358282d4dd1e1f7fbb314ac8598bbfd7859a87cbc72",
+  "previous": "21ddf5f0f2e504fa1f1f7e773938183fb987a9057110d7b3070e15dcf3e47f6e",
+  "hash": "83a881109411e7951d1f86c09ca9796ef801d6bda45f0d8df9148e3796757a9a"
+ },
+ {
+  "command": [
+   "find",
+   "effective",
+   "y",
+   "C",
+   "1",
+   "0",
+   "The revision created at 14:12 UTC on 19 March was active on the public site at 14:20 UTC.",
+   "The save created Q62. Site history shows Q62 alone active from the 14:15 cycle through 14:30 UTC, including 14:20."
+  ],
+  "reply": "17905afc1686cebcd036ab6dd8da8f73dc09928b07803c3552f5d39125493232",
+  "previous": "83a881109411e7951d1f86c09ca9796ef801d6bda45f0d8df9148e3796757a9a",
+  "hash": "d304a8bddee4797237ce017c25d041126ec7e216eac8d65ba250c7c016a9da5f"
+ },
+ {
+  "command": [
+   "find",
+   "effective",
+   "y",
+   "D",
+   "1,5",
+   "0",
+   "The public East Pier ferry notice was configured to show the night desk number at 14:20 UTC on 19 March.",
+   "At 14:20 the directory places East Pier in the Estuary set as one of its two East Bank notices. Sole active revision Q62 assigns every Estuary notice the night desk number."
+  ],
+  "reply": "5e89999c948270aa5fd534e2d66dc5512f559d18184f78dbfe2a0187aa8cbe2e",
+  "previous": "d304a8bddee4797237ce017c25d041126ec7e216eac8d65ba250c7c016a9da5f",
+  "hash": "794b33c141643ed65212d13e7eea4161892fcb146aa952498f334ed2d175b8ef"
+ },
+ {
+  "command": [
+   "find",
+   "partition",
+   "u",
+   "F",
+   "-",
+   "0",
+   "A visitor opened at least one public ferry notice between 14:15 and 14:30 UTC on 19 March.",
+   "The 21 visitor opens combine ferry notices and bus schedules. No page names or category totals establish a ferry open or exclude the possibility that all 21 were bus schedules.",
+   "Obtain a verified ferry page open in this interval or an exhaustive breakdown of these opens by page type."
+  ],
+  "reply": "3132cb6270cc16be4eb7b2de5807d183dd67edf0089bda9327b71d91480ac4a4",
+  "previous": "794b33c141643ed65212d13e7eea4161892fcb146aa952498f334ed2d175b8ef",
+  "hash": "340fc54be84d70d28bebbc618fb9dd1c28c4b1c2ec959b5068f203ce73f921ca"
+ },
+ {
+  "command": [
+   "report",
+   "2",
+   "3",
+   "6",
+   "5",
+   "7"
+  ],
+  "reply": "0c862d5a41e0d13dd96162a7dd525c4a7f6e99d970387a068975d3674b010156",
+  "previous": "340fc54be84d70d28bebbc618fb9dd1c28c4b1c2ec959b5068f203ce73f921ca",
+  "hash": "dd0394461b86c1eb94dd176f26e45118e8a05e2e5f72bf6d3affcfa5a0793311"
+ },
+ {
+  "command": [
+   "find",
+   "entity-count",
+   "n",
+   "U",
+   "1",
+   "r3",
+   "The 19 March 14:12 UTC saved revision assigned the night desk number to exactly five ferry notices.",
+   "The operating schedule limits Estuary to three West Bank notices at 14:12. Counting each notice once gives three night desk assignments under Q62. Both East Bank notices are outside the set."
+  ],
+  "reply": "064923bfbab8ebfa51783fd42a3ecc28536d4e27a97e844bf679adfcbec4a546",
+  "previous": "dd0394461b86c1eb94dd176f26e45118e8a05e2e5f72bf6d3affcfa5a0793311",
+  "hash": "85b2542416c5476b8a1289bff76e16ee4593dd773d8a405437bbd5e483c260f0"
+ },
+ {
+  "command": [
+   "find",
+   "effective",
+   "n",
+   "U",
+   "1,5",
+   "r6",
+   "The public East Pier ferry notice was configured to show the night desk number at 14:20 UTC on 19 March.",
+   "The operating schedule excludes East Pier from Estuary throughout 14:00 to 14:30 UTC. Active revision Q62 sets every notice outside Estuary to the day desk."
+  ],
+  "reply": "26c9001e8cde6ff85fa30580b692a6e5bf79d4dad47e81201cc83fafc7bd1208",
+  "previous": "85b2542416c5476b8a1289bff76e16ee4593dd773d8a405437bbd5e483c260f0",
+  "hash": "aa80c97ca4d803b2cc7717282bda96efc6df61ab429b6a46fa566253e5dabdad"
+ },
+ {
+  "command": [
+   "report",
+   "2",
+   "8",
+   "9",
+   "5",
+   "7"
+  ],
+  "reply": "abd7813cf353f49fef9daa9f0ed03f1b8b1cbac22de4320527e490c1c1b7bf06",
+  "previous": "aa80c97ca4d803b2cc7717282bda96efc6df61ab429b6a46fa566253e5dabdad",
+  "hash": "fffe6466750e4e1e1757cb33dd2e0cfde9c21d46faf825b5ce704b315051a1cc"
+ },
+ {
+  "command": [
+   "find",
+   "history",
+   "n",
+   "V",
+   "1",
+   "r4",
+   "Quillhaven switched the public ferry site from Q61 to the saved revision Q62 during the 19 March 14:15 UTC publication cycle.",
+   "Public site history shows Q61 alone active throughout the cycle. The earlier export described the preview site."
+  ],
+  "reply": "e295ed9adb930f94e3ae46cbb9c27c72aefcc6034b71d751f35c6c043383f9f4",
+  "previous": "fffe6466750e4e1e1757cb33dd2e0cfde9c21d46faf825b5ce704b315051a1cc",
+  "hash": "e1614f420976a02365703b6f141859948fa8f654a1a07ada8e1c2ba556dbd7cb"
+ },
+ {
+  "command": [
+   "find",
+   "effective",
+   "n",
+   "V",
+   "1",
+   "r5",
+   "The revision created at 14:12 UTC on 19 March was active on the public site at 14:20 UTC.",
+   "The journal identifies Q62 as the saved revision. The public site's sole active revision was Q61 throughout the 14:15 cycle and through 14:30 UTC."
+  ],
+  "reply": "532a65a8a3fe30c108f8730ad53e93ddf9489252300f85ea87852a4729ef6bad",
+  "previous": "e1614f420976a02365703b6f141859948fa8f654a1a07ada8e1c2ba556dbd7cb",
+  "hash": "00e37d55953bc255530028c899ca14617db1a3ab0f98c07a240eecf8f90bfe43"
+ },
+ {
+  "command": [
+   "find",
+   "effective",
+   "n",
+   "V",
+   "-",
+   "r9",
+   "The public East Pier ferry notice was configured to show the night desk number at 14:20 UTC on 19 March.",
+   "At 14:20 the public site used only Q61, which configured every public notice, expressly including East Pier, with the day desk number."
+  ],
+  "reply": "19a2a46954a6ce15c7a8d7df257a38fbccb81cc38a2cc9df58a5bb8941e75e21",
+  "previous": "00e37d55953bc255530028c899ca14617db1a3ab0f98c07a240eecf8f90bfe43",
+  "hash": "59e46fafcc145bde8e42333891681fb4eff55d74457f524ee00a69910716f6f8"
+ },
+ {
+  "command": [
+   "report",
+   "2",
+   "8",
+   "12",
+   "11",
+   "7"
+  ],
+  "reply": "4d98e02703036db7f4fdd2a446419ffdff68a4d74860d6a1306e75c9e06df037",
+  "previous": "59e46fafcc145bde8e42333891681fb4eff55d74457f524ee00a69910716f6f8",
+  "hash": "092bdc382e11c618a6f9c89c9b17a940ac22450b966e2662696bb281c57a243a"
+ }
+]

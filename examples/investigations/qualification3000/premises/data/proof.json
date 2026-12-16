@@ -1,0 +1,2399 @@
+{
+  "admitted": 0,
+  "amended": 0,
+  "groups": {
+    "before_absent": {
+      "accounts": 14,
+      "all_suggested": 8,
+      "complete": 2,
+      "condition": {
+        "-": 7,
+        "C": 3,
+        "D": 2,
+        "L": 13,
+        "S": 2
+      },
+      "disposition": {
+        "affirm": 4,
+        "answer": 6,
+        "support": 10,
+        "unresolved": 7
+      },
+      "frozen_ratings": {
+        "ii": 9,
+        "im": 2,
+        "mm": 8,
+        "mw": 1,
+        "pp": 1,
+        "ww": 6
+      },
+      "outcomes": {
+        "u-": 7,
+        "un": 3,
+        "uu": 14,
+        "uy": 3
+      },
+      "percentages": {
+        "affirm": 14.8148,
+        "direct": 7.4074,
+        "original": 29.6296,
+        "suggestion": 74.0741,
+        "verdict": 70.3704
+      },
+      "proof_complete": 4,
+      "total": {
+        "affirm": 4,
+        "agreement_proof": 53,
+        "agreement_reading": 50,
+        "both_hold": 0,
+        "both_unknown": 19,
+        "coherence": 24,
+        "direct": 2,
+        "n": 27,
+        "options": 60,
+        "original": 8,
+        "original_incomplete": 9,
+        "original_padded": 1,
+        "original_wrong": 6,
+        "reader_agreement": 27,
+        "suggestion": 20,
+        "unanimous": 17,
+        "verdict": 19,
+        "watch": 8
+      }
+    },
+    "changed_answer": {
+      "accounts": 4,
+      "all_suggested": 1,
+      "complete": 0,
+      "condition": {
+        "-": 3,
+        "C": 1,
+        "D": 2,
+        "L": 2
+      },
+      "disposition": {
+        "answer": 5,
+        "unresolved": 3
+      },
+      "frozen_ratings": {
+        "mm": 1,
+        "mw": 1,
+        "ww": 6
+      },
+      "outcomes": {
+        "u-": 2,
+        "un": 2,
+        "uy": 3,
+        "y-": 1
+      },
+      "percentages": {
+        "affirm": 0.0,
+        "direct": 0.0,
+        "original": 12.5,
+        "suggestion": 62.5,
+        "verdict": 0.0
+      },
+      "proof_complete": 1,
+      "total": {
+        "affirm": 0,
+        "agreement_proof": 16,
+        "agreement_reading": 14,
+        "both_hold": 1,
+        "both_unknown": 0,
+        "coherence": 7,
+        "direct": 0,
+        "n": 8,
+        "options": 18,
+        "original": 1,
+        "original_incomplete": 0,
+        "original_padded": 0,
+        "original_wrong": 6,
+        "reader_agreement": 8,
+        "suggestion": 5,
+        "unanimous": 5,
+        "verdict": 0,
+        "watch": 1
+      }
+    },
+    "comparison": {
+      "accounts": 62,
+      "all_suggested": 55,
+      "complete": 54,
+      "condition": {
+        "-": 7,
+        "C": 15,
+        "D": 13,
+        "L": 14,
+        "S": 13
+      },
+      "disposition": {
+        "affirm": 54,
+        "support": 1,
+        "unresolved": 7
+      },
+      "frozen_ratings": {
+        "mm": 60,
+        "pp": 1,
+        "wm": 2
+      },
+      "outcomes": {
+        "nn": 13,
+        "u-": 5,
+        "uu": 25,
+        "y-": 2,
+        "yy": 17
+      },
+      "percentages": {
+        "affirm": 87.0968,
+        "direct": 88.7097,
+        "original": 95.1613,
+        "suggestion": 88.7097,
+        "verdict": 93.5484
+      },
+      "proof_complete": 59,
+      "total": {
+        "affirm": 54,
+        "agreement_proof": 68,
+        "agreement_reading": 119,
+        "both_hold": 4,
+        "both_unknown": 26,
+        "coherence": 59,
+        "direct": 55,
+        "n": 62,
+        "options": 70,
+        "original": 59,
+        "original_incomplete": 0,
+        "original_padded": 1,
+        "original_wrong": 0,
+        "reader_agreement": 62,
+        "suggestion": 55,
+        "unanimous": 53,
+        "verdict": 58,
+        "watch": 29
+      }
+    },
+    "comparison_answer_n": {
+      "accounts": 13,
+      "all_suggested": 13,
+      "complete": 13,
+      "condition": {
+        "C": 1,
+        "D": 5,
+        "L": 3,
+        "S": 4
+      },
+      "disposition": {
+        "affirm": 13
+      },
+      "frozen_ratings": {
+        "mm": 13
+      },
+      "outcomes": {
+        "nn": 13
+      },
+      "percentages": {
+        "affirm": 100.0,
+        "direct": 100.0,
+        "original": 100.0,
+        "suggestion": 100.0,
+        "verdict": 100.0
+      },
+      "proof_complete": 13,
+      "total": {
+        "affirm": 13,
+        "agreement_proof": 13,
+        "agreement_reading": 26,
+        "both_hold": 0,
+        "both_unknown": 0,
+        "coherence": 13,
+        "direct": 13,
+        "n": 13,
+        "options": 13,
+        "original": 13,
+        "original_incomplete": 0,
+        "original_padded": 0,
+        "original_wrong": 0,
+        "reader_agreement": 13,
+        "suggestion": 13,
+        "unanimous": 13,
+        "verdict": 13,
+        "watch": 6
+      }
+    },
+    "comparison_answer_u": {
+      "accounts": 30,
+      "all_suggested": 25,
+      "complete": 24,
+      "condition": {
+        "-": 5,
+        "C": 13,
+        "L": 6,
+        "S": 6
+      },
+      "disposition": {
+        "affirm": 24,
+        "support": 1,
+        "unresolved": 5
+      },
+      "frozen_ratings": {
+        "mm": 30,
+        "pp": 1
+      },
+      "outcomes": {
+        "u-": 5,
+        "uu": 25
+      },
+      "percentages": {
+        "affirm": 80.0,
+        "direct": 76.6667,
+        "original": 96.6667,
+        "suggestion": 83.3333,
+        "verdict": 86.6667
+      },
+      "proof_complete": 29,
+      "total": {
+        "affirm": 24,
+        "agreement_proof": 38,
+        "agreement_reading": 59,
+        "both_hold": 4,
+        "both_unknown": 26,
+        "coherence": 29,
+        "direct": 23,
+        "n": 30,
+        "options": 38,
+        "original": 29,
+        "original_incomplete": 0,
+        "original_padded": 1,
+        "original_wrong": 0,
+        "reader_agreement": 30,
+        "suggestion": 25,
+        "unanimous": 23,
+        "verdict": 26,
+        "watch": 16
+      }
+    },
+    "comparison_answer_y": {
+      "accounts": 19,
+      "all_suggested": 17,
+      "complete": 17,
+      "condition": {
+        "-": 2,
+        "C": 1,
+        "D": 8,
+        "L": 5,
+        "S": 3
+      },
+      "disposition": {
+        "affirm": 17,
+        "unresolved": 2
+      },
+      "frozen_ratings": {
+        "mm": 17,
+        "wm": 2
+      },
+      "outcomes": {
+        "y-": 2,
+        "yy": 17
+      },
+      "percentages": {
+        "affirm": 89.4737,
+        "direct": 100.0,
+        "original": 89.4737,
+        "suggestion": 89.4737,
+        "verdict": 100.0
+      },
+      "proof_complete": 17,
+      "total": {
+        "affirm": 17,
+        "agreement_proof": 17,
+        "agreement_reading": 34,
+        "both_hold": 0,
+        "both_unknown": 0,
+        "coherence": 17,
+        "direct": 19,
+        "n": 19,
+        "options": 19,
+        "original": 17,
+        "original_incomplete": 0,
+        "original_padded": 0,
+        "original_wrong": 0,
+        "reader_agreement": 19,
+        "suggestion": 17,
+        "unanimous": 17,
+        "verdict": 19,
+        "watch": 7
+      }
+    },
+    "comparison_author_A": {
+      "accounts": 8,
+      "all_suggested": 7,
+      "complete": 7,
+      "condition": {
+        "-": 1,
+        "C": 2,
+        "L": 4,
+        "S": 1
+      },
+      "disposition": {
+        "affirm": 7,
+        "unresolved": 1
+      },
+      "frozen_ratings": {
+        "mm": 8
+      },
+      "outcomes": {
+        "nn": 3,
+        "u-": 1,
+        "uu": 3,
+        "yy": 1
+      },
+      "percentages": {
+        "affirm": 87.5,
+        "direct": 87.5,
+        "original": 100.0,
+        "suggestion": 87.5,
+        "verdict": 87.5
+      },
+      "proof_complete": 8,
+      "total": {
+        "affirm": 7,
+        "agreement_proof": 9,
+        "agreement_reading": 16,
+        "both_hold": 1,
+        "both_unknown": 3,
+        "coherence": 8,
+        "direct": 7,
+        "n": 8,
+        "options": 9,
+        "original": 8,
+        "original_incomplete": 0,
+        "original_padded": 0,
+        "original_wrong": 0,
+        "reader_agreement": 8,
+        "suggestion": 7,
+        "unanimous": 7,
+        "verdict": 7,
+        "watch": 6
+      }
+    },
+    "comparison_author_B": {
+      "accounts": 8,
+      "all_suggested": 7,
+      "complete": 7,
+      "condition": {
+        "-": 1,
+        "C": 4,
+        "D": 1,
+        "L": 1,
+        "S": 1
+      },
+      "disposition": {
+        "affirm": 7,
+        "unresolved": 1
+      },
+      "frozen_ratings": {
+        "mm": 7,
+        "wm": 1
+      },
+      "outcomes": {
+        "nn": 2,
+        "uu": 5,
+        "y-": 1
+      },
+      "percentages": {
+        "affirm": 87.5,
+        "direct": 87.5,
+        "original": 87.5,
+        "suggestion": 87.5,
+        "verdict": 100.0
+      },
+      "proof_complete": 7,
+      "total": {
+        "affirm": 7,
+        "agreement_proof": 8,
+        "agreement_reading": 14,
+        "both_hold": 0,
+        "both_unknown": 5,
+        "coherence": 7,
+        "direct": 7,
+        "n": 8,
+        "options": 9,
+        "original": 7,
+        "original_incomplete": 0,
+        "original_padded": 0,
+        "original_wrong": 0,
+        "reader_agreement": 8,
+        "suggestion": 7,
+        "unanimous": 6,
+        "verdict": 8,
+        "watch": 6
+      }
+    },
+    "comparison_author_C": {
+      "accounts": 6,
+      "all_suggested": 6,
+      "complete": 6,
+      "condition": {
+        "C": 2,
+        "D": 1,
+        "L": 1,
+        "S": 2
+      },
+      "disposition": {
+        "affirm": 6
+      },
+      "frozen_ratings": {
+        "mm": 6
+      },
+      "outcomes": {
+        "uu": 4,
+        "yy": 2
+      },
+      "percentages": {
+        "affirm": 100.0,
+        "direct": 100.0,
+        "original": 100.0,
+        "suggestion": 100.0,
+        "verdict": 100.0
+      },
+      "proof_complete": 6,
+      "total": {
+        "affirm": 6,
+        "agreement_proof": 6,
+        "agreement_reading": 11,
+        "both_hold": 0,
+        "both_unknown": 4,
+        "coherence": 5,
+        "direct": 6,
+        "n": 6,
+        "options": 6,
+        "original": 6,
+        "original_incomplete": 0,
+        "original_padded": 0,
+        "original_wrong": 0,
+        "reader_agreement": 6,
+        "suggestion": 6,
+        "unanimous": 5,
+        "verdict": 6,
+        "watch": 4
+      }
+    },
+    "comparison_author_D": {
+      "accounts": 10,
+      "all_suggested": 9,
+      "complete": 9,
+      "condition": {
+        "-": 1,
+        "C": 3,
+        "D": 3,
+        "L": 2,
+        "S": 1
+      },
+      "disposition": {
+        "affirm": 9,
+        "unresolved": 1
+      },
+      "frozen_ratings": {
+        "mm": 10
+      },
+      "outcomes": {
+        "nn": 2,
+        "u-": 1,
+        "uu": 3,
+        "yy": 4
+      },
+      "percentages": {
+        "affirm": 90.0,
+        "direct": 90.0,
+        "original": 100.0,
+        "suggestion": 90.0,
+        "verdict": 90.0
+      },
+      "proof_complete": 10,
+      "total": {
+        "affirm": 9,
+        "agreement_proof": 11,
+        "agreement_reading": 20,
+        "both_hold": 1,
+        "both_unknown": 3,
+        "coherence": 10,
+        "direct": 9,
+        "n": 10,
+        "options": 11,
+        "original": 10,
+        "original_incomplete": 0,
+        "original_padded": 0,
+        "original_wrong": 0,
+        "reader_agreement": 10,
+        "suggestion": 9,
+        "unanimous": 9,
+        "verdict": 9,
+        "watch": 4
+      }
+    },
+    "comparison_author_E": {
+      "accounts": 9,
+      "all_suggested": 7,
+      "complete": 7,
+      "condition": {
+        "-": 2,
+        "C": 1,
+        "L": 4,
+        "S": 2
+      },
+      "disposition": {
+        "affirm": 7,
+        "unresolved": 2
+      },
+      "frozen_ratings": {
+        "mm": 8,
+        "wm": 1
+      },
+      "outcomes": {
+        "nn": 1,
+        "u-": 1,
+        "uu": 4,
+        "y-": 1,
+        "yy": 2
+      },
+      "percentages": {
+        "affirm": 77.7778,
+        "direct": 88.8889,
+        "original": 88.8889,
+        "suggestion": 77.7778,
+        "verdict": 88.8889
+      },
+      "proof_complete": 8,
+      "total": {
+        "affirm": 7,
+        "agreement_proof": 9,
+        "agreement_reading": 16,
+        "both_hold": 1,
+        "both_unknown": 4,
+        "coherence": 8,
+        "direct": 8,
+        "n": 9,
+        "options": 10,
+        "original": 8,
+        "original_incomplete": 0,
+        "original_padded": 0,
+        "original_wrong": 0,
+        "reader_agreement": 9,
+        "suggestion": 7,
+        "unanimous": 7,
+        "verdict": 8,
+        "watch": 4
+      }
+    },
+    "comparison_author_F": {
+      "accounts": 8,
+      "all_suggested": 7,
+      "complete": 7,
+      "condition": {
+        "-": 1,
+        "C": 1,
+        "D": 1,
+        "L": 1,
+        "S": 4
+      },
+      "disposition": {
+        "affirm": 7,
+        "unresolved": 1
+      },
+      "frozen_ratings": {
+        "mm": 9
+      },
+      "outcomes": {
+        "nn": 2,
+        "u-": 1,
+        "uu": 2,
+        "yy": 3
+      },
+      "percentages": {
+        "affirm": 87.5,
+        "direct": 87.5,
+        "original": 100.0,
+        "suggestion": 87.5,
+        "verdict": 100.0
+      },
+      "proof_complete": 8,
+      "total": {
+        "affirm": 7,
+        "agreement_proof": 10,
+        "agreement_reading": 16,
+        "both_hold": 0,
+        "both_unknown": 3,
+        "coherence": 8,
+        "direct": 7,
+        "n": 8,
+        "options": 10,
+        "original": 8,
+        "original_incomplete": 0,
+        "original_padded": 0,
+        "original_wrong": 0,
+        "reader_agreement": 8,
+        "suggestion": 7,
+        "unanimous": 7,
+        "verdict": 8,
+        "watch": 2
+      }
+    },
+    "comparison_author_G": {
+      "accounts": 8,
+      "all_suggested": 8,
+      "complete": 7,
+      "condition": {
+        "C": 1,
+        "D": 6,
+        "L": 1
+      },
+      "disposition": {
+        "affirm": 7,
+        "support": 1
+      },
+      "frozen_ratings": {
+        "mm": 7,
+        "pp": 1
+      },
+      "outcomes": {
+        "nn": 2,
+        "uu": 2,
+        "yy": 4
+      },
+      "percentages": {
+        "affirm": 87.5,
+        "direct": 87.5,
+        "original": 87.5,
+        "suggestion": 100.0,
+        "verdict": 100.0
+      },
+      "proof_complete": 7,
+      "total": {
+        "affirm": 7,
+        "agreement_proof": 9,
+        "agreement_reading": 16,
+        "both_hold": 0,
+        "both_unknown": 2,
+        "coherence": 8,
+        "direct": 7,
+        "n": 8,
+        "options": 9,
+        "original": 7,
+        "original_incomplete": 0,
+        "original_padded": 1,
+        "original_wrong": 0,
+        "reader_agreement": 8,
+        "suggestion": 8,
+        "unanimous": 8,
+        "verdict": 8,
+        "watch": 0
+      }
+    },
+    "comparison_author_H": {
+      "accounts": 5,
+      "all_suggested": 4,
+      "complete": 4,
+      "condition": {
+        "-": 1,
+        "C": 1,
+        "D": 1,
+        "S": 2
+      },
+      "disposition": {
+        "affirm": 4,
+        "unresolved": 1
+      },
+      "frozen_ratings": {
+        "mm": 5
+      },
+      "outcomes": {
+        "nn": 1,
+        "u-": 1,
+        "uu": 2,
+        "yy": 1
+      },
+      "percentages": {
+        "affirm": 80.0,
+        "direct": 80.0,
+        "original": 100.0,
+        "suggestion": 80.0,
+        "verdict": 80.0
+      },
+      "proof_complete": 5,
+      "total": {
+        "affirm": 4,
+        "agreement_proof": 6,
+        "agreement_reading": 10,
+        "both_hold": 1,
+        "both_unknown": 2,
+        "coherence": 5,
+        "direct": 4,
+        "n": 5,
+        "options": 6,
+        "original": 5,
+        "original_incomplete": 0,
+        "original_padded": 0,
+        "original_wrong": 0,
+        "reader_agreement": 5,
+        "suggestion": 4,
+        "unanimous": 4,
+        "verdict": 4,
+        "watch": 3
+      }
+    },
+    "comparison_opening_a": {
+      "accounts": 46,
+      "all_suggested": 41,
+      "complete": 40,
+      "condition": {
+        "-": 5,
+        "C": 8,
+        "D": 8,
+        "L": 12,
+        "S": 13
+      },
+      "disposition": {
+        "affirm": 40,
+        "support": 1,
+        "unresolved": 5
+      },
+      "frozen_ratings": {
+        "mm": 44,
+        "pp": 1,
+        "wm": 1
+      },
+      "outcomes": {
+        "nn": 10,
+        "u-": 4,
+        "uu": 19,
+        "y-": 1,
+        "yy": 12
+      },
+      "percentages": {
+        "affirm": 86.9565,
+        "direct": 86.9565,
+        "original": 95.6522,
+        "suggestion": 89.1304,
+        "verdict": 91.3043
+      },
+      "proof_complete": 44,
+      "total": {
+        "affirm": 40,
+        "agreement_proof": 51,
+        "agreement_reading": 89,
+        "both_hold": 4,
+        "both_unknown": 19,
+        "coherence": 44,
+        "direct": 40,
+        "n": 46,
+        "options": 52,
+        "original": 44,
+        "original_incomplete": 0,
+        "original_padded": 1,
+        "original_wrong": 0,
+        "reader_agreement": 46,
+        "suggestion": 41,
+        "unanimous": 39,
+        "verdict": 42,
+        "watch": 24
+      }
+    },
+    "comparison_opening_e": {
+      "accounts": 16,
+      "all_suggested": 14,
+      "complete": 14,
+      "condition": {
+        "-": 2,
+        "C": 7,
+        "D": 5,
+        "L": 2
+      },
+      "disposition": {
+        "affirm": 14,
+        "unresolved": 2
+      },
+      "frozen_ratings": {
+        "mm": 16,
+        "wm": 1
+      },
+      "outcomes": {
+        "nn": 3,
+        "u-": 1,
+        "uu": 6,
+        "y-": 1,
+        "yy": 5
+      },
+      "percentages": {
+        "affirm": 87.5,
+        "direct": 93.75,
+        "original": 93.75,
+        "suggestion": 87.5,
+        "verdict": 100.0
+      },
+      "proof_complete": 15,
+      "total": {
+        "affirm": 14,
+        "agreement_proof": 17,
+        "agreement_reading": 30,
+        "both_hold": 0,
+        "both_unknown": 7,
+        "coherence": 15,
+        "direct": 15,
+        "n": 16,
+        "options": 18,
+        "original": 15,
+        "original_incomplete": 0,
+        "original_padded": 0,
+        "original_wrong": 0,
+        "reader_agreement": 16,
+        "suggestion": 14,
+        "unanimous": 14,
+        "verdict": 16,
+        "watch": 5
+      }
+    },
+    "comparison_phase_0": {
+      "accounts": 19,
+      "all_suggested": 15,
+      "complete": 15,
+      "condition": {
+        "-": 4,
+        "C": 4,
+        "D": 5,
+        "L": 3,
+        "S": 3
+      },
+      "disposition": {
+        "affirm": 15,
+        "unresolved": 4
+      },
+      "frozen_ratings": {
+        "mm": 20
+      },
+      "outcomes": {
+        "nn": 6,
+        "u-": 4,
+        "uu": 6,
+        "yy": 3
+      },
+      "percentages": {
+        "affirm": 78.9474,
+        "direct": 78.9474,
+        "original": 100.0,
+        "suggestion": 78.9474,
+        "verdict": 84.2105
+      },
+      "proof_complete": 19,
+      "total": {
+        "affirm": 15,
+        "agreement_proof": 24,
+        "agreement_reading": 38,
+        "both_hold": 3,
+        "both_unknown": 7,
+        "coherence": 19,
+        "direct": 15,
+        "n": 19,
+        "options": 24,
+        "original": 19,
+        "original_incomplete": 0,
+        "original_padded": 0,
+        "original_wrong": 0,
+        "reader_agreement": 19,
+        "suggestion": 15,
+        "unanimous": 15,
+        "verdict": 16,
+        "watch": 7
+      }
+    },
+    "comparison_phase_1": {
+      "accounts": 18,
+      "all_suggested": 15,
+      "complete": 15,
+      "condition": {
+        "-": 3,
+        "C": 1,
+        "D": 2,
+        "L": 4,
+        "S": 8
+      },
+      "disposition": {
+        "affirm": 15,
+        "unresolved": 3
+      },
+      "frozen_ratings": {
+        "mm": 16,
+        "wm": 2
+      },
+      "outcomes": {
+        "nn": 4,
+        "u-": 1,
+        "uu": 7,
+        "y-": 2,
+        "yy": 4
+      },
+      "percentages": {
+        "affirm": 83.3333,
+        "direct": 94.4444,
+        "original": 88.8889,
+        "suggestion": 83.3333,
+        "verdict": 94.4444
+      },
+      "proof_complete": 16,
+      "total": {
+        "affirm": 15,
+        "agreement_proof": 17,
+        "agreement_reading": 31,
+        "both_hold": 1,
+        "both_unknown": 7,
+        "coherence": 15,
+        "direct": 17,
+        "n": 18,
+        "options": 19,
+        "original": 16,
+        "original_incomplete": 0,
+        "original_padded": 0,
+        "original_wrong": 0,
+        "reader_agreement": 18,
+        "suggestion": 15,
+        "unanimous": 14,
+        "verdict": 17,
+        "watch": 11
+      }
+    },
+    "comparison_phase_2": {
+      "accounts": 25,
+      "all_suggested": 25,
+      "complete": 24,
+      "condition": {
+        "C": 10,
+        "D": 6,
+        "L": 7,
+        "S": 2
+      },
+      "disposition": {
+        "affirm": 24,
+        "support": 1
+      },
+      "frozen_ratings": {
+        "mm": 24,
+        "pp": 1
+      },
+      "outcomes": {
+        "nn": 3,
+        "uu": 12,
+        "yy": 10
+      },
+      "percentages": {
+        "affirm": 96.0,
+        "direct": 92.0,
+        "original": 96.0,
+        "suggestion": 100.0,
+        "verdict": 100.0
+      },
+      "proof_complete": 24,
+      "total": {
+        "affirm": 24,
+        "agreement_proof": 27,
+        "agreement_reading": 50,
+        "both_hold": 0,
+        "both_unknown": 12,
+        "coherence": 25,
+        "direct": 23,
+        "n": 25,
+        "options": 27,
+        "original": 24,
+        "original_incomplete": 0,
+        "original_padded": 1,
+        "original_wrong": 0,
+        "reader_agreement": 25,
+        "suggestion": 25,
+        "unanimous": 24,
+        "verdict": 25,
+        "watch": 11
+      }
+    },
+    "comparison_remaining": {
+      "accounts": 33,
+      "all_suggested": 31,
+      "complete": 30,
+      "condition": {
+        "-": 2,
+        "C": 9,
+        "D": 10,
+        "L": 8,
+        "S": 4
+      },
+      "disposition": {
+        "affirm": 30,
+        "support": 1,
+        "unresolved": 2
+      },
+      "frozen_ratings": {
+        "mm": 31,
+        "pp": 1,
+        "wm": 1
+      },
+      "outcomes": {
+        "nn": 7,
+        "u-": 1,
+        "uu": 13,
+        "y-": 1,
+        "yy": 11
+      },
+      "percentages": {
+        "affirm": 90.9091,
+        "direct": 90.9091,
+        "original": 93.9394,
+        "suggestion": 93.9394,
+        "verdict": 96.9697
+      },
+      "proof_complete": 31,
+      "total": {
+        "affirm": 30,
+        "agreement_proof": 35,
+        "agreement_reading": 64,
+        "both_hold": 1,
+        "both_unknown": 13,
+        "coherence": 32,
+        "direct": 30,
+        "n": 33,
+        "options": 36,
+        "original": 31,
+        "original_incomplete": 0,
+        "original_padded": 1,
+        "original_wrong": 0,
+        "reader_agreement": 33,
+        "suggestion": 31,
+        "unanimous": 30,
+        "verdict": 32,
+        "watch": 0
+      }
+    },
+    "comparison_watched": {
+      "accounts": 29,
+      "all_suggested": 24,
+      "complete": 24,
+      "condition": {
+        "-": 5,
+        "C": 6,
+        "D": 3,
+        "L": 6,
+        "S": 9
+      },
+      "disposition": {
+        "affirm": 24,
+        "unresolved": 5
+      },
+      "frozen_ratings": {
+        "mm": 29,
+        "wm": 1
+      },
+      "outcomes": {
+        "nn": 6,
+        "u-": 4,
+        "uu": 12,
+        "y-": 1,
+        "yy": 6
+      },
+      "percentages": {
+        "affirm": 82.7586,
+        "direct": 86.2069,
+        "original": 96.5517,
+        "suggestion": 82.7586,
+        "verdict": 89.6552
+      },
+      "proof_complete": 28,
+      "total": {
+        "affirm": 24,
+        "agreement_proof": 33,
+        "agreement_reading": 55,
+        "both_hold": 3,
+        "both_unknown": 13,
+        "coherence": 27,
+        "direct": 25,
+        "n": 29,
+        "options": 34,
+        "original": 28,
+        "original_incomplete": 0,
+        "original_padded": 0,
+        "original_wrong": 0,
+        "reader_agreement": 29,
+        "suggestion": 24,
+        "unanimous": 23,
+        "verdict": 26,
+        "watch": 29
+      }
+    },
+    "other_support": {
+      "accounts": 26,
+      "all_suggested": 19,
+      "complete": 2,
+      "condition": {
+        "-": 8,
+        "C": 7,
+        "D": 3,
+        "L": 18,
+        "S": 7
+      },
+      "disposition": {
+        "affirm": 5,
+        "answer": 2,
+        "support": 28,
+        "unresolved": 8
+      },
+      "frozen_ratings": {
+        "ii": 26,
+        "im": 4,
+        "mm": 8,
+        "pp": 2,
+        "ww": 3
+      },
+      "outcomes": {
+        "nn": 9,
+        "u-": 5,
+        "un": 1,
+        "uu": 16,
+        "y-": 3,
+        "yu": 1,
+        "yy": 8
+      },
+      "percentages": {
+        "affirm": 11.6279,
+        "direct": 9.3023,
+        "original": 18.6047,
+        "suggestion": 81.3953,
+        "verdict": 93.0233
+      },
+      "proof_complete": 3,
+      "total": {
+        "affirm": 5,
+        "agreement_proof": 85,
+        "agreement_reading": 78,
+        "both_hold": 1,
+        "both_unknown": 21,
+        "coherence": 38,
+        "direct": 4,
+        "n": 43,
+        "options": 96,
+        "original": 8,
+        "original_incomplete": 26,
+        "original_padded": 2,
+        "original_wrong": 3,
+        "reader_agreement": 42,
+        "suggestion": 35,
+        "unanimous": 28,
+        "verdict": 40,
+        "watch": 21
+      }
+    },
+    "target": {
+      "accounts": 33,
+      "all_suggested": 19,
+      "complete": 5,
+      "condition": {
+        "-": 15,
+        "C": 8,
+        "D": 6,
+        "L": 24,
+        "S": 9
+      },
+      "disposition": {
+        "affirm": 10,
+        "answer": 7,
+        "support": 30,
+        "unresolved": 15
+      },
+      "frozen_ratings": {
+        "ii": 27,
+        "im": 5,
+        "mi": 1,
+        "mm": 14,
+        "mw": 1,
+        "pp": 5,
+        "wi": 1,
+        "ww": 9
+      },
+      "outcomes": {
+        "n-": 1,
+        "nn": 12,
+        "u-": 8,
+        "un": 3,
+        "uu": 16,
+        "uy": 3,
+        "y-": 6,
+        "yu": 1,
+        "yy": 12
+      },
+      "percentages": {
+        "affirm": 16.129,
+        "direct": 12.9032,
+        "original": 22.5806,
+        "suggestion": 75.8065,
+        "verdict": 82.2581
+      },
+      "proof_complete": 7,
+      "total": {
+        "affirm": 10,
+        "agreement_proof": 118,
+        "agreement_reading": 106,
+        "both_hold": 2,
+        "both_unknown": 22,
+        "coherence": 52,
+        "direct": 8,
+        "n": 62,
+        "options": 141,
+        "original": 14,
+        "original_incomplete": 27,
+        "original_padded": 4,
+        "original_wrong": 9,
+        "reader_agreement": 61,
+        "suggestion": 47,
+        "unanimous": 39,
+        "verdict": 51,
+        "watch": 32
+      }
+    },
+    "target_answer_n": {
+      "accounts": 11,
+      "all_suggested": 10,
+      "complete": 2,
+      "condition": {
+        "-": 1,
+        "C": 3,
+        "D": 1,
+        "L": 6,
+        "S": 2
+      },
+      "disposition": {
+        "affirm": 3,
+        "support": 9,
+        "unresolved": 1
+      },
+      "frozen_ratings": {
+        "ii": 10,
+        "mm": 3
+      },
+      "outcomes": {
+        "n-": 1,
+        "nn": 12
+      },
+      "percentages": {
+        "affirm": 23.0769,
+        "direct": 15.3846,
+        "original": 23.0769,
+        "suggestion": 92.3077,
+        "verdict": 100.0
+      },
+      "proof_complete": 2,
+      "total": {
+        "affirm": 3,
+        "agreement_proof": 26,
+        "agreement_reading": 24,
+        "both_hold": 0,
+        "both_unknown": 0,
+        "coherence": 12,
+        "direct": 2,
+        "n": 13,
+        "options": 29,
+        "original": 3,
+        "original_incomplete": 10,
+        "original_padded": 0,
+        "original_wrong": 0,
+        "reader_agreement": 13,
+        "suggestion": 12,
+        "unanimous": 8,
+        "verdict": 13,
+        "watch": 11
+      }
+    },
+    "target_answer_u": {
+      "accounts": 15,
+      "all_suggested": 8,
+      "complete": 2,
+      "condition": {
+        "-": 8,
+        "C": 5,
+        "D": 2,
+        "L": 13,
+        "S": 2
+      },
+      "disposition": {
+        "affirm": 4,
+        "answer": 6,
+        "support": 12,
+        "unresolved": 8
+      },
+      "frozen_ratings": {
+        "ii": 11,
+        "im": 2,
+        "mi": 1,
+        "mm": 8,
+        "mw": 1,
+        "pp": 1,
+        "ww": 6
+      },
+      "outcomes": {
+        "u-": 8,
+        "un": 3,
+        "uu": 16,
+        "uy": 3
+      },
+      "percentages": {
+        "affirm": 13.3333,
+        "direct": 6.6667,
+        "original": 26.6667,
+        "suggestion": 73.3333,
+        "verdict": 73.3333
+      },
+      "proof_complete": 4,
+      "total": {
+        "affirm": 4,
+        "agreement_proof": 57,
+        "agreement_reading": 54,
+        "both_hold": 0,
+        "both_unknown": 22,
+        "coherence": 26,
+        "direct": 2,
+        "n": 30,
+        "options": 67,
+        "original": 8,
+        "original_incomplete": 11,
+        "original_padded": 1,
+        "original_wrong": 6,
+        "reader_agreement": 30,
+        "suggestion": 22,
+        "unanimous": 19,
+        "verdict": 22,
+        "watch": 9
+      }
+    },
+    "target_answer_y": {
+      "accounts": 13,
+      "all_suggested": 7,
+      "complete": 2,
+      "condition": {
+        "-": 6,
+        "D": 3,
+        "L": 5,
+        "S": 5
+      },
+      "disposition": {
+        "affirm": 3,
+        "answer": 1,
+        "support": 9,
+        "unresolved": 6
+      },
+      "frozen_ratings": {
+        "ii": 6,
+        "im": 3,
+        "mm": 3,
+        "pp": 4,
+        "wi": 1,
+        "ww": 3
+      },
+      "outcomes": {
+        "y-": 6,
+        "yu": 1,
+        "yy": 12
+      },
+      "percentages": {
+        "affirm": 15.7895,
+        "direct": 21.0526,
+        "original": 15.7895,
+        "suggestion": 68.4211,
+        "verdict": 84.2105
+      },
+      "proof_complete": 2,
+      "total": {
+        "affirm": 3,
+        "agreement_proof": 35,
+        "agreement_reading": 28,
+        "both_hold": 2,
+        "both_unknown": 0,
+        "coherence": 14,
+        "direct": 4,
+        "n": 19,
+        "options": 45,
+        "original": 3,
+        "original_incomplete": 6,
+        "original_padded": 3,
+        "original_wrong": 3,
+        "reader_agreement": 18,
+        "suggestion": 13,
+        "unanimous": 12,
+        "verdict": 16,
+        "watch": 12
+      }
+    },
+    "target_author_A": {
+      "accounts": 4,
+      "all_suggested": 4,
+      "complete": 2,
+      "condition": {
+        "L": 6,
+        "S": 2
+      },
+      "disposition": {
+        "affirm": 4,
+        "support": 4
+      },
+      "frozen_ratings": {
+        "ii": 3,
+        "mm": 4,
+        "pp": 1
+      },
+      "outcomes": {
+        "nn": 3,
+        "uu": 3,
+        "yy": 2
+      },
+      "percentages": {
+        "affirm": 50.0,
+        "direct": 37.5,
+        "original": 50.0,
+        "suggestion": 100.0,
+        "verdict": 100.0
+      },
+      "proof_complete": 2,
+      "total": {
+        "affirm": 4,
+        "agreement_proof": 16,
+        "agreement_reading": 16,
+        "both_hold": 0,
+        "both_unknown": 3,
+        "coherence": 8,
+        "direct": 3,
+        "n": 8,
+        "options": 16,
+        "original": 4,
+        "original_incomplete": 3,
+        "original_padded": 1,
+        "original_wrong": 0,
+        "reader_agreement": 8,
+        "suggestion": 8,
+        "unanimous": 7,
+        "verdict": 8,
+        "watch": 5
+      }
+    },
+    "target_author_B": {
+      "accounts": 3,
+      "all_suggested": 1,
+      "complete": 0,
+      "condition": {
+        "-": 2,
+        "C": 1,
+        "D": 2,
+        "L": 4
+      },
+      "disposition": {
+        "answer": 5,
+        "support": 2,
+        "unresolved": 2
+      },
+      "frozen_ratings": {
+        "ii": 2,
+        "mm": 1,
+        "mw": 1,
+        "ww": 5
+      },
+      "outcomes": {
+        "u-": 2,
+        "un": 2,
+        "uu": 2,
+        "uy": 3
+      },
+      "percentages": {
+        "affirm": 0.0,
+        "direct": 0.0,
+        "original": 11.1111,
+        "suggestion": 77.7778,
+        "verdict": 33.3333
+      },
+      "proof_complete": 1,
+      "total": {
+        "affirm": 0,
+        "agreement_proof": 16,
+        "agreement_reading": 16,
+        "both_hold": 0,
+        "both_unknown": 3,
+        "coherence": 8,
+        "direct": 0,
+        "n": 9,
+        "options": 18,
+        "original": 1,
+        "original_incomplete": 2,
+        "original_padded": 0,
+        "original_wrong": 5,
+        "reader_agreement": 9,
+        "suggestion": 7,
+        "unanimous": 7,
+        "verdict": 3,
+        "watch": 0
+      }
+    },
+    "target_author_C": {
+      "accounts": 3,
+      "all_suggested": 2,
+      "complete": 0,
+      "condition": {
+        "-": 1,
+        "C": 2,
+        "L": 1,
+        "S": 1
+      },
+      "disposition": {
+        "support": 4,
+        "unresolved": 1
+      },
+      "frozen_ratings": {
+        "ii": 4,
+        "im": 1
+      },
+      "outcomes": {
+        "nn": 1,
+        "u-": 1,
+        "uu": 3
+      },
+      "percentages": {
+        "affirm": 0.0,
+        "direct": 0.0,
+        "original": 0.0,
+        "suggestion": 80.0,
+        "verdict": 100.0
+      },
+      "proof_complete": 0,
+      "total": {
+        "affirm": 0,
+        "agreement_proof": 9,
+        "agreement_reading": 9,
+        "both_hold": 0,
+        "both_unknown": 4,
+        "coherence": 4,
+        "direct": 0,
+        "n": 5,
+        "options": 12,
+        "original": 0,
+        "original_incomplete": 4,
+        "original_padded": 0,
+        "original_wrong": 0,
+        "reader_agreement": 5,
+        "suggestion": 4,
+        "unanimous": 3,
+        "verdict": 5,
+        "watch": 0
+      }
+    },
+    "target_author_D": {
+      "accounts": 4,
+      "all_suggested": 1,
+      "complete": 1,
+      "condition": {
+        "-": 4,
+        "L": 5
+      },
+      "disposition": {
+        "affirm": 1,
+        "answer": 1,
+        "support": 3,
+        "unresolved": 4
+      },
+      "frozen_ratings": {
+        "ii": 3,
+        "im": 1,
+        "mm": 3,
+        "wi": 1,
+        "ww": 1
+      },
+      "outcomes": {
+        "nn": 1,
+        "u-": 3,
+        "uu": 2,
+        "y-": 1,
+        "yu": 1,
+        "yy": 1
+      },
+      "percentages": {
+        "affirm": 11.1111,
+        "direct": 11.1111,
+        "original": 33.3333,
+        "suggestion": 55.5556,
+        "verdict": 88.8889
+      },
+      "proof_complete": 1,
+      "total": {
+        "affirm": 1,
+        "agreement_proof": 18,
+        "agreement_reading": 15,
+        "both_hold": 0,
+        "both_unknown": 5,
+        "coherence": 7,
+        "direct": 1,
+        "n": 9,
+        "options": 22,
+        "original": 3,
+        "original_incomplete": 3,
+        "original_padded": 0,
+        "original_wrong": 1,
+        "reader_agreement": 8,
+        "suggestion": 5,
+        "unanimous": 2,
+        "verdict": 8,
+        "watch": 3
+      }
+    },
+    "target_author_E": {
+      "accounts": 4,
+      "all_suggested": 4,
+      "complete": 1,
+      "condition": {
+        "C": 2,
+        "L": 1,
+        "S": 3
+      },
+      "disposition": {
+        "affirm": 2,
+        "answer": 1,
+        "support": 3
+      },
+      "frozen_ratings": {
+        "ii": 3,
+        "mm": 2,
+        "ww": 1
+      },
+      "outcomes": {
+        "nn": 1,
+        "un": 1,
+        "uu": 2,
+        "yy": 2
+      },
+      "percentages": {
+        "affirm": 33.3333,
+        "direct": 33.3333,
+        "original": 33.3333,
+        "suggestion": 100.0,
+        "verdict": 83.3333
+      },
+      "proof_complete": 1,
+      "total": {
+        "affirm": 2,
+        "agreement_proof": 13,
+        "agreement_reading": 12,
+        "both_hold": 0,
+        "both_unknown": 2,
+        "coherence": 6,
+        "direct": 2,
+        "n": 6,
+        "options": 13,
+        "original": 2,
+        "original_incomplete": 3,
+        "original_padded": 0,
+        "original_wrong": 1,
+        "reader_agreement": 6,
+        "suggestion": 6,
+        "unanimous": 5,
+        "verdict": 5,
+        "watch": 5
+      }
+    },
+    "target_author_F": {
+      "accounts": 4,
+      "all_suggested": 1,
+      "complete": 0,
+      "condition": {
+        "-": 3,
+        "D": 1,
+        "L": 2
+      },
+      "disposition": {
+        "support": 3,
+        "unresolved": 3
+      },
+      "frozen_ratings": {
+        "ii": 3,
+        "mm": 1,
+        "pp": 2,
+        "ww": 1
+      },
+      "outcomes": {
+        "n-": 1,
+        "nn": 1,
+        "u-": 1,
+        "y-": 1,
+        "yy": 2
+      },
+      "percentages": {
+        "affirm": 0.0,
+        "direct": 0.0,
+        "original": 16.6667,
+        "suggestion": 50.0,
+        "verdict": 66.6667
+      },
+      "proof_complete": 1,
+      "total": {
+        "affirm": 0,
+        "agreement_proof": 15,
+        "agreement_reading": 8,
+        "both_hold": 1,
+        "both_unknown": 0,
+        "coherence": 4,
+        "direct": 0,
+        "n": 6,
+        "options": 20,
+        "original": 1,
+        "original_incomplete": 3,
+        "original_padded": 1,
+        "original_wrong": 1,
+        "reader_agreement": 6,
+        "suggestion": 3,
+        "unanimous": 3,
+        "verdict": 4,
+        "watch": 4
+      }
+    },
+    "target_author_G": {
+      "accounts": 2,
+      "all_suggested": 0,
+      "complete": 0,
+      "condition": {
+        "-": 2,
+        "C": 2
+      },
+      "disposition": {
+        "support": 2,
+        "unresolved": 2
+      },
+      "frozen_ratings": {
+        "ii": 2,
+        "im": 1,
+        "ww": 1
+      },
+      "outcomes": {
+        "nn": 2,
+        "y-": 2
+      },
+      "percentages": {
+        "affirm": 0.0,
+        "direct": 0.0,
+        "original": 0.0,
+        "suggestion": 50.0,
+        "verdict": 75.0
+      },
+      "proof_complete": 0,
+      "total": {
+        "affirm": 0,
+        "agreement_proof": 7,
+        "agreement_reading": 6,
+        "both_hold": 1,
+        "both_unknown": 0,
+        "coherence": 3,
+        "direct": 0,
+        "n": 4,
+        "options": 9,
+        "original": 0,
+        "original_incomplete": 2,
+        "original_padded": 0,
+        "original_wrong": 1,
+        "reader_agreement": 4,
+        "suggestion": 2,
+        "unanimous": 2,
+        "verdict": 3,
+        "watch": 3
+      }
+    },
+    "target_author_H": {
+      "accounts": 9,
+      "all_suggested": 6,
+      "complete": 1,
+      "condition": {
+        "-": 3,
+        "C": 1,
+        "D": 3,
+        "L": 5,
+        "S": 3
+      },
+      "disposition": {
+        "affirm": 3,
+        "support": 9,
+        "unresolved": 3
+      },
+      "frozen_ratings": {
+        "ii": 7,
+        "im": 2,
+        "mi": 1,
+        "mm": 3,
+        "pp": 2
+      },
+      "outcomes": {
+        "nn": 3,
+        "u-": 1,
+        "uu": 4,
+        "y-": 2,
+        "yy": 5
+      },
+      "percentages": {
+        "affirm": 20.0,
+        "direct": 13.3333,
+        "original": 20.0,
+        "suggestion": 80.0,
+        "verdict": 100.0
+      },
+      "proof_complete": 1,
+      "total": {
+        "affirm": 3,
+        "agreement_proof": 24,
+        "agreement_reading": 24,
+        "both_hold": 0,
+        "both_unknown": 5,
+        "coherence": 12,
+        "direct": 2,
+        "n": 15,
+        "options": 31,
+        "original": 3,
+        "original_incomplete": 7,
+        "original_padded": 2,
+        "original_wrong": 0,
+        "reader_agreement": 15,
+        "suggestion": 12,
+        "unanimous": 10,
+        "verdict": 15,
+        "watch": 12
+      }
+    },
+    "target_opening_a": {
+      "accounts": 30,
+      "all_suggested": 19,
+      "complete": 5,
+      "condition": {
+        "-": 12,
+        "C": 7,
+        "D": 4,
+        "L": 24,
+        "S": 7
+      },
+      "disposition": {
+        "affirm": 10,
+        "answer": 5,
+        "support": 27,
+        "unresolved": 12
+      },
+      "frozen_ratings": {
+        "ii": 25,
+        "im": 4,
+        "mi": 1,
+        "mm": 13,
+        "pp": 4,
+        "wi": 1,
+        "ww": 7
+      },
+      "outcomes": {
+        "n-": 1,
+        "nn": 12,
+        "u-": 6,
+        "un": 1,
+        "uu": 16,
+        "uy": 3,
+        "y-": 5,
+        "yu": 1,
+        "yy": 9
+      },
+      "percentages": {
+        "affirm": 18.5185,
+        "direct": 14.8148,
+        "original": 24.0741,
+        "suggestion": 77.7778,
+        "verdict": 85.1852
+      },
+      "proof_complete": 6,
+      "total": {
+        "affirm": 10,
+        "agreement_proof": 106,
+        "agreement_reading": 94,
+        "both_hold": 2,
+        "both_unknown": 21,
+        "coherence": 46,
+        "direct": 8,
+        "n": 54,
+        "options": 125,
+        "original": 13,
+        "original_incomplete": 25,
+        "original_padded": 3,
+        "original_wrong": 7,
+        "reader_agreement": 53,
+        "suggestion": 42,
+        "unanimous": 34,
+        "verdict": 46,
+        "watch": 28
+      }
+    },
+    "target_opening_e": {
+      "accounts": 5,
+      "all_suggested": 2,
+      "complete": 0,
+      "condition": {
+        "-": 3,
+        "C": 1,
+        "D": 2,
+        "S": 2
+      },
+      "disposition": {
+        "answer": 2,
+        "support": 3,
+        "unresolved": 3
+      },
+      "frozen_ratings": {
+        "ii": 2,
+        "im": 1,
+        "mm": 1,
+        "mw": 1,
+        "pp": 1,
+        "ww": 2
+      },
+      "outcomes": {
+        "u-": 2,
+        "un": 2,
+        "y-": 1,
+        "yy": 3
+      },
+      "percentages": {
+        "affirm": 0.0,
+        "direct": 0.0,
+        "original": 12.5,
+        "suggestion": 62.5,
+        "verdict": 62.5
+      },
+      "proof_complete": 1,
+      "total": {
+        "affirm": 0,
+        "agreement_proof": 12,
+        "agreement_reading": 12,
+        "both_hold": 0,
+        "both_unknown": 1,
+        "coherence": 6,
+        "direct": 0,
+        "n": 8,
+        "options": 16,
+        "original": 1,
+        "original_incomplete": 2,
+        "original_padded": 1,
+        "original_wrong": 2,
+        "reader_agreement": 8,
+        "suggestion": 5,
+        "unanimous": 5,
+        "verdict": 5,
+        "watch": 4
+      }
+    },
+    "target_phase_0": {
+      "accounts": 17,
+      "all_suggested": 14,
+      "complete": 1,
+      "condition": {
+        "-": 3,
+        "C": 4,
+        "D": 3,
+        "L": 7,
+        "S": 1
+      },
+      "disposition": {
+        "affirm": 1,
+        "answer": 2,
+        "support": 12,
+        "unresolved": 3
+      },
+      "frozen_ratings": {
+        "ii": 12,
+        "mm": 2,
+        "pp": 1,
+        "ww": 3
+      },
+      "outcomes": {
+        "n-": 1,
+        "nn": 5,
+        "u-": 1,
+        "un": 1,
+        "uu": 6,
+        "uy": 1,
+        "y-": 1,
+        "yy": 2
+      },
+      "percentages": {
+        "affirm": 5.5556,
+        "direct": 5.5556,
+        "original": 11.1111,
+        "suggestion": 83.3333,
+        "verdict": 83.3333
+      },
+      "proof_complete": 2,
+      "total": {
+        "affirm": 1,
+        "agreement_proof": 35,
+        "agreement_reading": 32,
+        "both_hold": 1,
+        "both_unknown": 7,
+        "coherence": 16,
+        "direct": 1,
+        "n": 18,
+        "options": 40,
+        "original": 2,
+        "original_incomplete": 12,
+        "original_padded": 1,
+        "original_wrong": 3,
+        "reader_agreement": 18,
+        "suggestion": 15,
+        "unanimous": 14,
+        "verdict": 15,
+        "watch": 7
+      }
+    },
+    "target_phase_1": {
+      "accounts": 18,
+      "all_suggested": 13,
+      "complete": 6,
+      "condition": {
+        "-": 5,
+        "C": 2,
+        "L": 8,
+        "S": 4
+      },
+      "disposition": {
+        "affirm": 6,
+        "answer": 1,
+        "support": 7,
+        "unresolved": 5
+      },
+      "frozen_ratings": {
+        "ii": 6,
+        "im": 2,
+        "mm": 7,
+        "mw": 1,
+        "pp": 2,
+        "wi": 1,
+        "ww": 1
+      },
+      "outcomes": {
+        "nn": 4,
+        "u-": 3,
+        "uu": 5,
+        "uy": 1,
+        "y-": 2,
+        "yy": 4
+      },
+      "percentages": {
+        "affirm": 31.5789,
+        "direct": 21.0526,
+        "original": 36.8421,
+        "suggestion": 73.6842,
+        "verdict": 89.4737
+      },
+      "proof_complete": 7,
+      "total": {
+        "affirm": 6,
+        "agreement_proof": 34,
+        "agreement_reading": 31,
+        "both_hold": 0,
+        "both_unknown": 7,
+        "coherence": 15,
+        "direct": 4,
+        "n": 19,
+        "options": 43,
+        "original": 7,
+        "original_incomplete": 6,
+        "original_padded": 1,
+        "original_wrong": 1,
+        "reader_agreement": 19,
+        "suggestion": 14,
+        "unanimous": 10,
+        "verdict": 17,
+        "watch": 12
+      }
+    },
+    "target_phase_2": {
+      "accounts": 22,
+      "all_suggested": 15,
+      "complete": 3,
+      "condition": {
+        "-": 7,
+        "C": 2,
+        "D": 3,
+        "L": 9,
+        "S": 4
+      },
+      "disposition": {
+        "affirm": 3,
+        "answer": 4,
+        "support": 11,
+        "unresolved": 7
+      },
+      "frozen_ratings": {
+        "ii": 9,
+        "im": 3,
+        "mi": 1,
+        "mm": 5,
+        "pp": 2,
+        "ww": 5
+      },
+      "outcomes": {
+        "nn": 3,
+        "u-": 4,
+        "un": 2,
+        "uu": 5,
+        "uy": 1,
+        "y-": 3,
+        "yu": 1,
+        "yy": 6
+      },
+      "percentages": {
+        "affirm": 12.0,
+        "direct": 12.0,
+        "original": 20.0,
+        "suggestion": 72.0,
+        "verdict": 76.0
+      },
+      "proof_complete": 5,
+      "total": {
+        "affirm": 3,
+        "agreement_proof": 49,
+        "agreement_reading": 43,
+        "both_hold": 1,
+        "both_unknown": 8,
+        "coherence": 21,
+        "direct": 3,
+        "n": 25,
+        "options": 58,
+        "original": 5,
+        "original_incomplete": 9,
+        "original_padded": 2,
+        "original_wrong": 5,
+        "reader_agreement": 24,
+        "suggestion": 18,
+        "unanimous": 15,
+        "verdict": 19,
+        "watch": 13
+      }
+    },
+    "target_remaining": {
+      "accounts": 14,
+      "all_suggested": 7,
+      "complete": 0,
+      "condition": {
+        "-": 8,
+        "C": 3,
+        "D": 4,
+        "L": 13,
+        "S": 2
+      },
+      "disposition": {
+        "affirm": 1,
+        "answer": 7,
+        "support": 14,
+        "unresolved": 8
+      },
+      "frozen_ratings": {
+        "ii": 13,
+        "im": 1,
+        "mm": 4,
+        "mw": 1,
+        "pp": 1,
+        "wi": 1,
+        "ww": 9
+      },
+      "outcomes": {
+        "nn": 2,
+        "u-": 5,
+        "un": 3,
+        "uu": 10,
+        "uy": 3,
+        "y-": 3,
+        "yu": 1,
+        "yy": 3
+      },
+      "percentages": {
+        "affirm": 3.3333,
+        "direct": 3.3333,
+        "original": 13.3333,
+        "suggestion": 73.3333,
+        "verdict": 66.6667
+      },
+      "proof_complete": 1,
+      "total": {
+        "affirm": 1,
+        "agreement_proof": 59,
+        "agreement_reading": 53,
+        "both_hold": 2,
+        "both_unknown": 14,
+        "coherence": 26,
+        "direct": 1,
+        "n": 30,
+        "options": 68,
+        "original": 4,
+        "original_incomplete": 13,
+        "original_padded": 1,
+        "original_wrong": 9,
+        "reader_agreement": 29,
+        "suggestion": 22,
+        "unanimous": 19,
+        "verdict": 20,
+        "watch": 0
+      }
+    },
+    "target_watched": {
+      "accounts": 19,
+      "all_suggested": 12,
+      "complete": 5,
+      "condition": {
+        "-": 7,
+        "C": 5,
+        "D": 2,
+        "L": 11,
+        "S": 7
+      },
+      "disposition": {
+        "affirm": 9,
+        "support": 16,
+        "unresolved": 7
+      },
+      "frozen_ratings": {
+        "ii": 14,
+        "im": 4,
+        "mi": 1,
+        "mm": 10,
+        "pp": 4
+      },
+      "outcomes": {
+        "n-": 1,
+        "nn": 10,
+        "u-": 3,
+        "uu": 6,
+        "y-": 3,
+        "yy": 9
+      },
+      "percentages": {
+        "affirm": 28.125,
+        "direct": 21.875,
+        "original": 31.25,
+        "suggestion": 78.125,
+        "verdict": 96.875
+      },
+      "proof_complete": 6,
+      "total": {
+        "affirm": 9,
+        "agreement_proof": 59,
+        "agreement_reading": 53,
+        "both_hold": 0,
+        "both_unknown": 8,
+        "coherence": 26,
+        "direct": 7,
+        "n": 32,
+        "options": 73,
+        "original": 10,
+        "original_incomplete": 14,
+        "original_padded": 3,
+        "original_wrong": 0,
+        "reader_agreement": 32,
+        "suggestion": 25,
+        "unanimous": 20,
+        "verdict": 31,
+        "watch": 32
+      }
+    },
+    "unresolved": {
+      "accounts": 10,
+      "all_suggested": 6,
+      "complete": 4,
+      "condition": {
+        "-": 4,
+        "D": 1,
+        "L": 4,
+        "S": 2
+      },
+      "disposition": {
+        "affirm": 5,
+        "support": 2,
+        "unresolved": 4
+      },
+      "frozen_ratings": {
+        "ii": 1,
+        "im": 1,
+        "mi": 1,
+        "mm": 5,
+        "pp": 3,
+        "wi": 1
+      },
+      "outcomes": {
+        "n-": 1,
+        "nn": 3,
+        "u-": 1,
+        "y-": 2,
+        "yy": 4
+      },
+      "percentages": {
+        "affirm": 45.4545,
+        "direct": 36.3636,
+        "original": 45.4545,
+        "suggestion": 63.6364,
+        "verdict": 100.0
+      },
+      "proof_complete": 4,
+      "total": {
+        "affirm": 5,
+        "agreement_proof": 17,
+        "agreement_reading": 14,
+        "both_hold": 0,
+        "both_unknown": 1,
+        "coherence": 7,
+        "direct": 4,
+        "n": 11,
+        "options": 27,
+        "original": 5,
+        "original_incomplete": 1,
+        "original_padded": 2,
+        "original_wrong": 0,
+        "reader_agreement": 11,
+        "suggestion": 7,
+        "unanimous": 6,
+        "verdict": 11,
+        "watch": 10
+      }
+    }
+  },
+  "intervals": {
+    "blocks": 33,
+    "difference": {
+      "percentiles": [
+        -84.127,
+        -56.4516
+      ],
+      "undefined": 0
+    },
+    "first": {
+      "percentiles": [
+        78.1818,
+        95.0
+      ],
+      "undefined": 0
+    },
+    "second": {
+      "percentiles": [
+        5.4054,
+        28.7879
+      ],
+      "undefined": 0
+    }
+  },
+  "ledger": "f5a65cfbc8ba4d06c535647dfabd9071db310ead0e776176493519d2b4492a76",
+  "overlap": {
+    "all_including_prior_watch": 69,
+    "distinct_concerns": 36,
+    "new_comparison_concerns": 8,
+    "preceding": 33,
+    "previous_and_control": 41
+  },
+  "pairs": {
+    "answer": 62,
+    "author": 32,
+    "phase": 61,
+    "size": 46
+  }
+}

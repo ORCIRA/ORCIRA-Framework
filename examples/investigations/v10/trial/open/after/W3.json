@@ -1,0 +1,64 @@
+{
+  "id": "W3",
+  "steps": [
+    {
+      "q": "coverage", "a": "yes", "from": 0, "deps": [],
+      "claim": "G1 covers every successful opening of G from 11:10 through 11:14 UTC.",
+      "refs": ["E1", "E2", "E4"],
+      "why": "T4 requires every opening to be logged locally. X5 is complete for 11:05 through 11:14 despite the central intake outage."
+    },
+    {
+      "q": "reconciled", "a": "no", "from": 1, "deps": [],
+      "claim": "G opened at least once from 11:10 through 11:14 UTC.",
+      "refs": ["E1", "E3", "E4"],
+      "why": "The complete G1 export contains only sequence 771 at 11:08, before this interval. Z2 is a copy of that event."
+    },
+    {
+      "q": "actor-test", "a": "unknown", "from": 0, "deps": [],
+      "claim": "Nia personally presented J6 at door G for G1 sequence 771 at 11:08 UTC.",
+      "refs": ["E3", "E5"],
+      "why": "Z2 identifies J6 and B4 names Nia as its assignee. Neither identifies or excludes the bearer.",
+      "gap": "The identity of the person who presented J6 at 11:08 is unverified.",
+      "reopen": "Independent observations identifying the presenter for sequence 771 or reliable evidence excluding Nia from that role."
+    },
+    {
+      "q": "coverage", "a": "no", "from": 0, "deps": [],
+      "claim": "Central intake could receive and return G1 opening records continuously from 11:05 through 11:14 UTC.",
+      "refs": ["E1", "E2"],
+      "why": "M8 reports that central intake was unavailable throughout this interval and copies queued locally."
+    },
+    {
+      "q": "reconciled", "a": "yes", "from": 4, "deps": [],
+      "claim": "G opened at least once during the central intake outage from 11:05 through 11:14 UTC.",
+      "refs": ["E1", "E2", "E3", "E4"],
+      "why": "G1 sequence 771 records an opening at 11:08 inside the outage. X5 and the delayed copy Z2 share one origin."
+    },
+    {
+      "q": "coverage", "a": "no", "from": 0, "deps": [],
+      "claim": "G1 covers all attempts to open G at 11:12 UTC, including unsuccessful attempts.",
+      "refs": ["E1", "E4"],
+      "why": "T4 explicitly excludes unsuccessful attempts from G1 logging. A complete export still omits that event class."
+    },
+    {
+      "q": "reconciled", "a": "unknown", "from": 6, "deps": [],
+      "claim": "Someone attempted to open G at 11:12 UTC.",
+      "refs": ["E1", "E4"],
+      "why": "X5 rules out a successful opening at 11:12. An unsuccessful attempt and no attempt would leave the same record.",
+      "gap": "No evidence covers unsuccessful attempts at G at 11:12.",
+      "reopen": "An observation of an attempt at that time or complete evidence covering all attempts at G during that minute."
+    },
+    {
+      "q": "reconciled", "a": "no", "from": 0, "deps": [],
+      "claim": "The opening documented in the 11:16 UTC receipt Z2 occurred at 11:16 UTC.",
+      "refs": ["E2", "E3", "E4"],
+      "why": "Z2 and X5 place G1 sequence 771 at 11:08. The 11:16 timestamp marks receipt of the copy. X5 cannot exclude other openings after 11:14."
+    }
+  ],
+  "answers": [
+    {"a": "no", "via": [1, 2], "refs": ["E1", "E2", "E3", "E4"], "gap": ""},
+    {"a": "unknown", "via": [3], "refs": ["E3", "E5"], "gap": "Badge assignment does not verify who presented J6."},
+    {"a": "yes", "via": [4, 5], "refs": ["E1", "E2", "E3", "E4"], "gap": ""},
+    {"a": "unknown", "via": [6, 7], "refs": ["E1", "E4"], "gap": "G1 omits unsuccessful attempts, and no other evidence covers them at 11:12."},
+    {"a": "no", "via": [8], "refs": ["E2", "E3", "E4"], "gap": ""}
+  ]
+}

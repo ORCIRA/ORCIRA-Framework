@@ -1,0 +1,183 @@
+[
+  {
+    "token": "afdd8b90e9",
+    "answers": [
+      {
+        "a": "unknown",
+        "refs": [
+          "E5",
+          "E6"
+        ],
+        "action": "agree"
+      },
+      {
+        "a": "yes",
+        "refs": [
+          "E4"
+        ],
+        "action": "agree"
+      },
+      {
+        "a": "no",
+        "refs": [
+          "E1",
+          "E4"
+        ],
+        "action": "agree"
+      }
+    ],
+    "ease": 4,
+    "friction": "E6 covers only the initial V-36 viewport and lacks a V-39 display record."
+  },
+  {
+    "token": "65e55c773d",
+    "answers": [
+      {
+        "a": "yes",
+        "refs": [
+          "E1",
+          "E2",
+          "E5"
+        ],
+        "action": "agree"
+      },
+      {
+        "a": "no",
+        "refs": [
+          "E3"
+        ],
+        "action": "agree"
+      },
+      {
+        "a": "unknown",
+        "refs": [
+          "E6"
+        ],
+        "action": "agree"
+      }
+    ],
+    "ease": 4,
+    "friction": "E2 and E5 match by digest despite the pending acknowledgment in E4."
+  },
+  {
+    "token": "33687d27bf",
+    "answers": [
+      {
+        "a": "unknown",
+        "refs": [
+          "E3",
+          "E4"
+        ],
+        "action": "agree"
+      },
+      {
+        "a": "no",
+        "refs": [
+          "E4",
+          "E5"
+        ],
+        "action": "agree"
+      },
+      {
+        "a": "yes",
+        "refs": [
+          "E1",
+          "E4"
+        ],
+        "action": "agree"
+      }
+    ],
+    "ease": 4,
+    "friction": "E5 lists a conflicting handwritten tag. The kiosk serial differs from the export serial, and E6 confirms the kiosk reading."
+  },
+  {
+    "token": "dd71a92db8",
+    "answers": [
+      {
+        "a": "yes",
+        "refs": [
+          "E4"
+        ],
+        "action": "agree"
+      },
+      {
+        "a": "unknown",
+        "refs": [
+          "E5",
+          "E6"
+        ],
+        "action": "agree"
+      },
+      {
+        "a": "no",
+        "refs": [
+          "E3"
+        ],
+        "action": "agree"
+      }
+    ],
+    "ease": 4,
+    "friction": "The 08:35 restart in E6 falls inside the recording gap in E5."
+  },
+  {
+    "token": "5d9d6c17e4",
+    "answers": [
+      {
+        "a": "no",
+        "refs": [
+          "E1",
+          "E5"
+        ],
+        "action": "agree"
+      },
+      {
+        "a": "yes",
+        "refs": [
+          "E1",
+          "E2",
+          "E4"
+        ],
+        "action": "agree"
+      },
+      {
+        "a": "unknown",
+        "refs": [
+          "E1",
+          "E6"
+        ],
+        "action": "agree"
+      }
+    ],
+    "ease": 4,
+    "friction": "E3 excludes the original copy. E4 records P13’s display of that copy."
+  },
+  {
+    "token": "3ac1707ee9",
+    "answers": [
+      {
+        "a": "yes",
+        "refs": [
+          "E5"
+        ],
+        "action": "agree"
+      },
+      {
+        "a": "no",
+        "refs": [
+          "E2",
+          "E3"
+        ],
+        "action": "agree"
+      },
+      {
+        "a": "unknown",
+        "refs": [
+          "E6"
+        ],
+        "action": "agree"
+      }
+    ],
+    "ease": 5,
+    "friction": ""
+  }
+]

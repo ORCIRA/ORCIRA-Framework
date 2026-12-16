@@ -1,0 +1,133 @@
+{
+  "format": "orcira-response-layers",
+  "version": "1.0.0",
+  "definition": {
+    "id": "urn:tensor:example:attachment-host-tool:core:core-definition",
+    "version": "2.0.0",
+    "sha256": "8de64d528063a2e13484f059dea7f08d972a32bcd17409e83050986ddfe9c11c",
+    "artifact": "attachment-host-tool.definition.json"
+  },
+  "layers": [
+    {
+      "id": "vendor",
+      "owner": "Fictional vendor",
+      "name": "attachment-host-tool-tools",
+      "version": "2.0.0",
+      "annotations": [
+        {
+          "questionId": "urn:tensor:example:attachment-host-tool:core:public:question-2",
+          "text": "Compare file size and SHA-256 digest from both acquisition receipts."
+        },
+        {
+          "questionId": "urn:tensor:example:attachment-host-tool:core:public:question-3",
+          "text": "Retrieve process-start records for the matching file and workstation."
+        },
+        {
+          "questionId": "urn:tensor:example:attachment-host-tool:core:public:question-4",
+          "text": "Compare endpoint and gateway records for the same request."
+        }
+      ],
+      "methods": {
+        "request": "Evidence queue",
+        "severity": "Incident tracker",
+        "review": "Review queue",
+        "notify": "On-call service"
+      }
+    },
+    {
+      "id": "company",
+      "owner": "Fictional SOC",
+      "name": "attachment-host-tool-response",
+      "version": "2.0.0",
+      "rules": [
+        {
+          "id": "missing-content",
+          "when": {
+            "questionId": "urn:tensor:example:attachment-host-tool:core:public:question-5",
+            "event": "assessed",
+            "outcome": "unknown"
+          },
+          "actions": [
+            {
+              "id": "obtain",
+              "kind": "request",
+              "task": "Request the missing upload receipt",
+              "owner": "Duty analyst",
+              "mode": "manual"
+            }
+          ]
+        },
+        {
+          "id": "restricted-request",
+          "when": {
+            "questionId": "urn:tensor:example:attachment-host-tool:core:public:question-5",
+            "event": "assessed",
+            "outcome": "yes"
+          },
+          "actions": [
+            {
+              "id": "prioritize",
+              "kind": "severity",
+              "task": "Mark the incident Critical",
+              "owner": "Incident lead",
+              "mode": "automatic"
+            }
+          ]
+        },
+        {
+          "id": "content-corrected",
+          "when": {
+            "questionId": "urn:tensor:example:attachment-host-tool:core:public:question-5",
+            "event": "revised",
+            "outcome": "yes",
+            "from": "unknown"
+          },
+          "actions": [
+            {
+              "id": "recheck",
+              "kind": "review",
+              "task": "Recheck decisions based on the earlier unknown",
+              "owner": "Duty analyst",
+              "mode": "manual"
+            }
+          ]
+        },
+        {
+          "id": "missing-exception",
+          "when": {
+            "questionId": "urn:tensor:example:attachment-host-tool:core:public:question-6",
+            "event": "assessed",
+            "outcome": "no"
+          },
+          "actions": [
+            {
+              "id": "alert",
+              "kind": "notify",
+              "task": "Notify the data owner about the missing exception",
+              "owner": "Duty analyst",
+              "mode": "manual"
+            }
+          ]
+        },
+        {
+          "id": "isolation-plan",
+          "when": {
+            "questionId": "urn:tensor:example:attachment-host-tool:core:public:question-8",
+            "event": "assessed",
+            "outcome": "yes"
+          },
+          "actions": [
+            {
+              "id": "review",
+              "kind": "review",
+              "task": "Review the proposed workstation isolation",
+              "owner": "Incident lead",
+              "mode": "manual",
+              "approvalBy": "Response lead"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

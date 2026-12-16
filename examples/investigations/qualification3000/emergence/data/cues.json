@@ -1,0 +1,35 @@
+{
+  "identical_signal_sets": 82,
+  "signals": 100,
+  "single_late": 100,
+  "rules": {
+    "least_overlap": {
+      "cases": 100,
+      "ties": 2,
+      "unique_hits": 68,
+      "possible": 69,
+      "expected_hits": 68.5
+    },
+    "most_words": {
+      "cases": 100,
+      "ties": 21,
+      "unique_hits": 25,
+      "possible": 35,
+      "expected_hits": 29.416666666666668
+    },
+    "fewest_words": {
+      "cases": 100,
+      "ties": 35,
+      "unique_hits": 1,
+      "possible": 5,
+      "expected_hits": 2.75
+    },
+    "uniform": {
+      "cases": 100,
+      "ties": 100,
+      "unique_hits": 0,
+      "possible": 100,
+      "expected_hits": 10.585952935952935
+    }
+  }
+}

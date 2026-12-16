@@ -1,0 +1,232 @@
+{
+  "admitted": 0,
+  "after": "0e9ce47587480a2d449392fcc36d6d1e97617891b1915093d06bc896a12eea9b",
+  "archive": "a0ef973a59b5523af78524676e548cba0f36ef905db151b9297370e357161242",
+  "attempted": 0,
+  "before": "0f86ecb9dce4a8ba6a7b8f00bdcd36b28740c08ec4a8e50b7dc6326b57aa60c3",
+  "cleared": 1,
+  "exposure": {
+    "both": 463,
+    "cases": 86,
+    "cases_stable_retired": 86,
+    "cases_variable": 1,
+    "changed_both": 233,
+    "changed_due": 233,
+    "changed_necessary": 233,
+    "changed_new_without_old": 0,
+    "changed_possible": 233,
+    "changed_replacement": 233,
+    "changed_variable": 0,
+    "due": 1480,
+    "necessary": 465,
+    "new_without_old": 0,
+    "possible": 466,
+    "replacement": 463,
+    "stable_both": 230,
+    "stable_due": 1247,
+    "stable_necessary": 232,
+    "stable_new_without_old": 0,
+    "stable_possible": 233,
+    "stable_replacement": 230,
+    "stable_variable": 1,
+    "updates": 172,
+    "variable": 1
+  },
+  "first": {
+    "checks": 7,
+    "concerns": 32,
+    "initial": {
+      "codes": {
+        "agreement": 85,
+        "cells": {
+          "A|A": 7,
+          "B|B": 3,
+          "C|C": 7,
+          "C|D": 1,
+          "D|D": 12,
+          "D|E": 1,
+          "D|X": 3,
+          "E|E": 7,
+          "F|D": 1,
+          "F|F": 14,
+          "F|X": 1,
+          "G|G": 7,
+          "H|H": 13,
+          "H|X": 1,
+          "X|A": 1,
+          "X|B": 3,
+          "X|E": 3,
+          "X|X": 15
+        },
+        "kappa": 0.8270694028130043,
+        "n": 100
+      },
+      "membership": {
+        "agreement": 86,
+        "cells": {
+          "outside|outside": 14,
+          "outside|protected": 4,
+          "outside|uncertain": 1,
+          "protected|outside": 2,
+          "protected|protected": 68,
+          "protected|uncertain": 3,
+          "uncertain|outside": 2,
+          "uncertain|protected": 2,
+          "uncertain|uncertain": 4
+        },
+        "kappa": 0.666030534351145,
+        "n": 100
+      }
+    },
+    "reviewed": {
+      "codes": {
+        "agreement": 37,
+        "cells": {
+          "A|A": 2,
+          "B|B": 1,
+          "C|C": 1,
+          "D|D": 2,
+          "E|E": 1,
+          "F|F": 1,
+          "H|H": 1,
+          "X|D": 1,
+          "X|E": 1,
+          "X|X": 28
+        },
+        "kappa": 0.8827067669172932,
+        "n": 39
+      },
+      "membership": {
+        "agreement": 35,
+        "cells": {
+          "outside|outside": 28,
+          "outside|protected": 2,
+          "protected|protected": 6,
+          "protected|uncertain": 2,
+          "uncertain|uncertain": 1
+        },
+        "kappa": 0.745928338762215,
+        "n": 39
+      }
+    }
+  },
+  "initial_conservative": 85,
+  "new_check_holds": 0,
+  "opening_disagreement": 3,
+  "opening_uncertain": 33,
+  "opening_unchanged": 100,
+  "opening_watch": 43,
+  "pairs": {
+    "counts_by_wave": {
+      "4": 4,
+      "5": 8,
+      "6": 5,
+      "7": 5,
+      "8": 5,
+      "9": 2,
+      "11": 10,
+      "12": 2
+    },
+    "historical": {
+      "agreement": 21,
+      "cells": {
+        "clear|clear": 12,
+        "hold|clear": 1,
+        "hold|hold": 9
+      },
+      "kappa": 0.907563025210084,
+      "n": 22
+    },
+    "initial_cautions": 10,
+    "new_cautions": 18,
+    "opening_total": 25,
+    "opening_watched": 12,
+    "pairs": {
+      "agreement": 35,
+      "cells": {
+        "distinct|distinct": 23,
+        "distinct|template": 2,
+        "template|distinct": 4,
+        "template|template": 12
+      },
+      "kappa": 0.6854219948849105,
+      "n": 41
+    },
+    "proposals_total": 40,
+    "proposals_watched": 19,
+    "retained_cautions": 19,
+    "shared_event_flags": 0
+  },
+  "prior": 93,
+  "provisional": {
+    "cases": 86,
+    "issues": 740,
+    "late": 45,
+    "records": 495,
+    "unknown": 37,
+    "updates": 172
+  },
+  "remaining": 414,
+  "removed": {
+    "cases": 7,
+    "issues": 51,
+    "late": 1,
+    "records": 37,
+    "unknown": 4,
+    "updates": 14
+  },
+  "reopened": 7,
+  "reserve": {
+    "checks": 9,
+    "concerns": 8,
+    "initial": {
+      "codes": {
+        "agreement": 92,
+        "cells": {
+          "D|D": 1,
+          "E|E": 4,
+          "F|F": 1,
+          "X|F": 1,
+          "X|X": 86
+        },
+        "kappa": 0.9189895470383276,
+        "n": 93
+      },
+      "membership": {
+        "agreement": 90,
+        "cells": {
+          "outside|outside": 85,
+          "outside|uncertain": 2,
+          "protected|protected": 4,
+          "uncertain|protected": 1,
+          "uncertain|uncertain": 1
+        },
+        "kappa": 0.7728013029315961,
+        "n": 93
+      }
+    },
+    "reviewed": {
+      "codes": {
+        "agreement": 17,
+        "cells": {
+          "D|D": 1,
+          "E|E": 4,
+          "F|F": 2,
+          "X|X": 10
+        },
+        "kappa": 1.0,
+        "n": 17
+      },
+      "membership": {
+        "agreement": 16,
+        "cells": {
+          "outside|outside": 10,
+          "protected|protected": 6,
+          "protected|uncertain": 1
+        },
+        "kappa": 0.8843537414965986,
+        "n": 17
+      }
+    }
+  }
+}

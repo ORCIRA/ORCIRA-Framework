@@ -1,0 +1,35 @@
+[
+  {
+    "token": "03e7d6ca9",
+    "grades": [
+      "direct",
+      "direct",
+      "direct",
+      "direct",
+      "direct"
+    ],
+    "note": ""
+  },
+  {
+    "token": "3009655d4",
+    "grades": [
+      "direct",
+      "direct",
+      "direct",
+      "direct",
+      "direct"
+    ],
+    "note": ""
+  },
+  {
+    "token": "b2a719653",
+    "grades": [
+      "direct",
+      "direct",
+      "direct",
+      "absent",
+      "direct"
+    ],
+    "note": "Answer 4 cites no question step. E3 supports zero payload bytes, but the cited steps for the other answers do not assess delivery."
+  }
+]

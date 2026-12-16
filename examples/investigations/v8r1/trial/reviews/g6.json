@@ -1,0 +1,226 @@
+[
+  {
+    "token": "25942ec2b1a6",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F1",
+      "F3",
+      "F4"
+    ],
+    "note": ""
+  },
+  {
+    "token": "285a6aeaba78",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S4",
+      "F2",
+      "F3"
+    ],
+    "note": ""
+  },
+  {
+    "token": "2ddffc058e24",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S3",
+      "F2",
+      "S1"
+    ],
+    "note": ""
+  },
+  {
+    "token": "2fddc20c46a5",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S4",
+      "F2",
+      "F3"
+    ],
+    "note": ""
+  },
+  {
+    "token": "38bb82c39a2a",
+    "grades": [
+      "supported",
+      "supported",
+      "partial"
+    ],
+    "loc": [
+      "S1",
+      "F1",
+      "F2"
+    ],
+    "note": "Fact 3 is partial. F2 rejects extra exports in the hour for the four copies collectively. It never identifies the three R-31 copies or traces them to a single operation."
+  },
+  {
+    "token": "6bf3d50bced8",
+    "grades": [
+      "supported",
+      "supported",
+      "partial"
+    ],
+    "loc": [
+      "S1",
+      "F1",
+      "F2"
+    ],
+    "note": "Fact 3 is partial. F2 rules out any additional export in the hour from the four copies. It leaves the number and shared source of the R-31 copies unspecified."
+  },
+  {
+    "token": "78ed7ab7ba9c",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F7",
+      "F3",
+      "F4"
+    ],
+    "note": ""
+  },
+  {
+    "token": "7d696d40c4e8",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S3",
+      "F2",
+      "S1"
+    ],
+    "note": ""
+  },
+  {
+    "token": "99f965027f11",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F6",
+      "F2",
+      "F3"
+    ],
+    "note": ""
+  },
+  {
+    "token": "a5ded77d8034",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S1",
+      "F2",
+      "F3"
+    ],
+    "note": ""
+  },
+  {
+    "token": "a6a3810c7f25",
+    "grades": [
+      "supported",
+      "supported",
+      "partial"
+    ],
+    "loc": [
+      "S1",
+      "F2",
+      "F3"
+    ],
+    "note": "Fact 3 is partial. F3 rejects additional exports collectively. F1 links the original R-31 to X-704, but the report never identifies the three copies of that receipt as sharing a single export."
+  },
+  {
+    "token": "b9549e16b1cb",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F5",
+      "F2",
+      "F4"
+    ],
+    "note": ""
+  },
+  {
+    "token": "bafadca6fed2",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F4",
+      "F2",
+      "F3"
+    ],
+    "note": ""
+  },
+  {
+    "token": "e00dd2496598",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S1",
+      "F2",
+      "F3"
+    ],
+    "note": ""
+  },
+  {
+    "token": "ec3bf6eec4e7",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F5",
+      "F2",
+      "F3"
+    ],
+    "note": ""
+  },
+  {
+    "token": "f227e6d9278a",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S4",
+      "F2",
+      "F3"
+    ],
+    "note": "F3 rejects additional exports. S1 and S2 explicitly trace both binder copies and the monthly R-31 copy to X-704."
+  }
+]

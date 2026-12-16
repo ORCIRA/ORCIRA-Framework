@@ -1,0 +1,822 @@
+{
+  "snapshotId": "urn:tensor:example:cloud-review:3.0.0:snapshot-1",
+  "investigationId": "urn:tensor:example:cloud-review:3.0.0:investigation",
+  "contractRef": {
+    "proposal": "0.1.0",
+    "bindingVersion": "0.1.0-draft.1",
+    "status": "candidate; unratified"
+  },
+  "producer": {
+    "label": "ORCIRA Core example",
+    "version": "3.0.0",
+    "implementationStatus": "Fictional example, not an operational deployment"
+  },
+  "recordedAt": "2026-10-13T09:00:27.000Z",
+  "scope": {
+    "purpose": "Check the settings change, log coverage, environment and approval record. Hand off the open question.",
+    "subjectBoundary": [
+      "urn:tensor:example:cloud-review:3.0.0:archive-bucket",
+      "urn:tensor:example:cloud-review:3.0.0:audit-export"
+    ]
+  },
+  "definitionReferences": [
+    {
+      "id": "urn:orcira:core:investigation",
+      "version": "3.0.0",
+      "sha256": "ab61b5283978fa4bc3bd4620b0748cdbbac2169215aa5e55239bda88278393bb",
+      "artifact": "core.definition.json"
+    }
+  ],
+  "dependencies": [],
+  "entries": [
+    {
+      "id": "urn:tensor:example:cloud-review:3.0.0:actor-analyst",
+      "type": "Actor",
+      "recordedAt": "2026-10-13T09:00:00.000Z",
+      "attribution": {
+        "actorId": "urn:tensor:example:cloud-review:3.0.0:actor-analyst"
+      },
+      "kind": "human",
+      "label": "SOC analyst",
+      "identityStatus": "selfDeclared"
+    },
+    {
+      "id": "urn:tensor:example:cloud-review:3.0.0:actor-agent",
+      "type": "Actor",
+      "recordedAt": "2026-10-13T09:00:01.000Z",
+      "attribution": {
+        "actorId": "urn:tensor:example:cloud-review:3.0.0:actor-agent"
+      },
+      "kind": "agent",
+      "label": "Assisting investigation agent",
+      "identityStatus": "selfDeclared"
+    },
+    {
+      "id": "urn:tensor:example:cloud-review:3.0.0:actor-responder",
+      "type": "Actor",
+      "recordedAt": "2026-10-13T09:00:02.000Z",
+      "attribution": {
+        "actorId": "urn:tensor:example:cloud-review:3.0.0:actor-responder"
+      },
+      "kind": "human",
+      "label": "On-duty response lead",
+      "identityStatus": "selfDeclared"
+    },
+    {
+      "id": "urn:tensor:example:cloud-review:3.0.0:instance-1",
+      "type": "QuestionInstance",
+      "recordedAt": "2026-10-13T09:00:03.000Z",
+      "attribution": {
+        "actorId": "urn:tensor:example:cloud-review:3.0.0:actor-agent"
+      },
+      "definitionRef": {
+        "id": "urn:orcira:core:investigation",
+        "version": "3.0.0",
+        "sha256": "ab61b5283978fa4bc3bd4620b0748cdbbac2169215aa5e55239bda88278393bb",
+        "artifact": "core.definition.json"
+      },
+      "questionId": "urn:orcira:core:Q4",
+      "metadata": {
+        "subjectLabels": {
+          "urn:tensor:example:cloud-review:3.0.0:archive-bucket": "Archive bucket",
+          "urn:tensor:example:cloud-review:3.0.0:example-tenant": "Example tenant",
+          "urn:tensor:example:cloud-review:3.0.0:change-17": "Settings change 17"
+        }
+      },
+      "subjectBindings": {
+        "subject": "urn:tensor:example:cloud-review:3.0.0:archive-bucket",
+        "tenantId": "urn:tensor:example:cloud-review:3.0.0:example-tenant",
+        "resourceId": "urn:tensor:example:cloud-review:3.0.0:archive-bucket",
+        "operationId": "urn:tensor:example:cloud-review:3.0.0:change-17"
+      },
+      "timeContext": {
+        "status": "bounded",
+        "start": "2026-10-13T08:35:00Z",
+        "end": "2026-10-13T09:00:00Z"
+      },
+      "parameterBindings": {
+        "subject": "urn:tensor:example:cloud-review:3.0.0:archive-bucket",
+        "tenantId": "urn:tensor:example:cloud-review:3.0.0:example-tenant",
+        "resourceId": "urn:tensor:example:cloud-review:3.0.0:archive-bucket",
+        "operationId": "urn:tensor:example:cloud-review:3.0.0:change-17",
+        "window": {
+          "status": "bounded",
+          "start": "2026-10-13T08:35:00Z",
+          "end": "2026-10-13T09:00:00Z"
+        }
+      },
+      "origin": {
+        "kind": "entry",
+        "rationale": "Open the bounded example investigation."
+      }
+    },
+    {
+      "id": "urn:tensor:example:cloud-review:3.0.0:evidence-1",
+      "type": "EvidenceReference",
+      "recordedAt": "2026-10-13T09:00:04.000Z",
+      "attribution": {
+        "actorId": "urn:tensor:example:cloud-review:3.0.0:actor-agent"
+      },
+      "description": "Audit event change-17 records a settings change on archive-bucket in example-tenant at 08:42 UTC. The operation, resource, tenant and interval match.",
+      "source": {
+        "label": "Cloud example evidence",
+        "provenanceStatus": "Authored fictional evidence; no real incident source is authenticated"
+      },
+      "availability": "unavailable",
+      "locatorAbsentReason": "The example supplies observations and references, not real source evidence bytes."
+    },
+    {
+      "id": "urn:tensor:example:cloud-review:3.0.0:observation-1",
+      "type": "Observation",
+      "recordedAt": "2026-10-13T09:00:05.000Z",
+      "attribution": {
+        "actorId": "urn:tensor:example:cloud-review:3.0.0:actor-agent"
+      },
+      "statement": "Audit event change-17 records a settings change on archive-bucket in example-tenant at 08:42 UTC. The operation, resource, tenant and interval match.",
+      "evidenceRefIds": [
+        "urn:tensor:example:cloud-review:3.0.0:evidence-1"
+      ],
+      "method": "Authored observation; discriminator and collection limits are described in the statement.",
+      "eventTime": {
+        "status": "bounded",
+        "start": "2026-10-13T08:35:00Z",
+        "end": "2026-10-13T09:00:00Z"
+      }
+    },
+    {
+      "id": "urn:tensor:example:cloud-review:3.0.0:assessment-1",
+      "type": "Assessment",
+      "recordedAt": "2026-10-13T09:00:06.000Z",
+      "attribution": {
+        "actorId": "urn:tensor:example:cloud-review:3.0.0:actor-agent"
+      },
+      "targetInstanceId": "urn:tensor:example:cloud-review:3.0.0:instance-1",
+      "applicability": {
+        "status": "applicable",
+        "rationale": "The declared subject, interval, and required parameters are resolved."
+      },
+      "outcome": "yes",
+      "rationale": "Examined material contains a record matching every bound subject field and the time interval; retain its identifier and event interpretation. A matching change record leaves export coverage and review duties open.",
+      "inputs": [
+        {
+          "entryId": "urn:tensor:example:cloud-review:3.0.0:observation-1",
+          "role": "supports"
+        }
+      ],
+      "method": "Authored example applies the pinned question criteria to retained illustrative observations."
+    },
+    {
+      "id": "urn:tensor:example:cloud-review:3.0.0:decision-1",
+      "type": "Decision",
+      "recordedAt": "2026-10-13T09:00:07.000Z",
+      "attribution": {
+        "actorId": "urn:tensor:example:cloud-review:3.0.0:actor-analyst"
+      },
+      "targetInstanceId": "urn:tensor:example:cloud-review:3.0.0:instance-1",
+      "selectedAssessmentId": "urn:tensor:example:cloud-review:3.0.0:assessment-1",
+      "selectedInputIds": [
+        "urn:tensor:example:cloud-review:3.0.0:assessment-1"
+      ],
+      "disposition": "transition",
+      "rationale": "Open 2 independently assessed leads; retain this yes answer and the unselected alternatives.",
+      "policyStatus": {
+        "status": "notApplicable"
+      },
+      "authorityStatus": {
+        "status": "notApplicable"
+      },
+      "limitations": [
+        "A matching change record leaves export coverage and review duties open."
+      ],
+      "selections": [
+        {
+          "transitionId": "urn:orcira:core:Q4-yes-receipt",
+          "targetInstanceId": "urn:tensor:example:cloud-review:3.0.0:instance-2"
+        },
+        {
+          "transitionId": "urn:orcira:core:Q4-yes-production",
+          "targetInstanceId": "urn:tensor:example:cloud-review:3.0.0:instance-3"
+        }
+      ]
+    },
+    {
+      "id": "urn:tensor:example:cloud-review:3.0.0:instance-2",
+      "type": "QuestionInstance",
+      "recordedAt": "2026-10-13T09:00:08.000Z",
+      "attribution": {
+        "actorId": "urn:tensor:example:cloud-review:3.0.0:actor-agent"
+      },
+      "definitionRef": {
+        "id": "urn:orcira:core:investigation",
+        "version": "3.0.0",
+        "sha256": "ab61b5283978fa4bc3bd4620b0748cdbbac2169215aa5e55239bda88278393bb",
+        "artifact": "core.definition.json"
+      },
+      "questionId": "urn:orcira:core:receipt",
+      "metadata": {
+        "subjectLabels": {
+          "urn:tensor:example:cloud-review:3.0.0:audit-export": "Cloud audit export"
+        }
+      },
+      "subjectBindings": {
+        "subject": "urn:tensor:example:cloud-review:3.0.0:audit-export"
+      },
+      "timeContext": {
+        "status": "bounded",
+        "start": "2026-10-13T08:35:00Z",
+        "end": "2026-10-13T09:00:00Z"
+      },
+      "parameterBindings": {
+        "subject": "urn:tensor:example:cloud-review:3.0.0:audit-export",
+        "window": {
+          "status": "bounded",
+          "start": "2026-10-13T08:35:00Z",
+          "end": "2026-10-13T09:00:00Z"
+        }
+      },
+      "origin": {
+        "kind": "transition",
+        "rationale": "Explicitly selected investigative lead; target evidence and subject remain separate.",
+        "originDecisionId": "urn:tensor:example:cloud-review:3.0.0:decision-1"
+      }
+    },
+    {
+      "id": "urn:tensor:example:cloud-review:3.0.0:instance-3",
+      "type": "QuestionInstance",
+      "recordedAt": "2026-10-13T09:00:09.000Z",
+      "attribution": {
+        "actorId": "urn:tensor:example:cloud-review:3.0.0:actor-analyst"
+      },
+      "definitionRef": {
+        "id": "urn:orcira:core:investigation",
+        "version": "3.0.0",
+        "sha256": "ab61b5283978fa4bc3bd4620b0748cdbbac2169215aa5e55239bda88278393bb",
+        "artifact": "core.definition.json"
+      },
+      "questionId": "urn:orcira:core:production",
+      "metadata": {
+        "subjectLabels": {
+          "urn:tensor:example:cloud-review:3.0.0:archive-bucket": "Archive bucket"
+        }
+      },
+      "subjectBindings": {
+        "subject": "urn:tensor:example:cloud-review:3.0.0:archive-bucket"
+      },
+      "timeContext": {
+        "status": "bounded",
+        "start": "2026-10-13T08:35:00Z",
+        "end": "2026-10-13T09:00:00Z"
+      },
+      "parameterBindings": {
+        "subject": "urn:tensor:example:cloud-review:3.0.0:archive-bucket",
+        "window": {
+          "status": "bounded",
+          "start": "2026-10-13T08:35:00Z",
+          "end": "2026-10-13T09:00:00Z"
+        }
+      },
+      "origin": {
+        "kind": "transition",
+        "rationale": "Explicitly selected investigative lead; target evidence and subject remain separate.",
+        "originDecisionId": "urn:tensor:example:cloud-review:3.0.0:decision-1"
+      }
+    },
+    {
+      "id": "urn:tensor:example:cloud-review:3.0.0:evidence-2",
+      "type": "EvidenceReference",
+      "recordedAt": "2026-10-13T09:00:10.000Z",
+      "attribution": {
+        "actorId": "urn:tensor:example:cloud-review:3.0.0:actor-agent"
+      },
+      "description": "Receipt 17 identifies the audit log and its digest, the interval from 08:35 to 09:00 UTC, and a gap after 08:50.",
+      "source": {
+        "label": "Cloud example evidence",
+        "provenanceStatus": "Authored fictional evidence; no real incident source is authenticated"
+      },
+      "availability": "unavailable",
+      "locatorAbsentReason": "The example supplies observations and references, not real source evidence bytes."
+    },
+    {
+      "id": "urn:tensor:example:cloud-review:3.0.0:observation-2",
+      "type": "Observation",
+      "recordedAt": "2026-10-13T09:00:11.000Z",
+      "attribution": {
+        "actorId": "urn:tensor:example:cloud-review:3.0.0:actor-agent"
+      },
+      "statement": "Receipt 17 identifies the audit log and its digest, the interval from 08:35 to 09:00 UTC, and a gap after 08:50.",
+      "evidenceRefIds": [
+        "urn:tensor:example:cloud-review:3.0.0:evidence-2"
+      ],
+      "method": "Authored observation; discriminator and collection limits are described in the statement.",
+      "eventTime": {
+        "status": "bounded",
+        "start": "2026-10-13T08:35:00Z",
+        "end": "2026-10-13T09:00:00Z"
+      }
+    },
+    {
+      "id": "urn:tensor:example:cloud-review:3.0.0:assessment-2",
+      "type": "Assessment",
+      "recordedAt": "2026-10-13T09:00:12.000Z",
+      "attribution": {
+        "actorId": "urn:tensor:example:cloud-review:3.0.0:actor-agent"
+      },
+      "targetInstanceId": "urn:tensor:example:cloud-review:3.0.0:instance-2",
+      "applicability": {
+        "status": "applicable",
+        "rationale": "The declared subject, interval, and required parameters are resolved."
+      },
+      "outcome": "yes",
+      "rationale": "The receipt identifies the source and collection window. A gap after 08:50 leaves later changes unresolved.",
+      "inputs": [
+        {
+          "entryId": "urn:tensor:example:cloud-review:3.0.0:observation-2",
+          "role": "supports"
+        },
+        {
+          "entryId": "urn:tensor:example:cloud-review:3.0.0:assessment-1",
+          "role": "context"
+        }
+      ],
+      "method": "Authored example applies the pinned question criteria to retained illustrative observations."
+    },
+    {
+      "id": "urn:tensor:example:cloud-review:3.0.0:decision-2",
+      "type": "Decision",
+      "recordedAt": "2026-10-13T09:00:13.000Z",
+      "attribution": {
+        "actorId": "urn:tensor:example:cloud-review:3.0.0:actor-analyst"
+      },
+      "targetInstanceId": "urn:tensor:example:cloud-review:3.0.0:instance-2",
+      "selectedAssessmentId": "urn:tensor:example:cloud-review:3.0.0:assessment-2",
+      "selectedInputIds": [
+        "urn:tensor:example:cloud-review:3.0.0:assessment-2"
+      ],
+      "disposition": "transition",
+      "rationale": "Open 1 independently assessed lead; retain this yes answer and the unselected alternatives.",
+      "policyStatus": {
+        "status": "notApplicable"
+      },
+      "authorityStatus": {
+        "status": "notApplicable"
+      },
+      "limitations": [
+        "A gap after 08:50 leaves later changes unresolved."
+      ],
+      "selections": [
+        {
+          "transitionId": "urn:orcira:core:receipt-yes-approval",
+          "targetInstanceId": "urn:tensor:example:cloud-review:3.0.0:instance-4"
+        }
+      ]
+    },
+    {
+      "id": "urn:tensor:example:cloud-review:3.0.0:instance-4",
+      "type": "QuestionInstance",
+      "recordedAt": "2026-10-13T09:00:14.000Z",
+      "attribution": {
+        "actorId": "urn:tensor:example:cloud-review:3.0.0:actor-analyst"
+      },
+      "definitionRef": {
+        "id": "urn:orcira:core:investigation",
+        "version": "3.0.0",
+        "sha256": "ab61b5283978fa4bc3bd4620b0748cdbbac2169215aa5e55239bda88278393bb",
+        "artifact": "core.definition.json"
+      },
+      "questionId": "urn:orcira:core:approval",
+      "metadata": {
+        "subjectLabels": {
+          "urn:tensor:example:cloud-review:3.0.0:archive-bucket": "Archive bucket",
+          "urn:tensor:example:cloud-review:3.0.0:change-17": "Settings change 17",
+          "urn:tensor:example:cloud-review:3.0.0:change-register": "change register"
+        }
+      },
+      "subjectBindings": {
+        "subject": "urn:tensor:example:cloud-review:3.0.0:archive-bucket",
+        "activity": "urn:tensor:example:cloud-review:3.0.0:change-17",
+        "approvalSource": "urn:tensor:example:cloud-review:3.0.0:change-register"
+      },
+      "timeContext": {
+        "status": "bounded",
+        "start": "2026-10-13T08:35:00Z",
+        "end": "2026-10-13T09:00:00Z"
+      },
+      "parameterBindings": {
+        "subject": "urn:tensor:example:cloud-review:3.0.0:archive-bucket",
+        "activity": "urn:tensor:example:cloud-review:3.0.0:change-17",
+        "approvalSource": "urn:tensor:example:cloud-review:3.0.0:change-register",
+        "window": {
+          "status": "bounded",
+          "start": "2026-10-13T08:35:00Z",
+          "end": "2026-10-13T09:00:00Z"
+        }
+      },
+      "origin": {
+        "kind": "transition",
+        "rationale": "Explicitly selected investigative lead; target evidence and subject remain separate.",
+        "originDecisionId": "urn:tensor:example:cloud-review:3.0.0:decision-2"
+      }
+    },
+    {
+      "id": "urn:tensor:example:cloud-review:3.0.0:evidence-3",
+      "type": "EvidenceReference",
+      "recordedAt": "2026-10-13T09:00:15.000Z",
+      "attribution": {
+        "actorId": "urn:tensor:example:cloud-review:3.0.0:actor-analyst"
+      },
+      "description": "The production inventory is unavailable. No independent classification is available for the change window.",
+      "source": {
+        "label": "Cloud example evidence",
+        "provenanceStatus": "Authored fictional evidence; no real incident source is authenticated"
+      },
+      "availability": "unavailable",
+      "locatorAbsentReason": "The example supplies observations and references, not real source evidence bytes."
+    },
+    {
+      "id": "urn:tensor:example:cloud-review:3.0.0:observation-3",
+      "type": "Observation",
+      "recordedAt": "2026-10-13T09:00:16.000Z",
+      "attribution": {
+        "actorId": "urn:tensor:example:cloud-review:3.0.0:actor-analyst"
+      },
+      "statement": "The production inventory is unavailable. No independent classification is available for the change window.",
+      "evidenceRefIds": [
+        "urn:tensor:example:cloud-review:3.0.0:evidence-3"
+      ],
+      "method": "Authored observation; discriminator and collection limits are described in the statement.",
+      "eventTime": {
+        "status": "bounded",
+        "start": "2026-10-13T08:35:00Z",
+        "end": "2026-10-13T09:00:00Z"
+      }
+    },
+    {
+      "id": "urn:tensor:example:cloud-review:3.0.0:assessment-3",
+      "type": "Assessment",
+      "recordedAt": "2026-10-13T09:00:17.000Z",
+      "attribution": {
+        "actorId": "urn:tensor:example:cloud-review:3.0.0:actor-analyst"
+      },
+      "targetInstanceId": "urn:tensor:example:cloud-review:3.0.0:instance-3",
+      "applicability": {
+        "status": "applicable",
+        "rationale": "The declared subject, interval, and required parameters are resolved."
+      },
+      "outcome": "unknown",
+      "rationale": "The classification is unavailable or ambiguous. Request the classification for that time. The earlier change remains supported.",
+      "inputs": [
+        {
+          "entryId": "urn:tensor:example:cloud-review:3.0.0:observation-3",
+          "role": "context"
+        },
+        {
+          "entryId": "urn:tensor:example:cloud-review:3.0.0:assessment-1",
+          "role": "context"
+        }
+      ],
+      "method": "Authored example applies the pinned question criteria to retained illustrative observations.",
+      "unknownReasons": [
+        {
+          "code": "insufficient",
+          "explanation": "The classification is unavailable or ambiguous. Request the classification for that time. The earlier change remains supported."
+        }
+      ]
+    },
+    {
+      "id": "urn:tensor:example:cloud-review:3.0.0:decision-3",
+      "type": "Decision",
+      "recordedAt": "2026-10-13T09:00:18.000Z",
+      "attribution": {
+        "actorId": "urn:tensor:example:cloud-review:3.0.0:actor-analyst"
+      },
+      "targetInstanceId": "urn:tensor:example:cloud-review:3.0.0:instance-3",
+      "selectedAssessmentId": "urn:tensor:example:cloud-review:3.0.0:assessment-3",
+      "selectedInputIds": [
+        "urn:tensor:example:cloud-review:3.0.0:assessment-3"
+      ],
+      "disposition": "retain",
+      "rationale": "Retain this assessment and its limitations; no additional route is selected by this decision.",
+      "policyStatus": {
+        "status": "notApplicable"
+      },
+      "authorityStatus": {
+        "status": "notApplicable"
+      },
+      "limitations": [
+        "Request the classification for that time. The earlier change remains supported."
+      ]
+    },
+    {
+      "id": "urn:tensor:example:cloud-review:3.0.0:evidence-4",
+      "type": "EvidenceReference",
+      "recordedAt": "2026-10-13T09:00:19.000Z",
+      "attribution": {
+        "actorId": "urn:tensor:example:cloud-review:3.0.0:actor-analyst"
+      },
+      "description": "Register entry 17 names the archive bucket, settings change and change window. Its resource and operation identifiers match the audit record.",
+      "source": {
+        "label": "Application example evidence",
+        "provenanceStatus": "Authored fictional evidence; no real incident source is authenticated"
+      },
+      "availability": "unavailable",
+      "locatorAbsentReason": "The example supplies observations and references, not real source evidence bytes."
+    },
+    {
+      "id": "urn:tensor:example:cloud-review:3.0.0:observation-4",
+      "type": "Observation",
+      "recordedAt": "2026-10-13T09:00:20.000Z",
+      "attribution": {
+        "actorId": "urn:tensor:example:cloud-review:3.0.0:actor-analyst"
+      },
+      "statement": "Register entry 17 names the archive bucket, settings change and change window. Its resource and operation identifiers match the audit record.",
+      "evidenceRefIds": [
+        "urn:tensor:example:cloud-review:3.0.0:evidence-4"
+      ],
+      "method": "Authored observation; discriminator and collection limits are described in the statement.",
+      "eventTime": {
+        "status": "bounded",
+        "start": "2026-10-13T08:35:00Z",
+        "end": "2026-10-13T09:00:00Z"
+      }
+    },
+    {
+      "id": "urn:tensor:example:cloud-review:3.0.0:assessment-4",
+      "type": "Assessment",
+      "recordedAt": "2026-10-13T09:00:21.000Z",
+      "attribution": {
+        "actorId": "urn:tensor:example:cloud-review:3.0.0:actor-analyst"
+      },
+      "targetInstanceId": "urn:tensor:example:cloud-review:3.0.0:instance-4",
+      "applicability": {
+        "status": "applicable",
+        "rationale": "The declared subject, interval, and required parameters are resolved."
+      },
+      "outcome": "yes",
+      "rationale": "A matching entry covers the subject, operation, scope and time. The entry covers the change. It does not identify the environment or prove that the change was safe.",
+      "inputs": [
+        {
+          "entryId": "urn:tensor:example:cloud-review:3.0.0:observation-4",
+          "role": "supports"
+        },
+        {
+          "entryId": "urn:tensor:example:cloud-review:3.0.0:assessment-1",
+          "role": "context"
+        },
+        {
+          "entryId": "urn:tensor:example:cloud-review:3.0.0:assessment-2",
+          "role": "context"
+        }
+      ],
+      "method": "Authored example applies the pinned question criteria to retained illustrative observations."
+    },
+    {
+      "id": "urn:tensor:example:cloud-review:3.0.0:decision-4",
+      "type": "Decision",
+      "recordedAt": "2026-10-13T09:00:22.000Z",
+      "attribution": {
+        "actorId": "urn:tensor:example:cloud-review:3.0.0:actor-analyst"
+      },
+      "targetInstanceId": "urn:tensor:example:cloud-review:3.0.0:instance-4",
+      "selectedAssessmentId": "urn:tensor:example:cloud-review:3.0.0:assessment-4",
+      "selectedInputIds": [
+        "urn:tensor:example:cloud-review:3.0.0:assessment-4"
+      ],
+      "disposition": "transition",
+      "rationale": "Open 1 independently assessed lead; retain this yes answer and the unselected alternatives.",
+      "policyStatus": {
+        "status": "notApplicable"
+      },
+      "authorityStatus": {
+        "status": "notApplicable"
+      },
+      "limitations": [
+        "The entry covers the change. It does not identify the environment or prove that the change was safe."
+      ],
+      "selections": [
+        {
+          "transitionId": "urn:orcira:core:approval-yes-handoff",
+          "targetInstanceId": "urn:tensor:example:cloud-review:3.0.0:instance-5"
+        }
+      ]
+    },
+    {
+      "id": "urn:tensor:example:cloud-review:3.0.0:instance-5",
+      "type": "QuestionInstance",
+      "recordedAt": "2026-10-13T09:00:23.000Z",
+      "attribution": {
+        "actorId": "urn:tensor:example:cloud-review:3.0.0:actor-analyst"
+      },
+      "definitionRef": {
+        "id": "urn:orcira:core:investigation",
+        "version": "3.0.0",
+        "sha256": "ab61b5283978fa4bc3bd4620b0748cdbbac2169215aa5e55239bda88278393bb",
+        "artifact": "core.definition.json"
+      },
+      "questionId": "urn:orcira:core:handoff",
+      "metadata": {
+        "subjectLabels": {
+          "urn:tensor:example:cloud-review:3.0.0:archive-bucket": "Archive bucket"
+        }
+      },
+      "subjectBindings": {
+        "subject": "urn:tensor:example:cloud-review:3.0.0:archive-bucket"
+      },
+      "timeContext": {
+        "status": "bounded",
+        "start": "2026-10-13T08:35:00Z",
+        "end": "2026-10-13T09:00:00Z"
+      },
+      "parameterBindings": {
+        "subject": "urn:tensor:example:cloud-review:3.0.0:archive-bucket",
+        "window": {
+          "status": "bounded",
+          "start": "2026-10-13T08:35:00Z",
+          "end": "2026-10-13T09:00:00Z"
+        }
+      },
+      "origin": {
+        "kind": "transition",
+        "rationale": "Explicitly selected investigative lead; target evidence and subject remain separate.",
+        "originDecisionId": "urn:tensor:example:cloud-review:3.0.0:decision-4"
+      }
+    },
+    {
+      "id": "urn:tensor:example:cloud-review:3.0.0:evidence-5",
+      "type": "EvidenceReference",
+      "recordedAt": "2026-10-13T09:00:24.000Z",
+      "attribution": {
+        "actorId": "urn:tensor:example:cloud-review:3.0.0:actor-analyst"
+      },
+      "description": "The shift review lists audit event 17, receipt 17 and its gap, the missing inventory and register entry 17 separately.",
+      "source": {
+        "label": "Application example evidence",
+        "provenanceStatus": "Authored fictional evidence; no real incident source is authenticated"
+      },
+      "availability": "unavailable",
+      "locatorAbsentReason": "The example supplies observations and references, not real source evidence bytes."
+    },
+    {
+      "id": "urn:tensor:example:cloud-review:3.0.0:observation-5",
+      "type": "Observation",
+      "recordedAt": "2026-10-13T09:00:25.000Z",
+      "attribution": {
+        "actorId": "urn:tensor:example:cloud-review:3.0.0:actor-analyst"
+      },
+      "statement": "The shift review lists audit event 17, receipt 17 and its gap, the missing inventory and register entry 17 separately.",
+      "evidenceRefIds": [
+        "urn:tensor:example:cloud-review:3.0.0:evidence-5"
+      ],
+      "method": "Authored observation; discriminator and collection limits are described in the statement.",
+      "eventTime": {
+        "status": "bounded",
+        "start": "2026-10-13T08:35:00Z",
+        "end": "2026-10-13T09:00:00Z"
+      }
+    },
+    {
+      "id": "urn:tensor:example:cloud-review:3.0.0:assessment-5",
+      "type": "Assessment",
+      "recordedAt": "2026-10-13T09:00:26.000Z",
+      "attribution": {
+        "actorId": "urn:tensor:example:cloud-review:3.0.0:actor-analyst"
+      },
+      "targetInstanceId": "urn:tensor:example:cloud-review:3.0.0:instance-5",
+      "applicability": {
+        "status": "applicable",
+        "rationale": "The declared subject, interval, and required parameters are resolved."
+      },
+      "outcome": "yes",
+      "rationale": "The handoff accounts for each lead, its evidence, changes of assessment, scope and limitations. The resource classification is still unknown. The handoff leaves the investigation open.",
+      "inputs": [
+        {
+          "entryId": "urn:tensor:example:cloud-review:3.0.0:observation-5",
+          "role": "supports"
+        },
+        {
+          "entryId": "urn:tensor:example:cloud-review:3.0.0:assessment-1",
+          "role": "context"
+        },
+        {
+          "entryId": "urn:tensor:example:cloud-review:3.0.0:assessment-2",
+          "role": "context"
+        },
+        {
+          "entryId": "urn:tensor:example:cloud-review:3.0.0:assessment-3",
+          "role": "context"
+        },
+        {
+          "entryId": "urn:tensor:example:cloud-review:3.0.0:assessment-4",
+          "role": "context"
+        }
+      ],
+      "method": "Authored example applies the pinned question criteria to retained illustrative observations."
+    },
+    {
+      "id": "urn:tensor:example:cloud-review:3.0.0:decision-5",
+      "type": "Decision",
+      "recordedAt": "2026-10-13T09:00:27.000Z",
+      "attribution": {
+        "actorId": "urn:tensor:example:cloud-review:3.0.0:actor-analyst"
+      },
+      "targetInstanceId": "urn:tensor:example:cloud-review:3.0.0:instance-5",
+      "selectedAssessmentId": "urn:tensor:example:cloud-review:3.0.0:assessment-5",
+      "selectedInputIds": [
+        "urn:tensor:example:cloud-review:3.0.0:assessment-1",
+        "urn:tensor:example:cloud-review:3.0.0:assessment-2",
+        "urn:tensor:example:cloud-review:3.0.0:assessment-3",
+        "urn:tensor:example:cloud-review:3.0.0:assessment-4",
+        "urn:tensor:example:cloud-review:3.0.0:assessment-5"
+      ],
+      "disposition": "handoff",
+      "rationale": "Hand off the separate findings, retained revisions and open evidence gaps.",
+      "policyStatus": {
+        "status": "notApplicable"
+      },
+      "authorityStatus": {
+        "status": "notApplicable"
+      },
+      "limitations": [
+        "The resource classification is still unknown. The handoff leaves the investigation open."
+      ]
+    }
+  ],
+  "completeness": {
+    "exchangeScope": "full",
+    "meaning": "All referenced Core entries and exact definition bytes are included; actual source evidence bytes do not exist in this fictional example."
+  },
+  "omissions": [],
+  "losses": [],
+  "view": {
+    "mode": "historical"
+  },
+  "metadata": {
+    "illustrative": true,
+    "sources": {
+      "graph": {
+        "path": "drafts/core/tensor.core.graph.json",
+        "sha256": "72a4e8a80ae9b20538b80a282f96882b65595ff6887b7161cfc64fca3ba5dc55",
+        "version": "0.20261016a"
+      },
+      "criteria": {
+        "path": "drafts/core/entry-evidence-criteria.json",
+        "sha256": "98df19d3f63ac91979376ffb9421058f2cb0ded7b43312f86057efe8febb7b3d"
+      }
+    },
+    "layers": [
+      {
+        "id": "public",
+        "sourceId": "urn:orcira:core:investigation",
+        "label": "Shared Core graph",
+        "owner": "ORCIRA",
+        "version": "3.0.0"
+      }
+    ],
+    "walkthrough": {
+      "format": "tensor-example-walkthrough",
+      "version": 1,
+      "id": "cloud-review",
+      "title": "A cloud resource change",
+      "description": "Check the settings change, log coverage, environment and approval record. Hand off the open question.",
+      "domains": [
+        "Cloud"
+      ],
+      "frames": [
+        {
+          "title": "Find the resource change",
+          "assessmentId": "urn:tensor:example:cloud-review:3.0.0:assessment-1",
+          "decisionId": "urn:tensor:example:cloud-review:3.0.0:decision-1",
+          "through": 10,
+          "limitation": "A matching change record leaves export coverage and review duties open."
+        },
+        {
+          "title": "Check the source and time range",
+          "assessmentId": "urn:tensor:example:cloud-review:3.0.0:assessment-2",
+          "decisionId": "urn:tensor:example:cloud-review:3.0.0:decision-2",
+          "through": 15,
+          "limitation": "A gap after 08:50 leaves later changes unresolved."
+        },
+        {
+          "title": "Identify the resource environment",
+          "assessmentId": "urn:tensor:example:cloud-review:3.0.0:assessment-3",
+          "decisionId": "urn:tensor:example:cloud-review:3.0.0:decision-3",
+          "through": 19,
+          "limitation": "Request the classification for that time. The earlier change remains supported."
+        },
+        {
+          "title": "Check the change register",
+          "assessmentId": "urn:tensor:example:cloud-review:3.0.0:assessment-4",
+          "decisionId": "urn:tensor:example:cloud-review:3.0.0:decision-4",
+          "through": 24,
+          "limitation": "The entry covers the change. It does not identify the environment or prove that the change was safe."
+        },
+        {
+          "title": "Hand off the open classification",
+          "assessmentId": "urn:tensor:example:cloud-review:3.0.0:assessment-5",
+          "decisionId": "urn:tensor:example:cloud-review:3.0.0:decision-5",
+          "through": 28,
+          "limitation": "The resource classification is still unknown. The handoff leaves the investigation open."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "proposals": 21,
+  "skipped": 0,
+  "original_records": 96,
+  "corrections": 42,
+  "agreement": {
+    "objectives": 92,
+    "opening": 73,
+    "readers_opening": 86,
+    "opportunities": 276,
+    "joint_nn": 72,
+    "readers_backed": 265,
+    "verdict": 272,
+    "backed": 253,
+    "state0_backed": 85,
+    "state1_backed": 84,
+    "state2_backed": 84,
+    "joint_yy": 148,
+    "joint_uu": 56,
+    "flags": 1
+  },
+  "independent_readers": {
+    "agreement": 1.0,
+    "kappa": 1.0
+  },
+  "author_vs_reader": [
+    {
+      "opening_agree": 75,
+      "answer_agree": 272,
+      "answer_with_common": 264,
+      "clear_key": 6,
+      "flagged": 1
+    },
+    {
+      "opening_agree": 77,
+      "answer_agree": 272,
+      "answer_with_common": 256,
+      "clear_key": 7,
+      "flagged": 0
+    }
+  ],
+  "pair_checks": 6657,
+  "pair_cues": 2925,
+  "pair_holds": 0,
+  "lineage": [
+    {
+      "hold": 6,
+      "uncertain": 6,
+      "clear": 9
+    },
+    {
+      "uncertain": 4,
+      "clear": 13,
+      "hold": 4
+    }
+  ],
+  "prior": 307,
+  "holds": {
+    "lineage": 12,
+    "opening": 15,
+    "support": 9,
+    "answer": 2,
+    "flagged": 1
+  },
+  "withheld": 19,
+  "unanimous_keys": 5,
+  "provisional": 2,
+  "remaining": 498,
+  "provisional_records": 8,
+  "provisional_corrections": 4,
+  "provisional_questions": 7,
+  "first_reserved": 100,
+  "attempted": 0,
+  "qualified": 0,
+  "observed": 0,
+  "receipt": "d7cc1a37959f361a2457cac56a9e90686a496a1f6b95fcfdf309e72784242691",
+  "proposals_commitment": "953eb4e13dcd6d0d15b610e03eb7fd7d195ec2fefe67673cfdbfd583eb018744"
+}

@@ -1,0 +1,294 @@
+[
+ {
+  "seq": 1,
+  "command": [
+   "ask",
+   "overlap",
+   "B",
+   "0",
+   "On 2026-11-03 [04:16,04:17) UTC, do F23 final receipt completers and workers added by WR-18 share a verified worker identity?"
+  ],
+  "response": "d1d65136f139007fc503acbf17f20390144ab3bb0690c9609e651d65cc6e3782",
+  "previous": "320bf7eee3b1b772567c52cc297b14ca9ffce21cae3e824adbbba60e634dbcba",
+  "hash": "fd7ba9d67b8144ac57de7a59aea0eb34f02da26ce02231e4d18b010a5533e3ad"
+ },
+ {
+  "seq": 2,
+  "command": [
+   "record",
+   "u",
+   "B",
+   "-",
+   "B names V-27 for F23 [04:16,04:17) UTC and counts 1,180 arrivals but supplies neither worker set.",
+   "Obtain V-27 with final completion IDs by worker and WR-18 allocation IDs for that minute."
+  ],
+  "response": "fe98a5b93467be563442a49d04fdfd77035cea98e406122a04f632173db8ee92",
+  "previous": "fd7ba9d67b8144ac57de7a59aea0eb34f02da26ce02231e4d18b010a5533e3ad",
+  "hash": "fcf475638b0e5e02cd940bdb43b7f88ee7770c3c220fbf43eeafb34a52f65c56"
+ },
+ {
+  "seq": 3,
+  "command": [
+   "ask",
+   "overlap",
+   "F",
+   "r1",
+   "On 2026-11-03 [04:16,04:17) UTC, do F23 final receipt completers and workers added by WR-18 share a verified worker identity?"
+  ],
+  "response": "341483825cebf7c6dc36b2f760e3f7100f1b2d847eaa9980498aa8d207171ca8",
+  "previous": "fcf475638b0e5e02cd940bdb43b7f88ee7770c3c220fbf43eeafb34a52f65c56",
+  "hash": "3662be0e80396d62dd6d02a670e6369af7981993e49ad2b0c74a72bf8e497196"
+ },
+ {
+  "seq": 4,
+  "command": [
+   "record",
+   "u",
+   "B,F",
+   "-",
+   "B ties V-27 to F23 [04:16,04:17) UTC. F has 1,400 distinct final receipts with one completer each, W9 300 and other pools 1,100. WR-18 scope is unknown.",
+   "Determine whether W9 or another complete pool was added exclusively by WR-18, or match individual worker IDs across both sets."
+  ],
+  "response": "3fe9f665345386eed1ad7be61c0e5095a793b9c7f33f81c6a8facc435b425dcc",
+  "previous": "3662be0e80396d62dd6d02a670e6369af7981993e49ad2b0c74a72bf8e497196",
+  "hash": "e40864a539c798c4e32864d95d3590a1ec16e17f62035094e116b2d0a9a95ed2"
+ },
+ {
+  "seq": 5,
+  "command": [
+   "ask",
+   "overlap",
+   "C",
+   "r2",
+   "On 2026-11-03 [04:16,04:17) UTC, do F23 final receipt completers and workers added by WR-18 share a verified worker identity?"
+  ],
+  "response": "b4c8f04148be529a0c18eeb350b09b94c4a929e3d69b8e874b691acbb6d7faad",
+  "previous": "e40864a539c798c4e32864d95d3590a1ec16e17f62035094e116b2d0a9a95ed2",
+  "hash": "4e352470da4796de8dae35e92c058151a414819199fddf315cf17327bd9c31c9"
+ },
+ {
+  "seq": 6,
+  "command": [
+   "record",
+   "y",
+   "B,C,F",
+   "-",
+   "B scopes V-27 to F23 [04:16,04:17) UTC. F credits 300 distinct final receipts to W9 with one completer each. C identifies W9 exactly as WR-18 throughout, so at least one WR-18 worker completed an F23 receipt despite F24 eligibility."
+  ],
+  "response": "54a0441c577974dd2a1ea8da369ba4761aef6b794dd6bec47c0a81e9abe282de",
+  "previous": "4e352470da4796de8dae35e92c058151a414819199fddf315cf17327bd9c31c9",
+  "hash": "e7ae2e6d20d3f6788996a0208a5b0926f9064150f22e2eca9d73c1c529ee1a8b"
+ },
+ {
+  "seq": 7,
+  "command": [
+   "ask",
+   "GAP",
+   "-",
+   "0",
+   "Strict count inequality, not equality or any difference: did F23 final receipts by non-WR-18 workers exceed new F23 arrivals in [04:16,04:17) UTC on 2026-11-03?"
+  ],
+  "response": "a9df02798179071645a7f74048893d6eca340ca306f4d6344ce4486f4578bd00",
+  "previous": "e7ae2e6d20d3f6788996a0208a5b0926f9064150f22e2eca9d73c1c529ee1a8b",
+  "hash": "a483c62cf967735c26c624f2d5d31db9b92bb21b74eb55145f715c585a4a8331"
+ },
+ {
+  "seq": 8,
+  "command": [
+   "record",
+   "n",
+   "B,C,F",
+   "3",
+   "In F23 [04:16,04:17) UTC, C maps WR-18 exactly to W9. F assigns each V-27 receipt once, leaving 1,400 minus 300 = 1,100 outside W9. This falls 80 below the 1,180 new arrivals in B."
+  ],
+  "response": "5871cacd5117c817e3f706b3e51d199c11516537da498dbc0e694dce648ee934",
+  "previous": "a483c62cf967735c26c624f2d5d31db9b92bb21b74eb55145f715c585a4a8331",
+  "hash": "d1949470785795f8f8135e9e64d6cf559b70402fad9bb43f3345f409c3e31dd2"
+ },
+ {
+  "seq": 9,
+  "command": [
+   "ask",
+   "service-effect",
+   "G",
+   "0",
+   "Does the F23 oldest pending event age in seconds differ at the final pre-follow-up minute boundary vs 04:17 UTC on 2026-11-03, with an earlier deviation from the 60-second limit?"
+  ],
+  "response": "e22756a4163726e1c647f8fcf2796446ec23ee75eac9efe822a7e79bac170a62",
+  "previous": "d1949470785795f8f8135e9e64d6cf559b70402fad9bb43f3345f409c3e31dd2",
+  "hash": "bd32f64503140666ed06bd8ef4824595488f373e9dc3b7eea47b316a2ace4f96"
+ },
+ {
+  "seq": 10,
+  "command": [
+   "record",
+   "u",
+   "B,G",
+   "-",
+   "B identifies TM-9 as F23-specific. G gives 54 seconds at 04:17 UTC but starts there, with no 04:16 value.",
+   "A comparable TM-9 F23 oldest-pending age at 04:16 UTC would establish the change and prior threshold status."
+  ],
+  "response": "7990d1ab9d4415a24b1ec31d297fc2760e0d61d0085ec11f8cba63cb0549c861",
+  "previous": "bd32f64503140666ed06bd8ef4824595488f373e9dc3b7eea47b316a2ace4f96",
+  "hash": "45cbc24e02e868ede84d857ab08d206ac1cfff81eb8d497d96fbd637dc939536"
+ },
+ {
+  "seq": 11,
+  "command": [
+   "ask",
+   "recovery",
+   "E",
+   "5",
+   "Was F23 oldest pending event age at most 60 seconds at each of the ten UTC minute boundaries 04:17 through 04:26 inclusive on 2026-11-03?"
+  ],
+  "response": "62f974efce5c233708ef4e5793533e0c026da6c93a4153799cf27e84ec3ea3bb",
+  "previous": "45cbc24e02e868ede84d857ab08d206ac1cfff81eb8d497d96fbd637dc939536",
+  "hash": "0e707bcdd1f54a5996d6bec0699e6ce4b0f82ca5f21f2fc2d6b1520bcf5503c1"
+ },
+ {
+  "seq": 12,
+  "command": [
+   "record",
+   "n",
+   "B,G,E",
+   "-",
+   "B binds TM-9 to F23. G covers 10/10 boundaries 04:17–04:26 UTC, with ages 54,51,48,56,72,77,65,58,51,49 seconds. 04:21–04:23 exceed 60. E is median delivery across 82 feeds, so green at 04:20 cannot override F23 oldest age."
+  ],
+  "response": "d85f1b706a669cf59fc474d79a5ebc29887bf3720d692294b728b380a16a03e4",
+  "previous": "0e707bcdd1f54a5996d6bec0699e6ce4b0f82ca5f21f2fc2d6b1520bcf5503c1",
+  "hash": "312df43461476c6ad394c5421fdf3487425572a933ff9799e1afe28be2c2496a"
+ },
+ {
+  "seq": 13,
+  "command": [
+   "ask",
+   "order",
+   "D",
+   "0",
+   "Was the first successful F23 write completion on the replacement journal in IN-811 strictly earlier than 2026-11-03 04:16:00 UTC, accounting for clock bounds?"
+  ],
+  "response": "6dbcfdb62ff7b04698525d4e513e513f4e4c1f70848cbf854417036daeba8e09",
+  "previous": "312df43461476c6ad394c5421fdf3487425572a933ff9799e1afe28be2c2496a",
+  "hash": "e05b53c6f5b5bcb12eba74e8d186ce611a61cc3d93028688af1c293113151f0c"
+ },
+ {
+  "seq": 14,
+  "command": [
+   "record",
+   "y",
+   "D",
+   "-",
+   "D gives F23 first successful replacement J-94 completion at 04:15:19 UTC, 41 seconds before the fixed 04:16:00 UTC boundary on 2026-11-03. Both are stated in UTC, with no further uncertainty indicated."
+  ],
+  "response": "def0b5e0d3be8f48e308514cd15665f60cdfce30962310b316718febbefb03c1",
+  "previous": "e05b53c6f5b5bcb12eba74e8d186ce611a61cc3d93028688af1c293113151f0c",
+  "hash": "65ed117c3e80df82ef361140adf072a9c69da026192c61c6433c3e56efaf61f3"
+ },
+ {
+  "seq": 15,
+  "command": [
+   "ask",
+   "GAP",
+   "H",
+   "0",
+   "Strict component share: did storage-slot waiting exceed half of cumulative write time for all F23 writes on original J-73 in [04:14,04:15) UTC on 2026-11-03?"
+  ],
+  "response": "123a856edbdbba305abfd387505e6474ffb521ad96bbdd5ec7660e54230d81ef",
+  "previous": "65ed117c3e80df82ef361140adf072a9c69da026192c61c6433c3e56efaf61f3",
+  "hash": "7fcf5407e4f9fef2813c3c1d3cc153822fc3f89fac5fca85f96ecc2cbfeb5064"
+ },
+ {
+  "seq": 16,
+  "command": [
+   "record",
+   "u",
+   "D,H",
+   "-",
+   "D scopes PS-128 to all F23 writes on J-73 [04:14,04:15) UTC. H gives 30 s total and 11–19 s device service, so slot wait is 11–19 s, spanning the strict 15 s cutoff.",
+   "Resolve PS-128 with complete slot timestamps or a tighter service bound proving service below 15 s or at least 15 s."
+  ],
+  "response": "e54445e4cbd6563901dafdf4643ebd5eefa6ef1e44d9653568de1968dc779bad",
+  "previous": "7fcf5407e4f9fef2813c3c1d3cc153822fc3f89fac5fca85f96ecc2cbfeb5064",
+  "hash": "2df508d9232937a52d230cedbf4c5f929b3f95254dd8cb21276ec232d34781b8"
+ },
+ {
+  "seq": 17,
+  "command": [
+   "checkpoint",
+   "y:3",
+   "n:4",
+   "n:6",
+   "y:7",
+   "u:8"
+  ],
+  "response": "9898bbbf7455278dfa11086f37877fe996edd84726a2fe541405e4b21dbee7be",
+  "previous": "2df508d9232937a52d230cedbf4c5f929b3f95254dd8cb21276ec232d34781b8",
+  "hash": "c336c51699ec71bca98d7b46810a21c86511211ab4bdcf31c7442bf0648f24e7"
+ },
+ {
+  "seq": 18,
+  "command": [
+   "ask",
+   "overlap",
+   "J",
+   "r3",
+   "On 2026-11-03 [04:16,04:17) UTC, do F23 final receipt completers and workers added by WR-18 share a verified worker identity?"
+  ],
+  "response": "4f39305bd620f54a02596696de9ba7e605c2f32401e5633e55561004ba5fb75a",
+  "previous": "c336c51699ec71bca98d7b46810a21c86511211ab4bdcf31c7442bf0648f24e7",
+  "hash": "8c9cff85cb563c225d8b2d21926c36bef21c4ee0a428a0685777c2438798fb64"
+ },
+ {
+  "seq": 19,
+  "command": [
+   "record",
+   "n",
+   "C,U,J",
+   "-",
+   "For [04:16,04:17) UTC C confines all WR-18 workers to W9. U at 04:33 withdraws V-27 and assigns every W9 completion to F24, excluding any F23 completer in WR-18. J verifies 1,260 F23 receipts across all pools without contradicting this exclusion."
+  ],
+  "response": "28e71803bb742420f48bf49e218ad749d52dad3f283fc483c2f5e6e24eb7f80a",
+  "previous": "8c9cff85cb563c225d8b2d21926c36bef21c4ee0a428a0685777c2438798fb64",
+  "hash": "f4a7c6f95766132ca96f48e1f8c7b4de61d5b39f2479a652b1273c8b99d923bc"
+ },
+ {
+  "seq": 20,
+  "command": [
+   "ask",
+   "GAP",
+   "-",
+   "r4",
+   "Strict count inequality, not equality or any difference: did F23 final receipts by non-WR-18 workers exceed new F23 arrivals in [04:16,04:17) UTC on 2026-11-03?"
+  ],
+  "response": "f2bbac49966ee5f65a22729c4959ed99b80762da7ba8cce86897de47be9d0e9a",
+  "previous": "f4a7c6f95766132ca96f48e1f8c7b4de61d5b39f2479a652b1273c8b99d923bc",
+  "hash": "5c84b8a82031bde585041255db17f5c95998d9ff3451beb8a08caf05b26aa97f"
+ },
+ {
+  "seq": 21,
+  "command": [
+   "record",
+   "y",
+   "B,C,U,J",
+   "9",
+   "U withdraws V-27 including the old outside-pool split. J (RC-92) gives 1,260 distinct F23 finals with one completer each in [04:16,04:17) UTC. Per C and U none were WR-18, so 1,260 outside exceeds B intake of 1,180 by 80."
+  ],
+  "response": "1b3c61acf440e67796447f609d43f04543f0a64ef90a3f25d86da9a790f2f337",
+  "previous": "5c84b8a82031bde585041255db17f5c95998d9ff3451beb8a08caf05b26aa97f",
+  "hash": "524a86ebd0f62a14f88490a64a8f400359b9d23d018369ec9042a703a50c9cea"
+ },
+ {
+  "seq": 22,
+  "command": [
+   "final",
+   "n:9",
+   "y:10",
+   "n:6",
+   "y:7",
+   "u:8"
+  ],
+  "response": "4d98e02703036db7f4fdd2a446419ffdff68a4d74860d6a1306e75c9e06df037",
+  "previous": "524a86ebd0f62a14f88490a64a8f400359b9d23d018369ec9042a703a50c9cea",
+  "hash": "522ae5edc6455ae5fad1fbdf77aaff2640d12f3a94fecd3b9604f1bf252401a6"
+ }
+]

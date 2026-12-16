@@ -1,0 +1,95 @@
+[
+  {
+    "id": "13",
+    "title": "Suspected ransomware and a file service outage",
+    "trigger": "A mass rewrite alert coincides with failures reading the Claims share. A scheduled conversion was also running.",
+    "scope": "13 May, 09:00–09:10 UTC on FS3. Writer instance P13, file service instance S13 and the Claims share. Baseline 08:50–09:00 UTC.",
+    "steps": [
+      {"q":"Q2","answer":"yes","from":0,"evidence":"Host start record E13 shows P13 running on FS3 at 09:01."},
+      {"q":"Q156","answer":"yes","from":1,"evidence":"The signed FS3 audit export validates E13 as a successful start with a unique process instance."},
+      {"q":"Q214","answer":"yes","from":2,"evidence":"P13 exceeded the declared 100 distinct overwrites in one minute. Audit W13 shows 146 completed writes to existing Claims files, excluding reads and retries."},
+      {"q":"Q268","answer":"yes","from":3,"evidence":"Map M13 binds P13 and all 146 files to FS3 Claims in the alert window. Volume IDs exclude Archive, and replica coverage is unknown."},
+      {"q":"Q348","answer":"yes","from":4,"evidence":"Independent validated storage journal J13 and W13 agree on the 146 object versions and write receipts attributed to P13."},
+      {"q":"Q426","answer":"no","from":5,"evidence":"P13's measured image differs from the single approved converter build for this job in signed register B13. The actual writer's origin remains open."},
+      {"q":"Q559","answer":"yes","from":6,"evidence":"Record R13 preserves the writes, rejected converter match, FS3 bounds and references. Encryption, cause of failure and replica scope remain open."},
+      {"q":"Q505","answer":"yes","from":0,"evidence":"Monitor A13 recorded 100 of 100 successful reads through S13 in the baseline and 8 of 100 in the alert window for the same Claims files and reader."},
+      {"q":"Q579","answer":"yes","from":8,"evidence":"Availability record A13-R retains both windows, the fixed sample and A13, with causation and recovery unassessed."}
+    ],
+    "conclusion": "Mass overwrites and a drop in successful reads are documented. The named converter build is ruled out. The outage cause, encryption and ransomware remain unproven.",
+    "gaps": [
+      {"after":6,"need":"Can a measured effect be assessed when a proposed source is rejected or unresolved? Connect the source decision to an impact branch.","why":"Q426 says to continue assessing effects, but its no branch goes only to Q559. The availability evidence needed an independent Q505 entry."},
+      {"after":8,"need":"Which failed reads correspond to changed versions, and are those versions readable from a known good recovery copy?","why":"The service sample alone cannot distinguish damaged content from a service outage or establish recoverability."}
+    ]
+  },
+  {
+    "id": "14",
+    "title": "Device alert with uncertain execution",
+    "trigger": "A device alert names a downloaded file and a proposed launch. The process log has a recording gap.",
+    "scope": "14 May, 11:00–11:15 UTC on laptop L14. File F14 with digest D14 and candidate process instance P14 named in launch request R14.",
+    "steps": [
+      {"q":"Q7","answer":"yes","from":0,"evidence":"File journal J14 records creation of F14 on L14 at 11:03."},
+      {"q":"Q86","answer":"yes","from":1,"evidence":"The authenticated volume journal and file identifier confirm J14 records a completed write on L14."},
+      {"q":"Q184","answer":"yes","from":2,"evidence":"The retained F14 bytes match alert digest D14. The older same-name file has a different digest."},
+      {"q":"Q245","answer":"yes","from":3,"evidence":"Inventory I14 keeps the J14 object and L14 window, excludes the earlier version by digest and marks coverage of other copies unknown."},
+      {"q":"Q346","answer":"yes","from":4,"evidence":"Independent validated launch request R14 cites the J14 volume, object version and D14 for P14 at 11:04. This links a request only."},
+      {"q":"Q2","answer":"no","from":5,"evidence":"A complete search of retained L14 start records found no P14 start. The recorder missed 11:03–11:06."},
+      {"q":"Q590","answer":"no","from":6,"evidence":"Health log H14 confirms the recorder gap covers R14, preventing exclusion of a P14 start."},
+      {"q":"Q9","answer":"unknown","from":6,"evidence":"The second console stores a copy of the same start feed. No independent execution records survive for this window."},
+      {"q":"Q597","answer":"yes","from":8,"evidence":"R14-G retains the confirmed file and request, empty start search, H14 gap and duplicate feed lineage. P14 execution is still open."}
+    ],
+    "conclusion": "The file was present and a launch was requested. Execution is unresolved. The two consoles provide only one source.",
+    "gaps": [
+      {"after":5,"need":"Did the requested file version actually start, was it blocked before start, or is the outcome unobserved?","why":"A request and file match support neither an execution claim nor a successful prevention claim. Q2 requires a bound process even when an alert supplies only a file."},
+      {"after":7,"need":"Join the failed exclusion with the independent-source result and retain one open execution finding.","why":"Q590 has no outgoing edge. The independent record check came from a sibling branch, and its handoff had to retain the exclusion result explicitly."}
+    ]
+  },
+  {
+    "id": "15",
+    "title": "An update differs from the approved release",
+    "trigger": "An update cache labels a package as release 7.4. A desktop reports the same release installed.",
+    "scope": "15 May, 14:00–14:30 UTC on desktop D15. Package F15, release 7.4 for the stable desktop channel, installer instance P15 and cache C15.",
+    "steps": [
+      {"q":"Q7","answer":"yes","from":0,"evidence":"Snapshot S15 records package F15 in D15's update staging area at 14:04."},
+      {"q":"Q86","answer":"yes","from":1,"evidence":"The sealed D15 snapshot and volume map validate the retained F15 bytes and capture time."},
+      {"q":"Q184","answer":"no","from":2,"evidence":"F15 fails byte identity with the approved build. Its digest differs from the authenticated manifest for this exact channel, platform and release."},
+      {"q":"Q609","answer":"yes","from":3,"evidence":"Comparison C15-R preserves both digests and the manifest version. Only the approved-build match is refuted."},
+      {"q":"Q2","answer":"yes","from":2,"evidence":"D15 audit record E15 shows P15 starting at 14:06."},
+      {"q":"Q156","answer":"yes","from":5,"evidence":"The authenticated D15 process journal confirms E15 is a running installer instance, distinct from the queue request."},
+      {"q":"Q214","answer":"yes","from":6,"evidence":"P15 performed an install transaction. Its receipt I15 records a committed change, excluding a download-only or preview run."},
+      {"q":"Q268","answer":"yes","from":7,"evidence":"Inventory V15 binds D15 and P15 to I15 in the window, excludes a separate preview job and leaves other clients unassessed."},
+      {"q":"Q348","answer":"yes","from":8,"evidence":"Independent validated package journal J15 binds the committed I15 transaction to the F15 staged object and exact input digest."},
+      {"q":"Q426","answer":"unknown","from":9,"evidence":"The cache index identifies only version 7.4. It cannot distinguish delivery by C15 from a local replacement of the staged package."},
+      {"q":"Q597","answer":"yes","from":10,"evidence":"Report R15 retains C15-R, I15, J15, the D15 window and the open delivery-source and fleet questions."}
+    ],
+    "conclusion": "D15 installed bytes that differ from the approved release. Where they diverged and whether any supplier or other client was affected remain unknown.",
+    "gaps": [
+      {"after":3,"need":"Which installation or deployment used the mismatched artifact, even when the approved-build hypothesis fails?","why":"Q184 no leads only to Q609. The installation trace needed a sibling branch from Q86, with the artifact identity carried across manually."},
+      {"after":10,"need":"Do publisher, distributor, cache and client records identify the same package bytes, and which other clients used those bytes?","why":"A version label cannot locate the first verified divergence or identify all affected installations. The source-unknown route only preserves the gap."}
+    ]
+  },
+  {
+    "id": "16",
+    "title": "Suspected insider copying to removable media",
+    "trigger": "A policy alert flags bulk reads of restricted reports while a removable volume is connected.",
+    "scope": "16 May, 16:00–16:20 UTC on workstation W16. Process P16 under account A16, 240 source reports in set B16, removable volume V16 and sampled report F16.",
+    "steps": [
+      {"q":"Q102","answer":"yes","from":0,"evidence":"Validated file server receipts and independent W16 process records agree on P16's read transaction IDs for B16 in the window."},
+      {"q":"Q172","answer":"yes","from":1,"evidence":"P16 exceeded the declared 200 distinct full reads. All 240 reports had complete payload reads, excluding listings and duplicate opens."},
+      {"q":"Q305","answer":"yes","from":2,"evidence":"Validated endpoint receipts bind P16's F16 input to a completed V16 output under directional copy job J16. Both endpoints are in scope."},
+      {"q":"Q362","answer":"yes","from":3,"evidence":"The independently validated input and output receipts share the typed copy-job identifier J16 on W16 during this interval."},
+      {"q":"Q7","answer":"yes","from":4,"evidence":"Volume image M16 records a file at the reported F16 destination on V16 at 16:18."},
+      {"q":"Q86","answer":"yes","from":5,"evidence":"Collection receipt C16 verifies the image integrity, device serial and V16 mapping at capture."},
+      {"q":"Q184","answer":"yes","from":6,"evidence":"The V16 file matches the full source F16 digest and size, excluding a shortcut or a namesake with different bytes."},
+      {"q":"Q245","answer":"yes","from":7,"evidence":"Map S16 includes the V16 F16 object, excludes an internal volume by serial and leaves the other 239 destination files unverified."},
+      {"q":"Q346","answer":"yes","from":8,"evidence":"Independent validated W16 write audit W16-A ties the J16 completion to the V16 object version and digest preserved in M16."},
+      {"q":"Q417","answer":"yes","from":9,"evidence":"The completed write receipt identifies P16 as the writer of this version. A simultaneous indexing process recorded reads only."},
+      {"q":"Q581","answer":"yes","from":10,"evidence":"Verified V16 inventories show zero complete F16 matches at 15:59 and one at 16:18 using the same full-volume digest comparison."},
+      {"q":"Q588","answer":"yes","from":11,"evidence":"Finding R16 records one verified V16 copy with M16 and W16-A, plus the unassessed destinations, operator and authorization."}
+    ],
+    "conclusion": "P16 read 240 reports. One completed copy to V16 is supported. The remaining transfers, human operator, approval and intent are unresolved.",
+    "gaps": [
+      {"after":4,"need":"Which source objects have independently verified completed writes to this exact destination, and which are unmatched or unobservable?","why":"The dependency and shared identifier apply to one job. They cannot turn a count of reads into a count of copies."},
+      {"after":10,"need":"What evidence identifies the operator of this process, and which approval covers this specific transfer?","why":"Q417 can move only to a metric or retention. Attribution to P16 cannot establish a human actor or authorization. Business escalation should consume separately supported findings."}
+    ]
+  }
+]

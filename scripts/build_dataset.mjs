@@ -15,6 +15,8 @@ const pairs = [
   ['drafts/core/reviews/2026-10-16-contextual-routing/review.json', '/graphs/working/reviews/2026-10-16-contextual-routing/review.json'],
 ];
 for (const [folder, prefix] of [
+  ['examples/investigations/v3', '/investigations/v3'],
+  ['examples/investigations/v2', '/investigations/v2'],
   ['examples/investigations/v1', '/investigations/v1'],
   ['examples/layers', '/examples/layers'],
   ['core/v0.1.0-draft.1/examples', '/core/0.1.0-draft.1/examples'],
@@ -32,7 +34,7 @@ for (const [source, publicPath] of pairs.sort((a,b) => a[0].localeCompare(b[0], 
 const graph = JSON.parse(await readFile(path.join(root, 'drafts/core/tensor.core.graph.json')));
 const profiles = JSON.parse(await readFile(path.join(root, 'drafts/core/event-profiles/catalog.json')));
 const definitions = JSON.parse(await readFile(path.join(root, 'drafts/core/event-profiles/definitions.json')));
-const investigations = JSON.parse(await readFile(path.join(root, 'examples/investigations/v1/catalog.json')));
+const investigations = JSON.parse(await readFile(path.join(root, 'examples/investigations/v3/catalog.json')));
 const manifest = {
   format: 'tensor-current-dataset', manifestVersion: 1,
   id: `urn:tensor:dataset:sha256:${hash(JSON.stringify(files))}`,
@@ -43,7 +45,8 @@ const manifest = {
     referenceCases: investigations.scenarios.length },
   graphSchema: '/assets/data/core.schema.json',
   graph: '/graphs/working/tensor.core.graph.json', criteria: '/graphs/working/entry-evidence-criteria.json',
-  eventProfiles: '/graphs/working/event-profiles/catalog.json', referenceCases: '/investigations/v1/catalog.json',
+  eventProfiles: '/graphs/working/event-profiles/catalog.json', referenceCases: '/investigations/v3/catalog.json',
+  investigationCore: { ...investigations.core, questions: investigations.questions, routes: investigations.routes, publicPath: '/investigations/v3/' + investigations.core.artifact },
   reviewPackage: '/review/current/review-package.zip',
   scope: 'The same current public reference dataset for exploration, implementation and review. Case records and event profiles supply declared contexts; they are not audience-specific graph versions. Historical releases are archives.',
   files,

@@ -1,0 +1,22 @@
+{
+  "id": "W4",
+  "steps": [
+    {"q":"Q3","a":"yes","from":0,"deps":[],"claim":"South recorded sending the T4 read response to C8 during I6.","refs":["E1","E2","E6"],"why":"T4 identifies the 12:04:09 send for D to C8."},
+    {"q":"delivery","a":"unknown","from":1,"deps":[],"claim":"C8 received the full T4 response for D.","refs":["E1","E6"],"why":"Completion requires client receipt. E6 establishes only the send.","gap":"C8's receipt log is missing.","reopen":"A T4-specific client receipt or complete end-to-end trace establishing or excluding delivery."},
+    {"q":"Q6","a":"yes","from":0,"deps":[],"claim":"The S2 read service handled C4's request T1 during I6.","refs":["E1","E2","E3"],"why":"The 12:02:11 trace identifies operation A and the terminal failure."},
+    {"q":"relation","a":"no","from":3,"deps":[],"claim":"North's unavailability in I6 caused T1's failure.","refs":["E2","E3"],"why":"T1 terminated on a malformed date before pool selection, excluding dependence on North."},
+    {"q":"Q6","a":"yes","from":0,"deps":[],"claim":"The S2 read service handled C4's request T2 during I6.","refs":["E1","E2","E4"],"why":"The 12:03:00 trace identifies operation B and the failure."},
+    {"q":"relation","a":"yes","from":5,"deps":[],"claim":"North's unavailability in I6 caused T2's failure.","refs":["E2","E4"],"why":"The T2 trace specifies North's unavailability as the cause. The I6 incident record confirms that pool's outage at 12:03:00."},
+    {"q":"Q3","a":"yes","from":0,"deps":[],"claim":"The records show a South-to-C4 response on T3 during I6.","refs":["E1","E2","E5"],"why":"T3 records the South retry for C4 at 12:03:04."},
+    {"q":"delivery","a":"yes","from":7,"deps":[],"claim":"C4 received the complete operation B response on T3 during I6.","refs":["E1","E2","E4","E5"],"why":"T3 retains B from T2. C4 confirmed all bytes at 12:03:04, before North recovered at 12:06:00."},
+    {"q":"member","a":"unknown","from":0,"deps":[],"claim":"C4, a client with a failed read during I6, later completed operation A.","refs":["E1","E2","E3","E4","E5"],"why":"T1 failed. The only documented C4 completion is B, a different operation.","gap":"No follow-up disposition for A is supplied.","reopen":"A C4 receipt tied to A or a definitive terminal operation history excluding eventual completion."},
+    {"q":"member","a":"yes","from":0,"deps":[6,8],"claim":"C4 had both an outage-caused read failure and a completed read during I6.","refs":["E1","E2","E4","E5"],"why":"The same client had the North failure on T2 at 12:03:00 and confirmed full receipt on T3 at 12:03:04 within the outage."}
+  ],
+  "answers": [
+    {"a":"unknown","via":[2],"refs":["E1","E6"],"gap":"T4 lacks client receipt evidence."},
+    {"a":"no","via":[4,6],"refs":["E2","E3","E4"],"gap":""},
+    {"a":"yes","via":[8],"refs":["E1","E2","E4","E5"],"gap":""},
+    {"a":"unknown","via":[],"refs":["E1","E2","E3","E4","E5","E6"],"gap":"No complete failed-client and operation roster or follow-up for A. T4 is unresolved. The inventory question requires a bounded manifest and tests accounting completeness. No direct test establishes eventual completion of every failed client-operation pair."},
+    {"a":"yes","via":[10],"refs":["E1","E2","E4","E5"],"gap":""}
+  ]
+}

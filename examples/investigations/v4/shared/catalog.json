@@ -1,0 +1,2005 @@
+{
+  "status": "investigation draft",
+  "core": {
+    "id": "urn:orcira:core:investigation",
+    "version": "4.0.0-draft.1",
+    "artifact": "core.definition.json",
+    "sha256": "83184cf1fd024a765d9676be6209536044d520d7f0ae312ecb2227df5462af39"
+  },
+  "stats": {
+    "questions": 605,
+    "routes": 1894,
+    "primaryReach": 150,
+    "aliasedQuestions": 41,
+    "groups": 39,
+    "aliasedRoutes": 139,
+    "steps": 312,
+    "outcomes": {
+      "yes": 192,
+      "no": 31,
+      "unknown": 89
+    },
+    "selections": 292,
+    "parallel": 57,
+    "joins": 48,
+    "usedQuestions": 119,
+    "usedRoutes": 204,
+    "sharedQuestions": 72,
+    "sharedRoutes": 43,
+    "gapChecks": 46,
+    "previous": {
+      "partial": 12,
+      "open": 14,
+      "covered": 20
+    },
+    "outcomeControls": 294
+  },
+  "scenarios": [
+    {
+      "id": "01",
+      "title": "Suspicious attachment and a process launch",
+      "record": "01.record.json",
+      "sha256": "d025ab372fdd5695e68d2a8f34d546d1cac813bb1eece01c53dcf36423d602dc",
+      "start": "Q5",
+      "assessments": 26,
+      "outcomes": {
+        "yes": 18,
+        "no": 2,
+        "unknown": 6
+      },
+      "parallel": 6,
+      "joins": 3,
+      "gaps": 3,
+      "tests": {
+        "id": "01",
+        "historical": "pass",
+        "current": "pass",
+        "composition": "pass",
+        "roots": 1,
+        "steps": 26,
+        "entries": 131,
+        "omittedLead": "rejected",
+        "invalidEdge": "rejected",
+        "routes": "pass",
+        "handoff": "pass",
+        "unknown": 6
+      }
+    },
+    {
+      "id": "02",
+      "title": "Reported email link with uncertain interaction",
+      "record": "02.record.json",
+      "sha256": "63329a0a23d8fbdebf1eb7476da425182ae72d50fde2a0496a132f8eb2db1ee5",
+      "start": "Q5",
+      "assessments": 14,
+      "outcomes": {
+        "yes": 7,
+        "unknown": 5,
+        "no": 2
+      },
+      "parallel": 2,
+      "joins": 2,
+      "gaps": 3,
+      "tests": {
+        "id": "02",
+        "historical": "pass",
+        "current": "pass",
+        "composition": "pass",
+        "roots": 1,
+        "steps": 14,
+        "entries": 71,
+        "omittedLead": "rejected",
+        "invalidEdge": "rejected",
+        "routes": "pass",
+        "handoff": "pass",
+        "unknown": 5
+      }
+    },
+    {
+      "id": "03",
+      "title": "Disputed payment request from a familiar mailbox",
+      "record": "03.record.json",
+      "sha256": "e747ec3e9e1946929260250fcac580f0800d64531816c772e6053f507ba35e0d",
+      "start": "Q5",
+      "assessments": 18,
+      "outcomes": {
+        "yes": 8,
+        "unknown": 10
+      },
+      "parallel": 2,
+      "joins": 7,
+      "gaps": 3,
+      "tests": {
+        "id": "03",
+        "historical": "pass",
+        "current": "pass",
+        "composition": "pass",
+        "roots": 1,
+        "steps": 18,
+        "entries": 91,
+        "omittedLead": "rejected",
+        "invalidEdge": "rejected",
+        "routes": "pass",
+        "handoff": "pass",
+        "unknown": 10
+      }
+    },
+    {
+      "id": "04",
+      "title": "New forwarding rule with a delivery gap",
+      "record": "04.record.json",
+      "sha256": "832199bab7d522a167b51fd2a9afe91685a85c46c94a9c1e1db5bd2d538504d5",
+      "start": "Q1",
+      "assessments": 12,
+      "outcomes": {
+        "yes": 6,
+        "unknown": 5,
+        "no": 1
+      },
+      "parallel": 2,
+      "joins": 1,
+      "gaps": 3,
+      "tests": {
+        "id": "04",
+        "historical": "pass",
+        "current": "pass",
+        "composition": "pass",
+        "roots": 1,
+        "steps": 12,
+        "entries": 61,
+        "omittedLead": "rejected",
+        "invalidEdge": "rejected",
+        "routes": "pass",
+        "handoff": "pass",
+        "unknown": 5
+      }
+    },
+    {
+      "id": "05",
+      "title": "Disputed successful sign-in",
+      "record": "05.record.json",
+      "sha256": "7a74a070d47e420d25be08a721e2dc59d1d844415136d76d88a0d638c2e79bc3",
+      "start": "Q1",
+      "assessments": 13,
+      "outcomes": {
+        "yes": 10,
+        "unknown": 3
+      },
+      "parallel": 2,
+      "joins": 2,
+      "gaps": 2,
+      "tests": {
+        "id": "05",
+        "historical": "pass",
+        "current": "pass",
+        "composition": "pass",
+        "roots": 1,
+        "steps": 13,
+        "entries": 66,
+        "omittedLead": "rejected",
+        "invalidEdge": "rejected",
+        "routes": "pass",
+        "handoff": "pass",
+        "unknown": 3
+      }
+    },
+    {
+      "id": "06",
+      "title": "Repeated rejected prompts",
+      "record": "06.record.json",
+      "sha256": "1ad4667ca74c72e107a6ca247e1d69f860c02db2fce36b54a1f73b1adbb44ee1",
+      "start": "Q1",
+      "assessments": 13,
+      "outcomes": {
+        "yes": 9,
+        "no": 3,
+        "unknown": 1
+      },
+      "parallel": 2,
+      "joins": 0,
+      "gaps": 2,
+      "tests": {
+        "id": "06",
+        "historical": "pass",
+        "current": "pass",
+        "composition": "pass",
+        "roots": 1,
+        "steps": 13,
+        "entries": 66,
+        "omittedLead": "rejected",
+        "invalidEdge": "rejected",
+        "routes": "pass",
+        "handoff": "pass",
+        "unknown": 1
+      }
+    },
+    {
+      "id": "07",
+      "title": "Unexpected privileged role grant",
+      "record": "07.record.json",
+      "sha256": "60329b09ea79c7e5c521098515106e3b85c0bb27bc7051933f88ab29c59bb297",
+      "start": "Q1",
+      "assessments": 18,
+      "outcomes": {
+        "yes": 11,
+        "no": 2,
+        "unknown": 5
+      },
+      "parallel": 2,
+      "joins": 4,
+      "gaps": 2,
+      "tests": {
+        "id": "07",
+        "historical": "pass",
+        "current": "pass",
+        "composition": "pass",
+        "roots": 1,
+        "steps": 18,
+        "entries": 91,
+        "omittedLead": "rejected",
+        "invalidEdge": "rejected",
+        "routes": "pass",
+        "handoff": "pass",
+        "unknown": 5
+      }
+    },
+    {
+      "id": "08",
+      "title": "Activity under a dormant contractor account",
+      "record": "08.record.json",
+      "sha256": "e66fc185cccb74bda8d9a8bd7708fbd75432ca16f3fbc7f318a0d803b52679d1",
+      "start": "Q1",
+      "assessments": 17,
+      "outcomes": {
+        "no": 4,
+        "yes": 7,
+        "unknown": 6
+      },
+      "parallel": 3,
+      "joins": 5,
+      "gaps": 3,
+      "tests": {
+        "id": "08",
+        "historical": "pass",
+        "current": "pass",
+        "composition": "pass",
+        "roots": 1,
+        "steps": 17,
+        "entries": 86,
+        "omittedLead": "rejected",
+        "invalidEdge": "rejected",
+        "routes": "pass",
+        "handoff": "pass",
+        "unknown": 6
+      }
+    },
+    {
+      "id": "09",
+      "title": "Public storage setting and possible access",
+      "record": "09.record.json",
+      "sha256": "348959e03b881a006f8b43d62ebee9ab9ca32a62b0c2826cdb8fb3003513f013",
+      "start": "Q4",
+      "assessments": 12,
+      "outcomes": {
+        "yes": 9,
+        "no": 1,
+        "unknown": 2
+      },
+      "parallel": 1,
+      "joins": 0,
+      "gaps": 1,
+      "tests": {
+        "id": "09",
+        "historical": "pass",
+        "current": "pass",
+        "composition": "pass",
+        "roots": 1,
+        "steps": 12,
+        "entries": 61,
+        "omittedLead": "rejected",
+        "invalidEdge": "rejected",
+        "routes": "pass",
+        "handoff": "pass",
+        "unknown": 2
+      }
+    },
+    {
+      "id": "10",
+      "title": "Workload read and suspected external delivery",
+      "record": "10.record.json",
+      "sha256": "377dde867e1b378fa8e3b719f1ed9af8b530b18798e93d454efe6895cfa6585c",
+      "start": "Q1",
+      "assessments": 15,
+      "outcomes": {
+        "yes": 8,
+        "no": 2,
+        "unknown": 5
+      },
+      "parallel": 4,
+      "joins": 2,
+      "gaps": 2,
+      "tests": {
+        "id": "10",
+        "historical": "pass",
+        "current": "pass",
+        "composition": "pass",
+        "roots": 1,
+        "steps": 15,
+        "entries": 76,
+        "omittedLead": "rejected",
+        "invalidEdge": "rejected",
+        "routes": "pass",
+        "handoff": "pass",
+        "unknown": 5
+      }
+    },
+    {
+      "id": "11",
+      "title": "Unexpected app consent and later use",
+      "record": "11.record.json",
+      "sha256": "a98e99b256fe655e7a7ade04066f54d1d7db9b87d5b9d265e7a8533f683e4252",
+      "start": "Q4",
+      "assessments": 14,
+      "outcomes": {
+        "yes": 11,
+        "unknown": 3
+      },
+      "parallel": 4,
+      "joins": 0,
+      "gaps": 1,
+      "tests": {
+        "id": "11",
+        "historical": "pass",
+        "current": "pass",
+        "composition": "pass",
+        "roots": 1,
+        "steps": 14,
+        "entries": 71,
+        "omittedLead": "rejected",
+        "invalidEdge": "rejected",
+        "routes": "pass",
+        "handoff": "pass",
+        "unknown": 3
+      }
+    },
+    {
+      "id": "12",
+      "title": "Reported cloud configuration change rejected",
+      "record": "12.record.json",
+      "sha256": "fe3ab9c51ff9008c1ee5e83504964ed6816d821e3cbaa3c5fadb8b7366e91059",
+      "start": "Q4",
+      "assessments": 8,
+      "outcomes": {
+        "no": 3,
+        "yes": 4,
+        "unknown": 1
+      },
+      "parallel": 2,
+      "joins": 0,
+      "gaps": 1,
+      "tests": {
+        "id": "12",
+        "historical": "pass",
+        "current": "pass",
+        "composition": "pass",
+        "roots": 1,
+        "steps": 8,
+        "entries": 41,
+        "omittedLead": "rejected",
+        "invalidEdge": "rejected",
+        "routes": "pass",
+        "handoff": "pass",
+        "unknown": 1
+      }
+    },
+    {
+      "id": "13",
+      "title": "Suspected ransomware and a file service outage",
+      "record": "13.record.json",
+      "sha256": "f129dd157fa97d7afc557234de46530be4793f232e0fd5ab5acc0d6e3a82e9a5",
+      "start": "Q2",
+      "assessments": 14,
+      "outcomes": {
+        "yes": 9,
+        "no": 1,
+        "unknown": 4
+      },
+      "parallel": 2,
+      "joins": 3,
+      "gaps": 2,
+      "tests": {
+        "id": "13",
+        "historical": "pass",
+        "current": "pass",
+        "composition": "pass",
+        "roots": 1,
+        "steps": 14,
+        "entries": 71,
+        "omittedLead": "rejected",
+        "invalidEdge": "rejected",
+        "routes": "pass",
+        "handoff": "pass",
+        "unknown": 4
+      }
+    },
+    {
+      "id": "14",
+      "title": "Device alert with uncertain execution",
+      "record": "14.record.json",
+      "sha256": "b7698f165d2da6589a15babd564847029dbfb9dedb88bcc848f1010281fa3048",
+      "start": "Q7",
+      "assessments": 13,
+      "outcomes": {
+        "yes": 7,
+        "no": 3,
+        "unknown": 3
+      },
+      "parallel": 2,
+      "joins": 1,
+      "gaps": 2,
+      "tests": {
+        "id": "14",
+        "historical": "pass",
+        "current": "pass",
+        "composition": "pass",
+        "roots": 1,
+        "steps": 13,
+        "entries": 66,
+        "omittedLead": "rejected",
+        "invalidEdge": "rejected",
+        "routes": "pass",
+        "handoff": "pass",
+        "unknown": 3
+      }
+    },
+    {
+      "id": "15",
+      "title": "An update differs from the approved release",
+      "record": "15.record.json",
+      "sha256": "fb8be178e1858de8f3a1266407fce0fde7b961fdd326d1a9ecd8af6ff394fc0c",
+      "start": "Q7",
+      "assessments": 17,
+      "outcomes": {
+        "yes": 11,
+        "no": 1,
+        "unknown": 5
+      },
+      "parallel": 3,
+      "joins": 4,
+      "gaps": 2,
+      "tests": {
+        "id": "15",
+        "historical": "pass",
+        "current": "pass",
+        "composition": "pass",
+        "roots": 1,
+        "steps": 17,
+        "entries": 86,
+        "omittedLead": "rejected",
+        "invalidEdge": "rejected",
+        "routes": "pass",
+        "handoff": "pass",
+        "unknown": 5
+      }
+    },
+    {
+      "id": "16",
+      "title": "Suspected insider copying to removable media",
+      "record": "16.record.json",
+      "sha256": "8f84dc534fcffb82a4965063afd872aa8de9380dd580c23779e9262f651e8f5b",
+      "start": "Q2",
+      "assessments": 18,
+      "outcomes": {
+        "yes": 15,
+        "unknown": 3
+      },
+      "parallel": 2,
+      "joins": 2,
+      "gaps": 2,
+      "tests": {
+        "id": "16",
+        "historical": "pass",
+        "current": "pass",
+        "composition": "pass",
+        "roots": 1,
+        "steps": 18,
+        "entries": 91,
+        "omittedLead": "rejected",
+        "invalidEdge": "rejected",
+        "routes": "pass",
+        "handoff": "pass",
+        "unknown": 3
+      }
+    },
+    {
+      "id": "17",
+      "title": "Reported compromise of a public records portal",
+      "record": "17.record.json",
+      "sha256": "a08b9642a436fc41bc7c90ba94f718113cddc0834fed89b2af32519b8239cd84",
+      "start": "Q6",
+      "assessments": 14,
+      "outcomes": {
+        "yes": 10,
+        "unknown": 4
+      },
+      "parallel": 5,
+      "joins": 0,
+      "gaps": 3,
+      "tests": {
+        "id": "17",
+        "historical": "pass",
+        "current": "pass",
+        "composition": "pass",
+        "roots": 1,
+        "steps": 14,
+        "entries": 71,
+        "omittedLead": "rejected",
+        "invalidEdge": "rejected",
+        "routes": "pass",
+        "handoff": "pass",
+        "unknown": 4
+      }
+    },
+    {
+      "id": "18",
+      "title": "Service slowdown during a public launch",
+      "record": "18.record.json",
+      "sha256": "811d830247196605914449646b724f5066b3baadb694a5862d594b8b41f2ee7f",
+      "start": "Q6",
+      "assessments": 15,
+      "outcomes": {
+        "yes": 10,
+        "unknown": 5
+      },
+      "parallel": 2,
+      "joins": 4,
+      "gaps": 3,
+      "tests": {
+        "id": "18",
+        "historical": "pass",
+        "current": "pass",
+        "composition": "pass",
+        "roots": 1,
+        "steps": 15,
+        "entries": 76,
+        "omittedLead": "rejected",
+        "invalidEdge": "rejected",
+        "routes": "pass",
+        "handoff": "pass",
+        "unknown": 5
+      }
+    },
+    {
+      "id": "19",
+      "title": "Unusual outbound connections from a managed laptop",
+      "record": "19.record.json",
+      "sha256": "36d671e76467793135c0ab12baa1627035c1f652d43b388ad7c1005b15bc0fd0",
+      "start": "Q3",
+      "assessments": 20,
+      "outcomes": {
+        "no": 4,
+        "yes": 11,
+        "unknown": 5
+      },
+      "parallel": 4,
+      "joins": 3,
+      "gaps": 3,
+      "tests": {
+        "id": "19",
+        "historical": "pass",
+        "current": "pass",
+        "composition": "pass",
+        "roots": 1,
+        "steps": 20,
+        "entries": 101,
+        "omittedLead": "rejected",
+        "invalidEdge": "rejected",
+        "routes": "pass",
+        "handoff": "pass",
+        "unknown": 5
+      }
+    },
+    {
+      "id": "20",
+      "title": "Third-party remote support outside the booked window",
+      "record": "20.record.json",
+      "sha256": "5cc86a0cb22b7a3e2ad09deea91158c1eca13f11166afbeda6471904275bf4b2",
+      "start": "Q3",
+      "assessments": 21,
+      "outcomes": {
+        "yes": 11,
+        "no": 2,
+        "unknown": 8
+      },
+      "parallel": 5,
+      "joins": 5,
+      "gaps": 3,
+      "tests": {
+        "id": "20",
+        "historical": "pass",
+        "current": "pass",
+        "composition": "pass",
+        "roots": 1,
+        "steps": 21,
+        "entries": 106,
+        "omittedLead": "rejected",
+        "invalidEdge": "rejected",
+        "routes": "pass",
+        "handoff": "pass",
+        "unknown": 8
+      }
+    }
+  ],
+  "reused": {
+    "questions": {
+      "Q5": [
+        "01",
+        "02",
+        "03",
+        "04"
+      ],
+      "Q154": [
+        "01",
+        "02",
+        "03"
+      ],
+      "Q161": [
+        "01",
+        "02",
+        "03"
+      ],
+      "Q299": [
+        "01",
+        "02",
+        "03"
+      ],
+      "Q323": [
+        "01",
+        "02",
+        "03"
+      ],
+      "Q7": [
+        "01",
+        "14",
+        "15",
+        "16"
+      ],
+      "Q86": [
+        "01",
+        "14",
+        "15",
+        "16"
+      ],
+      "Q2": [
+        "01",
+        "13",
+        "14",
+        "15",
+        "16",
+        "19"
+      ],
+      "Q156": [
+        "01",
+        "13",
+        "15",
+        "19"
+      ],
+      "Q214": [
+        "01",
+        "13",
+        "15",
+        "19"
+      ],
+      "Q268": [
+        "01",
+        "13",
+        "15"
+      ],
+      "Q348": [
+        "01",
+        "13",
+        "15"
+      ],
+      "Q3": [
+        "01",
+        "10",
+        "19",
+        "20"
+      ],
+      "Q591": [
+        "01",
+        "19"
+      ],
+      "Q10": [
+        "01",
+        "19"
+      ],
+      "Q598": [
+        "01",
+        "10"
+      ],
+      "plan": [
+        "01",
+        "04",
+        "07",
+        "10",
+        "20"
+      ],
+      "use": [
+        "01",
+        "14",
+        "15"
+      ],
+      "inventory": [
+        "01",
+        "04",
+        "05",
+        "07",
+        "13",
+        "15",
+        "16",
+        "20"
+      ],
+      "operator": [
+        "01",
+        "16"
+      ],
+      "handoff": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "20"
+      ],
+      "Q1": [
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "10",
+        "11",
+        "17",
+        "20"
+      ],
+      "Q589": [
+        "02",
+        "06",
+        "08"
+      ],
+      "Q8": [
+        "02",
+        "06",
+        "08"
+      ],
+      "Q596": [
+        "02",
+        "06"
+      ],
+      "relation": [
+        "02",
+        "10",
+        "13",
+        "19"
+      ],
+      "Q155": [
+        "03",
+        "04",
+        "05",
+        "10",
+        "11",
+        "17",
+        "20"
+      ],
+      "controller": [
+        "03",
+        "04",
+        "05",
+        "08",
+        "10",
+        "17",
+        "20"
+      ],
+      "commit": [
+        "03",
+        "17",
+        "20"
+      ],
+      "difference": [
+        "03",
+        "15"
+      ],
+      "approval": [
+        "03",
+        "04",
+        "07",
+        "09",
+        "10",
+        "11",
+        "16",
+        "19",
+        "20"
+      ],
+      "delivery": [
+        "04",
+        "10",
+        "19"
+      ],
+      "received": [
+        "04",
+        "10",
+        "16"
+      ],
+      "Q233": [
+        "05",
+        "07",
+        "08"
+      ],
+      "Q253": [
+        "05",
+        "07",
+        "08"
+      ],
+      "Q379": [
+        "05",
+        "07",
+        "08"
+      ],
+      "Q425": [
+        "05",
+        "08"
+      ],
+      "Q492": [
+        "05",
+        "08"
+      ],
+      "Q558": [
+        "05",
+        "08"
+      ],
+      "session-action": [
+        "05",
+        "20"
+      ],
+      "assignment": [
+        "05",
+        "08"
+      ],
+      "Q6": [
+        "06",
+        "11",
+        "17",
+        "18"
+      ],
+      "Q85": [
+        "06",
+        "11",
+        "17",
+        "18"
+      ],
+      "coverage": [
+        "06",
+        "08",
+        "09",
+        "14"
+      ],
+      "Q4": [
+        "07",
+        "09",
+        "11",
+        "12"
+      ],
+      "Q153": [
+        "07",
+        "09",
+        "11"
+      ],
+      "Q223": [
+        "07",
+        "09",
+        "11"
+      ],
+      "Q606": [
+        "07",
+        "12"
+      ],
+      "effective": [
+        "07",
+        "09",
+        "12",
+        "17"
+      ],
+      "history": [
+        "07",
+        "08",
+        "20"
+      ],
+      "grant-used": [
+        "07",
+        "11"
+      ],
+      "reconciled": [
+        "08",
+        "14"
+      ],
+      "Q256": [
+        "09",
+        "11"
+      ],
+      "Q364": [
+        "09",
+        "11"
+      ],
+      "read": [
+        "09",
+        "10",
+        "11"
+      ],
+      "Q152": [
+        "10",
+        "20"
+      ],
+      "Q159": [
+        "10",
+        "20"
+      ],
+      "Q426": [
+        "13",
+        "15"
+      ],
+      "recovery": [
+        "13",
+        "18"
+      ],
+      "Q184": [
+        "14",
+        "15",
+        "16"
+      ],
+      "Q245": [
+        "14",
+        "16"
+      ],
+      "Q346": [
+        "14",
+        "16"
+      ],
+      "Q597": [
+        "14",
+        "15"
+      ],
+      "Q190": [
+        "17",
+        "18"
+      ],
+      "Q279": [
+        "17",
+        "18"
+      ],
+      "Q345": [
+        "17",
+        "18"
+      ],
+      "Q430": [
+        "17",
+        "18"
+      ],
+      "Q509": [
+        "17",
+        "18"
+      ],
+      "Q356": [
+        "19",
+        "20"
+      ],
+      "Q439": [
+        "19",
+        "20"
+      ],
+      "Q560": [
+        "19",
+        "20"
+      ],
+      "Q506": [
+        "19",
+        "20"
+      ]
+    },
+    "routes": {
+      "Q5-yes-Q154": [
+        "01",
+        "02",
+        "03"
+      ],
+      "Q154-yes-Q161": [
+        "01",
+        "02",
+        "03"
+      ],
+      "Q161-yes-Q299": [
+        "01",
+        "02",
+        "03"
+      ],
+      "Q299-yes-Q323": [
+        "01",
+        "02",
+        "03"
+      ],
+      "Q7-yes-Q86": [
+        "01",
+        "14",
+        "15",
+        "16"
+      ],
+      "Q2-yes-Q156": [
+        "01",
+        "13",
+        "15",
+        "19"
+      ],
+      "Q156-yes-Q214": [
+        "01",
+        "13",
+        "15",
+        "19"
+      ],
+      "Q214-yes-Q268": [
+        "01",
+        "13",
+        "15"
+      ],
+      "Q268-yes-Q348": [
+        "01",
+        "13",
+        "15"
+      ],
+      "Q3-no-Q591": [
+        "01",
+        "19"
+      ],
+      "Q3-no-Q10": [
+        "01",
+        "19"
+      ],
+      "Q1-no-Q589": [
+        "02",
+        "06",
+        "08"
+      ],
+      "Q1-no-Q8": [
+        "02",
+        "06",
+        "08"
+      ],
+      "Q8-unknown-Q596": [
+        "02",
+        "06"
+      ],
+      "Q1-yes-Q155": [
+        "03",
+        "04",
+        "05",
+        "10",
+        "11",
+        "17",
+        "20"
+      ],
+      "Q1-yes-controller": [
+        "03",
+        "04",
+        "05",
+        "10",
+        "17",
+        "20"
+      ],
+      "approval-no-plan": [
+        "04",
+        "07",
+        "10",
+        "20"
+      ],
+      "inventory-unknown-handoff": [
+        "04",
+        "15"
+      ],
+      "Q155-yes-session-action": [
+        "05",
+        "20"
+      ],
+      "Q155-yes-inventory": [
+        "05",
+        "20"
+      ],
+      "Q233-yes-Q253": [
+        "05",
+        "07",
+        "08"
+      ],
+      "Q253-yes-Q379": [
+        "05",
+        "07",
+        "08"
+      ],
+      "Q379-yes-Q425": [
+        "05",
+        "08"
+      ],
+      "Q6-yes-Q85": [
+        "06",
+        "11",
+        "17",
+        "18"
+      ],
+      "Q4-yes-Q153": [
+        "07",
+        "09",
+        "11"
+      ],
+      "Q4-yes-approval": [
+        "07",
+        "11"
+      ],
+      "Q153-yes-Q223": [
+        "07",
+        "09",
+        "11"
+      ],
+      "Q223-yes-Q256": [
+        "09",
+        "11"
+      ],
+      "Q256-yes-Q364": [
+        "09",
+        "11"
+      ],
+      "Q1-yes-read": [
+        "10",
+        "11"
+      ],
+      "Q3-yes-Q152": [
+        "10",
+        "20"
+      ],
+      "Q152-yes-Q159": [
+        "10",
+        "20"
+      ],
+      "relation-unknown-relation": [
+        "10",
+        "19"
+      ],
+      "relation-unknown-handoff": [
+        "10",
+        "19"
+      ],
+      "Q348-yes-Q426": [
+        "13",
+        "15"
+      ],
+      "Q86-yes-Q184": [
+        "14",
+        "15",
+        "16"
+      ],
+      "Q184-yes-Q245": [
+        "14",
+        "16"
+      ],
+      "Q245-yes-Q346": [
+        "14",
+        "16"
+      ],
+      "Q85-yes-Q190": [
+        "17",
+        "18"
+      ],
+      "Q190-yes-Q279": [
+        "17",
+        "18"
+      ],
+      "Q279-yes-Q345": [
+        "17",
+        "18"
+      ],
+      "Q345-yes-Q430": [
+        "17",
+        "18"
+      ],
+      "Q356-yes-Q439": [
+        "19",
+        "20"
+      ]
+    }
+  },
+  "checks": [
+    {
+      "case": "01",
+      "gap": 1,
+      "previous": "partial",
+      "question": "Which parts were present in this delivered message revision, and which recipients received each revision?",
+      "finding": "Retain each revision, recipient and part. Only B01 is evidenced.",
+      "steps": [
+        8,
+        21
+      ],
+      "outcomes": [
+        "yes",
+        "unknown"
+      ],
+      "checks": 6
+    },
+    {
+      "case": "01",
+      "gap": 2,
+      "previous": "partial",
+      "question": "For this exact file, was it previewed, opened or executed, on which system and by whom?",
+      "finding": "Separate execution from preview, open and human control.",
+      "steps": [
+        20,
+        22,
+        23,
+        24
+      ],
+      "outcomes": [
+        "yes",
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "checks": 12
+    },
+    {
+      "case": "01",
+      "gap": 3,
+      "previous": "open",
+      "question": "What observed behavior or independent assessment supports or contradicts harmfulness for this exact artifact?",
+      "finding": "Evaluate destructive modification against benign processing without inferring harm from execution.",
+      "steps": [
+        25
+      ],
+      "outcomes": [
+        "unknown"
+      ],
+      "checks": 3
+    },
+    {
+      "case": "02",
+      "gap": 1,
+      "previous": "partial",
+      "question": "Does the delivered link map to a specific request after accounting for any rewritten URL or redirect?",
+      "finding": "Map the delivered URL and any rewriting separately from the initiator.",
+      "steps": [
+        12
+      ],
+      "outcomes": [
+        "unknown"
+      ],
+      "checks": 3
+    },
+    {
+      "case": "02",
+      "gap": 2,
+      "previous": "covered",
+      "question": "Did a person interact with the link, did a service preview it, or is the initiator unresolved?",
+      "finding": "An automated preview remains possible.",
+      "steps": [
+        11
+      ],
+      "outcomes": [
+        "unknown"
+      ],
+      "checks": 3
+    },
+    {
+      "case": "02",
+      "gap": 3,
+      "previous": "open",
+      "question": "Was any information submitted during the interaction, independent of a subsequent sign-in?",
+      "finding": "Look for acceptance metadata independently of a sign-in. No contents are required.",
+      "steps": [
+        13
+      ],
+      "outcomes": [
+        "unknown"
+      ],
+      "checks": 3
+    },
+    {
+      "case": "03",
+      "gap": 1,
+      "previous": "partial",
+      "question": "What changed between the trusted instruction for INV03 and R03, and did an independently verified party confirm that exact change?",
+      "finding": "Compare exact instructions separately from trusted confirmation.",
+      "steps": [
+        9,
+        11
+      ],
+      "outcomes": [
+        "unknown",
+        "unknown"
+      ],
+      "checks": 6
+    },
+    {
+      "case": "03",
+      "gap": 2,
+      "previous": "open",
+      "question": "Does an authoritative approval record cover R03 for this invoice, beneficiary, amount and interval?",
+      "finding": "Bind the invoice revision, beneficiary, amount and register.",
+      "steps": [
+        12
+      ],
+      "outcomes": [
+        "unknown"
+      ],
+      "checks": 3
+    },
+    {
+      "case": "03",
+      "gap": 3,
+      "previous": "partial",
+      "question": "What does the payment record show for R03, including any separate change, release, settlement or reversal?",
+      "finding": "Record amendment, release, settlement, reversal and cancellation separately.",
+      "steps": [
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "outcomes": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "checks": 15
+    },
+    {
+      "case": "04",
+      "gap": 1,
+      "previous": "covered",
+      "question": "Was this rule revision active for M04 at delivery, and did it actually match and cause the forwarding attempt?",
+      "finding": "Distinguish creating a rule from applying it to a message.",
+      "steps": [
+        9
+      ],
+      "outcomes": [
+        "unknown"
+      ],
+      "checks": 3
+    },
+    {
+      "case": "04",
+      "gap": 2,
+      "previous": "open",
+      "question": "Which other messages matched R04 while it was active, and what evidence covers each destination?",
+      "finding": "Bound the message population by rule version and active period. Other recipients remain unverified.",
+      "steps": [
+        11
+      ],
+      "outcomes": [
+        "unknown"
+      ],
+      "checks": 3
+    },
+    {
+      "case": "04",
+      "gap": 3,
+      "previous": "covered",
+      "question": "Can an independent destination record or a later complete trace resolve receipt of this specific copy?",
+      "finding": "The queue record does not establish arrival.",
+      "steps": [
+        10
+      ],
+      "outcomes": [
+        "unknown"
+      ],
+      "checks": 3
+    },
+    {
+      "case": "05",
+      "gap": 1,
+      "previous": "partial",
+      "question": "Which application requests and changes belong to S05, including actions outside mail and object storage?",
+      "finding": "Retain the one linked operation and the gap in cross-service coverage.",
+      "steps": [
+        10,
+        11
+      ],
+      "outcomes": [
+        "yes",
+        "unknown"
+      ],
+      "checks": 6
+    },
+    {
+      "case": "05",
+      "gap": 2,
+      "previous": "open",
+      "question": "Can a disputed session be linked to known independent controller evidence or a documented delegation?",
+      "finding": "Delegation is distinct from control of a disputed session.",
+      "steps": [
+        9,
+        12
+      ],
+      "outcomes": [
+        "unknown",
+        "unknown"
+      ],
+      "checks": 6
+    },
+    {
+      "case": "06",
+      "gap": 1,
+      "previous": "covered",
+      "question": "Did any of the six requests or a separate request for this principal lead to a successful sign-in or session in the follow-up window?",
+      "finding": "Check a separate successful sign-in without inferring exclusion.",
+      "steps": [
+        3,
+        8,
+        9
+      ],
+      "outcomes": [
+        "yes",
+        "no",
+        "no"
+      ],
+      "checks": 9
+    },
+    {
+      "case": "06",
+      "gap": 2,
+      "previous": "covered",
+      "question": "Which segment lacks coverage, and what independent evidence could resolve it?",
+      "finding": "Expose the missing interval and lack of an independent record.",
+      "steps": [
+        10,
+        12
+      ],
+      "outcomes": [
+        "unknown",
+        "no"
+      ],
+      "checks": 6
+    },
+    {
+      "case": "07",
+      "gap": 1,
+      "previous": "partial",
+      "question": "When did the grantee gain effective permissions, over which resources, and which subsequent actions used them?",
+      "finding": "Separate activation time, resource scope and actual exercise.",
+      "steps": [
+        13,
+        14,
+        15,
+        16
+      ],
+      "outcomes": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "checks": 12
+    },
+    {
+      "case": "07",
+      "gap": 2,
+      "previous": "open",
+      "question": "Can other relevant authorizations be examined separately from the cited ticket, while retaining the mismatch?",
+      "finding": "Preserve the ticket mismatch while checking the exception register separately.",
+      "steps": [
+        11,
+        17
+      ],
+      "outcomes": [
+        "no",
+        "unknown"
+      ],
+      "checks": 6
+    },
+    {
+      "case": "08",
+      "gap": 1,
+      "previous": "partial",
+      "question": "Who controlled S08, and was C08 still assigned to this contractor at that time?",
+      "finding": "Conflicting contract assertions cannot establish assignment or human control.",
+      "steps": [
+        10,
+        12,
+        13
+      ],
+      "outcomes": [
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "checks": 9
+    },
+    {
+      "case": "08",
+      "gap": 2,
+      "previous": "open",
+      "question": "Did reliable coverage establish prior inactivity, and did the assignment or entitlement change before this sign-in?",
+      "finding": "Use a distinct 90-day lookback for sign-ins and assignment changes.",
+      "steps": [
+        14,
+        15,
+        16
+      ],
+      "outcomes": [
+        "no",
+        "unknown",
+        "unknown"
+      ],
+      "checks": 9
+    },
+    {
+      "case": "08",
+      "gap": 3,
+      "previous": "covered",
+      "question": "What changed in the number and scope of reports read, independently of the proposed device?",
+      "finding": "A rejected device leaves the report comparison available.",
+      "steps": [
+        8,
+        11
+      ],
+      "outcomes": [
+        "no",
+        "unknown"
+      ],
+      "checks": 6
+    },
+    {
+      "case": "09",
+      "gap": 1,
+      "previous": "covered",
+      "question": "Can the existing object-read check start from effective access or a storage record without a sign-in?",
+      "finding": "Check actual anonymous access from the effective setting without a principal event.",
+      "steps": [
+        9,
+        10
+      ],
+      "outcomes": [
+        "yes",
+        "unknown"
+      ],
+      "checks": 6
+    },
+    {
+      "case": "10",
+      "gap": 1,
+      "previous": "covered",
+      "question": "Can the analyst check for delivery of the specific content directly from a completed read, even with no flow or approval record?",
+      "finding": "Check receipt independently of the network observation.",
+      "steps": [
+        4,
+        12
+      ],
+      "outcomes": [
+        "yes",
+        "unknown"
+      ],
+      "checks": 6
+    },
+    {
+      "case": "10",
+      "gap": 2,
+      "previous": "open",
+      "question": "Which workload produced this connection, and which content, if any, can be tied to it?",
+      "finding": "Separately test job ownership and content attribution for the same flow.",
+      "steps": [
+        13,
+        14
+      ],
+      "outcomes": [
+        "unknown",
+        "unknown"
+      ],
+      "checks": 6
+    },
+    {
+      "case": "11",
+      "gap": 1,
+      "previous": "covered",
+      "question": "Which effective grant, if any, did the authorization decision for this request actually use?",
+      "finding": "An authorized operation does not distinguish two eligible grants.",
+      "steps": [
+        13
+      ],
+      "outcomes": [
+        "unknown"
+      ],
+      "checks": 3
+    },
+    {
+      "case": "12",
+      "gap": 1,
+      "previous": "covered",
+      "question": "Can an analyst branch from a refuted change to an independent check of the effective setting at the reported time?",
+      "finding": "Keep a rejected write distinct from the later state.",
+      "steps": [
+        5,
+        7
+      ],
+      "outcomes": [
+        "no",
+        "unknown"
+      ],
+      "checks": 6
+    },
+    {
+      "case": "13",
+      "gap": 1,
+      "previous": "covered",
+      "question": "Can a measured effect be assessed when a proposed source is rejected or unresolved? Connect the source decision to an impact branch.",
+      "finding": "Measure availability after the named source was ruled out.",
+      "steps": [
+        6,
+        8
+      ],
+      "outcomes": [
+        "no",
+        "yes"
+      ],
+      "checks": 6
+    },
+    {
+      "case": "13",
+      "gap": 2,
+      "previous": "open",
+      "question": "Which failed reads correspond to changed versions, and are those versions readable from a known good recovery copy?",
+      "finding": "Keep the 92 failed reads distinct from version attribution and recovery verification.",
+      "steps": [
+        11,
+        12,
+        13
+      ],
+      "outcomes": [
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "checks": 9
+    },
+    {
+      "case": "14",
+      "gap": 1,
+      "previous": "covered",
+      "question": "Did the requested file version actually start, was it blocked before start, or is the outcome unobserved?",
+      "finding": "A launch request and incomplete recorder cannot prove a start.",
+      "steps": [
+        10
+      ],
+      "outcomes": [
+        "unknown"
+      ],
+      "checks": 3
+    },
+    {
+      "case": "14",
+      "gap": 2,
+      "previous": "open",
+      "question": "Join the failed exclusion with the independent-source result and retain one open execution finding.",
+      "finding": "Join the failed exclusion and duplicate feed while retaining a single origin.",
+      "steps": [
+        7,
+        8,
+        11,
+        12
+      ],
+      "outcomes": [
+        "no",
+        "unknown",
+        "no",
+        "unknown"
+      ],
+      "checks": 12
+    },
+    {
+      "case": "15",
+      "gap": 1,
+      "previous": "covered",
+      "question": "Which installation or deployment used the mismatched artifact, even when the approved-build hypothesis fails?",
+      "finding": "A mismatch can lead to a verified installation.",
+      "steps": [
+        3,
+        12
+      ],
+      "outcomes": [
+        "no",
+        "yes"
+      ],
+      "checks": 6
+    },
+    {
+      "case": "15",
+      "gap": 2,
+      "previous": "open",
+      "question": "Do publisher, distributor, cache and client records identify the same package bytes, and which other clients used those bytes?",
+      "finding": "Test each custody boundary and enumerate clients without inferring fleet-wide exposure.",
+      "steps": [
+        13,
+        14,
+        15,
+        16
+      ],
+      "outcomes": [
+        "unknown",
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "checks": 12
+    },
+    {
+      "case": "16",
+      "gap": 1,
+      "previous": "partial",
+      "question": "Which source objects have independently verified completed writes to this exact destination, and which are unmatched or unobservable?",
+      "finding": "One verified write and 239 unknown destinations account for all 240 source slots.",
+      "steps": [
+        14,
+        16
+      ],
+      "outcomes": [
+        "yes",
+        "unknown"
+      ],
+      "checks": 6
+    },
+    {
+      "case": "16",
+      "gap": 2,
+      "previous": "partial",
+      "question": "What evidence identifies the operator of this process, and which approval covers this specific transfer?",
+      "finding": "Verify authorization and operator separately from process identity.",
+      "steps": [
+        15,
+        17
+      ],
+      "outcomes": [
+        "unknown",
+        "unknown"
+      ],
+      "checks": 6
+    },
+    {
+      "case": "17",
+      "gap": 1,
+      "previous": "covered",
+      "question": "Did this accepted operation commit, fail, or roll back on the named object?",
+      "finding": "Independent evidence establishes the committed change.",
+      "steps": [
+        11
+      ],
+      "outcomes": [
+        "yes"
+      ],
+      "checks": 3
+    },
+    {
+      "case": "17",
+      "gap": 2,
+      "previous": "covered",
+      "question": "Allow an independent effect assessment when the client device is unknown.",
+      "finding": "A missing device identity leaves service comparison available.",
+      "steps": [
+        6,
+        13
+      ],
+      "outcomes": [
+        "unknown",
+        "unknown"
+      ],
+      "checks": 6
+    },
+    {
+      "case": "17",
+      "gap": 3,
+      "previous": "covered",
+      "question": "Was E17 entitled to edit D17 at that time under the effective access rules?",
+      "finding": "Check historical entitlement independently of the edit.",
+      "steps": [
+        12
+      ],
+      "outcomes": [
+        "unknown"
+      ],
+      "checks": 3
+    },
+    {
+      "case": "18",
+      "gap": 1,
+      "previous": "covered",
+      "question": "Can an investigation start with a service, time window and affected request population, even without a request ID?",
+      "finding": "A population-level starting point works without a request identifier.",
+      "steps": [
+        9
+      ],
+      "outcomes": [
+        "yes"
+      ],
+      "checks": 3
+    },
+    {
+      "case": "18",
+      "gap": 2,
+      "previous": "open",
+      "question": "How did demand composition, completed checkouts and available capacity compare with equivalent launches?",
+      "finding": "Compare matched demand, completions and capacity independently.",
+      "steps": [
+        11,
+        12,
+        13
+      ],
+      "outcomes": [
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "checks": 9
+    },
+    {
+      "case": "18",
+      "gap": 3,
+      "previous": "partial",
+      "question": "When did timeout rates return to baseline and remain there over a declared follow-up interval?",
+      "finding": "The first stable period stays unresolved without follow-up samples.",
+      "steps": [
+        10,
+        14
+      ],
+      "outcomes": [
+        "unknown",
+        "unknown"
+      ],
+      "checks": 6
+    },
+    {
+      "case": "19",
+      "gap": 1,
+      "previous": "covered",
+      "question": "After independent validation, is the destination and activity covered by the specified sync approval register?",
+      "finding": "An independent connection can lead to approval review.",
+      "steps": [
+        4,
+        15
+      ],
+      "outcomes": [
+        "yes",
+        "unknown"
+      ],
+      "checks": 6
+    },
+    {
+      "case": "19",
+      "gap": 2,
+      "previous": "covered",
+      "question": "Can outbound volume be compared with the laptop baseline after rejecting one proposed source?",
+      "finding": "Assess volume even after rejecting the proposed owner.",
+      "steps": [
+        8,
+        16
+      ],
+      "outcomes": [
+        "no",
+        "unknown"
+      ],
+      "checks": 6
+    },
+    {
+      "case": "19",
+      "gap": 3,
+      "previous": "open",
+      "question": "Can a host file-read record link B19 to P19 and then to F19 within this interval?",
+      "finding": "Socket ownership is known. File input and transferred contents are not established.",
+      "steps": [
+        17,
+        18,
+        19
+      ],
+      "outcomes": [
+        "unknown",
+        "yes",
+        "unknown"
+      ],
+      "checks": 9
+    },
+    {
+      "case": "20",
+      "gap": 1,
+      "previous": "covered",
+      "question": "Did any separately authorized exception cover the exact supplier, system, operation and time?",
+      "finding": "Keep the expired booking and exception register separate.",
+      "steps": [
+        9,
+        14
+      ],
+      "outcomes": [
+        "no",
+        "unknown"
+      ],
+      "checks": 6
+    },
+    {
+      "case": "20",
+      "gap": 2,
+      "previous": "partial",
+      "question": "Which actions are tied to this support session, and which changed system state?",
+      "finding": "Track session operations independently of final changes.",
+      "steps": [
+        15,
+        16,
+        20
+      ],
+      "outcomes": [
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "checks": 9
+    },
+    {
+      "case": "20",
+      "gap": 3,
+      "previous": "open",
+      "question": "Did relevant configuration, account or file state change during S20, including changes later reversed?",
+      "finding": "Check intermediate configuration, account and file history for reversals.",
+      "steps": [
+        17,
+        18,
+        19
+      ],
+      "outcomes": [
+        "unknown",
+        "unknown",
+        "unknown"
+      ],
+      "checks": 9
+    }
+  ],
+  "correction": {
+    "before": {
+      "yes": 1,
+      "no": 0,
+      "unknown": 239
+    },
+    "after": {
+      "yes": 2,
+      "no": 0,
+      "unknown": 238
+    },
+    "changed": [
+      "B16 ordinal 002"
+    ],
+    "affected": [
+      "assessment-16",
+      "decision-16",
+      "assessment-18",
+      "decision-18"
+    ],
+    "currentAfterCorrection": "indeterminate",
+    "currentAfterReview": "pass"
+  }
+}

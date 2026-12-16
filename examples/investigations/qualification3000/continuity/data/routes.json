@@ -1,0 +1,2254 @@
+{
+  "v11": {
+    "structure": {
+      "conditionalStarts": 245,
+      "contexts": 532,
+      "counts": {
+        "menu exactly matches guard": {
+          "passed": 1596,
+          "tested": 1596
+        },
+        "reject absent proof ID": {
+          "passed": 443,
+          "tested": 443
+        },
+        "reject alternate guard no": {
+          "passed": 1128,
+          "tested": 1128
+        },
+        "reject alternate guard unknown": {
+          "passed": 1125,
+          "tested": 1125
+        },
+        "reject alternate guard yes": {
+          "passed": 555,
+          "tested": 555
+        },
+        "reject changed discriminator exhibitId": {
+          "passed": 1404,
+          "tested": 1404
+        },
+        "reject changed discriminator key": {
+          "passed": 1404,
+          "tested": 1404
+        },
+        "reject changed discriminator namespace": {
+          "passed": 1404,
+          "tested": 1404
+        },
+        "reject changed discriminator resolved": {
+          "passed": 1404,
+          "tested": 1404
+        },
+        "reject changed event": {
+          "passed": 761,
+          "tested": 761
+        },
+        "reject changed eventId": {
+          "passed": 247,
+          "tested": 247
+        },
+        "reject changed interval": {
+          "passed": 768,
+          "tested": 768
+        },
+        "reject changed recordId": {
+          "passed": 247,
+          "tested": 247
+        },
+        "reject changed sourceFamily": {
+          "passed": 247,
+          "tested": 247
+        },
+        "reject missing independent match": {
+          "passed": 7,
+          "tested": 7
+        },
+        "reject missing link exhibit": {
+          "passed": 643,
+          "tested": 643
+        },
+        "reject missing origin accessContext": {
+          "passed": 24,
+          "tested": 24
+        },
+        "reject missing origin actionId": {
+          "passed": 6,
+          "tested": 6
+        },
+        "reject missing origin activity": {
+          "passed": 6,
+          "tested": 6
+        },
+        "reject missing origin activityId": {
+          "passed": 3,
+          "tested": 3
+        },
+        "reject missing origin afterId": {
+          "passed": 1,
+          "tested": 1
+        },
+        "reject missing origin alternativeId": {
+          "passed": 6,
+          "tested": 6
+        },
+        "reject missing origin analysisScope": {
+          "passed": 6,
+          "tested": 6
+        },
+        "reject missing origin applicationId": {
+          "passed": 152,
+          "tested": 152
+        },
+        "reject missing origin approvalSource": {
+          "passed": 4,
+          "tested": 4
+        },
+        "reject missing origin artifactId": {
+          "passed": 2,
+          "tested": 2
+        },
+        "reject missing origin artifactVersion": {
+          "passed": 6,
+          "tested": 6
+        },
+        "reject missing origin assertionId": {
+          "passed": 6,
+          "tested": 6
+        },
+        "reject missing origin assetId": {
+          "passed": 10,
+          "tested": 10
+        },
+        "reject missing origin assignmentKind": {
+          "passed": 2,
+          "tested": 2
+        },
+        "reject missing origin attachmentId": {
+          "passed": 7,
+          "tested": 7
+        },
+        "reject missing origin baselineId": {
+          "passed": 10,
+          "tested": 10
+        },
+        "reject missing origin beforeId": {
+          "passed": 1,
+          "tested": 1
+        },
+        "reject missing origin changeId": {
+          "passed": 14,
+          "tested": 14
+        },
+        "reject missing origin claimId": {
+          "passed": 3,
+          "tested": 3
+        },
+        "reject missing origin communicationId": {
+          "passed": 157,
+          "tested": 157
+        },
+        "reject missing origin contentId": {
+          "passed": 21,
+          "tested": 21
+        },
+        "reject missing origin countClaim": {
+          "passed": 20,
+          "tested": 20
+        },
+        "reject missing origin criterionId": {
+          "passed": 6,
+          "tested": 6
+        },
+        "reject missing origin cutoffId": {
+          "passed": 6,
+          "tested": 6
+        },
+        "reject missing origin derivedRecord": {
+          "passed": 6,
+          "tested": 6
+        },
+        "reject missing origin destinationEndpoint": {
+          "passed": 157,
+          "tested": 157
+        },
+        "reject missing origin destinationId": {
+          "passed": 29,
+          "tested": 29
+        },
+        "reject missing origin discriminator": {
+          "passed": 21,
+          "tested": 21
+        },
+        "reject missing origin disposition": {
+          "passed": 15,
+          "tested": 15
+        },
+        "reject missing origin entityKind": {
+          "passed": 13,
+          "tested": 13
+        },
+        "reject missing origin eventKind": {
+          "passed": 18,
+          "tested": 18
+        },
+        "reject missing origin evidenceSet": {
+          "passed": 3,
+          "tested": 3
+        },
+        "reject missing origin fieldId": {
+          "passed": 2,
+          "tested": 2
+        },
+        "reject missing origin fieldSet": {
+          "passed": 1,
+          "tested": 1
+        },
+        "reject missing origin fileId": {
+          "passed": 130,
+          "tested": 130
+        },
+        "reject missing origin fileVersion": {
+          "passed": 18,
+          "tested": 18
+        },
+        "reject missing origin fromParty": {
+          "passed": 4,
+          "tested": 4
+        },
+        "reject missing origin groupId": {
+          "passed": 3,
+          "tested": 3
+        },
+        "reject missing origin hostId": {
+          "passed": 184,
+          "tested": 184
+        },
+        "reject missing origin identityAction": {
+          "passed": 203,
+          "tested": 203
+        },
+        "reject missing origin identityRule": {
+          "passed": 29,
+          "tested": 29
+        },
+        "reject missing origin inclusionRule": {
+          "passed": 12,
+          "tested": 12
+        },
+        "reject missing origin instantId": {
+          "passed": 9,
+          "tested": 9
+        },
+        "reject missing origin instructionId": {
+          "passed": 3,
+          "tested": 3
+        },
+        "reject missing origin itemId": {
+          "passed": 2,
+          "tested": 2
+        },
+        "reject missing origin ledgerId": {
+          "passed": 6,
+          "tested": 6
+        },
+        "reject missing origin leftId": {
+          "passed": 32,
+          "tested": 32
+        },
+        "reject missing origin leftSetId": {
+          "passed": 1,
+          "tested": 1
+        },
+        "reject missing origin linkId": {
+          "passed": 3,
+          "tested": 3
+        },
+        "reject missing origin mailboxId": {
+          "passed": 160,
+          "tested": 160
+        },
+        "reject missing origin memberId": {
+          "passed": 3,
+          "tested": 3
+        },
+        "reject missing origin messageId": {
+          "passed": 166,
+          "tested": 166
+        },
+        "reject missing origin metricId": {
+          "passed": 10,
+          "tested": 10
+        },
+        "reject missing origin objectId": {
+          "passed": 27,
+          "tested": 27
+        },
+        "reject missing origin operation": {
+          "passed": 11,
+          "tested": 11
+        },
+        "reject missing origin operationId": {
+          "passed": 195,
+          "tested": 195
+        },
+        "reject missing origin operatorBasis": {
+          "passed": 8,
+          "tested": 8
+        },
+        "reject missing origin partId": {
+          "passed": 7,
+          "tested": 7
+        },
+        "reject missing origin partyId": {
+          "passed": 5,
+          "tested": 5
+        },
+        "reject missing origin populationId": {
+          "passed": 39,
+          "tested": 39
+        },
+        "reject missing origin principalId": {
+          "passed": 205,
+          "tested": 205
+        },
+        "reject missing origin processId": {
+          "passed": 195,
+          "tested": 195
+        },
+        "reject missing origin receiptId": {
+          "passed": 2,
+          "tested": 2
+        },
+        "reject missing origin registerId": {
+          "passed": 13,
+          "tested": 13
+        },
+        "reject missing origin relationKind": {
+          "passed": 21,
+          "tested": 21
+        },
+        "reject missing origin reportId": {
+          "passed": 5,
+          "tested": 5
+        },
+        "reject missing origin requestId": {
+          "passed": 155,
+          "tested": 155
+        },
+        "reject missing origin resourceId": {
+          "passed": 180,
+          "tested": 180
+        },
+        "reject missing origin revisionId": {
+          "passed": 27,
+          "tested": 27
+        },
+        "reject missing origin rightId": {
+          "passed": 32,
+          "tested": 32
+        },
+        "reject missing origin rightSetId": {
+          "passed": 1,
+          "tested": 1
+        },
+        "reject missing origin ruleRevision": {
+          "passed": 7,
+          "tested": 7
+        },
+        "reject missing origin scopeId": {
+          "passed": 21,
+          "tested": 21
+        },
+        "reject missing origin serviceId": {
+          "passed": 16,
+          "tested": 16
+        },
+        "reject missing origin sessionId": {
+          "passed": 13,
+          "tested": 13
+        },
+        "reject missing origin sourceEndpoint": {
+          "passed": 157,
+          "tested": 157
+        },
+        "reject missing origin sourceId": {
+          "passed": 20,
+          "tested": 20
+        },
+        "reject missing origin sourceRecord": {
+          "passed": 6,
+          "tested": 6
+        },
+        "reject missing origin stageId": {
+          "passed": 13,
+          "tested": 13
+        },
+        "reject missing origin stateId": {
+          "passed": 9,
+          "tested": 9
+        },
+        "reject missing origin subject": {
+          "passed": 1404,
+          "tested": 1404
+        },
+        "reject missing origin systemId": {
+          "passed": 159,
+          "tested": 159
+        },
+        "reject missing origin tenantId": {
+          "passed": 169,
+          "tested": 169
+        },
+        "reject missing origin toParty": {
+          "passed": 4,
+          "tested": 4
+        },
+        "reject missing origin totalId": {
+          "passed": 6,
+          "tested": 6
+        },
+        "reject missing origin transactionId": {
+          "passed": 13,
+          "tested": 13
+        },
+        "reject missing origin transferId": {
+          "passed": 20,
+          "tested": 20
+        },
+        "reject missing origin unitId": {
+          "passed": 6,
+          "tested": 6
+        },
+        "reject missing origin versionId": {
+          "passed": 5,
+          "tested": 5
+        },
+        "reject missing origin viewId": {
+          "passed": 2,
+          "tested": 2
+        },
+        "reject missing proof": {
+          "passed": 443,
+          "tested": 443
+        },
+        "reject missing target accessContext": {
+          "passed": 16,
+          "tested": 16
+        },
+        "reject missing target actionId": {
+          "passed": 2,
+          "tested": 2
+        },
+        "reject missing target activity": {
+          "passed": 18,
+          "tested": 18
+        },
+        "reject missing target activityId": {
+          "passed": 11,
+          "tested": 11
+        },
+        "reject missing target afterId": {
+          "passed": 4,
+          "tested": 4
+        },
+        "reject missing target alternative": {
+          "passed": 5,
+          "tested": 5
+        },
+        "reject missing target alternativeId": {
+          "passed": 4,
+          "tested": 4
+        },
+        "reject missing target analysisScope": {
+          "passed": 4,
+          "tested": 4
+        },
+        "reject missing target applicationId": {
+          "passed": 124,
+          "tested": 124
+        },
+        "reject missing target approvalSource": {
+          "passed": 16,
+          "tested": 16
+        },
+        "reject missing target artifactId": {
+          "passed": 3,
+          "tested": 3
+        },
+        "reject missing target artifactVersion": {
+          "passed": 8,
+          "tested": 8
+        },
+        "reject missing target assertionId": {
+          "passed": 5,
+          "tested": 5
+        },
+        "reject missing target assetId": {
+          "passed": 12,
+          "tested": 12
+        },
+        "reject missing target assignmentKind": {
+          "passed": 2,
+          "tested": 2
+        },
+        "reject missing target attachmentId": {
+          "passed": 6,
+          "tested": 6
+        },
+        "reject missing target baselineId": {
+          "passed": 17,
+          "tested": 17
+        },
+        "reject missing target beforeId": {
+          "passed": 4,
+          "tested": 4
+        },
+        "reject missing target candidateId": {
+          "passed": 1,
+          "tested": 1
+        },
+        "reject missing target changeId": {
+          "passed": 14,
+          "tested": 14
+        },
+        "reject missing target claimId": {
+          "passed": 13,
+          "tested": 13
+        },
+        "reject missing target cohortId": {
+          "passed": 3,
+          "tested": 3
+        },
+        "reject missing target communicationId": {
+          "passed": 126,
+          "tested": 126
+        },
+        "reject missing target contentId": {
+          "passed": 28,
+          "tested": 28
+        },
+        "reject missing target copyId": {
+          "passed": 5,
+          "tested": 5
+        },
+        "reject missing target countClaim": {
+          "passed": 18,
+          "tested": 18
+        },
+        "reject missing target criterion": {
+          "passed": 9,
+          "tested": 9
+        },
+        "reject missing target criterionId": {
+          "passed": 15,
+          "tested": 15
+        },
+        "reject missing target cutoffId": {
+          "passed": 3,
+          "tested": 3
+        },
+        "reject missing target derivedRecord": {
+          "passed": 5,
+          "tested": 5
+        },
+        "reject missing target destinationEndpoint": {
+          "passed": 126,
+          "tested": 126
+        },
+        "reject missing target destinationId": {
+          "passed": 31,
+          "tested": 31
+        },
+        "reject missing target discriminator": {
+          "passed": 43,
+          "tested": 43
+        },
+        "reject missing target disposition": {
+          "passed": 30,
+          "tested": 30
+        },
+        "reject missing target effectId": {
+          "passed": 1,
+          "tested": 1
+        },
+        "reject missing target entityId": {
+          "passed": 8,
+          "tested": 8
+        },
+        "reject missing target entityKind": {
+          "passed": 15,
+          "tested": 15
+        },
+        "reject missing target eventKind": {
+          "passed": 54,
+          "tested": 54
+        },
+        "reject missing target evidenceSet": {
+          "passed": 13,
+          "tested": 13
+        },
+        "reject missing target fieldId": {
+          "passed": 3,
+          "tested": 3
+        },
+        "reject missing target fieldSet": {
+          "passed": 4,
+          "tested": 4
+        },
+        "reject missing target fileId": {
+          "passed": 117,
+          "tested": 117
+        },
+        "reject missing target fileVersion": {
+          "passed": 18,
+          "tested": 18
+        },
+        "reject missing target followupId": {
+          "passed": 5,
+          "tested": 5
+        },
+        "reject missing target fromParty": {
+          "passed": 9,
+          "tested": 9
+        },
+        "reject missing target grantId": {
+          "passed": 7,
+          "tested": 7
+        },
+        "reject missing target groupId": {
+          "passed": 1,
+          "tested": 1
+        },
+        "reject missing target historySource": {
+          "passed": 8,
+          "tested": 8
+        },
+        "reject missing target hostId": {
+          "passed": 143,
+          "tested": 143
+        },
+        "reject missing target identityAction": {
+          "passed": 157,
+          "tested": 157
+        },
+        "reject missing target identityRule": {
+          "passed": 34,
+          "tested": 34
+        },
+        "reject missing target inclusionRule": {
+          "passed": 27,
+          "tested": 27
+        },
+        "reject missing target instantId": {
+          "passed": 12,
+          "tested": 12
+        },
+        "reject missing target instructionId": {
+          "passed": 1,
+          "tested": 1
+        },
+        "reject missing target interactionId": {
+          "passed": 6,
+          "tested": 6
+        },
+        "reject missing target itemId": {
+          "passed": 5,
+          "tested": 5
+        },
+        "reject missing target ledgerId": {
+          "passed": 3,
+          "tested": 3
+        },
+        "reject missing target leftId": {
+          "passed": 108,
+          "tested": 108
+        },
+        "reject missing target leftMetricId": {
+          "passed": 7,
+          "tested": 7
+        },
+        "reject missing target leftSetId": {
+          "passed": 7,
+          "tested": 7
+        },
+        "reject missing target linkId": {
+          "passed": 3,
+          "tested": 3
+        },
+        "reject missing target mailboxId": {
+          "passed": 135,
+          "tested": 135
+        },
+        "reject missing target measure": {
+          "passed": 3,
+          "tested": 3
+        },
+        "reject missing target memberId": {
+          "passed": 3,
+          "tested": 3
+        },
+        "reject missing target messageId": {
+          "passed": 139,
+          "tested": 139
+        },
+        "reject missing target method": {
+          "passed": 3,
+          "tested": 3
+        },
+        "reject missing target metricId": {
+          "passed": 19,
+          "tested": 19
+        },
+        "reject missing target minimumDuration": {
+          "passed": 3,
+          "tested": 3
+        },
+        "reject missing target objectId": {
+          "passed": 27,
+          "tested": 27
+        },
+        "reject missing target objectVersion": {
+          "passed": 5,
+          "tested": 5
+        },
+        "reject missing target operation": {
+          "passed": 12,
+          "tested": 12
+        },
+        "reject missing target operationId": {
+          "passed": 159,
+          "tested": 159
+        },
+        "reject missing target operatorBasis": {
+          "passed": 9,
+          "tested": 9
+        },
+        "reject missing target partId": {
+          "passed": 6,
+          "tested": 6
+        },
+        "reject missing target partyId": {
+          "passed": 3,
+          "tested": 3
+        },
+        "reject missing target personId": {
+          "passed": 16,
+          "tested": 16
+        },
+        "reject missing target populationId": {
+          "passed": 73,
+          "tested": 73
+        },
+        "reject missing target principalId": {
+          "passed": 159,
+          "tested": 159
+        },
+        "reject missing target processId": {
+          "passed": 155,
+          "tested": 155
+        },
+        "reject missing target receiptId": {
+          "passed": 1,
+          "tested": 1
+        },
+        "reject missing target registerId": {
+          "passed": 6,
+          "tested": 6
+        },
+        "reject missing target relationKind": {
+          "passed": 42,
+          "tested": 42
+        },
+        "reject missing target reportId": {
+          "passed": 2,
+          "tested": 2
+        },
+        "reject missing target requestId": {
+          "passed": 134,
+          "tested": 134
+        },
+        "reject missing target requiredSet": {
+          "passed": 6,
+          "tested": 6
+        },
+        "reject missing target requirement": {
+          "passed": 6,
+          "tested": 6
+        },
+        "reject missing target resourceId": {
+          "passed": 148,
+          "tested": 148
+        },
+        "reject missing target revisionId": {
+          "passed": 31,
+          "tested": 31
+        },
+        "reject missing target rightId": {
+          "passed": 108,
+          "tested": 108
+        },
+        "reject missing target rightMetricId": {
+          "passed": 7,
+          "tested": 7
+        },
+        "reject missing target rightSetId": {
+          "passed": 7,
+          "tested": 7
+        },
+        "reject missing target roleId": {
+          "passed": 6,
+          "tested": 6
+        },
+        "reject missing target ruleRevision": {
+          "passed": 5,
+          "tested": 5
+        },
+        "reject missing target scopeId": {
+          "passed": 67,
+          "tested": 67
+        },
+        "reject missing target serviceId": {
+          "passed": 27,
+          "tested": 27
+        },
+        "reject missing target sessionId": {
+          "passed": 11,
+          "tested": 11
+        },
+        "reject missing target snapshotId": {
+          "passed": 6,
+          "tested": 6
+        },
+        "reject missing target sourceEndpoint": {
+          "passed": 126,
+          "tested": 126
+        },
+        "reject missing target sourceId": {
+          "passed": 73,
+          "tested": 73
+        },
+        "reject missing target sourceRecord": {
+          "passed": 5,
+          "tested": 5
+        },
+        "reject missing target stageId": {
+          "passed": 6,
+          "tested": 6
+        },
+        "reject missing target stateId": {
+          "passed": 12,
+          "tested": 12
+        },
+        "reject missing target stateKind": {
+          "passed": 8,
+          "tested": 8
+        },
+        "reject missing target subject": {
+          "passed": 1404,
+          "tested": 1404
+        },
+        "reject missing target submissionKind": {
+          "passed": 6,
+          "tested": 6
+        },
+        "reject missing target systemId": {
+          "passed": 159,
+          "tested": 159
+        },
+        "reject missing target tenantId": {
+          "passed": 128,
+          "tested": 128
+        },
+        "reject missing target threshold": {
+          "passed": 3,
+          "tested": 3
+        },
+        "reject missing target thresholdId": {
+          "passed": 10,
+          "tested": 10
+        },
+        "reject missing target toParty": {
+          "passed": 9,
+          "tested": 9
+        },
+        "reject missing target totalId": {
+          "passed": 3,
+          "tested": 3
+        },
+        "reject missing target transactionId": {
+          "passed": 6,
+          "tested": 6
+        },
+        "reject missing target transferId": {
+          "passed": 35,
+          "tested": 35
+        },
+        "reject missing target transitionKind": {
+          "passed": 8,
+          "tested": 8
+        },
+        "reject missing target unit": {
+          "passed": 3,
+          "tested": 3
+        },
+        "reject missing target unitId": {
+          "passed": 10,
+          "tested": 10
+        },
+        "reject missing target unitKind": {
+          "passed": 10,
+          "tested": 10
+        },
+        "reject missing target versionId": {
+          "passed": 2,
+          "tested": 2
+        },
+        "reject missing target viewId": {
+          "passed": 5,
+          "tested": 5
+        },
+        "reject self as proof": {
+          "passed": 443,
+          "tested": 443
+        },
+        "reject substitution accessContext": {
+          "passed": 3,
+          "tested": 3
+        },
+        "reject substitution applicationId": {
+          "passed": 2,
+          "tested": 2
+        },
+        "reject substitution artifactVersion": {
+          "passed": 5,
+          "tested": 5
+        },
+        "reject substitution assetId": {
+          "passed": 7,
+          "tested": 7
+        },
+        "reject substitution attachmentId": {
+          "passed": 1,
+          "tested": 1
+        },
+        "reject substitution baselineId": {
+          "passed": 3,
+          "tested": 3
+        },
+        "reject substitution contentId": {
+          "passed": 2,
+          "tested": 2
+        },
+        "reject substitution destinationId": {
+          "passed": 8,
+          "tested": 8
+        },
+        "reject substitution disposition": {
+          "passed": 6,
+          "tested": 6
+        },
+        "reject substitution entityKind": {
+          "passed": 2,
+          "tested": 2
+        },
+        "reject substitution eventKind": {
+          "passed": 3,
+          "tested": 3
+        },
+        "reject substitution fileVersion": {
+          "passed": 7,
+          "tested": 7
+        },
+        "reject substitution hostId": {
+          "passed": 1,
+          "tested": 1
+        },
+        "reject substitution identityRule": {
+          "passed": 11,
+          "tested": 11
+        },
+        "reject substitution itemId": {
+          "passed": 2,
+          "tested": 2
+        },
+        "reject substitution leftId": {
+          "passed": 12,
+          "tested": 12
+        },
+        "reject substitution mailboxId": {
+          "passed": 4,
+          "tested": 4
+        },
+        "reject substitution messageId": {
+          "passed": 7,
+          "tested": 7
+        },
+        "reject substitution metricId": {
+          "passed": 6,
+          "tested": 6
+        },
+        "reject substitution objectId": {
+          "passed": 2,
+          "tested": 2
+        },
+        "reject substitution operationId": {
+          "passed": 12,
+          "tested": 12
+        },
+        "reject substitution partId": {
+          "passed": 1,
+          "tested": 1
+        },
+        "reject substitution populationId": {
+          "passed": 29,
+          "tested": 29
+        },
+        "reject substitution principalId": {
+          "passed": 3,
+          "tested": 3
+        },
+        "reject substitution processId": {
+          "passed": 3,
+          "tested": 3
+        },
+        "reject substitution requestId": {
+          "passed": 3,
+          "tested": 3
+        },
+        "reject substitution resourceId": {
+          "passed": 1,
+          "tested": 1
+        },
+        "reject substitution revisionId": {
+          "passed": 8,
+          "tested": 8
+        },
+        "reject substitution rightId": {
+          "passed": 12,
+          "tested": 12
+        },
+        "reject substitution ruleRevision": {
+          "passed": 1,
+          "tested": 1
+        },
+        "reject substitution scopeId": {
+          "passed": 9,
+          "tested": 9
+        },
+        "reject substitution serviceId": {
+          "passed": 6,
+          "tested": 6
+        },
+        "reject substitution sessionId": {
+          "passed": 4,
+          "tested": 4
+        },
+        "reject substitution sourceId": {
+          "passed": 7,
+          "tested": 7
+        },
+        "reject substitution systemId": {
+          "passed": 19,
+          "tested": 19
+        },
+        "reject substitution transactionId": {
+          "passed": 2,
+          "tested": 2
+        },
+        "reject substitution transferId": {
+          "passed": 5,
+          "tested": 5
+        },
+        "reject substitution unitId": {
+          "passed": 3,
+          "tested": 3
+        },
+        "resume selector positive": {
+          "passed": 247,
+          "tested": 247
+        },
+        "route rejects no prerequisite": {
+          "passed": 443,
+          "tested": 443
+        },
+        "route rejects unknown prerequisite": {
+          "passed": 443,
+          "tested": 443
+        },
+        "selector excludes no prerequisite": {
+          "passed": 443,
+          "tested": 443
+        },
+        "selector excludes unknown prerequisite": {
+          "passed": 443,
+          "tested": 443
+        },
+        "selector offers valid route": {
+          "passed": 1404,
+          "tested": 1404
+        },
+        "selector points to original proof": {
+          "passed": 443,
+          "tested": 443
+        },
+        "starts without a prerequisite": {
+          "passed": 532,
+          "tested": 532
+        },
+        "structural answer witness": {
+          "passed": 1596,
+          "tested": 1596
+        },
+        "structural edge witness": {
+          "passed": 1404,
+          "tested": 1404
+        }
+      },
+      "downstream": 74,
+      "edges": 1404,
+      "maximumDisplayedGroups": 22,
+      "misses": 0,
+      "noDirectButNewResume": 512,
+      "noDirectButResume": 512,
+      "observedChecks": 31876,
+      "pin": "8bfef45a2e0e7ac218dc01e9377925aa5d46a197c8f1d9b94690c9ebe0146003",
+      "rawStarts": 98,
+      "reachedByLinks": 213,
+      "scope": "Structural examples only",
+      "viaProof": 319,
+      "zeroOutgoing": 716
+    },
+    "traces": {
+      "links": "7766f13c0930d3b7ab22e4e1b1fb34b1dee1b005c8130e43eb5d107d45b66ca0",
+      "misses": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "witnesses": "3b38b50d97c0b9522d915e10056e5391b0c1cd72d8467f13f505cc0c431bc5dc"
+    }
+  },
+  "v12": {
+    "structure": {
+      "conditionalStarts": 245,
+      "contexts": 532,
+      "counts": {
+        "menu exactly matches guard": {
+          "passed": 1596,
+          "tested": 1596
+        },
+        "reject absent proof ID": {
+          "passed": 443,
+          "tested": 443
+        },
+        "reject alternate guard no": {
+          "passed": 1128,
+          "tested": 1128
+        },
+        "reject alternate guard unknown": {
+          "passed": 1125,
+          "tested": 1125
+        },
+        "reject alternate guard yes": {
+          "passed": 555,
+          "tested": 555
+        },
+        "reject changed discriminator exhibitId": {
+          "passed": 1404,
+          "tested": 1404
+        },
+        "reject changed discriminator key": {
+          "passed": 1404,
+          "tested": 1404
+        },
+        "reject changed discriminator namespace": {
+          "passed": 1404,
+          "tested": 1404
+        },
+        "reject changed discriminator resolved": {
+          "passed": 1404,
+          "tested": 1404
+        },
+        "reject changed event": {
+          "passed": 761,
+          "tested": 761
+        },
+        "reject changed eventId": {
+          "passed": 247,
+          "tested": 247
+        },
+        "reject changed interval": {
+          "passed": 768,
+          "tested": 768
+        },
+        "reject changed recordId": {
+          "passed": 247,
+          "tested": 247
+        },
+        "reject changed sourceFamily": {
+          "passed": 247,
+          "tested": 247
+        },
+        "reject missing independent match": {
+          "passed": 7,
+          "tested": 7
+        },
+        "reject missing link exhibit": {
+          "passed": 643,
+          "tested": 643
+        },
+        "reject missing origin accessContext": {
+          "passed": 24,
+          "tested": 24
+        },
+        "reject missing origin actionId": {
+          "passed": 6,
+          "tested": 6
+        },
+        "reject missing origin activity": {
+          "passed": 6,
+          "tested": 6
+        },
+        "reject missing origin activityId": {
+          "passed": 3,
+          "tested": 3
+        },
+        "reject missing origin afterId": {
+          "passed": 1,
+          "tested": 1
+        },
+        "reject missing origin alternativeId": {
+          "passed": 6,
+          "tested": 6
+        },
+        "reject missing origin analysisScope": {
+          "passed": 6,
+          "tested": 6
+        },
+        "reject missing origin applicationId": {
+          "passed": 152,
+          "tested": 152
+        },
+        "reject missing origin approvalSource": {
+          "passed": 4,
+          "tested": 4
+        },
+        "reject missing origin artifactId": {
+          "passed": 2,
+          "tested": 2
+        },
+        "reject missing origin artifactVersion": {
+          "passed": 6,
+          "tested": 6
+        },
+        "reject missing origin assertionId": {
+          "passed": 6,
+          "tested": 6
+        },
+        "reject missing origin assetId": {
+          "passed": 10,
+          "tested": 10
+        },
+        "reject missing origin assignmentKind": {
+          "passed": 2,
+          "tested": 2
+        },
+        "reject missing origin attachmentId": {
+          "passed": 7,
+          "tested": 7
+        },
+        "reject missing origin baselineId": {
+          "passed": 10,
+          "tested": 10
+        },
+        "reject missing origin beforeId": {
+          "passed": 1,
+          "tested": 1
+        },
+        "reject missing origin changeId": {
+          "passed": 14,
+          "tested": 14
+        },
+        "reject missing origin claimId": {
+          "passed": 3,
+          "tested": 3
+        },
+        "reject missing origin communicationId": {
+          "passed": 157,
+          "tested": 157
+        },
+        "reject missing origin contentId": {
+          "passed": 21,
+          "tested": 21
+        },
+        "reject missing origin countClaim": {
+          "passed": 20,
+          "tested": 20
+        },
+        "reject missing origin criterionId": {
+          "passed": 6,
+          "tested": 6
+        },
+        "reject missing origin cutoffId": {
+          "passed": 6,
+          "tested": 6
+        },
+        "reject missing origin derivedRecord": {
+          "passed": 6,
+          "tested": 6
+        },
+        "reject missing origin destinationEndpoint": {
+          "passed": 157,
+          "tested": 157
+        },
+        "reject missing origin destinationId": {
+          "passed": 29,
+          "tested": 29
+        },
+        "reject missing origin discriminator": {
+          "passed": 21,
+          "tested": 21
+        },
+        "reject missing origin disposition": {
+          "passed": 15,
+          "tested": 15
+        },
+        "reject missing origin entityKind": {
+          "passed": 13,
+          "tested": 13
+        },
+        "reject missing origin eventKind": {
+          "passed": 18,
+          "tested": 18
+        },
+        "reject missing origin evidenceSet": {
+          "passed": 3,
+          "tested": 3
+        },
+        "reject missing origin fieldId": {
+          "passed": 2,
+          "tested": 2
+        },
+        "reject missing origin fieldSet": {
+          "passed": 1,
+          "tested": 1
+        },
+        "reject missing origin fileId": {
+          "passed": 130,
+          "tested": 130
+        },
+        "reject missing origin fileVersion": {
+          "passed": 18,
+          "tested": 18
+        },
+        "reject missing origin fromParty": {
+          "passed": 4,
+          "tested": 4
+        },
+        "reject missing origin groupId": {
+          "passed": 3,
+          "tested": 3
+        },
+        "reject missing origin hostId": {
+          "passed": 184,
+          "tested": 184
+        },
+        "reject missing origin identityAction": {
+          "passed": 203,
+          "tested": 203
+        },
+        "reject missing origin identityRule": {
+          "passed": 29,
+          "tested": 29
+        },
+        "reject missing origin inclusionRule": {
+          "passed": 12,
+          "tested": 12
+        },
+        "reject missing origin instantId": {
+          "passed": 9,
+          "tested": 9
+        },
+        "reject missing origin instructionId": {
+          "passed": 3,
+          "tested": 3
+        },
+        "reject missing origin itemId": {
+          "passed": 2,
+          "tested": 2
+        },
+        "reject missing origin ledgerId": {
+          "passed": 6,
+          "tested": 6
+        },
+        "reject missing origin leftId": {
+          "passed": 32,
+          "tested": 32
+        },
+        "reject missing origin leftSetId": {
+          "passed": 1,
+          "tested": 1
+        },
+        "reject missing origin linkId": {
+          "passed": 3,
+          "tested": 3
+        },
+        "reject missing origin mailboxId": {
+          "passed": 160,
+          "tested": 160
+        },
+        "reject missing origin memberId": {
+          "passed": 3,
+          "tested": 3
+        },
+        "reject missing origin messageId": {
+          "passed": 166,
+          "tested": 166
+        },
+        "reject missing origin metricId": {
+          "passed": 10,
+          "tested": 10
+        },
+        "reject missing origin objectId": {
+          "passed": 27,
+          "tested": 27
+        },
+        "reject missing origin operation": {
+          "passed": 11,
+          "tested": 11
+        },
+        "reject missing origin operationId": {
+          "passed": 195,
+          "tested": 195
+        },
+        "reject missing origin operatorBasis": {
+          "passed": 8,
+          "tested": 8
+        },
+        "reject missing origin partId": {
+          "passed": 7,
+          "tested": 7
+        },
+        "reject missing origin partyId": {
+          "passed": 5,
+          "tested": 5
+        },
+        "reject missing origin populationId": {
+          "passed": 39,
+          "tested": 39
+        },
+        "reject missing origin principalId": {
+          "passed": 205,
+          "tested": 205
+        },
+        "reject missing origin processId": {
+          "passed": 195,
+          "tested": 195
+        },
+        "reject missing origin receiptId": {
+          "passed": 2,
+          "tested": 2
+        },
+        "reject missing origin registerId": {
+          "passed": 13,
+          "tested": 13
+        },
+        "reject missing origin relationKind": {
+          "passed": 21,
+          "tested": 21
+        },
+        "reject missing origin reportId": {
+          "passed": 5,
+          "tested": 5
+        },
+        "reject missing origin requestId": {
+          "passed": 155,
+          "tested": 155
+        },
+        "reject missing origin resourceId": {
+          "passed": 180,
+          "tested": 180
+        },
+        "reject missing origin revisionId": {
+          "passed": 27,
+          "tested": 27
+        },
+        "reject missing origin rightId": {
+          "passed": 32,
+          "tested": 32
+        },
+        "reject missing origin rightSetId": {
+          "passed": 1,
+          "tested": 1
+        },
+        "reject missing origin ruleRevision": {
+          "passed": 7,
+          "tested": 7
+        },
+        "reject missing origin scopeId": {
+          "passed": 21,
+          "tested": 21
+        },
+        "reject missing origin serviceId": {
+          "passed": 16,
+          "tested": 16
+        },
+        "reject missing origin sessionId": {
+          "passed": 13,
+          "tested": 13
+        },
+        "reject missing origin sourceEndpoint": {
+          "passed": 157,
+          "tested": 157
+        },
+        "reject missing origin sourceId": {
+          "passed": 20,
+          "tested": 20
+        },
+        "reject missing origin sourceRecord": {
+          "passed": 6,
+          "tested": 6
+        },
+        "reject missing origin stageId": {
+          "passed": 13,
+          "tested": 13
+        },
+        "reject missing origin stateId": {
+          "passed": 9,
+          "tested": 9
+        },
+        "reject missing origin subject": {
+          "passed": 1404,
+          "tested": 1404
+        },
+        "reject missing origin systemId": {
+          "passed": 159,
+          "tested": 159
+        },
+        "reject missing origin tenantId": {
+          "passed": 169,
+          "tested": 169
+        },
+        "reject missing origin toParty": {
+          "passed": 4,
+          "tested": 4
+        },
+        "reject missing origin totalId": {
+          "passed": 6,
+          "tested": 6
+        },
+        "reject missing origin transactionId": {
+          "passed": 13,
+          "tested": 13
+        },
+        "reject missing origin transferId": {
+          "passed": 20,
+          "tested": 20
+        },
+        "reject missing origin unitId": {
+          "passed": 6,
+          "tested": 6
+        },
+        "reject missing origin versionId": {
+          "passed": 5,
+          "tested": 5
+        },
+        "reject missing origin viewId": {
+          "passed": 2,
+          "tested": 2
+        },
+        "reject missing proof": {
+          "passed": 443,
+          "tested": 443
+        },
+        "reject missing target accessContext": {
+          "passed": 16,
+          "tested": 16
+        },
+        "reject missing target actionId": {
+          "passed": 2,
+          "tested": 2
+        },
+        "reject missing target activity": {
+          "passed": 18,
+          "tested": 18
+        },
+        "reject missing target activityId": {
+          "passed": 11,
+          "tested": 11
+        },
+        "reject missing target afterId": {
+          "passed": 4,
+          "tested": 4
+        },
+        "reject missing target alternative": {
+          "passed": 5,
+          "tested": 5
+        },
+        "reject missing target alternativeId": {
+          "passed": 4,
+          "tested": 4
+        },
+        "reject missing target analysisScope": {
+          "passed": 4,
+          "tested": 4
+        },
+        "reject missing target applicationId": {
+          "passed": 124,
+          "tested": 124
+        },
+        "reject missing target approvalSource": {
+          "passed": 16,
+          "tested": 16
+        },
+        "reject missing target artifactId": {
+          "passed": 3,
+          "tested": 3
+        },
+        "reject missing target artifactVersion": {
+          "passed": 8,
+          "tested": 8
+        },
+        "reject missing target assertionId": {
+          "passed": 5,
+          "tested": 5
+        },
+        "reject missing target assetId": {
+          "passed": 12,
+          "tested": 12
+        },
+        "reject missing target assignmentKind": {
+          "passed": 2,
+          "tested": 2
+        },
+        "reject missing target attachmentId": {
+          "passed": 6,
+          "tested": 6
+        },
+        "reject missing target baselineId": {
+          "passed": 17,
+          "tested": 17
+        },
+        "reject missing target beforeId": {
+          "passed": 4,
+          "tested": 4
+        },
+        "reject missing target candidateId": {
+          "passed": 1,
+          "tested": 1
+        },
+        "reject missing target changeId": {
+          "passed": 14,
+          "tested": 14
+        },
+        "reject missing target claimId": {
+          "passed": 13,
+          "tested": 13
+        },
+        "reject missing target cohortId": {
+          "passed": 3,
+          "tested": 3
+        },
+        "reject missing target communicationId": {
+          "passed": 126,
+          "tested": 126
+        },
+        "reject missing target contentId": {
+          "passed": 28,
+          "tested": 28
+        },
+        "reject missing target copyId": {
+          "passed": 5,
+          "tested": 5
+        },
+        "reject missing target countClaim": {
+          "passed": 18,
+          "tested": 18
+        },
+        "reject missing target criterion": {
+          "passed": 9,
+          "tested": 9
+        },
+        "reject missing target criterionId": {
+          "passed": 15,
+          "tested": 15
+        },
+        "reject missing target cutoffId": {
+          "passed": 3,
+          "tested": 3
+        },
+        "reject missing target derivedRecord": {
+          "passed": 5,
+          "tested": 5
+        },
+        "reject missing target destinationEndpoint": {
+          "passed": 126,
+          "tested": 126
+        },
+        "reject missing target destinationId": {
+          "passed": 31,
+          "tested": 31
+        },
+        "reject missing target discriminator": {
+          "passed": 43,
+          "tested": 43
+        },
+        "reject missing target disposition": {
+          "passed": 30,
+          "tested": 30
+        },
+        "reject missing target effectId": {
+          "passed": 1,
+          "tested": 1
+        },
+        "reject missing target entityId": {
+          "passed": 8,
+          "tested": 8
+        },
+        "reject missing target entityKind": {
+          "passed": 15,
+          "tested": 15
+        },
+        "reject missing target eventKind": {
+          "passed": 54,
+          "tested": 54
+        },
+        "reject missing target evidenceSet": {
+          "passed": 13,
+          "tested": 13
+        },
+        "reject missing target fieldId": {
+          "passed": 3,
+          "tested": 3
+        },
+        "reject missing target fieldSet": {
+          "passed": 4,
+          "tested": 4
+        },
+        "reject missing target fileId": {
+          "passed": 117,
+          "tested": 117
+        },
+        "reject missing target fileVersion": {
+          "passed": 18,
+          "tested": 18
+        },
+        "reject missing target followupId": {
+          "passed": 5,
+          "tested": 5
+        },
+        "reject missing target fromParty": {
+          "passed": 9,
+          "tested": 9
+        },
+        "reject missing target grantId": {
+          "passed": 7,
+          "tested": 7
+        },
+        "reject missing target groupId": {
+          "passed": 1,
+          "tested": 1
+        },
+        "reject missing target historySource": {
+          "passed": 8,
+          "tested": 8
+        },
+        "reject missing target hostId": {
+          "passed": 143,
+          "tested": 143
+        },
+        "reject missing target identityAction": {
+          "passed": 157,
+          "tested": 157
+        },
+        "reject missing target identityRule": {
+          "passed": 34,
+          "tested": 34
+        },
+        "reject missing target inclusionRule": {
+          "passed": 27,
+          "tested": 27
+        },
+        "reject missing target instantId": {
+          "passed": 12,
+          "tested": 12
+        },
+        "reject missing target instructionId": {
+          "passed": 1,
+          "tested": 1
+        },
+        "reject missing target interactionId": {
+          "passed": 6,
+          "tested": 6
+        },
+        "reject missing target itemId": {
+          "passed": 5,
+          "tested": 5
+        },
+        "reject missing target ledgerId": {
+          "passed": 3,
+          "tested": 3
+        },
+        "reject missing target leftId": {
+          "passed": 108,
+          "tested": 108
+        },
+        "reject missing target leftMetricId": {
+          "passed": 7,
+          "tested": 7
+        },
+        "reject missing target leftSetId": {
+          "passed": 7,
+          "tested": 7
+        },
+        "reject missing target linkId": {
+          "passed": 3,
+          "tested": 3
+        },
+        "reject missing target mailboxId": {
+          "passed": 135,
+          "tested": 135
+        },
+        "reject missing target measure": {
+          "passed": 3,
+          "tested": 3
+        },
+        "reject missing target memberId": {
+          "passed": 3,
+          "tested": 3
+        },
+        "reject missing target messageId": {
+          "passed": 139,
+          "tested": 139
+        },
+        "reject missing target method": {
+          "passed": 3,
+          "tested": 3
+        },
+        "reject missing target metricId": {
+          "passed": 19,
+          "tested": 19
+        },
+        "reject missing target minimumDuration": {
+          "passed": 3,
+          "tested": 3
+        },
+        "reject missing target objectId": {
+          "passed": 27,
+          "tested": 27
+        },
+        "reject missing target objectVersion": {
+          "passed": 5,
+          "tested": 5
+        },
+        "reject missing target operation": {
+          "passed": 12,
+          "tested": 12
+        },
+        "reject missing target operationId": {
+          "passed": 159,
+          "tested": 159
+        },
+        "reject missing target operatorBasis": {
+          "passed": 9,
+          "tested": 9
+        },
+        "reject missing target partId": {
+          "passed": 6,
+          "tested": 6
+        },
+        "reject missing target partyId": {
+          "passed": 3,
+          "tested": 3
+        },
+        "reject missing target personId": {
+          "passed": 16,
+          "tested": 16
+        },
+        "reject missing target populationId": {
+          "passed": 73,
+          "tested": 73
+        },
+        "reject missing target principalId": {
+          "passed": 159,
+          "tested": 159
+        },
+        "reject missing target processId": {
+          "passed": 155,
+          "tested": 155
+        },
+        "reject missing target receiptId": {
+          "passed": 1,
+          "tested": 1
+        },
+        "reject missing target registerId": {
+          "passed": 6,
+          "tested": 6
+        },
+        "reject missing target relationKind": {
+          "passed": 42,
+          "tested": 42
+        },
+        "reject missing target reportId": {
+          "passed": 2,
+          "tested": 2
+        },
+        "reject missing target requestId": {
+          "passed": 134,
+          "tested": 134
+        },
+        "reject missing target requiredSet": {
+          "passed": 6,
+          "tested": 6
+        },
+        "reject missing target requirement": {
+          "passed": 6,
+          "tested": 6
+        },
+        "reject missing target resourceId": {
+          "passed": 148,
+          "tested": 148
+        },
+        "reject missing target revisionId": {
+          "passed": 31,
+          "tested": 31
+        },
+        "reject missing target rightId": {
+          "passed": 108,
+          "tested": 108
+        },
+        "reject missing target rightMetricId": {
+          "passed": 7,
+          "tested": 7
+        },
+        "reject missing target rightSetId": {
+          "passed": 7,
+          "tested": 7
+        },
+        "reject missing target roleId": {
+          "passed": 6,
+          "tested": 6
+        },
+        "reject missing target ruleRevision": {
+          "passed": 5,
+          "tested": 5
+        },
+        "reject missing target scopeId": {
+          "passed": 67,
+          "tested": 67
+        },
+        "reject missing target serviceId": {
+          "passed": 27,
+          "tested": 27
+        },
+        "reject missing target sessionId": {
+          "passed": 11,
+          "tested": 11
+        },
+        "reject missing target snapshotId": {
+          "passed": 6,
+          "tested": 6
+        },
+        "reject missing target sourceEndpoint": {
+          "passed": 126,
+          "tested": 126
+        },
+        "reject missing target sourceId": {
+          "passed": 73,
+          "tested": 73
+        },
+        "reject missing target sourceRecord": {
+          "passed": 5,
+          "tested": 5
+        },
+        "reject missing target stageId": {
+          "passed": 6,
+          "tested": 6
+        },
+        "reject missing target stateId": {
+          "passed": 12,
+          "tested": 12
+        },
+        "reject missing target stateKind": {
+          "passed": 8,
+          "tested": 8
+        },
+        "reject missing target subject": {
+          "passed": 1404,
+          "tested": 1404
+        },
+        "reject missing target submissionKind": {
+          "passed": 6,
+          "tested": 6
+        },
+        "reject missing target systemId": {
+          "passed": 159,
+          "tested": 159
+        },
+        "reject missing target tenantId": {
+          "passed": 128,
+          "tested": 128
+        },
+        "reject missing target threshold": {
+          "passed": 3,
+          "tested": 3
+        },
+        "reject missing target thresholdId": {
+          "passed": 10,
+          "tested": 10
+        },
+        "reject missing target toParty": {
+          "passed": 9,
+          "tested": 9
+        },
+        "reject missing target totalId": {
+          "passed": 3,
+          "tested": 3
+        },
+        "reject missing target transactionId": {
+          "passed": 6,
+          "tested": 6
+        },
+        "reject missing target transferId": {
+          "passed": 35,
+          "tested": 35
+        },
+        "reject missing target transitionKind": {
+          "passed": 8,
+          "tested": 8
+        },
+        "reject missing target unit": {
+          "passed": 3,
+          "tested": 3
+        },
+        "reject missing target unitId": {
+          "passed": 10,
+          "tested": 10
+        },
+        "reject missing target unitKind": {
+          "passed": 10,
+          "tested": 10
+        },
+        "reject missing target versionId": {
+          "passed": 2,
+          "tested": 2
+        },
+        "reject missing target viewId": {
+          "passed": 5,
+          "tested": 5
+        },
+        "reject self as proof": {
+          "passed": 443,
+          "tested": 443
+        },
+        "reject substitution accessContext": {
+          "passed": 3,
+          "tested": 3
+        },
+        "reject substitution applicationId": {
+          "passed": 2,
+          "tested": 2
+        },
+        "reject substitution artifactVersion": {
+          "passed": 5,
+          "tested": 5
+        },
+        "reject substitution assetId": {
+          "passed": 7,
+          "tested": 7
+        },
+        "reject substitution attachmentId": {
+          "passed": 1,
+          "tested": 1
+        },
+        "reject substitution baselineId": {
+          "passed": 3,
+          "tested": 3
+        },
+        "reject substitution contentId": {
+          "passed": 2,
+          "tested": 2
+        },
+        "reject substitution destinationId": {
+          "passed": 8,
+          "tested": 8
+        },
+        "reject substitution disposition": {
+          "passed": 6,
+          "tested": 6
+        },
+        "reject substitution entityKind": {
+          "passed": 2,
+          "tested": 2
+        },
+        "reject substitution eventKind": {
+          "passed": 3,
+          "tested": 3
+        },
+        "reject substitution fileVersion": {
+          "passed": 7,
+          "tested": 7
+        },
+        "reject substitution hostId": {
+          "passed": 1,
+          "tested": 1
+        },
+        "reject substitution identityRule": {
+          "passed": 11,
+          "tested": 11
+        },
+        "reject substitution itemId": {
+          "passed": 2,
+          "tested": 2
+        },
+        "reject substitution leftId": {
+          "passed": 12,
+          "tested": 12
+        },
+        "reject substitution mailboxId": {
+          "passed": 4,
+          "tested": 4
+        },
+        "reject substitution messageId": {
+          "passed": 7,
+          "tested": 7
+        },
+        "reject substitution metricId": {
+          "passed": 6,
+          "tested": 6
+        },
+        "reject substitution objectId": {
+          "passed": 2,
+          "tested": 2
+        },
+        "reject substitution operationId": {
+          "passed": 12,
+          "tested": 12
+        },
+        "reject substitution partId": {
+          "passed": 1,
+          "tested": 1
+        },
+        "reject substitution populationId": {
+          "passed": 29,
+          "tested": 29
+        },
+        "reject substitution principalId": {
+          "passed": 3,
+          "tested": 3
+        },
+        "reject substitution processId": {
+          "passed": 3,
+          "tested": 3
+        },
+        "reject substitution requestId": {
+          "passed": 3,
+          "tested": 3
+        },
+        "reject substitution resourceId": {
+          "passed": 1,
+          "tested": 1
+        },
+        "reject substitution revisionId": {
+          "passed": 8,
+          "tested": 8
+        },
+        "reject substitution rightId": {
+          "passed": 12,
+          "tested": 12
+        },
+        "reject substitution ruleRevision": {
+          "passed": 1,
+          "tested": 1
+        },
+        "reject substitution scopeId": {
+          "passed": 9,
+          "tested": 9
+        },
+        "reject substitution serviceId": {
+          "passed": 6,
+          "tested": 6
+        },
+        "reject substitution sessionId": {
+          "passed": 4,
+          "tested": 4
+        },
+        "reject substitution sourceId": {
+          "passed": 7,
+          "tested": 7
+        },
+        "reject substitution systemId": {
+          "passed": 19,
+          "tested": 19
+        },
+        "reject substitution transactionId": {
+          "passed": 2,
+          "tested": 2
+        },
+        "reject substitution transferId": {
+          "passed": 5,
+          "tested": 5
+        },
+        "reject substitution unitId": {
+          "passed": 3,
+          "tested": 3
+        },
+        "resume selector positive": {
+          "passed": 247,
+          "tested": 247
+        },
+        "route rejects no prerequisite": {
+          "passed": 443,
+          "tested": 443
+        },
+        "route rejects unknown prerequisite": {
+          "passed": 443,
+          "tested": 443
+        },
+        "selector excludes no prerequisite": {
+          "passed": 443,
+          "tested": 443
+        },
+        "selector excludes unknown prerequisite": {
+          "passed": 443,
+          "tested": 443
+        },
+        "selector offers valid route": {
+          "passed": 1404,
+          "tested": 1404
+        },
+        "selector points to original proof": {
+          "passed": 443,
+          "tested": 443
+        },
+        "starts without a prerequisite": {
+          "passed": 532,
+          "tested": 532
+        },
+        "structural answer witness": {
+          "passed": 1596,
+          "tested": 1596
+        },
+        "structural edge witness": {
+          "passed": 1404,
+          "tested": 1404
+        }
+      },
+      "downstream": 74,
+      "edges": 1404,
+      "maximumDisplayedGroups": 22,
+      "misses": 0,
+      "noDirectButNewResume": 512,
+      "noDirectButResume": 512,
+      "observedChecks": 31876,
+      "pin": "88274fdfb435a62cbb81db7efc8d7e597b52d10f09082f36ff4bdf15d5d46060",
+      "rawStarts": 98,
+      "reachedByLinks": 213,
+      "scope": "Structural examples only",
+      "viaProof": 319,
+      "zeroOutgoing": 716
+    },
+    "traces": {
+      "links": "7766f13c0930d3b7ab22e4e1b1fb34b1dee1b005c8130e43eb5d107d45b66ca0",
+      "misses": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "witnesses": "3b38b50d97c0b9522d915e10056e5391b0c1cd72d8467f13f505cc0c431bc5dc"
+    }
+  }
+}

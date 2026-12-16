@@ -1,0 +1,321 @@
+[
+  {
+    "id": "A",
+    "claims": [
+      {
+        "answer": "yes",
+        "refs": [
+          "A1"
+        ],
+        "why": "The journal records C1 committed at 09:04 on H/O v3.",
+        "alternative": null,
+        "issue": ""
+      },
+      {
+        "answer": "yes",
+        "refs": [
+          "A1"
+        ],
+        "why": "The effective policy permitted anonymous reads at 09:07.",
+        "alternative": null,
+        "issue": ""
+      },
+      {
+        "answer": "no",
+        "refs": [
+          "A1"
+        ],
+        "why": "The effective policy was private again by 09:20.",
+        "alternative": null,
+        "issue": ""
+      },
+      {
+        "answer": "unknown",
+        "refs": [
+          "A1",
+          "A2"
+        ],
+        "why": "The export omits part of the public interval. Permission alone cannot prove a read.",
+        "alternative": null,
+        "issue": ""
+      },
+      {
+        "answer": "yes",
+        "refs": [
+          "A1",
+          "A3"
+        ],
+        "why": "The exception names C1 and covers its commit time on H/O v3.",
+        "alternative": null,
+        "issue": "If timing matters, specify “at commit time.” The register establishes only its own coverage."
+      }
+    ]
+  },
+  {
+    "id": "B",
+    "claims": [
+      {
+        "answer": "yes",
+        "refs": [
+          "B1"
+        ],
+        "why": "The signed service log records handling R1 at 10:01.",
+        "alternative": null,
+        "issue": ""
+      },
+      {
+        "answer": "no",
+        "refs": [
+          "B2"
+        ],
+        "why": "The transaction ledger records R1 aborted before commit.",
+        "alternative": null,
+        "issue": ""
+      },
+      {
+        "answer": "yes",
+        "refs": [
+          "B2"
+        ],
+        "why": "R2 committed the change from revision 2 to 3 at 10:05.",
+        "alternative": null,
+        "issue": ""
+      },
+      {
+        "answer": "yes",
+        "refs": [
+          "B2",
+          "B3"
+        ],
+        "why": "R3 reversed revision 3 at 10:10 and restored revision 2.",
+        "alternative": null,
+        "issue": ""
+      },
+      {
+        "answer": "no",
+        "refs": [
+          "B1",
+          "B4"
+        ],
+        "why": "R2 is distinct from R1 and the reviewed ticket excludes all other requests.",
+        "alternative": null,
+        "issue": "Retain “reviewed ticket.” Whether another authority covered R2 is unknown."
+      }
+    ]
+  },
+  {
+    "id": "C",
+    "claims": [
+      {
+        "answer": "yes",
+        "refs": [
+          "C1"
+        ],
+        "why": "The signed ledger records delivery of J revision 2 to mailbox T1.",
+        "alternative": "unknown",
+        "issue": "Use “M delivered J revision 2 to mailbox T1.” Receipt by a person is unproven."
+      },
+      {
+        "answer": "yes",
+        "refs": [
+          "C1"
+        ],
+        "why": "The signed ledger records delivery of J revision 2 to mailbox T2.",
+        "alternative": "unknown",
+        "issue": "Use “M delivered J revision 2 to mailbox T2.” Receipt by a person is unproven."
+      },
+      {
+        "answer": "no",
+        "refs": [
+          "C2"
+        ],
+        "why": "The complete history explicitly excludes delivery to mailbox T3.",
+        "alternative": null,
+        "issue": "Use “delivered to mailbox T3” consistently."
+      },
+      {
+        "answer": "unknown",
+        "refs": [
+          "C2",
+          "C3"
+        ],
+        "why": "T4 has only queue acceptance, repeated on the dashboard. Final delivery is unresolved.",
+        "alternative": null,
+        "issue": "Use “delivered to mailbox T4” consistently."
+      },
+      {
+        "answer": "no",
+        "refs": [
+          "C1",
+          "C2",
+          "C3"
+        ],
+        "why": "T4 belongs to D and lacks an established delivery outcome. The accounting is incomplete.",
+        "alternative": "yes",
+        "issue": "If any last observed state counts, queue acceptance is known. Ask “Do these records establish delivery or non-delivery of J revision 2 for each mailbox on D?”"
+      }
+    ]
+  },
+  {
+    "id": "D",
+    "claims": [
+      {
+        "answer": "yes",
+        "refs": [
+          "D1"
+        ],
+        "why": "The signed inventory identifies F v5 on Pine at 12:02.",
+        "alternative": null,
+        "issue": ""
+      },
+      {
+        "answer": "yes",
+        "refs": [
+          "D1",
+          "D2"
+        ],
+        "why": "The application audit links the data open to viewer V and document F v5.",
+        "alternative": null,
+        "issue": "Use “V opened F v5 as data” to match the recorded action precisely."
+      },
+      {
+        "answer": "no",
+        "refs": [
+          "D2"
+        ],
+        "why": "The complete audit excludes F v5 being loaded as executable code in any process during the window.",
+        "alternative": "unknown",
+        "issue": "This assumes execution requires the audited load. Align the claim with the audit by asking whether F v5 was loaded as executable code in any process on Pine during the window."
+      },
+      {
+        "answer": "no",
+        "refs": [
+          "D1",
+          "D2",
+          "D3"
+        ],
+        "why": "The supplied records identify a process and no independent evidence identifies a person.",
+        "alternative": "unknown",
+        "issue": "The wording presupposes a human initiator and leaves the evidence scope implicit. Ask “Does the supplied independent evidence identify a person who initiated the open?” Whether a person initiated it is unknown."
+      },
+      {
+        "answer": "no",
+        "refs": [
+          "D3"
+        ],
+        "why": "Both screens repeat a single observation from L.",
+        "alternative": null,
+        "issue": ""
+      }
+    ]
+  },
+  {
+    "id": "E",
+    "claims": [
+      {
+        "answer": "yes",
+        "refs": [
+          "E1"
+        ],
+        "why": "The first five-minute bin measured 20 failures per 100 against a baseline of 1.",
+        "alternative": "no",
+        "issue": "If comparing only the final bin to baseline, both equal 1 per 100. Ask whether any bin in the window differed from baseline."
+      },
+      {
+        "answer": "no",
+        "refs": [
+          "E1",
+          "E2"
+        ],
+        "why": "By 13:15 only one bin had met baseline after the breach. The following bin exceeded it.",
+        "alternative": null,
+        "issue": ""
+      },
+      {
+        "answer": "yes",
+        "refs": [
+          "E1",
+          "E2"
+        ],
+        "why": "The consecutive bins from 13:15 to 13:25 both met baseline, completing ten minutes.",
+        "alternative": null,
+        "issue": ""
+      },
+      {
+        "answer": "yes",
+        "refs": [
+          "E1",
+          "E2"
+        ],
+        "why": "The first two consecutive qualifying bins began at 13:15. The earlier qualifying bin was isolated.",
+        "alternative": null,
+        "issue": "Keep the distinction between the start at 13:15 and completion at 13:25."
+      },
+      {
+        "answer": "unknown",
+        "refs": [
+          "E1",
+          "E3"
+        ],
+        "why": "The aggregate data show degradation. The alert offers only speculation about Z.",
+        "alternative": null,
+        "issue": ""
+      }
+    ]
+  },
+  {
+    "id": "F",
+    "claims": [
+      {
+        "answer": "yes",
+        "refs": [
+          "F1"
+        ],
+        "why": "The signed audit records W completing the O v6 read under J.",
+        "alternative": null,
+        "issue": ""
+      },
+      {
+        "answer": "yes",
+        "refs": [
+          "F1",
+          "F2"
+        ],
+        "why": "The North receipt matches TN and the digest and size of O v6.",
+        "alternative": null,
+        "issue": ""
+      },
+      {
+        "answer": "unknown",
+        "refs": [
+          "F1",
+          "F2",
+          "F3"
+        ],
+        "why": "The South receipt covers TX and v5. The TS gap and unattributed connection leave delivery unresolved.",
+        "alternative": null,
+        "issue": ""
+      },
+      {
+        "answer": "no",
+        "refs": [
+          "F4"
+        ],
+        "why": "The named ticket explicitly limits its scope to reads.",
+        "alternative": null,
+        "issue": "A separate source of permission would be a different question."
+      },
+      {
+        "answer": "no",
+        "refs": [
+          "F1",
+          "F2",
+          "F3"
+        ],
+        "why": "TS is an intended transfer and its outcome is unresolved, so only one of two outcomes is known.",
+        "alternative": "unknown",
+        "issue": "Scope “known” to this packet. Ask “Do these records establish delivery or non-delivery for each intended transfer, TN and TS?” Actual delivery of both remains unknown."
+      }
+    ]
+  }
+]

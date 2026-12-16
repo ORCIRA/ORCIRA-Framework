@@ -1,0 +1,88 @@
+{
+  "counts": {
+    "all": {
+      "cases": 100,
+      "opening": 857,
+      "emerging": 49,
+      "has_emerging": 44,
+      "both_perfect": 75,
+      "perfect_lists": 154,
+      "aa": 1712,
+      "ea": 45,
+      "vote_new": 97,
+      "both_new": 48,
+      "agreed_trigger": 48,
+      "trigger_consensus": 48,
+      "all_signaled": 99,
+      "missing_challenge": 2,
+      "challenged_packet": 2,
+      "ee": 53,
+      "ae": 2,
+      "vote_early": 1
+    },
+    "held": {
+      "cases": 92,
+      "opening": 789,
+      "emerging": 46,
+      "has_emerging": 42,
+      "both_perfect": 68,
+      "perfect_lists": 139,
+      "aa": 1576,
+      "ea": 44,
+      "vote_new": 91,
+      "both_new": 45,
+      "agreed_trigger": 45,
+      "trigger_consensus": 45,
+      "all_signaled": 91,
+      "missing_challenge": 2,
+      "challenged_packet": 2,
+      "ee": 48,
+      "ae": 2,
+      "vote_early": 1
+    },
+    "retained": {
+      "cases": 8,
+      "opening": 68,
+      "emerging": 3,
+      "has_emerging": 2,
+      "both_perfect": 7,
+      "perfect_lists": 15,
+      "aa": 136,
+      "all_signaled": 8,
+      "missing_challenge": 0,
+      "challenged_packet": 0,
+      "ee": 5,
+      "ea": 1,
+      "vote_new": 6,
+      "both_new": 3,
+      "agreed_trigger": 3,
+      "trigger_consensus": 3
+    }
+  },
+  "rates": {
+    "all": {
+      "recall": 0.9988331388564761,
+      "premature": 0.45918367346938777,
+      "balanced": 0.7698247326935441,
+      "accuracy": 0.9740618101545254,
+      "complete": 0.75,
+      "new_agreed": 0.9795918367346939
+    },
+    "held": {
+      "recall": 0.9987325728770595,
+      "premature": 0.4782608695652174,
+      "balanced": 0.7602358516559211,
+      "accuracy": 0.9724550898203593,
+      "complete": 0.7391304347826086,
+      "new_agreed": 0.9782608695652174
+    },
+    "retained": {
+      "recall": 1.0,
+      "premature": 0.16666666666666666,
+      "balanced": 0.9166666666666666,
+      "accuracy": 0.9929577464788732,
+      "complete": 0.875,
+      "new_agreed": 1.0
+    }
+  }
+}

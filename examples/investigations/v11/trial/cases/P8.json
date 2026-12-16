@@ -1,0 +1,135 @@
+{
+  "id": "P8",
+  "title": "Pebble Kiln transcript",
+  "alert": "A vendor reported seeing the Pebble Kiln planning transcript in a shared list at 16:40 UTC on 2 September. The host expected only meeting participants and members of the Proofreaders group to have access, and wants to know how far the transcript circulated.",
+  "sources": {
+    "B": {
+      "label": "Transcript permissions",
+      "text": "At 16:40 UTC the entire audience with read access was the union of individual grants to elm and fig and the current Proofreaders membership. There were no other access routes."
+    },
+    "C": {
+      "label": "Group directory",
+      "text": "At 16:40 UTC Proofreaders had three effective members. Their account names were fig, lime and plum."
+    },
+    "D": {
+      "label": "Account affiliations",
+      "text": "On 2 September elm, fig and lime were staff accounts with no vendor affiliation. Plum Imports, a vendor, held the account plum."
+    },
+    "E": {
+      "label": "Meeting roll",
+      "text": "The complete sign-in list for the planning meeting was elm, fig and lime. Each signed in under a separate account. These were the only accounts in attendance."
+    },
+    "F": {
+      "label": "Reading activity",
+      "text": "Between 16:40 and 17:00 UTC exactly one account opened the transcript. The meeting service retained only the number of unique readers, with no account names."
+    }
+  },
+  "corrections": [
+    {
+      "id": "U",
+      "withdraws": [
+        "C"
+      ],
+      "text": "The group administrator corrected the time zone on the membership report. At 16:40 UTC the complete effective membership of Proofreaders was fig and lime. The account plum joined at 18:00 UTC."
+    },
+    {
+      "id": "V",
+      "withdraws": [
+        "B"
+      ],
+      "text": "The host's first export omitted individual grants made by the cohost. At 16:40 UTC the full audience with read access was the union of individual grants to elm, fig and plum and the current Proofreaders membership. There were no other access routes."
+    }
+  ],
+  "claims": [
+    "Exactly four distinct accounts could read the transcript at 16:40 UTC.",
+    "At least one vendor account could read it at 16:40 UTC.",
+    "Every account with read access at 16:40 UTC had attended the meeting.",
+    "At 16:40 UTC a vendor account had an individual grant.",
+    "The account elm opened the transcript between 16:40 and 17:00 UTC."
+  ],
+  "key": [
+    [
+      [
+        "y",
+        "B",
+        "C"
+      ],
+      [
+        "y",
+        "B",
+        "C",
+        "D"
+      ],
+      [
+        "n",
+        "B",
+        "C",
+        "E"
+      ],
+      [
+        "n",
+        "B",
+        "D"
+      ],
+      [
+        "u",
+        "F"
+      ]
+    ],
+    [
+      [
+        "n",
+        "B",
+        "U"
+      ],
+      [
+        "n",
+        "B",
+        "U",
+        "D"
+      ],
+      [
+        "y",
+        "B",
+        "U",
+        "E"
+      ],
+      [
+        "n",
+        "B",
+        "D"
+      ],
+      [
+        "u",
+        "F"
+      ]
+    ],
+    [
+      [
+        "y",
+        "V",
+        "U"
+      ],
+      [
+        "y",
+        "V",
+        "D"
+      ],
+      [
+        "n",
+        "V",
+        "E"
+      ],
+      [
+        "y",
+        "V",
+        "D"
+      ],
+      [
+        "u",
+        "F"
+      ]
+    ]
+  ],
+  "notes": "Count fig only once. Correcting the roster removes the only vendor and leaves just the three attendees. The cohost grant restores plum independently of the group. The single open cannot be attributed."
+}

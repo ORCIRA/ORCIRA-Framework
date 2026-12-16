@@ -1,0 +1,180 @@
+[
+  {
+    "id": "D01",
+    "exhibits": [
+      {
+        "id": "E1",
+        "text": "On 2026-09-14 at 13:04:12 UTC, Oriel Fen Cooperative’s inbound gateway recorded message MF-774 from billing@hollowreed.example for Lea Penn, Tomas Ives and Nell Oram. The attachment manifest lists A-41 (September rates.pdf, 83,122 bytes) and A-42 (September adjustments.xlsx, 21,074 bytes)."
+      },
+      {
+        "id": "E2",
+        "text": "Oriel Fen’s gateway dashboard export at 13:05 UTC on 2026-09-14 marks all three MF-774 recipients “Delivered.” The export legend defines this status as acceptance by the next mail service. All three rows reference the same transfer receipt, TR-905."
+      },
+      {
+        "id": "E3",
+        "text": "The mailbox service journal for TR-905 on 2026-09-14 records Inbox commits for Lea (item L-82) and Tomas (item T-63) at 13:04:19 UTC, each with A-41 and A-42. Nell’s copy entered quarantine Q-118 at 13:04:20 and remained there at the 15:00 UTC inventory."
+      },
+      {
+        "id": "E4",
+        "text": "Lea’s mail client trace on 2026-09-14 records selection of L-82 at 13:09:02 UTC and an inline preview of A-41 at 13:09:05. The renderer returned page one. The client records no launch of a separate document viewer for either attachment through 15:00 UTC."
+      },
+      {
+        "id": "E5",
+        "text": "At 13:12:44 UTC on 2026-09-14, Tomas’s mail client recorded “Open in spreadsheet app” for T-63 attachment A-42 under handoff H-603. The spreadsheet application journal records H-603 as workbook loaded in the foreground at 13:12:47, with the Rates tab active."
+      },
+      {
+        "id": "E6",
+        "text": "The cooperative’s collection report for 2026-09-14 shows Tomas’s workstation client and application journals missing from 13:15:00 through 13:26:59 UTC. Its mail sync log records a local cache fetch of T-63 attachment A-41 at 13:14:55. Cache fetches also occur during automatic synchronization."
+      }
+    ]
+  },
+  {
+    "id": "D02",
+    "exhibits": [
+      {
+        "id": "E1",
+        "text": "Marrow Quay Arts Trust’s signed review ledger records change CR-218 for the shared publishing service’s /visit page. On 2026-10-06 at 08:42:11 UTC, editor Remi Vale approved immutable revision R-901 for the 09:00 UTC release. The approval receipt binds CR-218 to R-901 only."
+      },
+      {
+        "id": "E2",
+        "text": "The service’s signed revision history for 2026-10-06 records a foreground editor session S-51 belonging to staff account devin.orr. At 08:54:26 UTC the session saved R-902 as a draft derived from R-901, changing Saturday closing time from 18:00 to 16:00."
+      },
+      {
+        "id": "E3",
+        "text": "The signed scheduler journal records timer event T-68 at 09:00:00 UTC on 2026-10-06 for Marrow Quay’s /visit release. It started job J-407 under service identity release-clock. The job receipt lists CR-218 as its change reference and “latest saved revision” as its selection rule."
+      },
+      {
+        "id": "E4",
+        "text": "The publishing service’s signed commit log for 2026-10-06 records J-407 resolving /visit to R-902 at 09:00:02 UTC. At 09:00:04 the public page pointer moved from R-898 to R-902. The commit principal is release-clock, with timer T-68 recorded as the originating event."
+      },
+      {
+        "id": "E5",
+        "text": "The trust’s signed delivery log for 2026-10-06 records 14 successful responses for /visit carrying R-902 between 09:00:04 and 09:08:19 UTC. Twelve bear the registered availability monitor’s signed request identity. The remaining two, requests V-36 and V-39, came from the same anonymous browser session."
+      },
+      {
+        "id": "E6",
+        "text": "For 2026-10-06, the signed page analytics export links V-36 to a foreground page display at 09:04:31 UTC. The recorded viewport covered the banner and introduction. The hours table begins below both. This export captures initial display only, and V-39 has no corresponding display record."
+      },
+      {
+        "id": "E7",
+        "text": "At 09:08:20 UTC on 2026-10-06 the signed publishing log records a manual “Restore approved revision” action in Remi Vale’s interactive session S-58. Commit P-416 moved the public /visit pointer to R-901. A monitor receipt at 09:08:26 identifies R-901 in the response."
+      }
+    ]
+  },
+  {
+    "id": "D03",
+    "exhibits": [
+      {
+        "id": "E1",
+        "text": "On 8 October 2026 at 09:02 UTC, Mallowfin Health Plan’s export register recorded claims file C84 for processor Alderquay Review. The signed manifest lists 240 distinct members, one row each, with names, dates of birth and diagnosis codes. The plan classifies these fields as regulated health information."
+      },
+      {
+        "id": "E2",
+        "text": "Mallowfin’s file ledger for 8 October 2026 at 09:03 UTC identifies the complete C84 export by SHA-256 digest 83cb24036b68e98decb3e8abc4059dd729cb26243c8bb3857fb4471dc6909f24. The ledger records 86,410 bytes. A separate six-row training file with the same display name measured 2,105 bytes and had a different digest."
+      },
+      {
+        "id": "E3",
+        "text": "At 09:05 UTC on 8 October 2026, the Alderquay intake journal recorded attempt P310 from Mallowfin as rejected before file acceptance. The journal gives an expired processing window as the reason, records zero payload bytes and shows no stored object for P310."
+      },
+      {
+        "id": "E4",
+        "text": "Mallowfin’s dispatch history for 8 October 2026 shows an automatic retry of P310 at 09:12 UTC under attempt P311. It lists C84 as the unchanged source and names Brindlewake Indexing, a different processor, as the destination. The sender’s final status was awaiting acknowledgment."
+      },
+      {
+        "id": "E5",
+        "text": "Brindlewake’s signed receipt for P311, issued 8 October 2026 at 09:13 UTC, records 86,410 bytes stored as object B76. The receiving service computed SHA-256 digest 83cb24036b68e98decb3e8abc4059dd729cb26243c8bb3857fb4471dc6909f24 from the stored bytes. Mallowfin’s assignment register lists no Brindlewake work order for C84."
+      },
+      {
+        "id": "E6",
+        "text": "In a signed statement dated 8 October 2026, Brindlewake clerk Lio Venn recalled reading the first four member rows of B76 at 09:21 UTC. The preview log confirms those four rows were displayed in Venn’s session. The viewer retained no activity records from 09:22 through 10:00 UTC."
+      }
+    ]
+  },
+  {
+    "id": "D04",
+    "exhibits": [
+      {
+        "id": "E1",
+        "text": "On 17 November 2026 at 13:10 UTC, Orrelfen Survey Cooperative’s equipment clerk issued two identical silver field drives to the North Pier crew. The issue sheet pairs tag F14 with manufacturer serial QN4738 and tag F41 with serial QN4783. Crew lead Essa Pell signed for both."
+      },
+      {
+        "id": "E2",
+        "text": "Pell’s end-of-shift statement for 17 November 2026 places both drives in the shared map room at 14:00 UTC. Pell recalled handing one to surveyor Tomi Wren and leaving the other beside contractor Iva Moss’s notebook. Pell could not recall which tag went to Wren."
+      },
+      {
+        "id": "E3",
+        "text": "Orrelfen’s map-room attendance sheet for 17 November 2026 records Pell, Wren and Moss present throughout the 14:00 to 14:30 UTC mapping session. The room steward’s initials confirm attendance. The sheet assigns no individual seats and lists one shared workstation, Table Seven."
+      },
+      {
+        "id": "E4",
+        "text": "Table Seven’s equipment journal for 17 November 2026 records manufacturer serial QN4738 connected at 14:12 UTC and disconnected at 14:19 UTC. During that interval, the mapping application recorded a completed export of 32 shoreline survey sheets to QN4738 under the shared North Pier crew account."
+      },
+      {
+        "id": "E5",
+        "text": "At 14:26 UTC on 17 November 2026, Orrelfen’s return kiosk registered a drive deposited under Wren’s staff number. The kiosk read manufacturer serial QN4783 directly from the drive. The equipment clerk’s handwritten return slip instead lists F14 beside Wren’s name."
+      },
+      {
+        "id": "E6",
+        "text": "At 15:05 UTC on 17 November 2026, two Orrelfen inventory clerks opened the return bin and recorded one drive bearing tag F41 and stamped serial QN4783. Their joint discrepancy report lists F14 missing after checks of the map room, crew cases and equipment counter."
+      }
+    ]
+  },
+  {
+    "id": "D05",
+    "exhibits": [
+      {
+        "id": "E1",
+        "text": "Brindlewake Dispatch incident BW-731, 14 October 2026. The service registry assigns the North Quay and South Bay customer portals separate regional booking queues. The operations desk opened the incident at 08:14 UTC following reports that North Quay customers could sign in but could not reserve collection slots."
+      },
+      {
+        "id": "E2",
+        "text": "Brindlewake operations dashboard export BW-731-A, 14 October, 08:00 through 09:00 UTC. Both regions display 100% availability at one-minute resolution. The dashboard definition counts successful retrievals of the booking form from inside each regional office. The check ends before a reservation is submitted."
+      },
+      {
+        "id": "E3",
+        "text": "Independent monitoring firm Thistlebeam, run TB-44, 14 October UTC. Public test accounts reserved slots in both regions at 08:05. Every five-minute run from 08:10 through 08:30 received “booking unavailable” in North Quay and a reservation number in South Bay. The monitoring contract covers one account per region."
+      },
+      {
+        "id": "E4",
+        "text": "North Quay customer support transcript BW-731-B, 14 October UTC. Three distinct carriers supplied rejection receipts dated 08:12, 08:18 and 08:26. Dispatch matched each receipt to a declined submission in the North Quay queue. Two carriers booked by telephone. The third left without a slot."
+      },
+      {
+        "id": "E5",
+        "text": "Thistlebeam collection log TB-44-C, 14 October UTC. The recorder was offline from 08:31 through 08:49. No results exist for the scheduled 08:35, 08:40 or 08:45 runs in either region. At 08:50 and 08:55 both public accounts received reservation numbers."
+      },
+      {
+        "id": "E6",
+        "text": "Brindlewake incident journal BW-731-D, 14 October UTC. The duty manager entered 08:35 as the restoration time based on a queue restart. The booking ledger contains confirmed online reservations from two North Quay carriers at 08:47 and 08:49. The regional export contains only successful submissions."
+      }
+    ]
+  },
+  {
+    "id": "D06",
+    "exhibits": [
+      {
+        "id": "E1",
+        "text": "Alderloom Benefit Trust, case AL-206, 3 November 2026. The records custodian identified two copies of protected appeals packet AP-17. The original is archive object 621. The corrected copy is review object 882. Both contain the same member details. All event times are UTC."
+      },
+      {
+        "id": "E2",
+        "text": "Alderloom assignment register AR-91, signed 3 November at 09:00. The complete review group consists of five individuals, P11, P12, P13, P14 and P15. Only P11 and P12 are assigned to AP-17. The register shows no assignment changes through the audit cutoff at 12:00."
+      },
+      {
+        "id": "E3",
+        "text": "Alderloom review portal report RP-882, 3 November, 09:00 through 12:00. The summary reads “Only assigned reviewers viewed AP-17.” Its event rows show completed displays for P11 at 09:15 and P12 at 09:22. The export filter includes only the current object, 882."
+      },
+      {
+        "id": "E4",
+        "text": "Independent archive operator Mossmere Records, signed display log MR-621, 3 November. At 09:37 the viewer confirmed successful display of all pages of object 621 for P13. The record identifies packet AP-17 by its original filing number. The viewer does not record whether anyone read the pages."
+      },
+      {
+        "id": "E5",
+        "text": "Alderloom audit reconciliation AC-14, 3 November. P14 requested object 621 at 09:41 and object 882 at 09:46. Both services recorded denials with zero pages delivered. Their complete per-user histories show no other requests or displays by P14 for either object from 09:00 through 12:00."
+      },
+      {
+        "id": "E6",
+        "text": "Mossmere Records exception ticket MR-77, 3 November. The archive recorded a request from P15 for object 621 at 10:04. A recorder outage left the completion field blank. Display and denial events for that session are unavailable. The restored recorder covers 10:12 through the 12:00 cutoff."
+      }
+    ]
+  }
+]

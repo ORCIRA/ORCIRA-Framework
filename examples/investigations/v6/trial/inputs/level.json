@@ -1,0 +1,565 @@
+[
+  {
+    "case": "level-004",
+    "step": 2,
+    "field": "changeId",
+    "value": "O63",
+    "kind": "direct",
+    "sources": [
+      1
+    ],
+    "reason": "The change journal records O63 on that folder at 08:57. It does not establish guest access."
+  },
+  {
+    "case": "level-004",
+    "step": 2,
+    "field": "resourceId",
+    "value": "Bids",
+    "kind": "direct",
+    "sources": [
+      1,
+      2
+    ],
+    "reason": "The signed inventory covers Cedar’s Bids folder during the examination window."
+  },
+  {
+    "case": "level-005",
+    "step": 3,
+    "field": "fileVersion",
+    "value": "L8",
+    "kind": "direct",
+    "sources": [
+      2,
+      3
+    ],
+    "reason": "The independent comparison names restricted letter L8 as the retained reference for part A9. Its display name alone is ambiguous."
+  },
+  {
+    "case": "level-006",
+    "step": 3,
+    "field": "changeId",
+    "value": "O82",
+    "kind": "direct",
+    "sources": [
+      2
+    ],
+    "reason": "The Birch ledger associates operation O82 with C52 at 08:45. P82 identifies the related application request."
+  },
+  {
+    "case": "level-006",
+    "step": 3,
+    "field": "resourceId",
+    "value": "C52",
+    "kind": "direct",
+    "sources": [
+      2,
+      3
+    ],
+    "reason": "The deployment register distinguishes production index C52 from the similarly named preview index."
+  },
+  {
+    "case": "level-007",
+    "step": 2,
+    "field": "sessionId",
+    "value": "S44",
+    "kind": "direct",
+    "sources": [
+      1,
+      2
+    ],
+    "reason": "I44 records S44 for Poppy. The shared desk observation cannot identify a controller."
+  },
+  {
+    "case": "level-014",
+    "step": 3,
+    "field": "fileVersion",
+    "value": "private ledger revision 9",
+    "kind": "direct",
+    "sources": [
+      2,
+      3
+    ],
+    "reason": "The initial comparison is with retained ledger revision 9. Its size and digest differ from A14. The separate training sheet comparison concerns another file."
+  },
+  {
+    "case": "level-016",
+    "step": 2,
+    "field": "applicationId",
+    "value": "sharing service",
+    "kind": "direct",
+    "sources": [
+      1
+    ],
+    "reason": "The application intake record names sharing service as the service handling U16."
+  },
+  {
+    "case": "level-016",
+    "step": 2,
+    "field": "destinationId",
+    "value": "F16",
+    "kind": "direct",
+    "sources": [
+      1,
+      2
+    ],
+    "reason": "The retained body names F16 for U16. The destination listing identifies it as external. Receipt is a separate question."
+  },
+  {
+    "case": "level-016",
+    "step": 2,
+    "field": "requestId",
+    "value": "U16",
+    "kind": "direct",
+    "sources": [
+      1,
+      2
+    ],
+    "reason": "The request examined is U16. The body describes the requested transfer only."
+  },
+  {
+    "case": "level-016",
+    "step": 2,
+    "field": "versionId",
+    "value": "S16 version identified by the digest in U16",
+    "kind": "description",
+    "sources": [
+      2
+    ],
+    "reason": "The preserved body fixes one S16 version by digest. Neither the digest string nor a revision number is transcribed."
+  },
+  {
+    "case": "level-016",
+    "step": 4,
+    "field": "destinationId",
+    "value": "F16",
+    "kind": "direct",
+    "sources": [
+      2,
+      4
+    ],
+    "reason": "U16 targets contractor folder F16. Final rejection excludes receipt through U16 only."
+  },
+  {
+    "case": "level-018",
+    "step": 3,
+    "field": "fileVersion",
+    "value": "F18",
+    "kind": "direct",
+    "sources": [
+      2,
+      3
+    ],
+    "reason": "Independent acquisition receipts name F18 on Design-2 as the comparison for A18. Their byte match alone does not establish execution."
+  },
+  {
+    "case": "level-027",
+    "step": 3,
+    "field": "sessionId",
+    "value": "S27",
+    "kind": "direct",
+    "sources": [
+      1,
+      3
+    ],
+    "reason": "H27 identifies S27 for Review2. Two reviewers share the booking and the operator is unresolved."
+  },
+  {
+    "case": "level-028",
+    "step": 3,
+    "field": "fileVersion",
+    "value": "retained copy on Desk8 in the A28 revision 3 acquisition receipts",
+    "kind": "description",
+    "sources": [
+      2,
+      3
+    ],
+    "reason": "The device receipt uniquely describes the acquired copy by machine and digest match. The record supplies no separate device file ID."
+  },
+  {
+    "case": "level-029",
+    "step": 3,
+    "field": "applicationId",
+    "value": "Reporting service",
+    "kind": "direct",
+    "sources": [
+      1
+    ],
+    "reason": "The application intake record names Reporting service as the service handling X29."
+  },
+  {
+    "case": "level-029",
+    "step": 3,
+    "field": "destinationId",
+    "value": "Archive9",
+    "kind": "direct",
+    "sources": [
+      1,
+      3
+    ],
+    "reason": "The retained body names Archive9 for X29. The destination listing identifies it as external. Receipt is a separate question."
+  },
+  {
+    "case": "level-029",
+    "step": 3,
+    "field": "requestId",
+    "value": "X29",
+    "kind": "direct",
+    "sources": [
+      1,
+      3
+    ],
+    "reason": "The request examined is X29. The body describes the requested transfer only."
+  },
+  {
+    "case": "level-029",
+    "step": 3,
+    "field": "versionId",
+    "value": "R29 revision 5",
+    "kind": "direct",
+    "sources": [
+      3
+    ],
+    "reason": "The retained request names the revision 5 digest of R29. A queued transfer leaves receipt open."
+  },
+  {
+    "case": "level-029",
+    "step": 5,
+    "field": "destinationId",
+    "value": "Archive9",
+    "kind": "direct",
+    "sources": [
+      3,
+      5
+    ],
+    "reason": "The body and queue both name Archive9. The missing downstream archive prevents a final answer."
+  },
+  {
+    "case": "level-034",
+    "step": 3,
+    "field": "sessionId",
+    "value": "S34",
+    "kind": "direct",
+    "sources": [
+      2,
+      3
+    ],
+    "reason": "The clerk sign-in record identifies S34 at 08:12. The pooled terminal does not establish who used it."
+  },
+  {
+    "case": "level-038",
+    "step": 2,
+    "field": "changeId",
+    "value": "P38",
+    "kind": "direct",
+    "sources": [
+      1
+    ],
+    "reason": "The T38 journal identifies publication operation P38 on that collection at 08:24. Publication alone cannot establish a read."
+  },
+  {
+    "case": "level-038",
+    "step": 2,
+    "field": "resourceId",
+    "value": "guide collection",
+    "kind": "direct",
+    "sources": [
+      1,
+      2
+    ],
+    "reason": "The inventory identifies the T38 guide collection as part of the production catalog."
+  },
+  {
+    "case": "level-041",
+    "step": 3,
+    "field": "fileVersion",
+    "value": "F41",
+    "kind": "direct",
+    "sources": [
+      2,
+      3
+    ],
+    "reason": "The device receipt names F41 on Desk41 as the byte comparator for part A41. Process activity requires its own evidence."
+  },
+  {
+    "case": "level-049",
+    "step": 3,
+    "field": "fileVersion",
+    "value": "table version 6",
+    "kind": "direct",
+    "sources": [
+      2,
+      3
+    ],
+    "reason": "The restricted table register identifies retained version 6 for the comparison with T49. This identifies the content at Box49A only."
+  },
+  {
+    "case": "level-050",
+    "step": 2,
+    "field": "applicationId",
+    "value": "Reports50",
+    "kind": "direct",
+    "sources": [
+      1
+    ],
+    "reason": "The application intake record names Reports50 as the service handling R50."
+  },
+  {
+    "case": "level-050",
+    "step": 2,
+    "field": "destinationId",
+    "value": "external folder named in R50",
+    "kind": "description",
+    "sources": [
+      1,
+      2
+    ],
+    "reason": "The destination register confirms the folder named by R50 is external. Neither the folder label nor a separate ID is transcribed."
+  },
+  {
+    "case": "level-050",
+    "step": 2,
+    "field": "requestId",
+    "value": "R50",
+    "kind": "direct",
+    "sources": [
+      1,
+      2
+    ],
+    "reason": "The request examined is R50. The body describes the requested transfer only."
+  },
+  {
+    "case": "level-050",
+    "step": 2,
+    "field": "versionId",
+    "value": "F50 revision 8",
+    "kind": "direct",
+    "sources": [
+      2
+    ],
+    "reason": "The request names revision 8 of F50 and its registered digest. Approval remains unresolved."
+  },
+  {
+    "case": "level-053",
+    "step": 2,
+    "field": "sessionId",
+    "value": "S53",
+    "kind": "direct",
+    "sources": [
+      1,
+      2
+    ],
+    "reason": "A53 identifies D53’s session S53. The workstation and duty roster leave two possible delegates."
+  },
+  {
+    "case": "level-053",
+    "step": 3,
+    "field": "ruleRevision",
+    "value": "R53 revision 1",
+    "kind": "direct",
+    "sources": [
+      1,
+      3
+    ],
+    "reason": "The creation audit binds R53 revision 1 to S53 at 08:45. The initiating delegate remains unknown."
+  },
+  {
+    "case": "level-055",
+    "step": 3,
+    "field": "sessionId",
+    "value": "Claims55 session associated with sign-in A55 at 09:22",
+    "kind": "description",
+    "sources": [
+      2,
+      3
+    ],
+    "reason": "A55 and the receipt scope this question to the 09:22 mailbox sign-in. The evidence names neither a separate session ID nor a human operator. No link to R55 is inferred."
+  },
+  {
+    "case": "level-060",
+    "step": 2,
+    "field": "changeId",
+    "value": "O60",
+    "kind": "direct",
+    "sources": [
+      1
+    ],
+    "reason": "The T60 control journal records the maintenance change O60 at 08:30. This leaves causation of timeouts open."
+  },
+  {
+    "case": "level-060",
+    "step": 2,
+    "field": "resourceId",
+    "value": "P60",
+    "kind": "direct",
+    "sources": [
+      1,
+      2
+    ],
+    "reason": "The inventory effective at 08:30 identifies P60 as the north desks’ production pool."
+  },
+  {
+    "case": "level-062",
+    "step": 3,
+    "field": "fileVersion",
+    "value": "F4 version 2",
+    "kind": "direct",
+    "sources": [
+      2,
+      3
+    ],
+    "reason": "Independent Cedar Desk collection receipts identify retained F4 version 2 as the comparison for invoice part A4."
+  },
+  {
+    "case": "level-066",
+    "step": 2,
+    "field": "sessionId",
+    "value": "S66",
+    "kind": "direct",
+    "sources": [
+      1,
+      2
+    ],
+    "reason": "I66 identifies S66 for the benefits delegate. The two delegates share an account and terminal."
+  },
+  {
+    "case": "level-066",
+    "step": 3,
+    "field": "ruleRevision",
+    "value": "F7 creation state recorded at 08:19 in S66",
+    "kind": "description",
+    "sources": [
+      1,
+      3
+    ],
+    "reason": "The creation entry identifies one state by rule, session and time. No revision number or proof of later use is supplied."
+  },
+  {
+    "case": "level-066",
+    "step": 5,
+    "field": "destinationId",
+    "value": "external filing desk",
+    "kind": "direct",
+    "sources": [
+      4,
+      5
+    ],
+    "reason": "The queue names the external filing desk for B32. It leaves receipt and the triggering role of F7 unresolved."
+  },
+  {
+    "case": "level-070",
+    "step": 2,
+    "field": "ruleRevision",
+    "value": "R70 revision 1",
+    "kind": "direct",
+    "sources": [
+      1,
+      2
+    ],
+    "reason": "The creation audit names R70 revision 1 at 08:06 in S70. Any later forwarding requires a separate finding."
+  },
+  {
+    "case": "level-078",
+    "step": 3,
+    "field": "fileVersion",
+    "value": "F78 revision 1",
+    "kind": "direct",
+    "sources": [
+      2,
+      3
+    ],
+    "reason": "The Ash Desk receipt identifies F78 revision 1 for the comparison with A78 in the delivered message revision."
+  },
+  {
+    "case": "level-081",
+    "step": 2,
+    "field": "applicationId",
+    "value": "Dispatch",
+    "kind": "direct",
+    "sources": [
+      1
+    ],
+    "reason": "The application intake record names Dispatch as the service handling E41."
+  },
+  {
+    "case": "level-081",
+    "step": 2,
+    "field": "destinationId",
+    "value": "Gray Pier Archive",
+    "kind": "direct",
+    "sources": [
+      1,
+      2
+    ],
+    "reason": "The retained body names Gray Pier Archive for E41. The destination listing identifies it as external. Receipt is a separate question."
+  },
+  {
+    "case": "level-081",
+    "step": 2,
+    "field": "requestId",
+    "value": "E41",
+    "kind": "direct",
+    "sources": [
+      1,
+      2
+    ],
+    "reason": "The request examined is E41. The body describes the requested transfer only."
+  },
+  {
+    "case": "level-081",
+    "step": 2,
+    "field": "versionId",
+    "value": "D6",
+    "kind": "direct",
+    "sources": [
+      2
+    ],
+    "reason": "The report catalog ties digest D6 in E41 to dispatch report revision 6."
+  },
+  {
+    "case": "level-081",
+    "step": 4,
+    "field": "destinationId",
+    "value": "Gray Pier Archive",
+    "kind": "direct",
+    "sources": [
+      2,
+      4
+    ],
+    "reason": "The requested destination and the authenticated intake receipt G83 name Gray Pier Archive for E41 and digest D6."
+  },
+  {
+    "case": "level-087",
+    "step": 3,
+    "field": "sessionId",
+    "value": "S87",
+    "kind": "direct",
+    "sources": [
+      1,
+      3
+    ],
+    "reason": "The print desk sign-in names S87. The shared console and incomplete handover record leave its operator unresolved."
+  },
+  {
+    "case": "level-100",
+    "step": 2,
+    "field": "changeId",
+    "value": "REL4",
+    "kind": "direct",
+    "sources": [
+      1
+    ],
+    "reason": "The transit journal records release operation REL4 on TB4 at 09:24. The operation alone does not establish approval."
+  },
+  {
+    "case": "level-100",
+    "step": 2,
+    "field": "resourceId",
+    "value": "TB4",
+    "kind": "direct",
+    "sources": [
+      1,
+      2
+    ],
+    "reason": "The inventory identifies TB4 as the live board and distinguishes the rehearsal asset."
+  }
+]

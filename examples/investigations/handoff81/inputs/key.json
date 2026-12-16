@@ -1,0 +1,242 @@
+[
+  {
+    "id": "D01",
+    "facts": [
+      {
+        "claim": "Tomas’s spreadsheet application loaded attachment A-42 from T-63 in the foreground.",
+        "a": "yes",
+        "sets": [
+          [
+            "E5"
+          ]
+        ],
+        "why": "The application journal confirms that handoff H-603 loaded the workbook in the foreground at 13:12:47 UTC.",
+        "reopen": ""
+      },
+      {
+        "claim": "Nell’s copy of MF-774 reached her Inbox by 15:00 UTC on September 14.",
+        "a": "no",
+        "sets": [
+          [
+            "E2",
+            "E3"
+          ]
+        ],
+        "why": "The gateway’s delivery status means the next service accepted MF-774 under TR-905. That service placed Nell’s copy in quarantine Q-118 and kept it there through 15:00 UTC.",
+        "reopen": ""
+      },
+      {
+        "claim": "Tomas’s workstation displayed the contents of T-63 attachment A-41 between 13:15:00 and 13:26:59 UTC on September 14.",
+        "a": "unknown",
+        "sets": [
+          [
+            "E6"
+          ]
+        ],
+        "why": "The cache fetch could have been automatic. Both client and application journals are missing for the interval.",
+        "reopen": "Recover a client preview or viewer render record for T-63 attachment A-41 in that interval, or complete display logs covering all viewers for the interval."
+      }
+    ]
+  },
+  {
+    "id": "D02",
+    "facts": [
+      {
+        "claim": "The hours table appeared in the anonymous browser session’s viewport during at least one of its two R-902 page loads.",
+        "a": "unknown",
+        "sets": [
+          [
+            "E5",
+            "E6"
+          ]
+        ],
+        "why": "V-36 and V-39 received R-902. V-36 initially showed only the banner and introduction, with no later viewport data. V-39 has no display record.",
+        "reopen": "Obtain viewport or element visibility records for V-36 and V-39 showing the table became visible on either visit or stayed outside the viewport throughout both."
+      },
+      {
+        "claim": "A timer triggered the public switch of /visit to R-902.",
+        "a": "yes",
+        "sets": [
+          [
+            "E4"
+          ]
+        ],
+        "why": "The public pointer moved to R-902 at 09:00:04 UTC. The commit log identifies timer T-68 as the originating event and release-clock as the commit principal.",
+        "reopen": ""
+      },
+      {
+        "claim": "Remi Vale’s CR-218 approval covered the revision J-407 made public on /visit.",
+        "a": "no",
+        "sets": [
+          [
+            "E1",
+            "E4"
+          ]
+        ],
+        "why": "The approval receipt binds CR-218 exclusively to R-901. J-407 selected and published R-902.",
+        "reopen": ""
+      }
+    ]
+  },
+  {
+    "id": "D03",
+    "facts": [
+      {
+        "claim": "Brindlewake stored the complete 240-member C84 export as object B76.",
+        "a": "yes",
+        "sets": [
+          [
+            "E1",
+            "E2",
+            "E5"
+          ]
+        ],
+        "why": "The manifest counts 240 distinct members. B76 matches the complete export's digest and byte count. The six-row training file differs on both measures.",
+        "reopen": ""
+      },
+      {
+        "claim": "Alderquay received payload bytes on attempt P310.",
+        "a": "no",
+        "sets": [
+          [
+            "E3"
+          ]
+        ],
+        "why": "Alderquay rejected P310 before acceptance and recorded zero payload bytes.",
+        "reopen": ""
+      },
+      {
+        "claim": "Lio Venn read more than four distinct member rows of B76 by 10:00 UTC on 8 October 2026.",
+        "a": "unknown",
+        "sets": [
+          [
+            "E6"
+          ]
+        ],
+        "why": "Venn recalled reading the first four rows. The preview log confirms their display, but viewer records are missing from 09:22 through 10:00 UTC.",
+        "reopen": "A supplemental signed statement from Venn identifying a fifth distinct B76 row read by 10:00 UTC, corroborated by a recovered preview record."
+      }
+    ]
+  },
+  {
+    "id": "D04",
+    "facts": [
+      {
+        "claim": "Tomi Wren personally initiated the 32-sheet export at Table Seven.",
+        "a": "unknown",
+        "sets": [
+          [
+            "E3",
+            "E4"
+          ]
+        ],
+        "why": "Three people were present, with no assigned seats. The export ran under a shared crew account that does not identify the operator.",
+        "reopen": "A time-stamped recording of Table Seven showing who initiated the export during the 14:12 to 14:19 UTC connection."
+      },
+      {
+        "claim": "The drive deposited under Wren's staff number at 14:26 UTC was the drive that received the 32-sheet export.",
+        "a": "no",
+        "sets": [
+          [
+            "E4",
+            "E5"
+          ]
+        ],
+        "why": "The export went to serial QN4738. The kiosk read QN4783 directly from the deposited drive, despite the handwritten F14 entry.",
+        "reopen": ""
+      },
+      {
+        "claim": "Drive F14 received the completed export of 32 shoreline survey sheets.",
+        "a": "yes",
+        "sets": [
+          [
+            "E1",
+            "E4"
+          ]
+        ],
+        "why": "The issue sheet pairs F14 with serial QN4738. The mapping application recorded the completed export to that serial.",
+        "reopen": ""
+      }
+    ]
+  },
+  {
+    "id": "D05",
+    "facts": [
+      {
+        "claim": "At least three distinct carriers had North Quay booking submissions declined between 08:10 and 08:30 UTC.",
+        "a": "yes",
+        "sets": [
+          [
+            "E4"
+          ]
+        ],
+        "why": "Dispatch matched rejection receipts from three carriers to declined queue submissions at 08:12, 08:18 and 08:26.",
+        "reopen": ""
+      },
+      {
+        "claim": "North Quay customers could complete an online reservation at the duty manager’s recorded restoration time.",
+        "a": "unknown",
+        "sets": [
+          [
+            "E5",
+            "E6"
+          ]
+        ],
+        "why": "The manager used a queue restart to record 08:35. The monitor missed that run, and the first cited ledger confirmation was at 08:47.",
+        "reopen": "Obtain a timestamped North Quay reservation confirmation at 08:35 UTC or a complete queue trace showing that the service rejected all bookings throughout that minute."
+      },
+      {
+        "claim": "South Bay had a complete online booking outage from 08:10 through 08:30 UTC.",
+        "a": "no",
+        "sets": [
+          [
+            "E3"
+          ]
+        ],
+        "why": "The public South Bay test account received a reservation number on every five-minute run during that interval.",
+        "reopen": ""
+      }
+    ]
+  },
+  {
+    "id": "D06",
+    "facts": [
+      {
+        "claim": "P14 received a display of at least one copy of AP-17 between 09:00 and 12:00 UTC.",
+        "a": "no",
+        "sets": [
+          [
+            "E1",
+            "E5"
+          ]
+        ],
+        "why": "Objects 621 and 882 are the two copies. Both services denied P14’s requests, delivered zero pages and recorded no other displays for P14 in the interval.",
+        "reopen": ""
+      },
+      {
+        "claim": "At least one reviewer unassigned to AP-17 received a completed display of the packet between 09:00 and 12:00 UTC.",
+        "a": "yes",
+        "sets": [
+          [
+            "E2",
+            "E4"
+          ]
+        ],
+        "why": "Only P11 and P12 were assigned. The archive confirmed display of every page of AP-17 for P13 at 09:37.",
+        "reopen": ""
+      },
+      {
+        "claim": "P15’s 10:04 UTC request resulted in a successful display of the original AP-17 packet.",
+        "a": "unknown",
+        "sets": [
+          [
+            "E1",
+            "E6"
+          ]
+        ],
+        "why": "Object 621 is the original AP-17 packet. The archive recorded P15’s request, but a recorder outage left its outcome missing.",
+        "reopen": "Recover the archive viewer’s final result for P15’s 10:04 session on object 621, showing a completed display or a denial with zero pages delivered."
+      }
+    ]
+  }
+]

@@ -6,6 +6,7 @@ This checklist separates an implementation candidate from a stable public standa
 
 - [ ] Identify framework and website commits, candidate version, proposal revision, artifacts, and SHA-256 digests.
 - [ ] Run `npm ci` and `npm run check` on the final framework commit.
+- [ ] Retain the [Core qualification](../examples/investigations/v5/README.md) results for the exact investigation draft. Verify every guard, supported start, case inventory, duplicate review, original history and Level 2 replay. Record changes in reach, case coverage and unresolved findings before accepting a new pin.
 - [ ] Run `python3 -m unittest discover -s tests/legacy -v` and `python3 scripts/validate_release_contract.py`.
 - [ ] Verify all pre-existing versioned `releases/` bytes match the baseline commit; do not repair a mismatch by regenerating checksums.
 - [ ] Confirm generated schemas and examples match their source and that published URLs identify the candidate, not a stable release.

@@ -1,0 +1,6 @@
+1	y	Q2	y	Alder journal confirms P18 ran from 09:40 to 09:45
+2	y	use	n	P1 read denied before any bytes returned
+3	y	Q2	u	Elm and P11 reused across sites without site key
+4	y	Q2	n	Complete Beech register search found only P37 and P39
+5	y	use	y	Pine receipt confirms P4 parsed F8 revision 1
+6	y	Q2	u	Truncated P92 record leaves start or cancellation unresolved

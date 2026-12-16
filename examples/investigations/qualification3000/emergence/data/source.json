@@ -1,0 +1,100 @@
+{
+  "sha256": "18a1b7fecd908b97d112418ba6c6ca0b0b1b4cc6e3659c6dada4713c47063a57",
+  "notifications": 670,
+  "monthly": [
+    117,
+    99,
+    116,
+    122,
+    99,
+    117
+  ],
+  "by_source": {
+    "Currently unknown": 12,
+    "Human error": 194,
+    "Malicious or criminal attack": 405,
+    "Other": 24,
+    "System fault": 35
+  },
+  "specific": [
+    194,
+    405,
+    35
+  ],
+  "cyber_subset": 253,
+  "listed_children": [
+    194,
+    405,
+    62
+  ],
+  "duplicate_rows": [
+    20,
+    21
+  ],
+  "duplicate_count": 27,
+  "identify": [
+    {
+      "days": [
+        130,
+        17,
+        6,
+        34
+      ],
+      "recorded": 187,
+      "outside_table": 7
+    },
+    {
+      "days": [
+        199,
+        39,
+        22,
+        113
+      ],
+      "recorded": 373,
+      "outside_table": 32
+    },
+    {
+      "days": [
+        20,
+        1,
+        2,
+        12
+      ],
+      "recorded": 35,
+      "outside_table": 0
+    }
+  ],
+  "notify": [
+    {
+      "days": [
+        71,
+        29,
+        22,
+        70
+      ],
+      "recorded": 192,
+      "outside_table": 2
+    },
+    {
+      "days": [
+        58,
+        62,
+        49,
+        213
+      ],
+      "recorded": 382,
+      "outside_table": 23
+    },
+    {
+      "days": [
+        7,
+        5,
+        5,
+        18
+      ],
+      "recorded": 35,
+      "outside_table": 0
+    }
+  ],
+  "investigation_credit": 0
+}

@@ -1,0 +1,50 @@
+{
+  "all": {
+    "asked": 48,
+    "coverage_mean": 0.7569444444444444,
+    "covered": 73,
+    "due": 64,
+    "fully_asked": 10,
+    "fully_covered": 10,
+    "issues": 99,
+    "maximum": 7,
+    "median": 5.0,
+    "minimum": 2,
+    "n": 24,
+    "opening_mean": 0.7465277777777778,
+    "requests": 110
+  },
+  "complete_original": {
+    "asked": 47,
+    "coverage_mean": 0.7789855072463768,
+    "covered": 72,
+    "due": 62,
+    "fully_asked": 10,
+    "fully_covered": 10,
+    "issues": 95,
+    "maximum": 7,
+    "median": 5,
+    "minimum": 2,
+    "n": 23,
+    "opening_mean": 0.7572463768115942,
+    "requests": 106
+  },
+  "complete_revised": {
+    "asked": 54,
+    "coverage_mean": 0.7789855072463768,
+    "covered": 72,
+    "due": 76,
+    "fully_asked": 7,
+    "fully_covered": 10,
+    "issues": 95,
+    "maximum": 7,
+    "median": 5,
+    "minimum": 2,
+    "n": 23,
+    "opening_mean": 0.7101449275362319,
+    "requests": 106
+  },
+  "context": 24,
+  "exhibits": 116,
+  "timing_changes": 14
+}

@@ -1,0 +1,207 @@
+{
+  "id": "urn:tensor:example:cloud-review:core:core-definition",
+  "version": "2.0.0",
+  "publicationStatus": "draft",
+  "title": "A cloud resource change",
+  "contractRef": {
+    "proposal": "0.1.0",
+    "bindingVersion": "0.1.0-draft.1",
+    "status": "candidate; unratified"
+  },
+  "questions": [
+    {
+      "id": "urn:tensor:example:cloud-review:core:public:question-1",
+      "prompt": "Does the examined evidence contain a record of the bound control-plane operation on the bound cloud resource within the bound time interval?",
+      "proposition": "Does the examined evidence contain a record of the bound control-plane operation on the bound cloud resource within the bound time interval? Apply only to the resolved subject and interval; a different context requires a separate question instance.",
+      "parameters": {
+        "tenantId": {
+          "type": "URI",
+          "required": true,
+          "bindsTo": "subject:tenantId"
+        },
+        "resourceId": {
+          "type": "URI",
+          "required": true,
+          "bindsTo": "subject:resourceId"
+        },
+        "operationId": {
+          "type": "URI",
+          "required": true,
+          "bindsTo": "subject:operationId"
+        },
+        "subject": {
+          "type": "URI",
+          "required": true,
+          "bindsTo": "subject:subject"
+        },
+        "window": {
+          "type": "timeContext",
+          "required": true,
+          "bindsTo": "timeContext"
+        }
+      },
+      "applicabilityCriteria": "Requires a resolved subject, time interval and evidence scope.",
+      "assessmentCriteria": {
+        "yes": "Examined material contains a record matching every bound subject field and the time interval; retain its identifier and event interpretation.",
+        "no": "The search of available examined material completed with no matching record; disclose its coverage limitations.",
+        "unknown": "Material cannot be examined or searched completely, required bindings or time are unresolved, or conflicting records prevent a determinate match."
+      },
+      "evidenceRequirements": [
+        "Identify the examined material, subject and interval. Apply the source criteria for this question. A missing record in the examined material cannot by itself exclude the event."
+      ],
+      "metadata": {
+        "title": "Find the resource change",
+        "displayId": "S1",
+        "domain": "Cloud",
+        "layerId": "public",
+        "layerVersion": "0.20261016a",
+        "source": {
+          "relationship": "direct",
+          "scope": "The question and all three answer criteria come from the named source.",
+          "references": [
+            {
+              "nodeId": "Q4",
+              "predicate": "Does the examined evidence contain a record of the bound control-plane operation on the bound cloud resource within the bound time interval?",
+              "boundSubjectFields": [
+                "tenantId",
+                "resourceId",
+                "operationId"
+              ],
+              "rule": "primary-match"
+            }
+          ]
+        },
+        "archetype": "detect"
+      }
+    },
+    {
+      "id": "urn:tensor:example:cloud-review:core:public:question-2",
+      "prompt": "Does the audit receipt identify the source and collection window?",
+      "proposition": "Does the audit receipt identify the source and collection window? Apply only to the resolved subject and interval; a different context requires a separate question instance.",
+      "parameters": {
+        "subject": {
+          "type": "URI",
+          "required": true,
+          "bindsTo": "subject:subject"
+        },
+        "window": {
+          "type": "timeContext",
+          "required": true,
+          "bindsTo": "timeContext"
+        }
+      },
+      "applicabilityCriteria": "Requires a resolved subject, time interval and evidence scope.",
+      "assessmentCriteria": {
+        "yes": "The receipt identifies the source and collection window.",
+        "no": "An authenticated receipt explicitly omits one or both fields.",
+        "unknown": "The receipt or its link to the log is missing."
+      },
+      "evidenceRequirements": [
+        "Identify the examined material, subject and interval. Apply the source criteria for this question. A missing record in the examined material cannot by itself exclude the event."
+      ],
+      "metadata": {
+        "title": "Check the source and time range",
+        "displayId": "S2",
+        "domain": "Cloud",
+        "layerId": "public",
+        "layerVersion": "0.20261016a",
+        "source": {
+          "relationship": "local",
+          "scope": "This example defines its own evidence test for this question.",
+          "references": []
+        },
+        "archetype": "validate"
+      }
+    },
+    {
+      "id": "urn:tensor:example:cloud-review:core:public:question-3",
+      "prompt": "Was the bucket in production at the time of the change?",
+      "proposition": "Was the bucket in production at the time of the change? Apply only to the resolved subject and interval; a different context requires a separate question instance.",
+      "parameters": {
+        "subject": {
+          "type": "URI",
+          "required": true,
+          "bindsTo": "subject:subject"
+        },
+        "window": {
+          "type": "timeContext",
+          "required": true,
+          "bindsTo": "timeContext"
+        }
+      },
+      "applicabilityCriteria": "Requires a resolved subject, time interval and evidence scope.",
+      "assessmentCriteria": {
+        "yes": "A reliable inventory identifies the bucket as production at that time.",
+        "no": "A reliable inventory places the bucket outside production at that time.",
+        "unknown": "The classification is unavailable or ambiguous."
+      },
+      "evidenceRequirements": [
+        "Identify the examined material, subject and interval. Apply the source criteria for this question. A missing record in the examined material cannot by itself exclude the event."
+      ],
+      "metadata": {
+        "title": "Identify the resource environment",
+        "displayId": "S3",
+        "domain": "Cloud",
+        "layerId": "public",
+        "layerVersion": "0.20261016a",
+        "source": {
+          "relationship": "local",
+          "scope": "This example defines its own evidence test for this question.",
+          "references": []
+        },
+        "archetype": "classify"
+      }
+    }
+  ],
+  "transitions": [
+    {
+      "id": "urn:tensor:example:cloud-review:core:route-1-2-yes",
+      "sourceQuestionId": "urn:tensor:example:cloud-review:core:public:question-1",
+      "targetQuestionId": "urn:tensor:example:cloud-review:core:public:question-2",
+      "guardOutcome": "yes",
+      "metadata": {
+        "meaning": "The yes source assessment permits opening this separate question: Does the audit receipt identify the source and collection window? Bind its own subject and evidence; no target answer, causal relationship or response permission is inherited.",
+        "selection": "A human or agent explicitly selects one or several eligible routes. An eligible option is not a recorded selection."
+      }
+    },
+    {
+      "id": "urn:tensor:example:cloud-review:core:route-1-3-yes",
+      "sourceQuestionId": "urn:tensor:example:cloud-review:core:public:question-1",
+      "targetQuestionId": "urn:tensor:example:cloud-review:core:public:question-3",
+      "guardOutcome": "yes",
+      "metadata": {
+        "meaning": "The yes source assessment permits opening this separate question: Was the bucket in production at the time of the change? Bind its own subject and evidence; no target answer, causal relationship or response permission is inherited.",
+        "selection": "A human or agent explicitly selects one or several eligible routes. An eligible option is not a recorded selection."
+      }
+    }
+  ],
+  "entryQuestionIds": [
+    "urn:tensor:example:cloud-review:core:public:question-1"
+  ],
+  "dependencies": [],
+  "metadata": {
+    "illustrative": true,
+    "sources": {
+      "graph": {
+        "path": "drafts/core/tensor.core.graph.json",
+        "sha256": "72a4e8a80ae9b20538b80a282f96882b65595ff6887b7161cfc64fca3ba5dc55",
+        "version": "0.20261016a"
+      },
+      "criteria": {
+        "path": "drafts/core/entry-evidence-criteria.json",
+        "sha256": "98df19d3f63ac91979376ffb9421058f2cb0ded7b43312f86057efe8febb7b3d"
+      }
+    },
+    "layers": [
+      {
+        "id": "public",
+        "sourceId": "urn:tensor:graph:working",
+        "label": "Public investigation graph",
+        "owner": "TENSOR Standards Consortium",
+        "version": "0.20261016a",
+        "sha256": "72a4e8a80ae9b20538b80a282f96882b65595ff6887b7161cfc64fca3ba5dc55"
+      }
+    ],
+    "composition": "All investigative questions and transitions are contained here. Optional annotations neither supply nor select routes."
+  }
+}

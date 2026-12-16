@@ -9,7 +9,7 @@
   "scenarioCount": 144,
   "passed": 144,
   "artifactPins": {
-    "catalog.json": "b19d845e0158f85155fef9e736c206775905537fc3246d784ff30067045f3582",
+    "catalog.json": "1166c8423df3f6759847d788e8aebb0e888622532da2ebcff09fb267cd5f75b1",
     "definitions.json": "a21f88a7f52145bbc642685cb232321b621df6359cdd08e3693098038a7c8196",
     "scenarios.json": "7a7ccb4a33fba6b9f96062505a2c355938085f91be04395e68810fc4cd11cfd8"
   },

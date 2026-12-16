@@ -1,0 +1,633 @@
+[
+ {
+  "command": [
+   "plan",
+   "What workbook link did the mill coordinator forward, to whom, and when?",
+   "Which workbook revision and columns were actually available through that link when it was sent and when used?",
+   "What revision did the mill publish, when was it effective, and did it include populated hourly rates?",
+   "Which downloads actually completed, by whom, at what times, and which revision and rate data did each deliver?",
+   "Was the contractor permitted to receive the workbook and any rate data it contained?",
+   "What evidence shows whether the contractor opened, retained or redistributed any hourly rate data?"
+  ],
+  "reply": "2922b6e13029bd0c6948def5859a66e855b33218318cb86bdf1817bd5da5aaa4",
+  "previous": "c3dc6ed09a690d2a78e5d80a01b21f79f33d0803c610df0935f226bd1d426b10",
+  "hash": "aeb27cb57a859954f822fda465c58a5ffe3221f4c244343e253b8b69e8eecc44"
+ },
+ {
+  "command": [
+   "ask",
+   "Q5",
+   "B",
+   "Does the message record show delivery of this morning’s tender workbook link to the contractor, and what subject and destination did it specify?"
+  ],
+  "reply": "e5c977e19e45831bf9900d1878b5016f530f05faecb6f1bef932324dec22f0f9",
+  "previous": "aeb27cb57a859954f822fda465c58a5ffe3221f4c244343e253b8b69e8eecc44",
+  "hash": "c0ed33be8cc42b4868adeafb1a345dd753d44f75b75232ae9655ad0d8e5dcdbe"
+ },
+ {
+  "command": [
+   "ask",
+   "Q6",
+   "C",
+   "What download requests for Lumen did the service handle for this contractor between 10:00 and 11:00, and what evidence records the final receipt associated with each?"
+  ],
+  "reply": "cc70f431bb37f12eaf5ef0cc9f435dabeefedabe5076749c02cc22b43d4a1aa6",
+  "previous": "c0ed33be8cc42b4868adeafb1a345dd753d44f75b75232ae9655ad0d8e5dcdbe",
+  "hash": "7e4a40c4f888457d0be75aef456c5cc24b8419027ff45e5eedadc4ad0e4cac33"
+ },
+ {
+  "command": [
+   "ask",
+   "effective",
+   "D",
+   "For the contractor’s shared account at 10:12 and 10:46 was Lumen pinned to a workbook revision or did each download resolve to the version then published?"
+  ],
+  "reply": "5f341787e90a55c9c89388b626f51ffebaa6a82c164117a2de86ec3e3cd87e09",
+  "previous": "7e4a40c4f888457d0be75aef456c5cc24b8419027ff45e5eedadc4ad0e4cac33",
+  "hash": "168676be231b184ef30550e4e5527d8f87c4145cb053b35f96b180a8bdea5de3"
+ },
+ {
+  "command": [
+   "ask",
+   "history",
+   "E",
+   "Did the mill replace published revision 24 during 10:00 to 11:00, and when was each revision current?"
+  ],
+  "reply": "2a55e1678d67c20931af0a06979df17179b08935953f7a36f6dff66eefe2b37e",
+  "previous": "168676be231b184ef30550e4e5527d8f87c4145cb053b35f96b180a8bdea5de3",
+  "hash": "1b377d293bb6566af4eddeba72211a0584bf987ee6d8f314debdead7e84866e5"
+ },
+ {
+  "command": [
+   "ask",
+   "field-present",
+   "F",
+   "In revision 24 returned by Lumen did the hourly rate field have any actual populated values, and how did that compare with revision 25?"
+  ],
+  "reply": "f8abba590f11dc33449fa6da2fe1c11c74ce54d4cfab6747ad804c53509282cb",
+  "previous": "1b377d293bb6566af4eddeba72211a0584bf987ee6d8f314debdead7e84866e5",
+  "hash": "d40d81f5b64a4175f319aaa816dde166da01413d1655cc6e19d9d21382954bb2"
+ },
+ {
+  "command": [
+   "find",
+   "relation",
+   "y",
+   "B,C",
+   "-",
+   "0",
+   "The 10:03 forward to the contractor and both completed contractor account downloads at 10:12 and 10:46 identify the same link, Lumen.",
+   "The sent message names Lumen, as do both file service events. This identifies the link without proving how anyone obtained it."
+  ],
+  "reply": "9a5717ffd0b0ecd7134ba7417683536cbbd497a8cbaf7da12a456c2e470e5894",
+  "previous": "d40d81f5b64a4175f319aaa816dde166da01413d1655cc6e19d9d21382954bb2",
+  "hash": "b335c5fcf55809dac26fcf4069f6afb80d31c87ecc803b8d18bd81a06b4ca488"
+ },
+ {
+  "command": [
+   "find",
+   "distinct",
+   "y",
+   "C",
+   "-",
+   "0",
+   "Exactly two completed Lumen downloads occurred from 10:00 to 11:00, both under the contractor’s shared account.",
+   "The file service exhaustively identifies separate completed sessions at 10:12 and 10:46."
+  ],
+  "reply": "f9bb733f651cc14d5c7670b6c66b7488bdc700624aad1c30ae4ce0e63caa431f",
+  "previous": "b335c5fcf55809dac26fcf4069f6afb80d31c87ecc803b8d18bd81a06b4ca488",
+  "hash": "e56c53a1aee5ce58d3801092b55a54096517b40faa63d2ff97b0ed757b161688"
+ },
+ {
+  "command": [
+   "find",
+   "same-entity",
+   "u",
+   "C",
+   "-",
+   "2",
+   "The same person performed both Lumen downloads at 10:12 and 10:46.",
+   "C links separate sessions to one shared account but attributes neither action to a person.",
+   "Obtain independent evidence attributing each session and its download to a unique operator or establishing automation."
+  ],
+  "reply": "9bc2c3ccb9712d4597581ebf77c1e08fbc57b734ee07e2c2fda93083806cb5c9",
+  "previous": "e56c53a1aee5ce58d3801092b55a54096517b40faa63d2ff97b0ed757b161688",
+  "hash": "6a8ea16392defb92bcedec677dbb9e805232794b21daa4e19005fca877719521"
+ },
+ {
+  "command": [
+   "find",
+   "history",
+   "y",
+   "E",
+   "-",
+   "0",
+   "The mill’s latest published workbook changed from revision 24 to 25 at 10:30, its sole publication change between 10:00 and 11:00.",
+   "The release journal identifies 24 at 10:00 and the 10:30 replacement by 25 through 11:00."
+  ],
+  "reply": "a502506980c2303cbb66c358282d4dd1e1f7fbb314ac8598bbfd7859a87cbc72",
+  "previous": "6a8ea16392defb92bcedec677dbb9e805232794b21daa4e19005fca877719521",
+  "hash": "a7ae2c4136da654c2b6ca0441f0875caa42794cf6cd70b0e48ecf5e4e575d157"
+ },
+ {
+  "command": [
+   "find",
+   "effective",
+   "y",
+   "D",
+   "-",
+   "0",
+   "At 10:03, 10:12 and 10:46 Lumen was configured to serve a fixed revision 24 for contractor access.",
+   "The historical link settings fix every request from 10:00 to 11:00 to revision 24."
+  ],
+  "reply": "17905afc1686cebcd036ab6dd8da8f73dc09928b07803c3552f5d39125493232",
+  "previous": "a7ae2c4136da654c2b6ca0441f0875caa42794cf6cd70b0e48ecf5e4e575d157",
+  "hash": "169da569a9a3fd244b46f9ff8fbcf61a63864ba3f377c1ec952acace6f37d922"
+ },
+ {
+  "command": [
+   "find",
+   "read",
+   "y",
+   "C",
+   "-",
+   "5",
+   "The contractor’s shared account completed technical reads of the tender workbook through Lumen at 10:12 and 10:46.",
+   "C reports completed downloads for the Lumen access context described in D, independently of which revision was served."
+  ],
+  "reply": "3cce3073fda955d96fe20eb64eca6926f2505888b6f3901c300e9112c4a9b042",
+  "previous": "169da569a9a3fd244b46f9ff8fbcf61a63864ba3f377c1ec952acace6f37d922",
+  "hash": "97c806f2bf562a2e7b383ec96e37b1dac6be29a6410a70b85ab45a76c094df1b"
+ },
+ {
+  "command": [
+   "find",
+   "received",
+   "y",
+   "-",
+   "5,6",
+   "6",
+   "The contractor’s shared account received revision 24 in the 10:12 Lumen download.",
+   "The completed 10:12 download in C used Lumen, whose historical setting in D guaranteed revision 24."
+  ],
+  "reply": "9ada43c59e9160a65cfb2c2586084485f097d30679d8e605c2fcca7dd316f523",
+  "previous": "97c806f2bf562a2e7b383ec96e37b1dac6be29a6410a70b85ab45a76c094df1b",
+  "hash": "47a2aad7b928d65155e4eb95a55f1bb8b371795a81656ec700130d2274a45837"
+ },
+ {
+  "command": [
+   "find",
+   "received",
+   "y",
+   "-",
+   "5,6",
+   "6",
+   "The contractor’s shared account received revision 24 in the 10:46 Lumen download.",
+   "The completed 10:46 download in C used Lumen, whose historical setting in D guaranteed revision 24 independent of publication."
+  ],
+  "reply": "06125e3fd8bbbfdf77ef972602c9f6b6a5d8fa4558b1589ccaa3194548bbe25a",
+  "previous": "47a2aad7b928d65155e4eb95a55f1bb8b371795a81656ec700130d2274a45837",
+  "hash": "5ec0a766d10b3217878b495305a7abec1ab7f706c807bdfb4970643ad026554b"
+ },
+ {
+  "command": [
+   "find",
+   "field-present",
+   "n",
+   "F",
+   "-",
+   "7",
+   "Tender workbook revision 24 contains a populated hourly rate.",
+   "The comparison in F confirms no hourly rates anywhere in revision 24, the version identified at 10:12."
+  ],
+  "reply": "cf6eccf66d50622960786c2854ef99e8afafed8141c7f700211f3e0142290c18",
+  "previous": "5ec0a766d10b3217878b495305a7abec1ab7f706c807bdfb4970643ad026554b",
+  "hash": "ed8c0d6f71cc20375e1f11bc140c795d59755e7cdbbc59ccaf9a67187b25d936"
+ },
+ {
+  "command": [
+   "find",
+   "field-present",
+   "y",
+   "F",
+   "-",
+   "0",
+   "Tender workbook revision 25 contains populated hourly rates.",
+   "The comparison confirms numeric hourly rates in each of six rows of revision 25."
+  ],
+  "reply": "709cb70a5df365b14cc769e1d2d4247ad1edc6a0e648a44fe69df750b58a6f23",
+  "previous": "ed8c0d6f71cc20375e1f11bc140c795d59755e7cdbbc59ccaf9a67187b25d936",
+  "hash": "7444459151838279b1ab825d3cc428c5a8350947f3255b4e51f27266226b4d25"
+ },
+ {
+  "command": [
+   "find",
+   "distinct",
+   "y",
+   "-",
+   "2,7,8,9",
+   "0",
+   "Exactly zero completed Lumen downloads to the contractor’s shared account from 10:00 through 11:00 contained populated hourly rates.",
+   "The 10:12 and 10:46 downloads exhaust the interval. Both delivered revision 24, with zero populated hourly rates."
+  ],
+  "reply": "642fc48d022553f6cff325d855f3c05cb272f1a84ed8d4a552ba26d4fb24128f",
+  "previous": "7444459151838279b1ab825d3cc428c5a8350947f3255b4e51f27266226b4d25",
+  "hash": "5e9d86f56eb409dae11da807773a5ed9653c07d1b9d687c3d53eb089dd5fd95b"
+ },
+ {
+  "command": [
+   "find",
+   "GAP",
+   "n",
+   "B",
+   "-",
+   "0",
+   "The 10:03 sent forward to the contractor included a workbook attachment.",
+   "B identifies the link Lumen and an empty complete attachment inventory for the sent message. Only a sent copy is available."
+  ],
+  "reply": "e50ba9aca1c2270dac652b2daa5664ab57d5e7ec03ee498a31757264ccb1938d",
+  "previous": "5e9d86f56eb409dae11da807773a5ed9653c07d1b9d687c3d53eb089dd5fd95b",
+  "hash": "b8693c3412ce8c2d8de5caabc57693dc7250fbd54206349875f1f95283306f32"
+ },
+ {
+  "command": [
+   "find",
+   "display",
+   "u",
+   "C",
+   "-",
+   "6",
+   "A contractor-side workbook view showed cells from the 10:12 or 10:46 Lumen downloads during 10:00 to 11:00.",
+   "C identifies two completed downloads but provides no client view observations.",
+   "Inspect view logs tied to the downloaded copies and sessions with actual cell visibility for the interval."
+  ],
+  "reply": "c31280a5093c03d04e63ac249c7a89466743e8587fa8eae51f3a00715dc4909e",
+  "previous": "b8693c3412ce8c2d8de5caabc57693dc7250fbd54206349875f1f95283306f32",
+  "hash": "d55c7c19990ae9df5dc11817c0e7c753d1a3be96c0766bb6e1a1cc3037443c3e"
+ },
+ {
+  "command": [
+   "find",
+   "GAP",
+   "u",
+   "B,C",
+   "-",
+   "0",
+   "The mill authorized the contractor’s shared account to download the tender workbook through Lumen at 10:12 and 10:46.",
+   "The forward and completed transfers record a link and activity. Neither documents the approved scope of contractor access.",
+   "Check the mill’s applicable authorization decision for the contractor account, workbook versions, permitted fields and download times."
+  ],
+  "reply": "a8e49a153012d3b3c04b7b912bb15bca30f1dc2397659d1bbde3f5b69af1be56",
+  "previous": "d55c7c19990ae9df5dc11817c0e7c753d1a3be96c0766bb6e1a1cc3037443c3e",
+  "hash": "a8826be4e54ccad1ad43745bd7c39e47928f3d82b842e018dc33bfa61ccb3102"
+ },
+ {
+  "command": [
+   "report",
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10",
+   "11",
+   "12",
+   "13",
+   "14"
+  ],
+  "reply": "eb308c87db22b3862cc8500c2120d5f718ef302d7d855ff16467d62094f4ed3b",
+  "previous": "a8826be4e54ccad1ad43745bd7c39e47928f3d82b842e018dc33bfa61ccb3102",
+  "hash": "90a3c0b888ac507b691a6fff9fce3865cc191ff87322727ba4cb1f4aaa88b94e"
+ },
+ {
+  "command": [
+   "find",
+   "effective",
+   "n",
+   "U",
+   "-",
+   "r5",
+   "At 10:03, 10:12 and 10:46 Lumen was configured to serve a fixed revision 24 for contractor access.",
+   "The file service confirms Lumen followed the latest published revision at each download for the entire hour. Only the preview was fixed."
+  ],
+  "reply": "258e36990a56748948a3b949be4a9d2216a308b8b0a70898c6c6b7ba47a7e8da",
+  "previous": "90a3c0b888ac507b691a6fff9fce3865cc191ff87322727ba4cb1f4aaa88b94e",
+  "hash": "f28a31e0497874c7490341f94d7ee5a4fb77034aa25560327c2f84a10e3ede2d"
+ },
+ {
+  "command": [
+   "find",
+   "received",
+   "y",
+   "-",
+   "4,6,15",
+   "r7",
+   "The contractor’s shared account received revision 24 in the 10:12 Lumen download.",
+   "Lumen returned the current publication. The completed 10:12 transfer preceded the sole 10:30 replacement of revision 24."
+  ],
+  "reply": "fa2ce1bb15f46148a0ff6b23087c07d922e71cb2d2f7819e1eec453361ce0423",
+  "previous": "f28a31e0497874c7490341f94d7ee5a4fb77034aa25560327c2f84a10e3ede2d",
+  "hash": "8c6d620915267c08968833661833152f3dfee13e6723cc4e5d2b17949cf2a756"
+ },
+ {
+  "command": [
+   "find",
+   "received",
+   "n",
+   "-",
+   "4,6,15",
+   "r8",
+   "The contractor’s shared account received revision 24 in the 10:46 Lumen download.",
+   "The 10:46 completed transfer followed the sole 10:30 publication change. Lumen served the latest revision, which was 25."
+  ],
+  "reply": "92ede8e9fb3def75869967e15aef8477b06777570186fd97f548a67a861632b8",
+  "previous": "8c6d620915267c08968833661833152f3dfee13e6723cc4e5d2b17949cf2a756",
+  "hash": "332e7dbcf8ae1926e2dbe78a807f49a13af0abe1cb86af3f35125e1d2ef50af5"
+ },
+ {
+  "command": [
+   "find",
+   "received",
+   "y",
+   "-",
+   "4,6,15",
+   "6",
+   "The contractor’s shared account received revision 25 in the 10:46 Lumen download.",
+   "C identifies the 10:46 completion through Lumen. U binds it to the latest revision, and E places revision 25 in effect from 10:30 through 11:00."
+  ],
+  "reply": "2c2eb53cb216523f2c6878642d577b1173af2fdb6576cbc7e2f5d1b718b23674",
+  "previous": "332e7dbcf8ae1926e2dbe78a807f49a13af0abe1cb86af3f35125e1d2ef50af5",
+  "hash": "b7ab228c6b8cb1beb334e911623acc1567b62c53acb558f8ef829b6beb90d083"
+ },
+ {
+  "command": [
+   "find",
+   "distinct",
+   "n",
+   "-",
+   "2,9,10,16,18",
+   "r11",
+   "Exactly zero completed Lumen downloads to the contractor’s shared account from 10:00 through 11:00 contained populated hourly rates.",
+   "Exactly one of two contained rates. The 10:12 transfer delivered revision 24 with none. At 10:46 revision 25 delivered six rows with numeric rates."
+  ],
+  "reply": "402fdeba73c3046a7f6a42418a8decfc17d3ae8529d880f6ba94af517cabd141",
+  "previous": "b7ab228c6b8cb1beb334e911623acc1567b62c53acb558f8ef829b6beb90d083",
+  "hash": "94b7051663c41869907aadd45ee35df2588b21c6e24361a12e85612ddb9b9d26"
+ },
+ {
+  "command": [
+   "find",
+   "quantity",
+   "y",
+   "-",
+   "2,9,10,16,18",
+   "19",
+   "From 10:00 through 11:00 the contractor’s shared account received six rows with populated hourly rates across all completed Lumen downloads, counting each delivered row per download.",
+   "C bounds two downloads. Revision 24 at 10:12 contributed zero rows and revision 25 at 10:46 contributed six according to F. This does not count distinct people."
+  ],
+  "reply": "2572c5ef63c55588f86e96d610dca9b17bbe4185d723ef8389dda07e6b6c460a",
+  "previous": "94b7051663c41869907aadd45ee35df2588b21c6e24361a12e85612ddb9b9d26",
+  "hash": "992b6ca5d40863bab3fe17289817fd73cadb86d82ed9066ca61ce9d64dfc2873"
+ },
+ {
+  "command": [
+   "find",
+   "display",
+   "u",
+   "-",
+   "10,18",
+   "18",
+   "A contractor-side workbook view displayed a populated hourly rate from the 10:46 Lumen download of revision 25 by 11:00.",
+   "C, U and E identify a completed revision 25 download and F shows stored rates. No view records document visible cells.",
+   "Obtain client presentation evidence tied to that session and revision showing the rate cells in view or covering all loads through 11:00."
+  ],
+  "reply": "0188092852b029a94d422038223a949eec7d3072a89e765010a20260cd19c4d4",
+  "previous": "992b6ca5d40863bab3fe17289817fd73cadb86d82ed9066ca61ce9d64dfc2873",
+  "hash": "d522169e3f05637c92264e41dc0d0bb810933035520a0cee7c8b3a4b5bb5e3c8"
+ },
+ {
+  "command": [
+   "report",
+   "1",
+   "2",
+   "3",
+   "4",
+   "6",
+   "9",
+   "10",
+   "12",
+   "13",
+   "14",
+   "15",
+   "16",
+   "17",
+   "18",
+   "19",
+   "20",
+   "21"
+  ],
+  "reply": "e1394bf38e1df10ce2ed756298ff27d1d83d6f8d3fb81f6f27086d9d0d7a6467",
+  "previous": "d522169e3f05637c92264e41dc0d0bb810933035520a0cee7c8b3a4b5bb5e3c8",
+  "hash": "1f41d97eb1eacbd80ffe95c6ebf6adca1624726620d335b5358775a5700907b1"
+ },
+ {
+  "command": [
+   "find",
+   "history",
+   "n",
+   "V",
+   "-",
+   "r4",
+   "The mill’s latest published workbook changed from revision 24 to 25 at 10:30, its sole publication change between 10:00 and 11:00.",
+   "V identifies 10:30 as notification time. Revision 24 was current at 10:00, with the sole replacement by 25 at 10:08."
+  ],
+  "reply": "cf5fdb77fd2931c78e7c5d5ddbfbfc8bf43f48d3d274b6ecf620beb5e76a3ebe",
+  "previous": "1f41d97eb1eacbd80ffe95c6ebf6adca1624726620d335b5358775a5700907b1",
+  "hash": "b5728bd58a54b26be66bffb4b4f5c50ac113d4a3787f7c0d94bd748239bb7675"
+ },
+ {
+  "command": [
+   "find",
+   "history",
+   "y",
+   "V",
+   "-",
+   "0",
+   "The mill’s sole tender workbook publication change from 10:00 through 11:00 replaced revision 24 with revision 25 at 10:08.",
+   "V confirms revision 24 was latest at 10:00 and at the 10:03 forward, revision 25 took effect at 10:08, and no more changes occurred through 11:00."
+  ],
+  "reply": "fd09ddd8b707cc69a98f5f77b97687fda2c64fe248650abb49dddb92ff22c4a8",
+  "previous": "b5728bd58a54b26be66bffb4b4f5c50ac113d4a3787f7c0d94bd748239bb7675",
+  "hash": "d3a3532cd413e6a867dc3e348b528ed498ca969793134382001ba7fe7e85526c"
+ },
+ {
+  "command": [
+   "find",
+   "received",
+   "n",
+   "-",
+   "6,15,23",
+   "r16",
+   "The contractor’s shared account received revision 24 in the 10:12 Lumen download.",
+   "Lumen returned the latest publication at download. Revision 25 had replaced 24 four minutes before the 10:12 completion."
+  ],
+  "reply": "8d3f78d909c4fa947a07615851d08ff4722324f268c1c5ecb8dc195ce6c231f3",
+  "previous": "d3a3532cd413e6a867dc3e348b528ed498ca969793134382001ba7fe7e85526c",
+  "hash": "7a30a251cc4ad490b7cfba51c04425940218cf62606fd7f6ce559bdb5cbb8b88"
+ },
+ {
+  "command": [
+   "find",
+   "received",
+   "n",
+   "-",
+   "6,15,23",
+   "r17",
+   "The contractor’s shared account received revision 24 in the 10:46 Lumen download.",
+   "Lumen followed current publication. Revision 24 ceased to be current at 10:08, before 10:46."
+  ],
+  "reply": "4c5cbb830d8c8540ffd7fb1435f7621538863a91e4b57b954d4f7b0fa2f5c12b",
+  "previous": "7a30a251cc4ad490b7cfba51c04425940218cf62606fd7f6ce559bdb5cbb8b88",
+  "hash": "426ef0648b1024a0cfcb7f329295eed8cac5fcc769c7a2bed311554c29f6327e"
+ },
+ {
+  "command": [
+   "find",
+   "received",
+   "y",
+   "-",
+   "6,15,23",
+   "r18",
+   "The contractor’s shared account received revision 25 in the 10:46 Lumen download.",
+   "C records completion through Lumen. U confirms latest at download and V places revision 25 in effect from 10:08 through 11:00."
+  ],
+  "reply": "94e1633686ab537d01da4d4ef4fcc71ad7f845034549c2ef6ec074cbf064ee70",
+  "previous": "426ef0648b1024a0cfcb7f329295eed8cac5fcc769c7a2bed311554c29f6327e",
+  "hash": "8c52ea4cbd9e5bf1adce659b752d642d341f80d4c6bf2b6c43aaff046fe640e5"
+ },
+ {
+  "command": [
+   "find",
+   "received",
+   "y",
+   "-",
+   "6,15,23",
+   "6",
+   "The contractor’s shared account received revision 25 in the 10:12 Lumen download.",
+   "C confirms the completed 10:12 download. U confirms latest at download and V establishes revision 25 took effect at 10:08."
+  ],
+  "reply": "54ccf9c1baa586f484b7ddda249a320a94d7c6bb929265c66dfbbe3299ed5a82",
+  "previous": "8c52ea4cbd9e5bf1adce659b752d642d341f80d4c6bf2b6c43aaff046fe640e5",
+  "hash": "27120e9dfd0f3b0fe40bbb51653eb4ed4287cd6961c5f9ecefed27567f713661"
+ },
+ {
+  "command": [
+   "find",
+   "distinct",
+   "n",
+   "-",
+   "2,10,26,27",
+   "r19",
+   "Exactly zero completed Lumen downloads to the contractor’s shared account from 10:00 through 11:00 contained populated hourly rates.",
+   "Both completed downloads at 10:12 and 10:46 delivered revision 25 with six populated rate rows each."
+  ],
+  "reply": "5cd2f19fb2952357a84d9230a97a41a813b90e8f000cb9147e292f6bc91c1db7",
+  "previous": "27120e9dfd0f3b0fe40bbb51653eb4ed4287cd6961c5f9ecefed27567f713661",
+  "hash": "5955e8b63673a00f3ea02d232a4cb0c3a32e867fd332e209c9fc82167373c791"
+ },
+ {
+  "command": [
+   "find",
+   "quantity",
+   "n",
+   "-",
+   "2,10,26,27",
+   "r20",
+   "From 10:00 through 11:00 the contractor’s shared account received six rows with populated hourly rates across all completed Lumen downloads, counting each delivered row per download.",
+   "Both completed downloads contained the same six revision 25 rate rows. Six at 10:12 plus six at 10:46 totals twelve row deliveries, representing six underlying rows."
+  ],
+  "reply": "4c367acbd273163ad9e5e8ad140a96de5414cf393cf10e819293db42bb8abf4c",
+  "previous": "5955e8b63673a00f3ea02d232a4cb0c3a32e867fd332e209c9fc82167373c791",
+  "hash": "d1d7f9b51f20e9b93d6f860eccd779889638839e997f51473f59c8b50bfce2ef"
+ },
+ {
+  "command": [
+   "find",
+   "display",
+   "u",
+   "-",
+   "10,26",
+   "r21",
+   "A contractor-side workbook view displayed a populated hourly rate from the 10:46 Lumen download of revision 25 by 11:00.",
+   "The 10:46 copy of revision 25 contained six rate rows, but transfer records supply no client view information.",
+   "Obtain view evidence tied to the 10:46 download showing visible rate cells or covering all presentations through 11:00."
+  ],
+  "reply": "67b8f3207c99084dc0adc8dfd8772d97c33defac7ef922bef137a2b2aa619ed7",
+  "previous": "d1d7f9b51f20e9b93d6f860eccd779889638839e997f51473f59c8b50bfce2ef",
+  "hash": "5a23fe6fac3c6ee1dc0dea8682c2f383574aa62e0bce69352c9992c61b69057f"
+ },
+ {
+  "command": [
+   "find",
+   "display",
+   "u",
+   "-",
+   "10,27",
+   "27",
+   "A contractor-side workbook view displayed a populated hourly rate from the 10:12 Lumen download of revision 25 by 11:00.",
+   "The 10:12 transfer of revision 25 included six populated rate rows. There is no client view record.",
+   "Check presentation records for the 10:12 copy and session, showing visible rate cells or covering all presentations through 11:00."
+  ],
+  "reply": "42362979b55b5835de9537ee61fe5dd6c0d26f81ccae3669feaa894c0c3f2530",
+  "previous": "5a23fe6fac3c6ee1dc0dea8682c2f383574aa62e0bce69352c9992c61b69057f",
+  "hash": "c91e8b627aaa2088e258f6c679c67d3ebca621c41f732a58657af412d3b14730"
+ },
+ {
+  "command": [
+   "find",
+   "all-members",
+   "y",
+   "-",
+   "2,10,26,27",
+   "0",
+   "Both of the contractor’s completed Lumen downloads from 10:00 through 11:00 contained the same six populated hourly rate rows from revision 25.",
+   "The 10:12 and 10:46 transfers account for all downloads through Lumen. Both delivered identical revision 25, which has numeric rates in six rows."
+  ],
+  "reply": "9e211147a4c8a82f2f2bfb91add1af700467bf4f5ecfcf6b931b5944507c8586",
+  "previous": "c91e8b627aaa2088e258f6c679c67d3ebca621c41f732a58657af412d3b14730",
+  "hash": "fdaaa3d51f9cecb820864687d150bb3d403169e178024f2e0d3ef7caf9e2ba6e"
+ },
+ {
+  "command": [
+   "report",
+   "1",
+   "2",
+   "3",
+   "6",
+   "9",
+   "10",
+   "12",
+   "13",
+   "14",
+   "15",
+   "22",
+   "23",
+   "24",
+   "25",
+   "26",
+   "27",
+   "28",
+   "29",
+   "30",
+   "31",
+   "32"
+  ],
+  "reply": "4d98e02703036db7f4fdd2a446419ffdff68a4d74860d6a1306e75c9e06df037",
+  "previous": "fdaaa3d51f9cecb820864687d150bb3d403169e178024f2e0d3ef7caf9e2ba6e",
+  "hash": "43e4a6e201647250c8469a93a727f1c4981f42c669effccb7b65e25d02162228"
+ }
+]

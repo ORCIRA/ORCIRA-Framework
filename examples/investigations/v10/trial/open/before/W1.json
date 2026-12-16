@@ -1,0 +1,141 @@
+{
+  "id": "W1",
+  "steps": [
+    {
+      "q": "distinct",
+      "a": "yes",
+      "from": 0,
+      "deps": [],
+      "claim": "The complete I4 sample represents exactly two completed P7 jobs.",
+      "refs": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5"
+      ],
+      "why": "Each completion generates one event. All three receipts from 09:02:11 through 09:08:03 UTC resolve to two keys. P7/B1/17 groups 061 and 095. P7/B2/17 accounts for 096."
+    },
+    {
+      "q": "distinct",
+      "a": "no",
+      "from": 0,
+      "deps": [],
+      "claim": "Receipts 095 and 096 together represent exactly one source event.",
+      "refs": [
+        "E1",
+        "E3",
+        "E4"
+      ],
+      "why": "Relay B preserved P7/B1/17 in 095 and P7/B2/17 in 096. Event numbering restarts at each boot, so these keys identify two events."
+    },
+    {
+      "q": "lineage",
+      "a": "yes",
+      "from": 0,
+      "deps": [],
+      "claim": "Relay A receipt 061 records the completion from P7/B1/17.",
+      "refs": [
+        "E1",
+        "E2"
+      ],
+      "why": "The preserved printer, boot and event number in 061 at 09:02:11 UTC identify the source audit event."
+    },
+    {
+      "q": "lineage",
+      "a": "yes",
+      "from": 0,
+      "deps": [],
+      "claim": "Relay B receipt 095 records the completion from P7/B1/17.",
+      "refs": [
+        "E1",
+        "E3"
+      ],
+      "why": "Receipt 095 at 09:02:14 UTC preserves the printer, boot and event number of P7/B1/17."
+    },
+    {
+      "q": "distinct",
+      "a": "no",
+      "from": 4,
+      "deps": [
+        3
+      ],
+      "claim": "The complete I4 sample represents exactly three distinct completed P7 jobs.",
+      "refs": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5"
+      ],
+      "why": "The complete sample has only two groups. Receipts 061 and 095 share P7/B1/17 and 096 alone represents P7/B2/17. No receipt remains unresolved."
+    }
+  ],
+  "answers": [
+    {
+      "a": "yes",
+      "via": [
+        1
+      ],
+      "refs": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5"
+      ],
+      "gap": ""
+    },
+    {
+      "a": "no",
+      "via": [
+        2
+      ],
+      "refs": [
+        "E1",
+        "E3",
+        "E4"
+      ],
+      "gap": ""
+    },
+    {
+      "a": "unknown",
+      "via": [],
+      "refs": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5"
+      ],
+      "gap": "No supported route from the event count tests a common causal submission. The one printer audit supplies both completions. Matching H3, team9 and page counts cannot distinguish one submission from two. No submission records survive to link both event keys to a submission ID."
+    },
+    {
+      "a": "yes",
+      "via": [
+        3,
+        4
+      ],
+      "refs": [
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "gap": ""
+    },
+    {
+      "a": "no",
+      "via": [
+        5
+      ],
+      "refs": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5"
+      ],
+      "gap": ""
+    }
+  ]
+}

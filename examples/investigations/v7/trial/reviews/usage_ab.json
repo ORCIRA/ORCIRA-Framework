@@ -1,0 +1,32 @@
+[
+  {
+    "agent": "A",
+    "packet": "N02",
+    "step": 5,
+    "reason": "Only the queue ties J-61 to K-42. E2 confirms session timing but names no job, so the independent transaction match required by session-action is missing."
+  },
+  {
+    "agent": "B",
+    "packet": "N02",
+    "step": 5,
+    "reason": "Only the queue ties J-61 to K-42. E2 confirms session timing but names no job, so the independent transaction match required by session-action is missing."
+  },
+  {
+    "agent": "B",
+    "packet": "N05",
+    "step": 5,
+    "reason": "E1 limits the R-11 reading to its configured value (24 h). The effective question requires evaluation of applicable controls in an access context, which the field check does not supply."
+  },
+  {
+    "agent": "B",
+    "packet": "N05",
+    "step": 6,
+    "reason": "E1 limits the R-12 reading to its configured value (72 h). The effective question requires evaluation of applicable controls in an access context, which the field check does not supply."
+  },
+  {
+    "agent": "B",
+    "packet": "N05",
+    "step": 7,
+    "reason": "E1 limits the R-13 reading to its configured value (12 h). The effective question requires evaluation of applicable controls in an access context, which the field check does not supply."
+  }
+]

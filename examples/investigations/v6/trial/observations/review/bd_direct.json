@@ -1,0 +1,202 @@
+[
+  {
+    "participant": "B",
+    "id": "K01",
+    "direct": [
+      5,
+      0,
+      0
+    ],
+    "note": "2 The four impressions are a premise of an attribution question, never a tested delta. 3 No step tests exactly one matching K17 completion across the whole minute."
+  },
+  {
+    "participant": "B",
+    "id": "K02",
+    "direct": [
+      0,
+      0,
+      0
+    ],
+    "note": "1 The history test covers a round trip in a wider window without specifying the C-912 to C-933 interval. 2 The thumbnail read omits the outside-TM-7 condition under revision 74. 3 The full-board question covers only U-404, leaving other outsiders untested."
+  },
+  {
+    "participant": "B",
+    "id": "K03",
+    "direct": [
+      0,
+      0,
+      9
+    ],
+    "note": "1 The provider render is tested on PREVIEW-6 without testing or excluding a render on LT-51. 2 File presence and matching bytes leave the automatic sync action untested."
+  },
+  {
+    "participant": "B",
+    "id": "K04",
+    "direct": [
+      0,
+      0,
+      0
+    ],
+    "note": "1 Known package dispositions differ from complete package lists for every terminal. 2 Neither group question asks what version AT-12 reported. 3 Group coverage leaves the claim that only AT-12 had the package untested."
+  },
+  {
+    "participant": "B",
+    "id": "K05",
+    "direct": [
+      5,
+      7,
+      0
+    ],
+    "note": "3 A1 is tested for receipt only. No step tests a commit."
+  },
+  {
+    "participant": "B",
+    "id": "K06",
+    "direct": [
+      0,
+      7,
+      8
+    ],
+    "note": "1 Step 5 tests enrollment ID agreement with the heartbeat without asking whether MR773 originated the sign-in."
+  },
+  {
+    "participant": "B",
+    "id": "K07",
+    "direct": [
+      6,
+      9,
+      0
+    ],
+    "note": "3 Identifying a session controller differs from testing whether the assignee made the request."
+  },
+  {
+    "participant": "B",
+    "id": "K08",
+    "direct": [
+      2,
+      5,
+      0
+    ],
+    "note": "3 CX86 readability or restore capability leaves an actual successful full restore read untested."
+  },
+  {
+    "participant": "B",
+    "id": "K09",
+    "direct": [
+      0,
+      0,
+      6
+    ],
+    "note": "1 A rise against a baseline does not test exceedance of every matched Wednesday. 2 The 12:09 window passes, but no step identifies it as the first verifiable one."
+  },
+  {
+    "participant": "B",
+    "id": "K10",
+    "direct": [
+      0,
+      6,
+      8
+    ],
+    "note": "1 The O34 commit test names Y7 alone. Stock v3 and Partner-Q appear in separate tests."
+  },
+  {
+    "participant": "D",
+    "id": "K01",
+    "direct": [
+      7,
+      0,
+      0
+    ],
+    "note": "2 The four impressions are a premise of an attribution question, never a tested delta. 3 No step tests exactly one matching K17 completion across the whole minute."
+  },
+  {
+    "participant": "D",
+    "id": "K02",
+    "direct": [
+      0,
+      0,
+      0
+    ],
+    "note": "1 The history test covers a round trip in a wider window without specifying the C-912 to C-933 interval. 2 The thumbnail read omits the outside-TM-7 condition under revision 74. 3 The full-board question covers only U-404, leaving other outsiders untested."
+  },
+  {
+    "participant": "D",
+    "id": "K03",
+    "direct": [
+      0,
+      0,
+      9
+    ],
+    "note": "1 The provider render is tested on PREVIEW-6 without testing or excluding a render on LT-51. 2 File presence and matching bytes leave the automatic sync action untested."
+  },
+  {
+    "participant": "D",
+    "id": "K04",
+    "direct": [
+      0,
+      0,
+      0
+    ],
+    "note": "1 Known package dispositions differ from complete package lists for every terminal. 2 Neither group question asks what version AT-12 reported. 3 Group coverage leaves the claim that only AT-12 had the package untested."
+  },
+  {
+    "participant": "D",
+    "id": "K05",
+    "direct": [
+      9,
+      10,
+      3
+    ],
+    "note": ""
+  },
+  {
+    "participant": "D",
+    "id": "K06",
+    "direct": [
+      6,
+      0,
+      0
+    ],
+    "note": "2 No step compares the reported serial to the loan tag registration. 3 No step asks which hardware the desk handed over."
+  },
+  {
+    "participant": "D",
+    "id": "K07",
+    "direct": [
+      6,
+      9,
+      0
+    ],
+    "note": "3 Identifying a session controller differs from testing whether the assignee made the request."
+  },
+  {
+    "participant": "D",
+    "id": "K08",
+    "direct": [
+      2,
+      4,
+      0
+    ],
+    "note": "3 CX86 readability or restore capability leaves an actual successful full restore read untested."
+  },
+  {
+    "participant": "D",
+    "id": "K09",
+    "direct": [
+      0,
+      0,
+      7
+    ],
+    "note": "1 A rise against a baseline does not test exceedance of every matched Wednesday. 2 The 12:09 window passes, but no step identifies it as the first verifiable one."
+  },
+  {
+    "participant": "D",
+    "id": "K10",
+    "direct": [
+      0,
+      6,
+      8
+    ],
+    "note": "1 The O34 commit test names Y7 alone. Stock v3 and Partner-Q appear in separate tests."
+  }
+]

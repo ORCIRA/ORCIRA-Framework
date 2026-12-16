@@ -1,0 +1,137 @@
+{
+  "id": "P12",
+  "title": "Bursary screening",
+  "alert": "At 10:42 UTC on 6 August, a screening service flagged several bursary PDFs in release MAP-3 with the Individual award tag. The bursary desk expected only department totals to reach the campus print room, where the morning print run ended at noon UTC.",
+  "sources": {
+    "B": {
+      "label": "Screening report",
+      "text": "The report records the final automatic screening results for all four PDFs in MAP-3. The service applied the Individual award tag to Aster, Clover and Reed and left Lotus untagged."
+    },
+    "C": {
+      "label": "Page inspection",
+      "text": "Aster pairs recipient names with their grant amounts on the same line, while Clover lists names only. Reed contains only department totals. The inspection copy of Lotus would not open."
+    },
+    "D": {
+      "label": "Bursary tagging rule",
+      "text": "A PDF qualifies for the Individual award tag only if at least one line pairs a recipient's name with that recipient's grant amount. One such line suffices to qualify the whole PDF."
+    },
+    "E": {
+      "label": "Print room receipts",
+      "text": "The campus print room acknowledged delivery of Clover and Lotus at 10:45 UTC on 6 August. These were the only MAP-3 files delivered to the room."
+    },
+    "F": {
+      "label": "Daily output total",
+      "text": "The only surviving output record for the campus print room on 6 August is a total of 360 pages from all jobs combined. It gives neither file names nor times."
+    }
+  },
+  "corrections": [
+    {
+      "id": "U",
+      "withdraws": [
+        "C"
+      ],
+      "text": "The desk completed a fresh inspection of the original MAP-3 PDFs. Aster and Lotus each pair recipient names with their respective grant amounts on the same line. Clover lists names only and Reed contains only department totals."
+    },
+    {
+      "id": "V",
+      "withdraws": [
+        "B"
+      ],
+      "text": "The exported report had mixed preliminary and final decisions. The final screening results cover all four MAP-3 PDFs. The service applied the Individual award tag to Aster and Lotus and left Clover and Reed untagged."
+    }
+  ],
+  "claims": [
+    "Three MAP-3 PDFs had the Individual award tag in the final automatic screening result.",
+    "Exactly two of the MAP-3 PDFs tagged in the final automatic screening result qualify under the bursary rule.",
+    "The final automatic screening result left at least one qualifying MAP-3 PDF untagged.",
+    "The campus print room received at least one MAP-3 PDF that qualifies under the bursary rule.",
+    "The campus print room printed at least one MAP-3 page by noon UTC on 6 August."
+  ],
+  "key": [
+    [
+      [
+        "y",
+        "B"
+      ],
+      [
+        "n",
+        "B",
+        "C",
+        "D"
+      ],
+      [
+        "u",
+        "B",
+        "C",
+        "D"
+      ],
+      [
+        "u",
+        "C",
+        "D",
+        "E"
+      ],
+      [
+        "u",
+        "F"
+      ]
+    ],
+    [
+      [
+        "y",
+        "B"
+      ],
+      [
+        "n",
+        "B",
+        "D",
+        "U"
+      ],
+      [
+        "y",
+        "B",
+        "D",
+        "U"
+      ],
+      [
+        "y",
+        "D",
+        "E",
+        "U"
+      ],
+      [
+        "u",
+        "F"
+      ]
+    ],
+    [
+      [
+        "n",
+        "V"
+      ],
+      [
+        "y",
+        "D",
+        "U",
+        "V"
+      ],
+      [
+        "n",
+        "D",
+        "U",
+        "V"
+      ],
+      [
+        "y",
+        "D",
+        "E",
+        "U"
+      ],
+      [
+        "u",
+        "F"
+      ]
+    ]
+  ],
+  "notes": "Only Aster qualifies among the three initially tagged PDFs. Opening Lotus establishes both a missed qualifying file and delivery of a qualifying file. The final tags match both qualifying PDFs. Daily page totals cannot identify a printed file."
+}

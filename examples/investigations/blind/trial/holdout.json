@@ -1,0 +1,65 @@
+[
+  {
+    "id": "G",
+    "title": "Gate correction on the harbor shuttle boards",
+    "window": [
+      "2026-08-06T15:00:00Z",
+      "2026-08-06T15:12:00Z"
+    ],
+    "evidence": {
+      "G1": "The harbor shuttle has exactly four passenger boards, Alder, Birch, Cedar and Elm. Each displays one gate, EAST or WEST. Dispatch specified EAST throughout the review window, including both endpoints.",
+      "G2": "At 2026-08-06T15:02:00Z the Cedar camera showed WEST. Its recording stopped immediately after that frame. There is no later observation of Cedar's display in the window.",
+      "G3": "At 2026-08-06T15:04:00Z all four boards acknowledged the EAST update. An acknowledgement records that an instruction entered the local queue. It does not report the gate shown.",
+      "G4": "Synchronized camera frames taken at 2026-08-06T15:12:00Z show EAST on Alder, WEST on Birch and EAST on Elm."
+    },
+    "claims": [
+      "Alder displayed EAST at 2026-08-06T15:12:00Z.",
+      "Birch displayed EAST at 2026-08-06T15:12:00Z.",
+      "Cedar displayed WEST at 2026-08-06T15:12:00Z.",
+      "At least two distinct boards showed WEST during the review window, counting observations at different times.",
+      "Exactly three boards displayed EAST at 2026-08-06T15:12:00Z."
+    ]
+  },
+  {
+    "id": "H",
+    "title": "Revised courier booking for a print shop",
+    "window": [
+      "2026-09-17T09:00:00Z",
+      "2026-09-17T10:00:00Z"
+    ],
+    "evidence": {
+      "H1": "Shop policy requires an independent supervisor to approve the exact booking revision before release. Approval applies only to the named revision, even if a later price is lower. No approval is retroactive.",
+      "H2": "The booking history for order P41 shows revision 1 created at 2026-09-17T09:06:00Z for delivery to Lark Hall at $86. The booking clerk created revision 2 at 2026-09-17T09:20:00Z for delivery to Wren Hall at $74.",
+      "H3": "The complete independent approval register for P41 through 2026-09-17T10:00:00Z contains two signatures by a supervisor independent of the clerk. The supervisor approved revision 1 at 2026-09-17T09:12:00Z and revision 2 at 2026-09-17T09:37:00Z.",
+      "H4": "The shop released P41 revision 2 at 2026-09-17T09:28:00Z. The carrier accepted that booking at 2026-09-17T09:30:00Z. Acceptance confirms a reservation only. Collection records are unavailable."
+    },
+    "claims": [
+      "The first approved revision of P41 specified delivery to Wren Hall.",
+      "The price on the released revision was $12 below the price on the first approved revision.",
+      "The released revision had the required independent approval at 2026-09-17T09:28:00Z.",
+      "The carrier collected the parcel by 2026-09-17T10:00:00Z.",
+      "An independent supervisor approved the released revision by 2026-09-17T10:00:00Z."
+    ]
+  },
+  {
+    "id": "I",
+    "title": "Catalogue preview delay during a gallery opening",
+    "window": [
+      "2026-10-03T14:00:00Z",
+      "2026-10-03T14:16:00Z"
+    ],
+    "evidence": {
+      "I1": "The preview service began the window in degraded status with zero consecutive passing intervals. Each two-minute interval passes when its reported delay is at most 2.0 seconds. Recovery occurs at the close of the third consecutive passing interval. A failure resets the count to zero.",
+      "I2": "The following readings cover all eight consecutive intervals without gaps. Each timestamp marks the interval close. The reported delay is the 95th smallest of exactly 100 preview delays in that interval. Individual delays were not retained.",
+      "I3": "Reported delays in seconds were 4.1 at 2026-10-03T14:02:00Z, 1.8 at 2026-10-03T14:04:00Z, 2.0 at 2026-10-03T14:06:00Z and 2.1 at 2026-10-03T14:08:00Z.",
+      "I4": "Reported delays in seconds were 2.0 at 2026-10-03T14:10:00Z, 1.7 at 2026-10-03T14:12:00Z, 1.9 at 2026-10-03T14:14:00Z and 1.6 at 2026-10-03T14:16:00Z."
+    },
+    "claims": [
+      "The interval closing at 2026-10-03T14:06:00Z passed.",
+      "At least one preview in the interval closing at 2026-10-03T14:08:00Z took longer than 3.0 seconds.",
+      "The service had recovered by 2026-10-03T14:12:00Z.",
+      "The service first met the recovery rule at 2026-10-03T14:14:00Z.",
+      "Exactly one interval failed during the review window."
+    ]
+  }
+]

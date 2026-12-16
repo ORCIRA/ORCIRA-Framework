@@ -1,0 +1,57 @@
+{
+  "active_flags": 8,
+  "added": 7,
+  "admitted": 0,
+  "attempted": 0,
+  "candidates": 20,
+  "control_pass": true,
+  "implicated": 13,
+  "inventory": "fb8b5955338efe9e4db24680cf1f29bf1625c80ed62fabe8801b32d2476f474d",
+  "links": "a565bdef2c6588f48d51203a49b916f5bc3e7d8c6e365dd281f63a79c1324807",
+  "locked": 0,
+  "matrix": {
+    "between": {
+      "dd": 2099,
+      "uu": 1
+    },
+    "opening": {
+      "dd": 4943,
+      "du": 1,
+      "td": 1,
+      "ud": 4,
+      "uu": 1
+    },
+    "pool": {
+      "dd": 210
+    },
+    "projection": {
+      "dd": 733,
+      "du": 1,
+      "td": 1
+    },
+    "repeat": {
+      "ee": 6
+    }
+  },
+  "normalized_flags": 8,
+  "outstanding": 480,
+  "provisional_withdrawn": 1,
+  "repeat_hits_both": 6,
+  "reserve": "681c536d33c27ab0c529dfe40748fc0536c637222b3bb5fbbfc8dae72d11bcde",
+  "sizes": {
+    "between": 2100,
+    "opening": 4950,
+    "pool": 210,
+    "projection": 735,
+    "repeat": 6
+  },
+  "states": {
+    "excluded": 612,
+    "opening": 100,
+    "pending": 42,
+    "reopen": 7,
+    "reopened": 128,
+    "standing": 20
+  },
+  "watched": 52
+}

@@ -1,0 +1,136 @@
+[
+  {
+    "id": "T01",
+    "exhibits": [
+      {
+        "id": "E1",
+        "text": "2026-06-11 12:00 CDT. West Pier creamery register CR-7 lists every active cold cabinet at noon: C1 Maple, C2 Birch, C3 Alder, C4 Elm."
+      },
+      {
+        "id": "E2",
+        "text": "2026-06-11 08:00 CDT. Inspection card IC-6 requires a reading from 11:45 through 12:00 CDT inclusive for each cabinet today. A reading above 4.0 °C fails the noon check."
+      },
+      {
+        "id": "E3",
+        "text": "2026-06-11 CDT. Calibrated probe P8 recorded C1 Maple at 3.4 °C at 11:49 and C3 Alder at 5.7 °C at 11:54."
+      },
+      {
+        "id": "E4",
+        "text": "2026-06-11 CDT. Probe P9 recorded C2 Birch at 3.1 °C at 11:39 and C4 Elm at 4.0 °C at 11:59. The signed noon register CR-7 includes no other readings from either probe today."
+      }
+    ]
+  },
+  {
+    "id": "T02",
+    "exhibits": [
+      {
+        "id": "E1",
+        "text": "2026-04-09 13:00 EDT. Loan ticket LT-81 lists Theo Bell as borrower of field recorder FR-28. Attendant Ada Kim signed that she handed the recorder directly to Theo."
+      },
+      {
+        "id": "E2",
+        "text": "2026-04-09 13:42 EDT. Recorder FR-28 wrote take A17, a 93-second interview, after a manual press of its red record button."
+      },
+      {
+        "id": "E3",
+        "text": "2026-04-09 13:42 EDT. A continuous stage camera shot SC-4 shows Mira Lane, identified by her readable crew badge, pressing the red button on FR-28 as the display changes to A17."
+      },
+      {
+        "id": "E4",
+        "text": "2026-04-09 13:45 EDT. In her handwritten take log TL-9, interviewee Jo Park wrote that she watched Mira Lane start A17 on FR-28 at 13:42. Jo signed the log before any footage was reviewed."
+      }
+    ]
+  },
+  {
+    "id": "T03",
+    "exhibits": [
+      {
+        "id": "E1",
+        "text": "2026-07-02 09:00 UTC. Ferry timetable service record TS-3 maps the public departures page to https://ferry.example/departures and the terminal display to the local feed on station K6. The display can run without the public page."
+      },
+      {
+        "id": "E2",
+        "text": "2026-07-02 UTC. External monitor M1 retrieved the current sailing list from the public page at 09:01 and 09:19. Its requests at 09:04 and 09:07 each returned HTTP 503."
+      },
+      {
+        "id": "E3",
+        "text": "2026-07-02 UTC. Monitor M1 maintenance record MW-2 confirms no public checks ran between 09:07 and 09:19."
+      },
+      {
+        "id": "E4",
+        "text": "2026-07-02 UTC. Terminal K6 recorded successful local feed reads every minute from 09:00 through 09:20. At 09:11 the attendant saw the just-announced berth change for sailing F32 on K6."
+      }
+    ]
+  },
+  {
+    "id": "T04",
+    "exhibits": [
+      {
+        "id": "E1",
+        "text": "2026-03-14 07:00 UTC. Orchard weighbridge specification WB-2 assigns one immutable slip ID per completed weighing. Export copies preserve that ID. Each transmission attempt gets its own run number."
+      },
+      {
+        "id": "E2",
+        "text": "2026-03-14 UTC. The complete scale journal J6 for 08:00–08:15 records slip S71 at 08:02 for 480 kg, S72 at 08:05 for 480 kg and S73 at 08:12 for 325 kg."
+      },
+      {
+        "id": "E3",
+        "text": "2026-03-14 08:14 UTC. Dispatch folder D4 contains S71.pdf, S71-copy.pdf, S72.pdf and S73.pdf. Both S71 files bear slip ID S71 and have identical contents."
+      },
+      {
+        "id": "E4",
+        "text": "2026-03-14 UTC. The receiving ledger L2 acknowledges S71 on run R1 at 08:03 and S72 on R2 at 08:06. Run R3 for S73 timed out at 08:13. R4, marked retry of R3, received acknowledgment for S73 at 08:15."
+      }
+    ]
+  },
+  {
+    "id": "T05",
+    "exhibits": [
+      {
+        "id": "E1",
+        "text": "2026-05-23 08:00 MDT. Snapshot A of the planetarium's active projector roster PR-8 contains exactly P11, P12, P13 and P14."
+      },
+      {
+        "id": "E2",
+        "text": "2026-05-23 10:30 MDT. Work order WO-31 records removal of P12 and installation of P18 in its place. Calibration results follow individual serial numbers and remain valid for the day."
+      },
+      {
+        "id": "E3",
+        "text": "2026-05-23 14:00 MDT. Snapshot B of PR-8 contains exactly P11, P13, P14 and P18."
+      },
+      {
+        "id": "E4",
+        "text": "2026-05-23 MDT. Morning calibration sheet CS-1 records a pass for P11 at 07:42, a pass for P12 at 07:48 and a failure for P13 at 07:55."
+      },
+      {
+        "id": "E5",
+        "text": "2026-05-23 MDT. Afternoon sheet CS-2 records a pass for P18 at 13:15. The calibration desk closed its file at 14:00 with only CS-1 and CS-2 for the day."
+      }
+    ]
+  },
+  {
+    "id": "T06",
+    "exhibits": [
+      {
+        "id": "E1",
+        "text": "2026-08-06 15:10 PDT. Conservatory shipment manifest MN-6 names Lena Ortiz as intended recipient of misting controller MC-54 at Fern House."
+      },
+      {
+        "id": "E2",
+        "text": "2026-08-06 15:34 PDT. Courier receipt RC-8 says 'handed to Lena Ortiz' for MC-54. The courier typed the name. The recipient signature field is blank."
+      },
+      {
+        "id": "E3",
+        "text": "2026-08-06 16:05 PDT. In a signed receiving note RN-5, Lena Ortiz denied meeting the courier or taking delivery and reported finding the empty MC-54 carton inside Fern House at 15:58."
+      },
+      {
+        "id": "E4",
+        "text": "2026-08-06 15:51 PDT. Fern House bench B3 recorded physical connection of controller MC-54. The bench log has no installer field."
+      },
+      {
+        "id": "E5",
+        "text": "2026-08-06 16:00 PDT. Controller MC-54 recorded a completed 45-second mist cycle on B3. Its trigger was the factory timer, which runs automatically on the hour whenever connected. No manual controls were used during the cycle."
+      }
+    ]
+  }
+]

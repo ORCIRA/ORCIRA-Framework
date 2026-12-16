@@ -1,0 +1,116 @@
+{
+  "indicators": {
+    "strict_misses": 297,
+    "distinct_credited_questions": 422,
+    "strict_matches": 540,
+    "lists": 200,
+    "complete_lists": 200,
+    "both_complete": 100
+  },
+  "mapper": {
+    "cells": {
+      "11": 543,
+      "00": 254,
+      "10": 20,
+      "01": 20
+    },
+    "n": 837,
+    "observed": 0.9522102747909199,
+    "expected": 0.5596094032136735,
+    "kappa": 0.8914833205844601
+  },
+  "gap": {
+    "cells": {
+      "00": 91,
+      "11": 3,
+      "01": 2,
+      "10": 4
+    },
+    "n": 100,
+    "observed": 0.94,
+    "expected": 0.887,
+    "kappa": 0.4690265486725658
+  },
+  "misses": {
+    "3": 21,
+    "0": 5,
+    "2": 25,
+    "4": 18,
+    "1": 14,
+    "5": 9,
+    "6": 5,
+    "8": 2,
+    "7": 1
+  },
+  "recognition": {
+    "covered_2": 540,
+    "missed_2": 297
+  },
+  "opening": {
+    "cells": {
+      "aa": 838,
+      "ee": 2,
+      "ae": 1
+    },
+    "n": 841,
+    "observed": 0.9988109393579072,
+    "expected": 0.9940716631720632,
+    "kappa": 0.7994276174576594
+  },
+  "answers": {
+    "cells": {
+      "yy": 1536,
+      "nn": 892,
+      "uu": 90,
+      "yn": 4,
+      "uy": 1
+    },
+    "n": 2523,
+    "observed": 0.9980182322631788,
+    "expected": 0.49868628357517497,
+    "kappa": 0.9960468511594807
+  },
+  "author": {
+    "y": 1542,
+    "n": 891,
+    "u": 90
+  },
+  "support": {
+    "same_proof": 2155,
+    "same_no_proof": 360,
+    "different_no_proof": 4,
+    "different_proof": 4
+  },
+  "current": {
+    "pairs": {
+      "evidence + identity": 14,
+      "identity + omitted_issue": 3,
+      "evidence + omitted_issue": 1,
+      "identity + timing_conflict": 1,
+      "omitted_issue + timing_conflict": 1
+    },
+    "one": 39,
+    "several": 18,
+    "only": {
+      "omitted_issue": 5,
+      "evidence": 14,
+      "identity": 19,
+      "timing_conflict": 1
+    }
+  },
+  "previous": {
+    "pairs": {
+      "identity + omitted_issue": 21,
+      "evidence + omitted_issue": 4,
+      "omitted_issue + timing_conflict": 1,
+      "omitted_issue + revision": 1,
+      "evidence + identity": 2
+    },
+    "one": 28,
+    "several": 25,
+    "only": {
+      "identity": 5,
+      "omitted_issue": 23
+    }
+  }
+}

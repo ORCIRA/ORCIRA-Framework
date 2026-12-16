@@ -1,0 +1,114 @@
+{
+  "agreement": {
+    "answers": 96,
+    "direct": 96,
+    "full": 96
+  },
+  "amended": 8,
+  "assignment": "399fb0f27839a489a3d9ca05ac50f3a1d9f619bf2f4ef0699a6f6f64c7150a49",
+  "matched_selection": 16,
+  "packets": 16,
+  "readers": {
+    "A": {
+      "phases": [
+        {
+          "citations": 32,
+          "determinate": 16,
+          "direct": 32,
+          "due": 32,
+          "gap": 16,
+          "supported": 32,
+          "unknown": 16,
+          "unsupported": 0
+        },
+        {
+          "citations": 32,
+          "determinate": 0,
+          "direct": 32,
+          "due": 32,
+          "gap": 32,
+          "supported": 32,
+          "unknown": 32,
+          "unsupported": 0
+        },
+        {
+          "citations": 32,
+          "determinate": 16,
+          "direct": 32,
+          "due": 32,
+          "gap": 16,
+          "supported": 32,
+          "unknown": 16,
+          "unsupported": 0
+        }
+      ],
+      "total": {
+        "changed": 8,
+        "citations": 96,
+        "complete": 16,
+        "determinate": 32,
+        "direct": 96,
+        "due": 96,
+        "gap": 64,
+        "packets": 16,
+        "renewed": 8,
+        "stale": 0,
+        "supported": 96,
+        "unknown": 64,
+        "unsupported": 0,
+        "updated": 32
+      }
+    },
+    "B": {
+      "phases": [
+        {
+          "citations": 32,
+          "determinate": 16,
+          "direct": 32,
+          "due": 32,
+          "gap": 16,
+          "supported": 32,
+          "unknown": 16,
+          "unsupported": 0
+        },
+        {
+          "citations": 32,
+          "determinate": 0,
+          "direct": 32,
+          "due": 32,
+          "gap": 32,
+          "supported": 32,
+          "unknown": 32,
+          "unsupported": 0
+        },
+        {
+          "citations": 32,
+          "determinate": 16,
+          "direct": 32,
+          "due": 32,
+          "gap": 16,
+          "supported": 32,
+          "unknown": 16,
+          "unsupported": 0
+        }
+      ],
+      "total": {
+        "changed": 8,
+        "citations": 96,
+        "complete": 16,
+        "determinate": 32,
+        "direct": 96,
+        "due": 96,
+        "gap": 64,
+        "packets": 16,
+        "renewed": 8,
+        "stale": 0,
+        "supported": 96,
+        "unknown": 64,
+        "unsupported": 0,
+        "updated": 32
+      }
+    }
+  },
+  "submissions": "54b085aa5fa4c82f08f6305e80c497121e63e2ba2b74be2804a886ba6711888c"
+}

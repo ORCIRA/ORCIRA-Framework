@@ -1,0 +1,100 @@
+[
+  {
+    "participant": "A",
+    "id": "K03",
+    "step": 2,
+    "reason": "E1 lists the PDF in a delivery trace. The part test requires an authenticated delivered copy or its complete part inventory. Neither is established.",
+    "severity": "clear"
+  },
+  {
+    "participant": "A",
+    "id": "K03",
+    "step": 8,
+    "reason": "SC-18 rendered MSG-903 part 2 before delivery. No version identifier or digest links the preview input to the exact delivered file tested in step 4.",
+    "severity": "review"
+  },
+  {
+    "participant": "A",
+    "id": "K06",
+    "step": 2,
+    "reason": "The heartbeat confirms enrollment D-501 shortly beforehand. It does not verify the integrity of the separate SE-8 sign-in record assessed by Q155.",
+    "severity": "review"
+  },
+  {
+    "participant": "A",
+    "id": "K06",
+    "step": 3,
+    "reason": "D-501 matches, but a heartbeat and sign-in are not two separately validated endpoint state changes as Q333 requires.",
+    "severity": "clear"
+  },
+  {
+    "participant": "A",
+    "id": "K07",
+    "step": 6,
+    "reason": "Q36 asks about session anomalies. The issuer and handset record authentication rejections with no established session context.",
+    "severity": "review"
+  },
+  {
+    "participant": "A",
+    "id": "K07",
+    "step": 7,
+    "reason": "Five rejections meet the cluster threshold. Applying Q129 presumes the rejections qualify as a validated session anomaly, which the exhibits do not establish.",
+    "severity": "review"
+  },
+  {
+    "participant": "A",
+    "id": "K08",
+    "step": 10,
+    "reason": "The times exclude CX86 from B40, but the source of the B40 closure time is unspecified. The relation test requires two independent origins for either definite answer.",
+    "severity": "review"
+  },
+  {
+    "participant": "A",
+    "id": "K10",
+    "step": 7,
+    "reason": "Q13 inherits the 13:05:11 request scope. E2 links the same IDs to the 13:05:12 queue commit without independently dating request handling to the earlier second.",
+    "severity": "review"
+  },
+  {
+    "participant": "C",
+    "id": "K05",
+    "step": 10,
+    "reason": "R-833 confirms OBJ-18 was stored as V-810. The received test requires proof of the exact content version. No source version or authenticated version match is given.",
+    "severity": "clear"
+  },
+  {
+    "participant": "C",
+    "id": "K07",
+    "step": 6,
+    "reason": "Q36 asks about session anomalies. The issuer and handset record authentication rejections with no established session context.",
+    "severity": "review"
+  },
+  {
+    "participant": "C",
+    "id": "K07",
+    "step": 7,
+    "reason": "Five rejections meet the cluster threshold. Applying Q129 presumes the rejections qualify as a validated session anomaly, which the exhibits do not establish.",
+    "severity": "review"
+  },
+  {
+    "participant": "C",
+    "id": "K08",
+    "step": 3,
+    "reason": "A local queue record and a destination cancellation identify task CX85. Q3 asks for a recorded communication between the endpoints, which neither exhibit explicitly describes.",
+    "severity": "review"
+  },
+  {
+    "participant": "C",
+    "id": "K08",
+    "step": 4,
+    "reason": "The complete ledger excludes a finalized CX85 write. The received test asks about receipt, and this ledger does not address whether content reached Store-G before cancellation.",
+    "severity": "review"
+  },
+  {
+    "participant": "C",
+    "id": "K08",
+    "step": 10,
+    "reason": "The times exclude CX86 from B40, but the source of the B40 closure time is unspecified. The relation test requires two independent origins for either definite answer.",
+    "severity": "review"
+  }
+]

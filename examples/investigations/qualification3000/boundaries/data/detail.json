@@ -1,0 +1,223 @@
+{
+  "identity": {
+    "cells": {
+      "cc": 54,
+      "cu": 5,
+      "hh": 22,
+      "ch": 5,
+      "hu": 6,
+      "uc": 3,
+      "uu": 3,
+      "hc": 2
+    },
+    "n": 100,
+    "observed": 0.79,
+    "expected": 0.467,
+    "kappa": 0.6060037523452159
+  },
+  "identity_clear": {
+    "cells": {
+      "11": 54,
+      "10": 10,
+      "00": 31,
+      "01": 5
+    },
+    "n": 100,
+    "observed": 0.85,
+    "expected": 0.5252,
+    "kappa": 0.6840775063184499
+  },
+  "stages": [
+    {
+      "cells": {
+        "yy": 551,
+        "nn": 215,
+        "uu": 63,
+        "uy": 3
+      },
+      "n": 832,
+      "observed": 0.9963942307692307,
+      "expected": 0.5137599967640533,
+      "kappa": 0.9925843838294407
+    },
+    {
+      "cells": {
+        "yy": 515,
+        "nn": 258,
+        "uu": 55,
+        "un": 1,
+        "uy": 3
+      },
+      "n": 832,
+      "observed": 0.9951923076923077,
+      "expected": 0.4866011580066568,
+      "kappa": 0.9906355606704804
+    },
+    {
+      "cells": {
+        "yy": 501,
+        "nn": 265,
+        "uu": 61,
+        "un": 1,
+        "nu": 2,
+        "uy": 1,
+        "ny": 1
+      },
+      "n": 832,
+      "observed": 0.9939903846153846,
+      "expected": 0.47276604105029585,
+      "kappa": 0.9886016155018028
+    }
+  ],
+  "corrections": {
+    "same_same_support": {
+      "due": 1191,
+      "same": 1183,
+      "backed": 946
+    },
+    "same_new_support": {
+      "due": 323,
+      "same": 317,
+      "backed": 231
+    },
+    "verdict_changed": {
+      "due": 150,
+      "same": 147,
+      "backed": 114
+    }
+  },
+  "flags": {
+    "0 0": 63,
+    "2 0": 3,
+    "2 2": 2,
+    "0 2": 14,
+    "0 1": 9,
+    "1 0": 7,
+    "1 1": 1,
+    "1 2": 1
+  },
+  "follow": {
+    "cells": {
+      "00": 713,
+      "11": 107,
+      "01": 7,
+      "10": 5
+    },
+    "n": 832,
+    "observed": 0.9855769230769231,
+    "expected": 0.7652551775147929,
+    "kappa": 0.938558487593541
+  },
+  "mapper": {
+    "cells": {
+      "11": 566,
+      "00": 181,
+      "10": 13,
+      "01": 16
+    },
+    "n": 776,
+    "observed": 0.9626288659793815,
+    "expected": 0.6230670103092784,
+    "kappa": 0.9008547008547009
+  },
+  "opening": {
+    "cells": {
+      "aa": 798,
+      "ee": 29,
+      "ea": 5
+    },
+    "n": 832,
+    "observed": 0.9939903846153846,
+    "expected": 0.9271276349852071,
+    "kappa": 0.9175323130600265
+  },
+  "answers": {
+    "cells": {
+      "yy": 1567,
+      "nn": 738,
+      "uu": 179,
+      "uy": 7,
+      "un": 2,
+      "nu": 2,
+      "ny": 1
+    },
+    "n": 2496,
+    "observed": 0.9951923076923077,
+    "expected": 0.48962843755136426,
+    "kappa": 0.9905800153037011
+  },
+  "signals": {
+    "new + new": 48,
+    "early + new": 2,
+    "early + early": 6
+  },
+  "support": {
+    "same_proof": 1940,
+    "same_no_proof": 534,
+    "different_proof": 16,
+    "different_no_proof": 6
+  },
+  "misses": {
+    "2": 27,
+    "1": 22,
+    "3": 29,
+    "0": 11,
+    "6": 3,
+    "4": 6,
+    "7": 1,
+    "5": 1
+  },
+  "positions": {
+    "lists": 200,
+    "later": 112,
+    "late_first": 10,
+    "late_last": 13,
+    "late_interior": 89,
+    "shared_order": 1
+  },
+  "only": {
+    "evidence": 7,
+    "identity": 14,
+    "omitted_addition": 7,
+    "omitted_issue": 4,
+    "revision": 1,
+    "timing_conflict": 2,
+    "reference_gap": 1
+  },
+  "overlap": {
+    "evidence + identity": 20,
+    "omitted_addition + timing_conflict": 9,
+    "omitted_issue + reference_gap": 1,
+    "evidence + omitted_issue": 5,
+    "evidence + timing_conflict": 12,
+    "omitted_issue + timing_conflict": 4,
+    "evidence + novelty": 5,
+    "identity + novelty": 4,
+    "identity + timing_conflict": 13,
+    "novelty + timing_conflict": 8,
+    "evidence + omitted_addition": 12,
+    "identity + omitted_addition": 11,
+    "identity + omitted_issue": 5,
+    "omitted_addition + omitted_issue": 4,
+    "identity + scope": 2,
+    "novelty + scope": 1,
+    "scope + timing_conflict": 1,
+    "opening + reference_gap": 1,
+    "novelty + omitted_addition": 1,
+    "novelty + omitted_issue": 1,
+    "evidence + reference_gap": 4,
+    "omitted_addition + scope": 2,
+    "identity + revision": 1,
+    "omitted_addition + reference_gap": 1,
+    "reference_gap + timing_conflict": 1,
+    "evidence + scope": 1,
+    "identity + reference_gap": 1
+  },
+  "indicators": {
+    "credited_questions": 426,
+    "reader_flags": 32,
+    "author_y": 1573,
+    "author_n": 737,
+    "author_u": 186
+  }
+}

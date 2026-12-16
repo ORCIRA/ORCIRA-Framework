@@ -1,0 +1,502 @@
+[
+ {
+  "seq": 1,
+  "command": [
+   "ask",
+   "Q1",
+   "B",
+   "0",
+   "Does the signage commit journal record an authenticated submission of E-784 under desk-12 at 2026-11-18 09:14:02 UTC?"
+  ],
+  "response": "26dbe67a8b7bc09db12a51d243224cf27d71f374bc4eda58329fc705116a4ad6",
+  "previous": "545c997fcbad24a76c8a1754132ea13a98347c645e38190da6c9fde8daea3e91",
+  "hash": "cfd5b840b374ca5be0d71f57fcacbbf63d464cdc2ea46e663a46afe589e3b437"
+ },
+ {
+  "seq": 2,
+  "command": [
+   "record",
+   "u",
+   "B",
+   "-",
+   "The 2026-11-18 09:14:02 UTC E-784 commit references R-662 but leaves the authenticated submitting principal unresolved.",
+   "A receipt binding R-662 to the E-784 submission and its authenticated account."
+  ],
+  "response": "f9c996341ed8a1f31745a4f4fcb0e4e4917134b59362724a4bfe406090563f9d",
+  "previous": "cfd5b840b374ca5be0d71f57fcacbbf63d464cdc2ea46e663a46afe589e3b437",
+  "hash": "f748c6871654e53eff1eef5fcb53e16f8ac49945958f419ec63af7b3d6b26cfe"
+ },
+ {
+  "seq": 3,
+  "command": [
+   "ask",
+   "Q1",
+   "F",
+   "r1",
+   "Does the signage commit journal, via its linked receipt R-662, record an authenticated submission of E-784 under desk-12 at 2026-11-18 09:14:02 UTC?"
+  ],
+  "response": "0843d1df8c98533e94c1a086e17b656e77641480743fad329e426887c7734cad",
+  "previous": "f748c6871654e53eff1eef5fcb53e16f8ac49945958f419ec63af7b3d6b26cfe",
+  "hash": "07b8064bd8bc48a7ea175a569f733d1017020861cb7e2d821712a1ca707cad8a"
+ },
+ {
+  "seq": 4,
+  "command": [
+   "record",
+   "y",
+   "B,F",
+   "-",
+   "The 09:14:02 UTC E-784 entry on 2026-11-18 points to R-662, which records submission at 09:14:01 UTC from K-6 authenticated as shared desk-12. The two times denote commit and submission respectively."
+  ],
+  "response": "30cc1623a7e2ea7c6270c6b4905e2bcc470b9bc14983f77b65a35c174db554fc",
+  "previous": "07b8064bd8bc48a7ea175a569f733d1017020861cb7e2d821712a1ca707cad8a",
+  "hash": "bf72b9755333926f5baddf4b1bcd8d0985297c4313802d49b042c89113c15172"
+ },
+ {
+  "seq": 5,
+  "command": [
+   "ask",
+   "Q155",
+   "-",
+   "2",
+   "Does the original signage receipt R-662 establish desk-12 as the authenticated principal for E-784 submission from K-6 on 2026-11-18 09:14:01 UTC?"
+  ],
+  "response": "4229ced21ca74f6cf7af1edd78798942cf02ed693006aa6abde617f38e0b47db",
+  "previous": "bf72b9755333926f5baddf4b1bcd8d0985297c4313802d49b042c89113c15172",
+  "hash": "210aae7b7d39d99a8f33b242167f4e92bd93718af5454fdaeee4ef225d5d88a2"
+ },
+ {
+  "seq": 6,
+  "command": [
+   "record",
+   "y",
+   "B,F",
+   "2",
+   "R-662 is the system submission receipt identified by E-784 in the commit journal. Its authenticated principal field explicitly identifies desk-12 at K-6 at 09:14:01 UTC on 2026-11-18, one second before commit. No individual is identified."
+  ],
+  "response": "f8575b1cc9f9d0db1451c831359f267fc581b8944d2cd1d432d5f54dcf524009",
+  "previous": "210aae7b7d39d99a8f33b242167f4e92bd93718af5454fdaeee4ef225d5d88a2",
+  "hash": "af35df620e9f7937610e99a6ad6e5095887b763e2d830165c39856dbc6f6658b"
+ },
+ {
+  "seq": 7,
+  "command": [
+   "ask",
+   "actor-test",
+   "C",
+   "0",
+   "Did Tavi Orrel personally submit E-784, the local K-6 operation R-662 at 2026-11-18 09:14:01 UTC?"
+  ],
+  "response": "be9fb91b3afe20b2cab23a0088d59bd590c5672db5ae4d97787778fea17f8c53",
+  "previous": "af35df620e9f7937610e99a6ad6e5095887b763e2d830165c39856dbc6f6658b",
+  "hash": "c58fa9f9b46a7df739d320235564668dda60beeae8c502a2e0d2b36d5b9ebdbf"
+ },
+ {
+  "seq": 8,
+  "command": [
+   "record",
+   "u",
+   "B,C,F",
+   "3",
+   "R-662 identifies shared desk-12 at K-6, 2026-11-18 09:14:01 UTC. Tavi Orrel and Nemi Voss both entered edits during 09:10–09:20 there. The observer could not identify who submitted E-784.",
+   "Independent operator-specific evidence, such as a time-aligned K-6 console recording and personal confirmation log for R-662, distinguishing or excluding Tavi at submit."
+  ],
+  "response": "8a81d8bee3ee2b7ef05fd27c44cd6992016b3fed97bb3ba2dbea31bb4cb49618",
+  "previous": "c58fa9f9b46a7df739d320235564668dda60beeae8c502a2e0d2b36d5b9ebdbf",
+  "hash": "9ca941bb6db78a74117b9ececa9554c6529580d293e39fc1dda724b487b142fe"
+ },
+ {
+  "seq": 9,
+  "command": [
+   "ask",
+   "assignment",
+   "E",
+   "3",
+   "Was desk-12 assigned or delegated to Tavi Orrel for K-6 signage edits at 2026-11-18 09:14:01 UTC?"
+  ],
+  "response": "9bb855cb283e8c342e1238d7da9430a44e8b912b6b2a1e75ca29c94cc2876dca",
+  "previous": "9ca941bb6db78a74117b9ececa9554c6529580d293e39fc1dda724b487b142fe",
+  "hash": "26753fccba1e4a34c9a7e277e212ad1412c6c724110c482b23fcfd1f151e12ae"
+ },
+ {
+  "seq": 10,
+  "command": [
+   "record",
+   "u",
+   "E,F",
+   "-",
+   "The 2026-11-15 rota assigns Tavi planned East Lobby caption duties for 2026-11-18 09:00–10:00 UTC. It does not allocate desk-12, which R-662 describes as shared at 09:14:01 UTC.",
+   "An effective desk-12 account assignment and delegation register for K-6 at that instant."
+  ],
+  "response": "b9d53688cf4a3f005dd5f263fdb2d1fe4e36b43dad2b237a4532a7fb3622f0a4",
+  "previous": "26753fccba1e4a34c9a7e277e212ad1412c6c724110c482b23fcfd1f151e12ae",
+  "hash": "20c023b6423b499d2391b685b6f8ca10d8ee828e7668c735c54f78abf8286a31"
+ },
+ {
+  "seq": 11,
+  "command": [
+   "ask",
+   "commit",
+   "-",
+   "3",
+   "Did E-784 commit layout revision L-992 for hardware P-215 as its sole destination at 2026-11-18 09:14:02 UTC?"
+  ],
+  "response": "6cb24eb8361b1131a41f364d41445ca85eecb98d8675d32d2ad363d2f99cdf41",
+  "previous": "20c023b6423b499d2391b685b6f8ca10d8ee828e7668c735c54f78abf8286a31",
+  "hash": "41f9e58b6fced51f4b83e7db32a540acdfa18426e312cea3f0c9c5252e55733e"
+ },
+ {
+  "seq": 12,
+  "command": [
+   "record",
+   "y",
+   "B",
+   "-",
+   "The final E-784 journal entry at 2026-11-18 09:14:02 UTC records committed layout L-992, sole target serial P-215, and comparison V-38."
+  ],
+  "response": "8dbbed6edbf5a75c2d24441d541a700e7e6239362c00c1575ff00060c49f480c",
+  "previous": "41f9e58b6fced51f4b83e7db32a540acdfa18426e312cea3f0c9c5252e55733e",
+  "hash": "b67bbfd364e2db2193a225b5fdb861ed9e8103f6bcecdeb22c3e7d8aaf9a07c5"
+ },
+ {
+  "seq": 13,
+  "command": [
+   "ask",
+   "history",
+   "H",
+   "6",
+   "Did the saved P-215 heading change from Studios to Workshops in the transition to L-992 committed by E-784 on 2026-11-18 at 09:14:02 UTC?"
+  ],
+  "response": "3169ba6d01c381feb9915800779450524ff61972ce31c0859a110694601499b6",
+  "previous": "b67bbfd364e2db2193a225b5fdb861ed9e8103f6bcecdeb22c3e7d8aaf9a07c5",
+  "hash": "b6a26967b9ae62639bcfa7c5a045e8e98a934f77c7bb1a923c21c902aeece2e8"
+ },
+ {
+  "seq": 14,
+  "command": [
+   "record",
+   "y",
+   "B,H",
+   "6",
+   "E-784 links V-38 to the 2026-11-18 09:14:02 UTC L-992 commit for P-215. Its complete before/after comparison shows Studios becoming Workshops, with identical values in every other saved field."
+  ],
+  "response": "1839fde94e490997e1cfd42be372b3e2be25f5ff6b35c47e7a6aa556eff989eb",
+  "previous": "b6a26967b9ae62639bcfa7c5a045e8e98a934f77c7bb1a923c21c902aeece2e8",
+  "hash": "30e2650b3933e71ca05dba3ee5390736059aa1d2ac80b7196fde3e346d9c3820"
+ },
+ {
+  "seq": 15,
+  "command": [
+   "ask",
+   "difference",
+   "-",
+   "0",
+   "Does any saved field other than heading differ between the immediate pre-E-784 layout and L-992 in V-38 for P-215 at 2026-11-18 09:14:02 UTC?"
+  ],
+  "response": "66e812066f4a792ee902ca8db791d33962f5ac0166508f39fd6a934de082b426",
+  "previous": "30e2650b3933e71ca05dba3ee5390736059aa1d2ac80b7196fde3e346d9c3820",
+  "hash": "149e6e8ff75100c47cf3f5b92a01e2b41c12ba59daaaf3dc6816a9ef77c6806c"
+ },
+ {
+  "seq": 16,
+  "command": [
+   "record",
+   "n",
+   "B,H",
+   "6",
+   "V-38 covers the full saved P-215 layout immediately before and after E-784 at 2026-11-18 09:14:02 UTC. Every non-heading field is identical in L-992 and its immediate predecessor."
+  ],
+  "response": "4f6fb559ac78ee4c3bb995d3b89ef0dd2e176193bff9084a8525217c8fd68ada",
+  "previous": "149e6e8ff75100c47cf3f5b92a01e2b41c12ba59daaaf3dc6816a9ef77c6806c",
+  "hash": "90dc1fc027aeda2b68983387730bf667896578ff93cdf78f71879e9c259c1d05"
+ },
+ {
+  "seq": 17,
+  "command": [
+   "ask",
+   "same-entity",
+   "D",
+   "0",
+   "Does the East Lobby mounting record at 2026-11-18 09:14:02 UTC identify the exact hardware serial targeted by E-784, P-215?"
+  ],
+  "response": "16d5f18134bb34fc9f705e684ee3fb3ae8748e1c155b96cd4f3dbbb522a28462",
+  "previous": "90dc1fc027aeda2b68983387730bf667896578ff93cdf78f71879e9c259c1d05",
+  "hash": "08a4a3ba33ecdba9b6c0b26208943bb4f6a02a21cbda5ba74656b8aef7a68092"
+ },
+ {
+  "seq": 18,
+  "command": [
+   "record",
+   "y",
+   "B,D",
+   "6",
+   "E-784 solely targets P-215. The signed register maps that serial to the sole East Lobby panel throughout 2026-11-18 UTC, including 09:14:02. EL-4 observes that room."
+  ],
+  "response": "24d7d98403bae8887a238bf7401818af05289272c192747ee6ea8d94f9f34d3e",
+  "previous": "08a4a3ba33ecdba9b6c0b26208943bb4f6a02a21cbda5ba74656b8aef7a68092",
+  "hash": "555d6e93f31fb0343a54de4b7cb191a718af51064af69846811dc849f6fb8370"
+ },
+ {
+  "seq": 19,
+  "command": [
+   "ask",
+   "display",
+   "G",
+   "0",
+   "Is layout L-992 visible on the East Lobby screen in EL-4 between 2026-11-18 09:14:02 and 09:15:00 UTC, and over what continuous interval?"
+  ],
+  "response": "54887e5e00ef9c9128bf4b19dab09e1bbc5c485fa99a6d03a0de53e9292bce98",
+  "previous": "555d6e93f31fb0343a54de4b7cb191a718af51064af69846811dc849f6fb8370",
+  "hash": "52aea73bb35378950e2d64526f28ccb912844b3bc2a25a519722521ba4efeb2d"
+ },
+ {
+  "seq": 20,
+  "command": [
+   "record",
+   "n",
+   "G",
+   "-",
+   "On 2026-11-18 EL-4 continuously shows only L-977 on the sole East Lobby screen from 09:14:02 through 09:15:00 UTC. L-992 was visible there for zero seconds. No hardware serial appears in the view."
+  ],
+  "response": "60afb6a00dbf985eec142c378f0d9c24a26bcedaeffe3e78d0fcb422357a38c8",
+  "previous": "52aea73bb35378950e2d64526f28ccb912844b3bc2a25a519722521ba4efeb2d",
+  "hash": "0db166c52fac20daf61a7bdcad44ec486df52aaa6f740b8008d4517326bfe3fc"
+ },
+ {
+  "seq": 21,
+  "command": [
+   "ask",
+   "relation",
+   "-",
+   "9",
+   "Does EL-4’s sole screen continuously showing L-977 on 2026-11-18 09:14:02–09:15:00 UTC correspond to E-784’s destination throughout that interval by serial-to-room assignment and unique screen count?"
+  ],
+  "response": "0a3cb6210917f204132e605d90f41bc68f6f2ecca662e04f85b4cb890cf4b358",
+  "previous": "0db166c52fac20daf61a7bdcad44ec486df52aaa6f740b8008d4517326bfe3fc",
+  "hash": "bb0317af969679511c93941ac1e42263a75cb14ed71feca5d51737bffa43aa40"
+ },
+ {
+  "seq": 22,
+  "command": [
+   "record",
+   "y",
+   "B,D,G",
+   "6,9,10",
+   "The signed all-day mapping for 2026-11-18 places E-784 target P-215 alone in East Lobby, matching EL-4’s independent single-screen view there from 09:14:02–09:15:00 UTC. The register supplies the serial absent from footage."
+  ],
+  "response": "0c28b8ec74527141e4c451d8f3013fac802fdc1769637cda6d8daed623ff9009",
+  "previous": "bb0317af969679511c93941ac1e42263a75cb14ed71feca5d51737bffa43aa40",
+  "hash": "ae7af87d5ae77d5d683a3b95a9695df88eab796cdac3c4a449a871c3c7e9e745"
+ },
+ {
+  "seq": 23,
+  "command": [
+   "ask",
+   "display",
+   "-",
+   "0",
+   "Did the physical E-784 destination P-215 visibly display the committed layout L-992 for at least 30 consecutive seconds during 2026-11-18 09:14:02–09:15:00 UTC?"
+  ],
+  "response": "fee26c72da199f300bc615eac43a718ee7570a33e3696a9c05745de6ab1d4ca2",
+  "previous": "ae7af87d5ae77d5d683a3b95a9695df88eab796cdac3c4a449a871c3c7e9e745",
+  "hash": "6dc040aaf0fa6140dc46cea1037cf43e9aa2bd26476c2dd8833aacb47f561a3f"
+ },
+ {
+  "seq": 24,
+  "command": [
+   "record",
+   "n",
+   "B,D,G",
+   "6,10,11",
+   "P-215 is mapped to the EL-4 screen continuously for 2026-11-18 09:14:02–09:15:00 UTC. Its stamp remains L-977 throughout all 58 seconds, giving E-784 revision L-992 zero visible seconds, below 30 consecutive seconds."
+  ],
+  "response": "bae98e34983d6019807f67bc4020d3290f9a5aace7d0fdce878152e7f2666a49",
+  "previous": "6dc040aaf0fa6140dc46cea1037cf43e9aa2bd26476c2dd8833aacb47f561a3f",
+  "hash": "f159fcdb11d9c413ec06750b325f8676e7b120ab875fc80c5f592cc82c3ba8f9"
+ },
+ {
+  "seq": 25,
+  "command": [
+   "ask",
+   "actor-test",
+   "-",
+   "r4",
+   "Did Tavi Orrel personally submit E-784 at K-6 via R-662 at 2026-11-18 09:14:01 UTC, considering the planned rota alongside attendance?"
+  ],
+  "response": "7f0a67d27e1a780f9512b8dbaed7ca551bd609aaa3503be80729b9acdbc42983",
+  "previous": "f159fcdb11d9c413ec06750b325f8676e7b120ab875fc80c5f592cc82c3ba8f9",
+  "hash": "e5486ce9324071d40a155f2718d740d08eb0a1d6164fef7f1cbec89017a54227"
+ },
+ {
+  "seq": 26,
+  "command": [
+   "record",
+   "u",
+   "B,C,E,F",
+   "3,5",
+   "At 09:14:01 UTC on 2026-11-18, R-662 names shared desk-12. Both Tavi and Nemi entered edits at K-6 during 09:10–09:20. The observer could not identify the submitter, and planned East Lobby responsibility does not establish who pressed submit.",
+   "A K-6 recording linked to R-662 and an independent per-person submit log distinguishing Tavi from Nemi, or direct exclusion of Tavi at that instant."
+  ],
+  "response": "2914dada74092426ba98f3890a0f452a2ff76b0bae3c6a478c76b0c8c84e5637",
+  "previous": "e5486ce9324071d40a155f2718d740d08eb0a1d6164fef7f1cbec89017a54227",
+  "hash": "fa0377130e568c7e65791d68caefec930c64756fd7145f98c43683378df67815"
+ },
+ {
+  "seq": 27,
+  "command": [
+   "checkpoint",
+   "y:3",
+   "u:13",
+   "y:7,8",
+   "y:9",
+   "n:12"
+  ],
+  "response": "07f695a99887773edd9342191d2c78cc3bcc0f7b2d705dc3b86cd1301c271a38",
+  "previous": "fa0377130e568c7e65791d68caefec930c64756fd7145f98c43683378df67815",
+  "hash": "29d0b40ca43b1bc93d7a958ce276c019ab738bd276005fe24827bafae3abe442"
+ },
+ {
+  "seq": 28,
+  "command": [
+   "ask",
+   "same-entity",
+   "-",
+   "r9",
+   "Does the East Lobby mounting record at 2026-11-18 09:14:02 UTC identify the exact hardware serial targeted by E-784, P-215?"
+  ],
+  "response": "55e7d4c597441ffd8bbe8e7147528f17fc009b7e22376fefcf76523bdbf97220",
+  "previous": "29d0b40ca43b1bc93d7a958ce276c019ab738bd276005fe24827bafae3abe442",
+  "hash": "1a16040bff533ee99185388ce6862f7263bc97a74e064549bf4862dc63109c95"
+ },
+ {
+  "seq": 29,
+  "command": [
+   "record",
+   "n",
+   "B,D,U",
+   "6",
+   "The signed correction supersedes D all day 2026-11-18 UTC. Serial photographs place P-296 alone in East Lobby and E-784 target P-215 alone in North Arcade, including the 09:14:02 commit."
+  ],
+  "response": "5c592cb9170532e56e3b536612f57aa62a9ab1da3d70f1e39c53fb7fd8a96d4a",
+  "previous": "1a16040bff533ee99185388ce6862f7263bc97a74e064549bf4862dc63109c95",
+  "hash": "4c299d48ed505a7512e4109c017fb29503671f885c803bd605769a403cb18b1f"
+ },
+ {
+  "seq": 30,
+  "command": [
+   "ask",
+   "relation",
+   "-",
+   "r11",
+   "Does EL-4’s sole screen continuously showing L-977 on 2026-11-18 09:14:02–09:15:00 UTC correspond to E-784’s destination throughout that interval by serial-to-room assignment and unique screen count?"
+  ],
+  "response": "d252f1643579c85f1af7659b72f77458e9bc81f058e30e2ce647694a5eec5b9e",
+  "previous": "4c299d48ed505a7512e4109c017fb29503671f885c803bd605769a403cb18b1f",
+  "hash": "a120453c33e9f04e9395c488c327683975e54f09a725bb92b1a15cb88f64cdd7"
+ },
+ {
+  "seq": 31,
+  "command": [
+   "record",
+   "n",
+   "B,D,G,U",
+   "6,10,14",
+   "The corrected all-day mapping assigns EL-4’s sole East Lobby screen to P-296, excluding P-215. Its 2026-11-18 09:14:02–09:15:00 UTC L-977 observation holds only for that room, independent of D’s displaced assignment."
+  ],
+  "response": "f1f3e2501760777e6c8de282fd147e2c80a02a78d18ad4d93461a52b61fd3233",
+  "previous": "a120453c33e9f04e9395c488c327683975e54f09a725bb92b1a15cb88f64cdd7",
+  "hash": "144d1f8c53ecaaa0854b3cc7f56a843e00e591f9b056e2b6128bebbc17727f40"
+ },
+ {
+  "seq": 32,
+  "command": [
+   "ask",
+   "display",
+   "I",
+   "0",
+   "Is L-992 visible on the sole North Arcade screen in NA-7 at any point in 2026-11-18 09:14:02–09:15:00 UTC, and over what continuous interval?"
+  ],
+  "response": "f29a7b04788c98561e6d94001f75b117351b4c23dc002c4c31a6e179ea75808d",
+  "previous": "144d1f8c53ecaaa0854b3cc7f56a843e00e591f9b056e2b6128bebbc17727f40",
+  "hash": "5c1e908ac664004d22eff70ed47c368c070d5201357fc8e5a2983f43b12081d0"
+ },
+ {
+  "seq": 33,
+  "command": [
+   "record",
+   "y",
+   "I",
+   "-",
+   "NA-7 continuously shows North Arcade’s only screen on 2026-11-18. Its stamp is L-981 from 09:14:02 until 09:14:17 UTC and L-992 from 09:14:17 through 09:15:00 UTC, 43 uninterrupted seconds."
+  ],
+  "response": "f02b594eb513a2b30b8e5483a379c1781c331ceeb147a33f976f7f79b9ec916a",
+  "previous": "5c1e908ac664004d22eff70ed47c368c070d5201357fc8e5a2983f43b12081d0",
+  "hash": "32630f3bed49ba8a53e111f16555a956a966534a213ccdabaf9e9cf22371d0a1"
+ },
+ {
+  "seq": 34,
+  "command": [
+   "ask",
+   "relation",
+   "-",
+   "14",
+   "Does the screen in NA-7’s North Arcade recording correspond to the sole destination of E-784 across 2026-11-18 09:14:02–09:15:00 UTC, by physical serial, room and unique screen count?"
+  ],
+  "response": "4088e8d19ab019732fb405f763e64202e7cc0cee4e5d8d638d513f831b1c6165",
+  "previous": "32630f3bed49ba8a53e111f16555a956a966534a213ccdabaf9e9cf22371d0a1",
+  "hash": "823d188926c4ad43fd4cbc3e619124de6a1753cf3060ae85b136c953c4456be5"
+ },
+ {
+  "seq": 35,
+  "command": [
+   "record",
+   "y",
+   "B,U,I",
+   "6,14,16",
+   "The corrected serial photographs place E-784 target P-215 alone in North Arcade throughout 2026-11-18 UTC. NA-7 independently shows that room’s one screen throughout 09:14:02–09:15:00 UTC."
+  ],
+  "response": "1acc5f3682b66d818423a062a99536ac845eaf46b968e3d262e17d7201aa4a10",
+  "previous": "823d188926c4ad43fd4cbc3e619124de6a1753cf3060ae85b136c953c4456be5",
+  "hash": "2dbaf7f1f5cd9d947acf17205dfca4acc9194f2d0a561d53ff965a75d22ca640"
+ },
+ {
+  "seq": 36,
+  "command": [
+   "ask",
+   "display",
+   "-",
+   "r12",
+   "Did the physical E-784 destination P-215 visibly display the committed layout L-992 for at least 30 consecutive seconds during 2026-11-18 09:14:02–09:15:00 UTC?"
+  ],
+  "response": "3f6df5e42a8845eec738fd12ab3230a69d3253a194d1d7fdbef726a148000aec",
+  "previous": "2dbaf7f1f5cd9d947acf17205dfca4acc9194f2d0a561d53ff965a75d22ca640",
+  "hash": "2d2a3a4c7045b5aacc320152618e136ed8e0e2fd32befd8321288ecb164642ca"
+ },
+ {
+  "seq": 37,
+  "command": [
+   "record",
+   "y",
+   "B,U,I",
+   "6,16,17",
+   "The E-784 commit links L-992 to P-215, the sole North Arcade panel under the corrected inventory. NA-7 shows L-992 continuously from 09:14:17 to 09:15:00 UTC on 2026-11-18, 43 consecutive seconds within the 09:14:02–09:15:00 window."
+  ],
+  "response": "f8f5c3f6c785c2126f4a74d4c3745812d2456db3ad7a78a6c416dc576d9761af",
+  "previous": "2d2a3a4c7045b5aacc320152618e136ed8e0e2fd32befd8321288ecb164642ca",
+  "hash": "e22c11abcac81b684b6e9cdf256119d2410bdae8fc54b12072ff2858162628da"
+ },
+ {
+  "seq": 38,
+  "command": [
+   "final",
+   "y:3",
+   "u:13",
+   "y:7,8",
+   "n:14",
+   "y:18"
+  ],
+  "response": "4d98e02703036db7f4fdd2a446419ffdff68a4d74860d6a1306e75c9e06df037",
+  "previous": "e22c11abcac81b684b6e9cdf256119d2410bdae8fc54b12072ff2858162628da",
+  "hash": "4e3016428513f30e7fc370a377862b07e356e77abbb3cd8ba636eb4a24ee1aa8"
+ }
+]

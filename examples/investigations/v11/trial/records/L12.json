@@ -1,0 +1,436 @@
+[
+ {
+  "command": [
+   "plan",
+   "How many TraceCut licenses applied to Mill Bay on 23 March, and how is a licensed unit defined?",
+   "Which distinct terminals had TraceCut installed at 16:00 UTC, and did rebuilds leave stale or duplicate inventory records?",
+   "Did active installations at 16:00 UTC exceed the entitlement, and by how many?",
+   "Was TraceCut started at the stencil desk during the afternoon shift, and if so when, by which account and by whom?",
+   "Do the records provide complete coverage for these conclusions?"
+  ],
+  "reply": "c7ed96ea4b29ee3f4791a0c641acf83afe006090956b26a028e739a06bac5f0d",
+  "previous": "b69dd9efabee262ef1aa7fe82871d7af0d39d09b02ef65eeabe210789c49d09a",
+  "hash": "8f573a5f64cd2a135f515b2e90a8b5a380143f23f27523d4c6f81849f6d53fbc"
+ },
+ {
+  "command": [
+   "ask",
+   "exceeds",
+   "B",
+   "How many installations were permitted and what counts as one licensed TraceCut unit for Mill Bay at 16:00 UTC on 23 March?"
+  ],
+  "reply": "fa1f812812b0d41ff4d6eb7769ddba50e7ab0baf93f73e670cb7c48c3ae9219a",
+  "previous": "8f573a5f64cd2a135f515b2e90a8b5a380143f23f27523d4c6f81849f6d53fbc",
+  "hash": "0fb283dfb260961dd9d28d404120fa1109a9d84a52566b9ac83a17dd2c833f96"
+ },
+ {
+  "command": [
+   "ask",
+   "entity-count",
+   "C",
+   "Which agent registrations are in the complete Mill Bay TraceCut installation snapshot at 16:00 UTC on 23 March?"
+  ],
+  "reply": "8edf486ebd7991db9f1a5f02e54e2b194d3c318f9ca4b813180fbb1f3cea3a6f",
+  "previous": "0fb283dfb260961dd9d28d404120fa1109a9d84a52566b9ac83a17dd2c833f96",
+  "hash": "b84bdef60e5874b621b5cc6aab8d9ad02692fdcafe6aba5044a36c16a7aae42f"
+ },
+ {
+  "command": [
+   "ask",
+   "same-entity",
+   "D",
+   "Which of Q7, Q9, Q10, Q11 and Q13 map to the same physical chassis at Mill Bay on 23 March at 16:00 UTC?"
+  ],
+  "reply": "8d3e08260a02300bdd85f3db3ba7a5c2c4879c7ceee302e373528fee6ab0a831",
+  "previous": "b84bdef60e5874b621b5cc6aab8d9ad02692fdcafe6aba5044a36c16a7aae42f",
+  "hash": "ae9eeed1846758e4632844a37dee0524a2dc27e873458efc7013d5779fc6af2e"
+ },
+ {
+  "command": [
+   "ask",
+   "same-entity",
+   "E",
+   "Which chassis was assigned to the Mill Bay stencil desk during the afternoon shift on 23 March, and for what interval?"
+  ],
+  "reply": "8528bde3101a602ece3347ec50cf529a2f3ad1cb808019ab1e402f59f8a4641a",
+  "previous": "ae9eeed1846758e4632844a37dee0524a2dc27e873458efc7013d5779fc6af2e",
+  "hash": "fa7c4af18e4445dbaf4fb62457db4b3034b2fe8f11428874c7e7d82280acd799"
+ },
+ {
+  "command": [
+   "ask",
+   "asset-use",
+   "F",
+   "What TraceCut launches are recorded on chassis Larch at the stencil desk between 14:00 and 16:00 UTC on 23 March, and is that launch history complete?"
+  ],
+  "reply": "4b59b437bab7945016b7faa1894e4c5f4a6cd937c67d8f0821291059b8113668",
+  "previous": "fa7c4af18e4445dbaf4fb62457db4b3034b2fe8f11428874c7e7d82280acd799",
+  "hash": "889eebfa81948db695572c444b453ddc9ee447a621f94e38325746b97c927265"
+ },
+ {
+  "command": [
+   "find",
+   "entity-count",
+   "y",
+   "C",
+   "-",
+   "0",
+   "At 16:00 UTC on 23 March Mill Bay had exactly five distinct agent registrations reporting TraceCut installed.",
+   "The complete inventory lists one positive record each for Q7, Q9, Q10, Q11 and Q13."
+  ],
+  "reply": "9bdf4bccaf73685e2842946dba5b4236afe1236425ecbf76174b47434cc12047",
+  "previous": "889eebfa81948db695572c444b453ddc9ee447a621f94e38325746b97c927265",
+  "hash": "3e322ba56f1c3fc53ef7d73540cbc5cdc85ba9952747813c8f8f68f329c1e7eb"
+ },
+ {
+  "command": [
+   "find",
+   "same-entity",
+   "y",
+   "D",
+   "1",
+   "0",
+   "Mill Bay TraceCut registrations Q7 and Q9 identify the same physical terminal at 16:00 UTC on 23 March.",
+   "The directory maps both reporting registrations to chassis Birch at the inventory instant."
+  ],
+  "reply": "a3d2a7255947f2cb6d4bb115e9c0be55452e29a4ce30a66229e49e769f76665e",
+  "previous": "3e322ba56f1c3fc53ef7d73540cbc5cdc85ba9952747813c8f8f68f329c1e7eb",
+  "hash": "5b4678cea08f74d4e88a59300b5ee3a882089405e596f3a694f7b0de3a22a111"
+ },
+ {
+  "command": [
+   "find",
+   "same-entity",
+   "y",
+   "D",
+   "1",
+   "0",
+   "Mill Bay TraceCut registrations Q7 and Q10 identify the same physical terminal at 16:00 UTC on 23 March.",
+   "The directory maps Q10 to Birch, the same chassis as Q7 at that instant."
+  ],
+  "reply": "2c3e7a0239a261e226e4b0f0d382ec6f84f5fcac70b8f7cf364b0a51eb5b715e",
+  "previous": "5b4678cea08f74d4e88a59300b5ee3a882089405e596f3a694f7b0de3a22a111",
+  "hash": "269dbf0771384ab90e3042631de7592e890050a2499a2efa1184e9265d1474f6"
+ },
+ {
+  "command": [
+   "find",
+   "entity-count",
+   "y",
+   "B,C,D",
+   "1,2,3",
+   "2",
+   "Exactly three physical terminals at Mill Bay had TraceCut installed at 16:00 UTC on 23 March.",
+   "Counting each chassis once per B, C and D give Birch (Q7, Q9, Q10), Elm (Q11) and Larch (Q13), covering all five positives."
+  ],
+  "reply": "3c692a466cf23bbd3dd1b3b0ff46e0106f6f42234fa128e2f05e417585f18344",
+  "previous": "269dbf0771384ab90e3042631de7592e890050a2499a2efa1184e9265d1474f6",
+  "hash": "f9e67a5a8e70f242009ba941d5406227033e11b658451d0d4a4bad64b92eb962"
+ },
+ {
+  "command": [
+   "find",
+   "exceeds",
+   "y",
+   "B",
+   "4",
+   "4",
+   "At 16:00 UTC on 23 March Mill Bay had TraceCut installed on more physical terminals than its license permitted.",
+   "Three distinct installed chassis exceed the licensed maximum of two by one physical terminal."
+  ],
+  "reply": "3a1c3cfc4c4093a0b10ce0f127938aa163bd38def3d81856fc828f9cc6d1bc1e",
+  "previous": "f9e67a5a8e70f242009ba941d5406227033e11b658451d0d4a4bad64b92eb962",
+  "hash": "367869c1d176016d19c6b5bd4de0e91e2b45f7501420f765d10138ef9a871904"
+ },
+ {
+  "command": [
+   "find",
+   "member",
+   "y",
+   "C,D,E",
+   "-",
+   "0",
+   "The physical terminal at the Mill Bay stencil desk had TraceCut installed at 16:00 UTC on 23 March.",
+   "Larch alone occupied that desk through 16:00 and the directory ties the positive inventory record Q13 to Larch then."
+  ],
+  "reply": "a95e9378a626d9235aa44c0cc84def04bee313043ffe14a828ee1b989c1aab03",
+  "previous": "367869c1d176016d19c6b5bd4de0e91e2b45f7501420f765d10138ef9a871904",
+  "hash": "7d4a7104520429aece70da51f9ff1a7e34a69fdf954a1730fa36b07fc58ea2b4"
+ },
+ {
+  "command": [
+   "find",
+   "coverage",
+   "n",
+   "E,F",
+   "-",
+   "0",
+   "The Mill Bay application recorder covered TraceCut launch events at the stencil desk throughout 14:00 to 16:00 UTC on 23 March.",
+   "The recorder was offline from 14:00 to 16:15 UTC, spanning the entire shift when Larch occupied that desk."
+  ],
+  "reply": "739c81ed9c7319143118142cd2f031c33c7d0acabd878b1cdab87befb936b928",
+  "previous": "7d4a7104520429aece70da51f9ff1a7e34a69fdf954a1730fa36b07fc58ea2b4",
+  "hash": "659b58c96180a2b1972337535a1b411a5671c37aa0724581f93ecf2473115d25"
+ },
+ {
+  "command": [
+   "find",
+   "reconciled",
+   "u",
+   "E,F",
+   "7",
+   "7",
+   "TraceCut was started at the Mill Bay stencil desk during the 14:00 to 16:00 UTC shift on 23 March.",
+   "Larch was the only terminal at the desk. The recorder was offline and no alternative launch records survive. An installation snapshot cannot establish execution or identify a user.",
+   "Recover a timestamped TraceCut start or a complete audited launch history for the terminal at this desk throughout the shift, with session evidence for any operator attribution."
+  ],
+  "reply": "46e09e5c35fe3af13e8b97c2740baf7b6ab1643d5a6a0b4a3cc65530ef6ab8a8",
+  "previous": "659b58c96180a2b1972337535a1b411a5671c37aa0724581f93ecf2473115d25",
+  "hash": "c094539a0e688d568a372c8f02669288fffc366eed18dee944ecf74139d61ceb"
+ },
+ {
+  "command": [
+   "report",
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8"
+  ],
+  "reply": "18bd3354c75ed17b9a67b1bf8457c5d140d085b95f8fb6df3c8f11827016dafb",
+  "previous": "c094539a0e688d568a372c8f02669288fffc366eed18dee944ecf74139d61ceb",
+  "hash": "66a5da93e63e273dc0a3ea598a7209221750ad64420a9e5e5e999de65c238b3d"
+ },
+ {
+  "command": [
+   "find",
+   "same-entity",
+   "y",
+   "U",
+   "1",
+   "r2",
+   "Mill Bay TraceCut registrations Q7 and Q9 identify the same physical terminal at 16:00 UTC on 23 March.",
+   "The corrected directory places Q7 and Q9 on Birch at 16:00."
+  ],
+  "reply": "b4a47ae42411a340db277f9190f3fbc5501a81a64ec395de6b96239ac7776d35",
+  "previous": "66a5da93e63e273dc0a3ea598a7209221750ad64420a9e5e5e999de65c238b3d",
+  "hash": "01e3c336010e7570692784493a7f8f9403f421f919c070ae66a276ab9c1bbf3c"
+ },
+ {
+  "command": [
+   "find",
+   "same-entity",
+   "y",
+   "U",
+   "1",
+   "r3",
+   "Mill Bay TraceCut registrations Q7 and Q10 identify the same physical terminal at 16:00 UTC on 23 March.",
+   "U places Q7 and Q10 on Birch at 16:00."
+  ],
+  "reply": "a4d693830089f727a35d9e618526f6f00a9a746f41bff9b82559ec82af1f7486",
+  "previous": "01e3c336010e7570692784493a7f8f9403f421f919c070ae66a276ab9c1bbf3c",
+  "hash": "300ddb017bce009e9de29a4379ba7eb61c0695c0e43567d68ee012ffb59ea695"
+ },
+ {
+  "command": [
+   "find",
+   "same-entity",
+   "y",
+   "U",
+   "1",
+   "0",
+   "Mill Bay TraceCut registrations Q11 and Q13 identify the same physical terminal at 16:00 UTC on 23 March.",
+   "The corrected directory resolves both registrations to Elm at the inventory instant."
+  ],
+  "reply": "9dbd6ab6b885dd25c57fcf84c54bd8479ac446f0f174f64a149b03eda94017db",
+  "previous": "300ddb017bce009e9de29a4379ba7eb61c0695c0e43567d68ee012ffb59ea695",
+  "hash": "b43ea2d2c099d0d6f9c40960dab91c0c749f5a7c787e99d17bdad721ef74531c"
+ },
+ {
+  "command": [
+   "find",
+   "entity-count",
+   "n",
+   "B,C,U",
+   "1,9,10,11",
+   "r4",
+   "Exactly three physical terminals at Mill Bay had TraceCut installed at 16:00 UTC on 23 March.",
+   "U resolves all five positives in C to exactly two physical chassis under B, Birch (Q7, Q9, Q10) and Elm (Q11, Q13)."
+  ],
+  "reply": "a9fdaaa9cb577bef0df905f97d4dc545e5f7ee065ede532ccc53c89142bec478",
+  "previous": "b43ea2d2c099d0d6f9c40960dab91c0c749f5a7c787e99d17bdad721ef74531c",
+  "hash": "1c58b75f2f87839b8abdc10c5003020bbe64eb1036e3ce8a1ec402fecdbe2726"
+ },
+ {
+  "command": [
+   "find",
+   "exceeds",
+   "n",
+   "B",
+   "12",
+   "r5",
+   "At 16:00 UTC on 23 March Mill Bay had TraceCut installed on more physical terminals than its license permitted.",
+   "Exactly two physical terminals had installations. The license allows two, so there were zero excess terminals."
+  ],
+  "reply": "82a5e02f1aabb8dfefe414a036833ee629c4213bf396deb6ed0edc2b18a53ac3",
+  "previous": "1c58b75f2f87839b8abdc10c5003020bbe64eb1036e3ce8a1ec402fecdbe2726",
+  "hash": "cdafe136ddf921dea8df9a0929cc9653307aaf961407eca95a797dc0da0857fa"
+ },
+ {
+  "command": [
+   "find",
+   "member",
+   "n",
+   "C,U,E",
+   "12",
+   "r6",
+   "The physical terminal at the Mill Bay stencil desk had TraceCut installed at 16:00 UTC on 23 March.",
+   "Larch was the sole desk terminal at 16:00. Every positive registration in the complete snapshot maps to Birch or Elm under U. This tests the snapshot only."
+  ],
+  "reply": "fdde058b337ebd499ddd4d56037546da072eb7574722d8fcafef002ab44f71e6",
+  "previous": "cdafe136ddf921dea8df9a0929cc9653307aaf961407eca95a797dc0da0857fa",
+  "hash": "3ac4203ca685f2dbffce4857c1afb3dcefdcb81653c657bdc57d80256bfb10f5"
+ },
+ {
+  "command": [
+   "report",
+   "1",
+   "9",
+   "10",
+   "11",
+   "12",
+   "13",
+   "14",
+   "7",
+   "8"
+  ],
+  "reply": "0ff946e96783b68bbb089ddbd104184802181a4624fdda9087239442dd9bfa85",
+  "previous": "3ac4203ca685f2dbffce4857c1afb3dcefdcb81653c657bdc57d80256bfb10f5",
+  "hash": "801036d24f3596f4c719bdc761a72e270886c10b273e6a9678ae03bc351fac90"
+ },
+ {
+  "command": [
+   "find",
+   "entity-count",
+   "n",
+   "V",
+   "-",
+   "r1",
+   "At 16:00 UTC on 23 March Mill Bay had exactly five distinct agent registrations reporting TraceCut installed.",
+   "V removes driver-only records. The complete corrected inventory contains exactly three positive registrations, Q7, Q9 and Q10, one entry each."
+  ],
+  "reply": "821a5bebb3fb688c66818cf4f0fef7c0d3c81fcc580341efd7c5569c839f9cf2",
+  "previous": "801036d24f3596f4c719bdc761a72e270886c10b273e6a9678ae03bc351fac90",
+  "hash": "26742b70460167747a2fee2952b749d289536c9eeda9f3865496fe5b9396e0d9"
+ },
+ {
+  "command": [
+   "find",
+   "same-entity",
+   "y",
+   "U,V",
+   "15",
+   "r9",
+   "Mill Bay TraceCut registrations Q7 and Q9 identify the same physical terminal at 16:00 UTC on 23 March.",
+   "V retains both positive registrations. U places Q7 and Q9 on Birch at 16:00."
+  ],
+  "reply": "15c370b929a99c64fb6faf62ad8b701e402f94c0d60ad06974cac6e8a2b675df",
+  "previous": "26742b70460167747a2fee2952b749d289536c9eeda9f3865496fe5b9396e0d9",
+  "hash": "3b11b72fe7f0d9e693d7716514c92a067decdc672a6c499db086a86380962f75"
+ },
+ {
+  "command": [
+   "find",
+   "same-entity",
+   "y",
+   "U,V",
+   "15",
+   "r10",
+   "Mill Bay TraceCut registrations Q7 and Q10 identify the same physical terminal at 16:00 UTC on 23 March.",
+   "V retains both registrations as application positives. U maps both to Birch at the inventory instant."
+  ],
+  "reply": "e7aa53fc32181b0f6a9b25eff80c2b6d86f0b80af1f24ad3bc8a1d5fb7d00e42",
+  "previous": "3b11b72fe7f0d9e693d7716514c92a067decdc672a6c499db086a86380962f75",
+  "hash": "a88bc506ed4e1b580edaa2f9c6e06477176056e5f49dc55df35a047a66a2ea5f"
+ },
+ {
+  "command": [
+   "find",
+   "same-entity",
+   "y",
+   "U,V",
+   "-",
+   "r11",
+   "Mill Bay TraceCut registrations Q11 and Q13 identify the same physical terminal at 16:00 UTC on 23 March.",
+   "U maps both agent identifiers to Elm. This is solely an identity match. V excludes both from the corrected TraceCut installation population, so Elm contributes zero."
+  ],
+  "reply": "ac0129af1d2a82082c1548bf67d256cdd5366767c7634e08285a80a2d2196976",
+  "previous": "a88bc506ed4e1b580edaa2f9c6e06477176056e5f49dc55df35a047a66a2ea5f",
+  "hash": "5604fd5a485ae505fd3728d01c9fa56b3a4ca26a2db9d982da75966e4515995e"
+ },
+ {
+  "command": [
+   "find",
+   "entity-count",
+   "n",
+   "B,U,V",
+   "15,16,17",
+   "r12",
+   "Exactly three physical terminals at Mill Bay had TraceCut installed at 16:00 UTC on 23 March.",
+   "There was exactly one installed chassis. All three V positives Q7, Q9 and Q10 resolve to Birch under U, counted once under B."
+  ],
+  "reply": "967e1af363483013c13a2a50d6bb6978deffdad939c5f753fa3320fac9068c96",
+  "previous": "5604fd5a485ae505fd3728d01c9fa56b3a4ca26a2db9d982da75966e4515995e",
+  "hash": "8b4d90b3500c246d83eb35f8f5aa39bb20f29b0b584e5c4c25770948ffb3e70a"
+ },
+ {
+  "command": [
+   "find",
+   "exceeds",
+   "n",
+   "B",
+   "19",
+   "r13",
+   "At 16:00 UTC on 23 March Mill Bay had TraceCut installed on more physical terminals than its license permitted.",
+   "One distinct installed terminal was one below the licensed maximum of two, with zero excess terminals."
+  ],
+  "reply": "25caad93b9a7f9f0c016f2728959de2950e9cebd685a1ccdea7a4010f21ca7f7",
+  "previous": "8b4d90b3500c246d83eb35f8f5aa39bb20f29b0b584e5c4c25770948ffb3e70a",
+  "hash": "b478ee89434c9a9ed42249742e469a1041ec63d12726b3fdb1041602a3b3a6ff"
+ },
+ {
+  "command": [
+   "find",
+   "member",
+   "n",
+   "E,U,V",
+   "19",
+   "r14",
+   "The physical terminal at the Mill Bay stencil desk had TraceCut installed at 16:00 UTC on 23 March.",
+   "E identifies Larch as the only desk chassis. The complete corrected snapshot covers only Birch among positive chassis, which resolves the 16:00 installation question only."
+  ],
+  "reply": "b0608acca9bfe56f3b650b754adb42ea8f076e02938c0675a36958fb1e6798c3",
+  "previous": "b478ee89434c9a9ed42249742e469a1041ec63d12726b3fdb1041602a3b3a6ff",
+  "hash": "d9f4900b56a0a528817a5c77277512a636106d3392326b2e5094e1193b7a8452"
+ },
+ {
+  "command": [
+   "report",
+   "15",
+   "16",
+   "17",
+   "18",
+   "19",
+   "20",
+   "21",
+   "7",
+   "8"
+  ],
+  "reply": "4d98e02703036db7f4fdd2a446419ffdff68a4d74860d6a1306e75c9e06df037",
+  "previous": "d9f4900b56a0a528817a5c77277512a636106d3392326b2e5094e1193b7a8452",
+  "hash": "0774cd461645a49882d03b88411f48e586598a18cd42da49269c0a1ed3e91975"
+ }
+]

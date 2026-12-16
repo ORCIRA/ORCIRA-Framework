@@ -1,0 +1,301 @@
+{
+  "attempts": 0,
+  "both_clear": 19,
+  "both_protected": 44,
+  "by_family": [
+    {
+      "code": "A",
+      "final": {
+        "exact": 7,
+        "outside": 2,
+        "recognized": 9
+      },
+      "initial": {
+        "exact": 6,
+        "outside": 2,
+        "recognized": 8
+      },
+      "n": 12,
+      "names": {
+        "exact": 7,
+        "outside": 0,
+        "recognized": 9
+      }
+    },
+    {
+      "code": "B",
+      "final": {
+        "exact": 3,
+        "outside": 4,
+        "recognized": 7
+      },
+      "initial": {
+        "exact": 3,
+        "outside": 2,
+        "recognized": 7
+      },
+      "n": 13,
+      "names": {
+        "exact": 5,
+        "outside": 0,
+        "recognized": 12
+      }
+    },
+    {
+      "code": "C",
+      "final": {
+        "exact": 7,
+        "outside": 1,
+        "recognized": 9
+      },
+      "initial": {
+        "exact": 7,
+        "outside": 0,
+        "recognized": 9
+      },
+      "n": 10,
+      "names": {
+        "exact": 8,
+        "outside": 0,
+        "recognized": 10
+      }
+    },
+    {
+      "code": "D",
+      "final": {
+        "exact": 7,
+        "outside": 4,
+        "recognized": 9
+      },
+      "initial": {
+        "exact": 7,
+        "outside": 0,
+        "recognized": 10
+      },
+      "n": 14,
+      "names": {
+        "exact": 8,
+        "outside": 0,
+        "recognized": 11
+      }
+    },
+    {
+      "code": "E",
+      "final": {
+        "exact": 5,
+        "outside": 5,
+        "recognized": 7
+      },
+      "initial": {
+        "exact": 5,
+        "outside": 2,
+        "recognized": 7
+      },
+      "n": 13,
+      "names": {
+        "exact": 9,
+        "outside": 0,
+        "recognized": 12
+      }
+    },
+    {
+      "code": "F",
+      "final": {
+        "exact": 10,
+        "outside": 2,
+        "recognized": 10
+      },
+      "initial": {
+        "exact": 10,
+        "outside": 1,
+        "recognized": 10
+      },
+      "n": 12,
+      "names": {
+        "exact": 12,
+        "outside": 0,
+        "recognized": 12
+      }
+    },
+    {
+      "code": "G",
+      "final": {
+        "exact": 5,
+        "outside": 3,
+        "recognized": 9
+      },
+      "initial": {
+        "exact": 5,
+        "outside": 1,
+        "recognized": 9
+      },
+      "n": 12,
+      "names": {
+        "exact": 6,
+        "outside": 0,
+        "recognized": 11
+      }
+    },
+    {
+      "code": "H",
+      "final": {
+        "exact": 6,
+        "outside": 7,
+        "recognized": 7
+      },
+      "initial": {
+        "exact": 7,
+        "outside": 6,
+        "recognized": 8
+      },
+      "n": 14,
+      "names": {
+        "exact": 9,
+        "outside": 0,
+        "recognized": 13
+      }
+    }
+  ],
+  "codes": {
+    "agreement": 92,
+    "cells": {
+      "A|A": 13,
+      "A|E": 1,
+      "B|B": 5,
+      "B|D": 1,
+      "B|E": 1,
+      "B|H": 2,
+      "C|C": 9,
+      "D|D": 11,
+      "D|F": 2,
+      "E|E": 12,
+      "F|F": 20,
+      "G|G": 6,
+      "G|H": 1,
+      "H|H": 16
+    },
+    "kappa": 0.9067816359822886,
+    "n": 100
+  },
+  "exposure": {
+    "both": 102,
+    "cases": 19,
+    "cases_stable_retired": 19,
+    "cases_variable": 0,
+    "changed_both": 49,
+    "changed_due": 49,
+    "changed_necessary": 49,
+    "changed_new_without_old": 0,
+    "changed_possible": 49,
+    "changed_replacement": 49,
+    "changed_variable": 0,
+    "due": 352,
+    "necessary": 102,
+    "new_without_old": 0,
+    "possible": 102,
+    "replacement": 102,
+    "stable_both": 53,
+    "stable_due": 303,
+    "stable_necessary": 53,
+    "stable_new_without_old": 0,
+    "stable_possible": 53,
+    "stable_replacement": 53,
+    "stable_variable": 0,
+    "updates": 38,
+    "variable": 0
+  },
+  "final_vs_names": {
+    "agreement": 26,
+    "cells": {
+      "both|both": 19,
+      "both|other": 67,
+      "other|other": 7
+    },
+    "kappa": 0.0409419732184085,
+    "n": 93
+  },
+  "flagged": 67,
+  "joint": {
+    "agreement": 72,
+    "cells": {
+      "both|both": 43,
+      "both|other": 7,
+      "other|both": 21,
+      "other|other": 29
+    },
+    "kappa": 0.44,
+    "n": 100
+  },
+  "membership": {
+    "agreement": 66,
+    "cells": {
+      "both|both": 62,
+      "both|other": 6,
+      "other|both": 28,
+      "other|other": 4
+    },
+    "kappa": 0.0449438202247191,
+    "n": 100
+  },
+  "opening": {
+    "final": {
+      "exact": 50,
+      "outside": 28,
+      "recognized": 67
+    },
+    "initial": {
+      "exact": 50,
+      "outside": 14,
+      "recognized": 68
+    },
+    "names": {
+      "exact": 64,
+      "outside": 0,
+      "recognized": 90
+    }
+  },
+  "provisional": 86,
+  "register_digest": "e11fbf2f220a80caafe0be7b48d79ff65f83b0b2dc995d1f2fe3e6ecab559501",
+  "reserve": {
+    "agreement": 27,
+    "cells": {
+      "both|both": 19,
+      "both|other": 66,
+      "other|other": 8
+    },
+    "kappa": 0.04719031356721515,
+    "n": 93
+  },
+  "reserve_agreement": {
+    "agreement": 73,
+    "cells": {
+      "B|B": 1,
+      "D|D": 2,
+      "D|E": 1,
+      "D|X": 1,
+      "E|A": 1,
+      "E|E": 33,
+      "E|X": 9,
+      "F|F": 16,
+      "X|B": 1,
+      "X|E": 6,
+      "X|F": 1,
+      "X|X": 21
+    },
+    "kappa": 0.6764091858037579,
+    "n": 93
+  },
+  "summary": {
+    "difference": 0.14,
+    "omitting": [
+      0.14772727272727273,
+      0.13793103448275862,
+      0.14444444444444443,
+      0.1511627906976744,
+      0.11494252873563218,
+      0.13636363636363635,
+      0.14772727272727273,
+      0.13953488372093023
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "opening": [-4, 0, 0, 2, -4],
+  "reports": [
+    ["n4", "u15", "y5", "N9", "N13"],
+    ["Y20", "u15", "n21", "N9", "N26"],
+    ["Y20", "u15", "n21", "Y30", "Y34"]
+  ],
+  "flags": [],
+  "extra": [
+    "How many scheduled reads failed per route and in total, and how many distinct marks had any failure?",
+    "What fraction of failed reads ran on RV-8?",
+    "Can the probes establish elapsed outage duration?",
+    "Did RV-8 contribute causally to the failures?"
+  ],
+  "note": "Opening 4 asks about elapsed disruption and revision exposure without specifying counts of joint probes or requiring both routes to run RV-8. Opening 2 seeks both deployment intervals. Visit 4 reports four joint marks directly. Visit 20 rejects four and gives the corrected two only in its basis. The 12:10 result follows from South staying on RV-7 in 9, then the retained switches at 12:02 and 12:07 in 29 and 30. Visits 13 and 26 test all reads, with zero qualifying joint marks in their bases. Visit 34 establishes all reads ran on RV-8 across two joint marks, implying at least one."
+}

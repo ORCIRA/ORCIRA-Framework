@@ -1,0 +1,226 @@
+[
+  {
+    "token": "09f8bd3f",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F1",
+      "F7",
+      "S10"
+    ],
+    "note": "S10 leaves exactly two among the five unresolved. F2 and F3 identify the first four, so only the fifth could add a third. S11 overstates the gap if it means an actual press was missed."
+  },
+  {
+    "token": "1daceae8",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F1",
+      "F2",
+      "S10"
+    ],
+    "note": "F2 explicitly identifies a retry, ruling out five presses. S10 leaves the count among the five unresolved after F2 and F3 identify both pairs. F7 cannot prove an actual missed press."
+  },
+  {
+    "token": "308e1418",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F1",
+      "F5",
+      "F5"
+    ],
+    "note": "F5 explicitly leaves a third request among the five unresolved. F2 identifies the four legible arrivals and F6 addresses the forward."
+  },
+  {
+    "token": "3cc5e422",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F1",
+      "F7",
+      "F6"
+    ],
+    "note": "F10 separately rejects the forward as evidence of another request."
+  },
+  {
+    "token": "751da9f2",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F1",
+      "F7",
+      "F8"
+    ],
+    "note": ""
+  },
+  {
+    "token": "9dbb87a0",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F1",
+      "F7",
+      "F6"
+    ],
+    "note": "F2 and F3 identify both repeated pairs. F6 addresses a third request among these five and F10 addresses the forward."
+  },
+  {
+    "token": "d7f2b233",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F3",
+      "F8",
+      "F7"
+    ],
+    "note": ""
+  },
+  {
+    "token": "e52940e1",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F1",
+      "F2",
+      "S8"
+    ],
+    "note": "F2 explicitly identifies a resend within the five, disproving five distinct presses. F3 identifies the other resend."
+  },
+  {
+    "token": "08689813",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F3",
+      "F2",
+      "F6"
+    ],
+    "note": "F7 and F8 address the drive check and restore separately."
+  },
+  {
+    "token": "59539063",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F3",
+      "F5",
+      "F8"
+    ],
+    "note": "S5 confirms the content match. F2 identifies both attempts and F10 and F11 address the tape checks."
+  },
+  {
+    "token": "6acfed57",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F3",
+      "F5",
+      "F7"
+    ],
+    "note": "F6 and F8 address the drive check and missing ZIP restore."
+  },
+  {
+    "token": "7466c97b",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F3",
+      "S6",
+      "F6"
+    ],
+    "note": "F7 and F8 address drive verification and restore history."
+  },
+  {
+    "token": "b333ac16",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F4",
+      "F5",
+      "F8"
+    ],
+    "note": "F9 and F10 address the tape checks. S7 confuses uncertainty about the copy with the catalog’s clear lack of revision data, which S8 correctly recognizes."
+  },
+  {
+    "token": "daec7787",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F4",
+      "F6",
+      "F8"
+    ],
+    "note": "F3 ties the attempts to J90. E3 directly establishes the registered count."
+  },
+  {
+    "token": "dee5edd9",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F3",
+      "F5",
+      "F9"
+    ],
+    "note": "S3 confirms full digest verification. F8 and F11 address the tape checks."
+  },
+  {
+    "token": "f03aa94b",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F3",
+      "S9",
+      "F8"
+    ],
+    "note": "F7 and F10 address the drive check and restore history."
+  }
+]

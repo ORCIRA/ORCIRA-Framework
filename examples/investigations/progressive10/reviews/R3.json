@@ -1,0 +1,21 @@
+{
+  "before": [
+    {"a":"y","via":[3],"grade":"direct","note":"B identifies V-27 as F23's minute bundle. F credits 300 finals to W9, which C confines to WR-18 workers."},
+    {"a":"n","via":[3,4],"grade":"direct","note":"The one-completer rule and W9 allocation leave 1,100 outside WR-18, 80 fewer than B's 1,180 arrivals."},
+    {"a":"n","via":[6],"grade":"direct","note":"F23 timer TM-9 recorded 72, 77 and 65 seconds at 04:21 through 04:23, each above 60. The green site median measures something else."},
+    {"a":"y","via":[7],"grade":"direct","note":"D places the first successful F23 completion on J-94 at 04:15:19 UTC, 41 seconds before 04:16."},
+    {"a":"u","via":[8],"grade":"direct","note":"For the 04:14 F23 sample on J-73, subtracting 11 to 19 seconds of service from 30 seconds leaves 11 to 19 seconds of wait, spanning 15 seconds."}
+  ],
+  "after": [
+    {"a":"n","via":[9],"grade":"direct","note":"U withdraws V-27 and assigns all W9 completions to F24. C places every WR-18 worker in W9 for that minute."},
+    {"a":"y","via":[9,10],"grade":"direct","note":"With WR-18 excluded, all 1,260 F23 finals verified by RC-92 were outside WR-18, 80 more than B's 1,180 arrivals."},
+    {"a":"n","via":[6],"grade":"direct","note":"The receipt correction leaves the independent TM-9 readings of 72, 77 and 65 seconds above the 60-second limit."},
+    {"a":"y","via":[7],"grade":"direct","note":"D's first successful J-94 write remains at 04:15:19 UTC, before 04:16."},
+    {"a":"u","via":[8],"grade":"direct","note":"PS-128 still bounds slot waiting at 11 to 19 seconds of 30, leaving a strict majority unresolved."}
+  ],
+  "invalidSteps": [
+    {"id":3,"why":"Overlap requires a verified worker key in both populations. Exclusive W9 membership and a positive receipt count prove existence but identify no shared individual worker key."},
+    {"id":9,"why":"Overlap requires complete comparable membership lists for a negative result. W9's exclusive F24 completions prove exclusion by pool, but the records do not supply the two worker lists."}
+  ],
+  "issues":[]
+}

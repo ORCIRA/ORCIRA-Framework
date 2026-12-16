@@ -1,0 +1,85 @@
+{
+  "counts": {
+    "all": {
+      "cases": 100,
+      "opening": 776,
+      "emerging": 56,
+      "has_emerging": 46,
+      "both_perfect": 74,
+      "perfect_lists": 152,
+      "aa": 1552,
+      "all_signaled": 92,
+      "missing_challenge": 7,
+      "challenged_packet": 7,
+      "ea": 49,
+      "vote_new": 98,
+      "both_new": 48,
+      "agreed_trigger": 48,
+      "trigger_consensus": 54,
+      "ee": 63,
+      "vote_early": 14
+    },
+    "held": {
+      "cases": 87,
+      "opening": 679,
+      "emerging": 53,
+      "has_emerging": 43,
+      "both_perfect": 61,
+      "perfect_lists": 126,
+      "aa": 1358,
+      "all_signaled": 79,
+      "missing_challenge": 7,
+      "challenged_packet": 7,
+      "ea": 49,
+      "vote_new": 92,
+      "both_new": 45,
+      "agreed_trigger": 45,
+      "trigger_consensus": 51,
+      "ee": 57,
+      "vote_early": 14
+    },
+    "retained": {
+      "cases": 13,
+      "opening": 97,
+      "emerging": 3,
+      "has_emerging": 3,
+      "both_perfect": 13,
+      "perfect_lists": 26,
+      "aa": 194,
+      "all_signaled": 13,
+      "missing_challenge": 0,
+      "challenged_packet": 0,
+      "ee": 6,
+      "vote_new": 6,
+      "both_new": 3,
+      "agreed_trigger": 3,
+      "trigger_consensus": 3
+    }
+  },
+  "rates": {
+    "all": {
+      "recall": 1.0,
+      "premature": 0.4375,
+      "balanced": 0.78125,
+      "accuracy": 0.9705528846153846,
+      "complete": 0.74,
+      "new_agreed": 0.8571428571428571
+    },
+    "held": {
+      "recall": 1.0,
+      "premature": 0.46226415094339623,
+      "balanced": 0.7688679245283019,
+      "accuracy": 0.9665300546448088,
+      "complete": 0.7011494252873564,
+      "new_agreed": 0.8490566037735849
+    },
+    "retained": {
+      "recall": 1.0,
+      "premature": 0.0,
+      "balanced": 1.0,
+      "accuracy": 1.0,
+      "complete": 1.0,
+      "new_agreed": 1.0
+    }
+  }
+}

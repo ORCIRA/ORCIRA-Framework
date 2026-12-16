@@ -1,0 +1,474 @@
+[
+  {
+    "id": "A",
+    "steps": [
+      {
+        "q": "Q4",
+        "from": 0,
+        "answer": "yes",
+        "refs": [
+          "A1"
+        ],
+        "why": "The Harbor configuration journal records C1 on H/O version 3 at 09:04 UTC.",
+        "bindings": {
+          "subject": "Harbor archive H, object O version 3, change C1",
+          "tenantId": "Harbor",
+          "resourceId": "archive H",
+          "operationId": "C1"
+        }
+      },
+      {
+        "q": "Q153",
+        "from": 1,
+        "answer": "yes",
+        "refs": [
+          "A1"
+        ],
+        "why": "The signed journal identifies the resource and the final status of C1. The independent policy timeline agrees with the timing, and C2 is a later change.",
+        "bindings": {
+          "subject": "Harbor archive H, object O version 3, change C1",
+          "tenantId": "Harbor",
+          "resourceId": "archive H",
+          "operationId": "C1"
+        }
+      },
+      {
+        "q": "Q223",
+        "from": 2,
+        "answer": "yes",
+        "refs": [
+          "A1"
+        ],
+        "why": "Test whether C1 committed on H. The signed journal must show a final commit for C1 on this resource. It explicitly reports commit at 09:04, ruling out a pending or aborted change. C2 leaves the earlier commit intact.",
+        "bindings": {
+          "subject": "Harbor archive H, object O version 3, change C1",
+          "tenantId": "Harbor",
+          "resourceId": "archive H",
+          "operationId": "C1"
+        }
+      },
+      {
+        "q": "effective",
+        "from": 3,
+        "answer": "yes",
+        "refs": [
+          "A1"
+        ],
+        "why": "The independent evaluation places 09:07 inside the public interval for anonymous reads on this version.",
+        "bindings": {
+          "subject": "Harbor H/O version 3",
+          "resourceId": "Harbor H/O version 3",
+          "accessContext": "anonymous",
+          "stateId": "read permitted",
+          "instantId": "2026-11-01T09:07:00Z"
+        }
+      },
+      {
+        "q": "effective",
+        "from": 3,
+        "answer": "no",
+        "refs": [
+          "A1"
+        ],
+        "why": "The independent evaluation shows private access after C2, including 09:20. The earlier public state had ended.",
+        "bindings": {
+          "subject": "Harbor H/O version 3",
+          "resourceId": "Harbor H/O version 3",
+          "accessContext": "anonymous",
+          "stateId": "read permitted",
+          "instantId": "2026-11-01T09:20:00Z"
+        }
+      },
+      {
+        "q": "read",
+        "from": 4,
+        "answer": "unknown",
+        "refs": [
+          "A1",
+          "A2"
+        ],
+        "why": "The export has no matching rows, but omits 09:06 to 09:10 within the public interval. No other reader telemetry covers the gap. Permission alone cannot establish a completed read.",
+        "bindings": {
+          "subject": "Harbor H/O version 3",
+          "objectId": "Harbor H/O version 3",
+          "accessContext": "anonymous"
+        },
+        "window": [
+          "2026-11-01T09:04:00Z",
+          "2026-11-01T09:11:00Z"
+        ]
+      },
+      {
+        "q": "approval",
+        "from": 1,
+        "answer": "yes",
+        "refs": [
+          "A1",
+          "A3"
+        ],
+        "why": "The complete tenant register explicitly covers C1 on this version from 09:00 to 09:15. The 09:04 commit falls inside that scope.",
+        "bindings": {
+          "subject": "Harbor H/O version 3",
+          "activity": "C1 at 09:04 UTC",
+          "approvalSource": "Harbor exception register"
+        }
+      },
+      {
+        "q": "handoff",
+        "from": 6,
+        "answer": "yes",
+        "refs": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "why": "This record retains steps 1 through 3 for the C1 commit (A1), steps 4 and 5 for effective access before and after C2 (A1), step 6 for the unresolved read and export gap (A1, A2), and step 7 for the limited exception (A1, A3). The read remains open.",
+        "bindings": {
+          "subject": "A"
+        },
+        "also": [
+          5,
+          7
+        ]
+      }
+    ],
+    "claims": [
+      {
+        "answer": "yes",
+        "refs": [
+          "A1"
+        ],
+        "why": "The signed journal records C1 committed at 09:04 on Harbor H/O version 3.",
+        "step": 3,
+        "gap": ""
+      },
+      {
+        "answer": "yes",
+        "refs": [
+          "A1"
+        ],
+        "why": "The historical evaluation permits anonymous reads at 09:07.",
+        "step": 4,
+        "gap": ""
+      },
+      {
+        "answer": "no",
+        "refs": [
+          "A1"
+        ],
+        "why": "C2 restored private access before 09:20.",
+        "step": 5,
+        "gap": ""
+      },
+      {
+        "answer": "unknown",
+        "refs": [
+          "A1",
+          "A2"
+        ],
+        "why": "The sole export misses four minutes of public access and has no affirmative read record.",
+        "step": 6,
+        "gap": ""
+      },
+      {
+        "answer": "yes",
+        "refs": [
+          "A1",
+          "A3"
+        ],
+        "why": "The named register explicitly covers C1 on H/O version 3 at its commit time.",
+        "step": 7,
+        "gap": ""
+      }
+    ]
+  },
+  {
+    "id": "B",
+    "steps": [
+      {
+        "q": "Q6",
+        "from": 0,
+        "answer": "yes",
+        "refs": [
+          "B1"
+        ],
+        "why": "The signed service log records P handling R1 for E at 10:01. Acceptance for processing establishes handling. R2 is a distinct request despite label K.",
+        "bindings": {
+          "subject": "P handling R1 for E",
+          "applicationId": "P",
+          "requestId": "R1"
+        }
+      },
+      {
+        "q": "commit",
+        "from": 1,
+        "answer": "no",
+        "refs": [
+          "B1",
+          "B2"
+        ],
+        "why": "The complete payroll transaction ledger reports an abort before commit for R1. The initial acceptance was only for processing.",
+        "bindings": {
+          "subject": "P payroll record for E",
+          "operationId": "R1",
+          "objectId": "E",
+          "changeId": "R1 requested employee update"
+        }
+      },
+      {
+        "q": "commit",
+        "from": 1,
+        "answer": "yes",
+        "refs": [
+          "B1",
+          "B2"
+        ],
+        "why": "A separate lead from the signed log identifies R2 at 10:04. The authoritative ledger ties exactly R2 to the committed change from revision 2 to 3 at 10:05. Batch K cannot substitute for either request ID.",
+        "bindings": {
+          "subject": "P payroll record for E",
+          "operationId": "R2",
+          "objectId": "E",
+          "changeId": "revision 2 to 3"
+        }
+      },
+      {
+        "q": "commit",
+        "from": 1,
+        "answer": "yes",
+        "refs": [
+          "B2",
+          "B3"
+        ],
+        "why": "The separate operation R3 is the reversal under test. The complete history records R3 restoring E to revision 2 at 10:10 after the R2 commit in step 3 created revision 3 at 10:05. Equal endpoint snapshots conceal this transition.",
+        "bindings": {
+          "subject": "P payroll record for E",
+          "operationId": "R3",
+          "objectId": "E",
+          "changeId": "reverse R2 from revision 3 to 2"
+        }
+      },
+      {
+        "q": "handoff",
+        "from": 4,
+        "answer": "yes",
+        "refs": [
+          "B1",
+          "B2",
+          "B3",
+          "B4"
+        ],
+        "why": "This record preserves step 1 for R1 handling (B1), steps 2 and 3 for the R1 abort and R2 commit (B1, B2), and step 4 for the R3 reversal (B2, B3). Claim 5 separately retains the ticket exclusion for R2 (B4) and the routing gap. Any other authorization remains unassessed.",
+        "bindings": {
+          "subject": "B"
+        },
+        "also": [
+          2,
+          3
+        ]
+      }
+    ],
+    "claims": [
+      {
+        "answer": "yes",
+        "refs": [
+          "B1"
+        ],
+        "why": "P logged R1 at 10:01 and accepted it for processing.",
+        "step": 1,
+        "gap": ""
+      },
+      {
+        "answer": "no",
+        "refs": [
+          "B2"
+        ],
+        "why": "The authoritative ledger shows R1 aborted before commit.",
+        "step": 2,
+        "gap": ""
+      },
+      {
+        "answer": "yes",
+        "refs": [
+          "B2"
+        ],
+        "why": "R2 committed at 10:05, changing E from revision 2 to 3.",
+        "step": 3,
+        "gap": ""
+      },
+      {
+        "answer": "yes",
+        "refs": [
+          "B2",
+          "B3"
+        ],
+        "why": "R3 restored revision 2 at 10:10, reversing the revision 3 change made by R2.",
+        "step": 4,
+        "gap": ""
+      },
+      {
+        "answer": "no",
+        "refs": [
+          "B4"
+        ],
+        "why": "The reviewed ticket expressly limits coverage to E and R1, excluding R2. Other authorization is outside this finding.",
+        "step": 0,
+        "gap": "Neither Q6 nor commit leads directly to approval. The content route requires an unrelated restricted-report upload. No evidence supports another eligible parent for approval."
+      }
+    ]
+  },
+  {
+    "id": "C",
+    "steps": [
+      {
+        "q": "Q5",
+        "from": 0,
+        "answer": "yes",
+        "refs": [
+          "C1"
+        ],
+        "why": "The signed M ledger records mailbox delivery of bulletin J revision 2 to T1. Roster D identifies four distinct mailbox leads.",
+        "bindings": {
+          "subject": "M delivery of J revision 2 to T1",
+          "messageId": "J revision 2",
+          "mailboxId": "T1"
+        }
+      },
+      {
+        "q": "stage",
+        "from": 1,
+        "answer": "yes",
+        "refs": [
+          "C1"
+        ],
+        "why": "The delivery transaction is scoped by service, bulletin, revision, roster and mailbox within this window. The signed ledger records completed delivery for T1.",
+        "bindings": {
+          "subject": "M delivery of J revision 2 to T1",
+          "transactionId": "M roster D, bulletin J delivery to T1",
+          "revisionId": "J revision 2",
+          "stageId": "delivered to mailbox T1",
+          "registerId": "M signed delivery ledger"
+        }
+      },
+      {
+        "q": "stage",
+        "from": 1,
+        "answer": "yes",
+        "refs": [
+          "C1"
+        ],
+        "why": "Roster D separately names T2. The signed ledger explicitly records completed delivery of this revision to T2 independently of the T1 result.",
+        "bindings": {
+          "subject": "M delivery of J revision 2 to T2",
+          "transactionId": "M roster D, bulletin J delivery to T2",
+          "revisionId": "J revision 2",
+          "stageId": "delivered to mailbox T2",
+          "registerId": "M signed delivery ledger"
+        }
+      },
+      {
+        "q": "stage",
+        "from": 1,
+        "answer": "no",
+        "refs": [
+          "C1",
+          "C2"
+        ],
+        "why": "Roster D includes T3. Complete authoritative history establishes quarantine before delivery and explicitly excludes delivery of this revision to T3.",
+        "bindings": {
+          "subject": "M delivery of J revision 2 to T3",
+          "transactionId": "M roster D, bulletin J delivery to T3",
+          "revisionId": "J revision 2",
+          "stageId": "delivered to mailbox T3",
+          "registerId": "T3 end-to-end history"
+        }
+      },
+      {
+        "q": "stage",
+        "from": 1,
+        "answer": "unknown",
+        "refs": [
+          "C1",
+          "C2",
+          "C3"
+        ],
+        "why": "Roster D includes T4. Only queue acceptance survived the outage. The dashboard repeats that same record. Neither a completed delivery nor exclusion can be established.",
+        "bindings": {
+          "subject": "M delivery of J revision 2 to T4",
+          "transactionId": "M roster D, bulletin J delivery to T4",
+          "revisionId": "J revision 2",
+          "stageId": "delivered to mailbox T4",
+          "registerId": "T4 surviving queue record"
+        }
+      },
+      {
+        "q": "handoff",
+        "from": 5,
+        "answer": "yes",
+        "refs": [
+          "C1",
+          "C2",
+          "C3"
+        ],
+        "why": "This record preserves the signed delivery lead at step 1, T1 and T2 delivery at steps 2 and 3 (C1), T3 exclusion at step 4 (C1, C2), and the open T4 disposition at step 5 (C1, C2, C3). Claim 5 retains the unresolved roster result and route gap. The dashboard duplicates queue evidence, and no body or part list survived.",
+        "bindings": {
+          "subject": "C"
+        },
+        "also": [
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "claims": [
+      {
+        "answer": "yes",
+        "refs": [
+          "C1"
+        ],
+        "why": "The signed delivery ledger identifies J revision 2 delivered to T1.",
+        "step": 2,
+        "gap": ""
+      },
+      {
+        "answer": "yes",
+        "refs": [
+          "C1"
+        ],
+        "why": "The signed delivery ledger separately identifies J revision 2 delivered to T2.",
+        "step": 3,
+        "gap": ""
+      },
+      {
+        "answer": "no",
+        "refs": [
+          "C2"
+        ],
+        "why": "The complete T3 history excludes delivery and shows prior quarantine.",
+        "step": 4,
+        "gap": ""
+      },
+      {
+        "answer": "unknown",
+        "refs": [
+          "C2",
+          "C3"
+        ],
+        "why": "The outage left queue acceptance only. The dashboard repeats the same record.",
+        "step": 5,
+        "gap": ""
+      },
+      {
+        "answer": "unknown",
+        "refs": [
+          "C1",
+          "C2",
+          "C3"
+        ],
+        "why": "D bounds the roster to four members. Two deliveries and one exclusion are established, but T4 remains unresolved.",
+        "step": 0,
+        "gap": "No inventory edge follows Q5 or stage. The part route requires a verified attachment, and no part list or body survives. No other inventory prerequisite has evidentiary support here."
+      }
+    ]
+  }
+]

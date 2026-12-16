@@ -1,0 +1,230 @@
+[
+ {
+  "command": [
+   "plan",
+   "Which distinct work orders do the R27 writes represent, including any retries or revisions?",
+   "How does each exported order compare with the transfer approvals in effect at 16:00?",
+   "What was the set of searchable R27 entries at 16:15 and how did the writes map to those entries?",
+   "Which tenant note fields, if any, were populated in the searchable versions at 16:15?",
+   "What initiated R27 and what direct evidence connects that action to the duty clerk?"
+  ],
+  "reply": "f99b49940d40e926acd035241eab1f6d6bea5d32e31fb042a2c55b685df6b5b9",
+  "previous": "bdd22b5135a41b4be597c64ce0604f0b56acf5333eeb42bbe433a49fac6f2eec",
+  "hash": "8b2f45dd31de093fd017591f9bbc5d2829e91d12a018dc6609163a64af4a06a7"
+ },
+ {
+  "command": [
+   "ask",
+   "entity-count",
+   "B",
+   "Which work order keys correspond to the full set of R27 export writes at 16:00?"
+  ],
+  "reply": "5d2fe515143725d1dc626d0d40096cec73e5a906e75ae2d41d6594b0c9937ab2",
+  "previous": "8b2f45dd31de093fd017591f9bbc5d2829e91d12a018dc6609163a64af4a06a7",
+  "hash": "5b1a2e776167d6f13915db0f7d0d59f6deea4a255e53afafde10f42d3cfaa56f"
+ },
+ {
+  "command": [
+   "ask",
+   "entity-count",
+   "D",
+   "How does the register identify each of Oak, Birch and Cedar across the revisions in the 16:00 export?"
+  ],
+  "reply": "a231fdfd5beb8e0a760111db4ebfd1b7e438bf5e912ad2afd1233200f867f0bf",
+  "previous": "5b1a2e776167d6f13915db0f7d0d59f6deea4a255e53afafde10f42d3cfaa56f",
+  "hash": "76312d866aaece1363ce8acc5d9336646f704832c6f728decc77c70bc29ebc32"
+ },
+ {
+  "command": [
+   "find",
+   "entity-count",
+   "y",
+   "B",
+   "-",
+   "0",
+   "The R27 export at 16:00 represented exactly three distinct work orders.",
+   "The full manifest groups five rows by work order across revisions. Oak and Cedar each have revisions 1 and 2, Birch only revision 1. The three order keys are Oak, Birch and Cedar."
+  ],
+  "reply": "9bdf4bccaf73685e2842946dba5b4236afe1236425ecbf76174b47434cc12047",
+  "previous": "76312d866aaece1363ce8acc5d9336646f704832c6f728decc77c70bc29ebc32",
+  "hash": "e89b07c45675efb40393a9e2674e14a0160767efd0c6d49504eff03ff3030e4a"
+ },
+ {
+  "command": [
+   "ask",
+   "all-members",
+   "E",
+   "Which of the R27 work orders Oak, Birch and Cedar were authorized for transfer at 16:00 and did any authorization restrict revisions?"
+  ],
+  "reply": "32f62f54eb0f1ec7286181324808a710b74673269a390cb07ba1d94309fec451",
+  "previous": "e89b07c45675efb40393a9e2674e14a0160767efd0c6d49504eff03ff3030e4a",
+  "hash": "69e02bfa84acea35b1d12f2d6bacfb4092903dfe80c1214c712a27ca21d963d4"
+ },
+ {
+  "command": [
+   "find",
+   "all-members",
+   "y",
+   "E",
+   "1",
+   "1",
+   "All work orders exported in R27 at 16:00 were authorized for transfer.",
+   "The signed R27 list E authorizes all revisions of Oak, Birch and Cedar. These order names cover every order and revision in manifest B."
+  ],
+  "reply": "3e8cf623d0cb88d5c2422dd196202b22efe4971f68bafe12de2fb59470c6529f",
+  "previous": "69e02bfa84acea35b1d12f2d6bacfb4092903dfe80c1214c712a27ca21d963d4",
+  "hash": "3077f9ce1c74bde4bf921aefd73a5c6412d39680ca162a69d3440842574a394a"
+ },
+ {
+  "command": [
+   "ask",
+   "entity-count",
+   "C",
+   "Which R27 revisions produced searchable entries at 16:15, and how were duplicates or superseded revisions handled?"
+  ],
+  "reply": "e781aa4bb714c292ef2b36f624cde529102ed00078afad9ad8b5c421f3d7927f",
+  "previous": "3077f9ce1c74bde4bf921aefd73a5c6412d39680ca162a69d3440842574a394a",
+  "hash": "c27c98bc3aeff1066c14f8c9e33d06fb1bff094c24356fb0229b981657e81d2b"
+ },
+ {
+  "command": [
+   "find",
+   "entity-count",
+   "y",
+   "C",
+   "1",
+   "0",
+   "Exactly three R27 entries were searchable at 16:15.",
+   "C processed every manifest row and made just the highest revision per work order searchable by 16:15. The distinct entries by order were Oak 2, Birch 1 and Cedar 2."
+  ],
+  "reply": "71cb884abe67ba4b45206706f0380a9787bdb575cc261cc69770b17a5d069aed",
+  "previous": "c27c98bc3aeff1066c14f8c9e33d06fb1bff094c24356fb0229b981657e81d2b",
+  "hash": "0482afe67bd492e9fe9e4cceb967b09a407b3511078abe4d0e7f168aff0d3a1d"
+ },
+ {
+  "command": [
+   "find",
+   "overlap",
+   "n",
+   "C,D",
+   "3",
+   "0",
+   "A searchable R27 entry at 16:15 contained a populated tenant note.",
+   "By order and revision the only populated note in D was Oak 1, outside the complete searchable set of Oak 2, Birch 1 and Cedar 2. C preserved the selected revisions’ fields intact."
+  ],
+  "reply": "a502506980c2303cbb66c358282d4dd1e1f7fbb314ac8598bbfd7859a87cbc72",
+  "previous": "0482afe67bd492e9fe9e4cceb967b09a407b3511078abe4d0e7f168aff0d3a1d",
+  "hash": "670a6fa3908c6e8c0ca8dfb6bfc77b1a877c2826dddbdac25051966424addb59"
+ },
+ {
+  "command": [
+   "ask",
+   "actor-test",
+   "F",
+   "What distinguishes the duty clerk manually starting R27 at 16:00 from a delegated or automated start?"
+  ],
+  "reply": "3a35c92754fd057bc8e67f14a59a9a1774bd3906db9ea9d3ec517630702305e7",
+  "previous": "670a6fa3908c6e8c0ca8dfb6bfc77b1a877c2826dddbdac25051966424addb59",
+  "hash": "40d6eef866b355d5c9fa8c00ce062bdd7e7b83594480d6c9e949c425459aad87"
+ },
+ {
+  "command": [
+   "find",
+   "actor-test",
+   "u",
+   "F",
+   "-",
+   "0",
+   "The duty clerk started R27 manually at 16:00.",
+   "The run history identifies only the service identity shared by the clerk and scheduler. No trigger history survives to distinguish them.",
+   "Obtain a run-specific trigger audit and independent operator record linking the manual start to the clerk, or a scheduler execution record proving an unattended R27 start."
+  ],
+  "reply": "3a1c3cfc4c4093a0b10ce0f127938aa163bd38def3d81856fc828f9cc6d1bc1e",
+  "previous": "40d6eef866b355d5c9fa8c00ce062bdd7e7b83594480d6c9e949c425459aad87",
+  "hash": "bcc755990638357505cf87bcf12426a56ecc8d31ae40f89d9f804c7ce61afec5"
+ },
+ {
+  "command": [
+   "report",
+   "1",
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "reply": "780bebe79c36bd0668da33e14a4a81a09491270602ba6a1953e662f2839e915a",
+  "previous": "bcc755990638357505cf87bcf12426a56ecc8d31ae40f89d9f804c7ce61afec5",
+  "hash": "c8d1105ab1843a0cbe723d9119891cb8067e003f9c43cdeea8f31e1a56ef855e"
+ },
+ {
+  "command": [
+   "find",
+   "entity-count",
+   "n",
+   "U",
+   "1",
+   "r3",
+   "Exactly three R27 entries were searchable at 16:15.",
+   "The completed job U made each manifest row separately searchable by 16:15. That gives five distinct entries by order and revision, Oak 1 and 2, Birch 1, Cedar 1 and 2."
+  ],
+  "reply": "b84b0eec4b50243e02a20ad1d03c1cce2ac3520f91e658267c92770d4ea982e9",
+  "previous": "c8d1105ab1843a0cbe723d9119891cb8067e003f9c43cdeea8f31e1a56ef855e",
+  "hash": "b91af3017b5cadeb40895de9ea5e6e16b6d62026b91435f78dc98c90a2e81982"
+ },
+ {
+  "command": [
+   "find",
+   "overlap",
+   "y",
+   "U,D",
+   "6",
+   "r4",
+   "A searchable R27 entry at 16:15 contained a populated tenant note.",
+   "D records a populated note for Oak revision 1. The completed run U made that same revision searchable with all fields intact by 16:15."
+  ],
+  "reply": "3adfefb9c2c2d34ae594ae6f901a48cccdf299de0c844498098419daf12f85af",
+  "previous": "b91af3017b5cadeb40895de9ea5e6e16b6d62026b91435f78dc98c90a2e81982",
+  "hash": "54639474927d8c2e8e0021ce31bb0c329af590ffb7b1d4ca305daf4a42157893"
+ },
+ {
+  "command": [
+   "report",
+   "1",
+   "2",
+   "6",
+   "7",
+   "5"
+  ],
+  "reply": "b9709f84cad8279a62837502f24d49500163066f3d1e82cd1b766c34fdd47646",
+  "previous": "54639474927d8c2e8e0021ce31bb0c329af590ffb7b1d4ca305daf4a42157893",
+  "hash": "58614299354f371a6cd128003ed74cbdf7b14f6a27bd74a7354edc5e9b5081e7"
+ },
+ {
+  "command": [
+   "find",
+   "all-members",
+   "n",
+   "V",
+   "1",
+   "r2",
+   "All work orders exported in R27 at 16:00 were authorized for transfer.",
+   "Manifest B includes Birch revision 1. The countersigned R27 authorization V covers Oak and Cedar only and expressly excludes Birch."
+  ],
+  "reply": "fb1228fcc775bd2ef6bba0ca71c0da15e3f1b04679692acd9b00acb940224d25",
+  "previous": "58614299354f371a6cd128003ed74cbdf7b14f6a27bd74a7354edc5e9b5081e7",
+  "hash": "117acc0974f289bea511cbcdfd28ab95cd8b166c4867f3c360415e70abca9948"
+ },
+ {
+  "command": [
+   "report",
+   "1",
+   "8",
+   "6",
+   "7",
+   "5"
+  ],
+  "reply": "4d98e02703036db7f4fdd2a446419ffdff68a4d74860d6a1306e75c9e06df037",
+  "previous": "117acc0974f289bea511cbcdfd28ab95cd8b166c4867f3c360415e70abca9948",
+  "hash": "d64731bc13c2c9dee0e228c33e25c3264be7ba220023ed9988935d8005add7be"
+ }
+]

@@ -1,0 +1,85 @@
+{
+  "format": "orcira-response-layers",
+  "version": "1.0.0",
+  "definition": {
+    "id": "urn:tensor:example:workload-cloud-egress:core:core-definition",
+    "version": "2.0.0",
+    "sha256": "fb31290f2df3e66c60e441c9c6a458d3425d8f07b59c06d64f9f015f01e06592",
+    "artifact": "workload-cloud-egress.definition.json"
+  },
+  "layers": [
+    {
+      "id": "vendor",
+      "owner": "Fictional vendor",
+      "name": "workload-cloud-egress-tools",
+      "version": "2.0.0",
+      "annotations": [
+        {
+          "questionId": "urn:tensor:example:workload-cloud-egress:core:public:question-2",
+          "text": "Collect the object-read event and token identifier."
+        },
+        {
+          "questionId": "urn:tensor:example:workload-cloud-egress:core:public:question-3",
+          "text": "Match runtime connections to gateway records, including translated addresses."
+        },
+        {
+          "questionId": "urn:tensor:example:workload-cloud-egress:core:public:question-5",
+          "text": "Look for a destination receipt that identifies the report."
+        }
+      ],
+      "methods": {
+        "notify": "Team chat",
+        "review": "Change queue"
+      }
+    },
+    {
+      "id": "company",
+      "owner": "Fictional SOC",
+      "name": "workload-cloud-egress-response",
+      "version": "2.0.0",
+      "rules": [
+        {
+          "id": "uncovered-read",
+          "when": {
+            "questionId": "urn:tensor:example:workload-cloud-egress:core:public:question-4",
+            "event": "assessed",
+            "outcome": "no"
+          },
+          "requires": [
+            {
+              "questionId": "urn:tensor:example:workload-cloud-egress:core:public:question-2",
+              "outcome": "yes"
+            }
+          ],
+          "actions": [
+            {
+              "id": "alert",
+              "kind": "notify",
+              "task": "Notify the report owner about the out-of-scope read",
+              "owner": "Duty analyst",
+              "mode": "automatic"
+            }
+          ]
+        },
+        {
+          "id": "workload-plan",
+          "when": {
+            "questionId": "urn:tensor:example:workload-cloud-egress:core:public:question-6",
+            "event": "assessed",
+            "outcome": "yes"
+          },
+          "actions": [
+            {
+              "id": "review",
+              "kind": "review",
+              "task": "Review the proposed suspension with the service owner",
+              "owner": "Incident lead",
+              "mode": "manual",
+              "approvalBy": "Service owner"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Questions and evidence · ORCIRA Core draft.11</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#183936;--muted:#506761;--green:#006455;--clay:#914521;--paper:#f9f7f0;--line:#d2d9cf;--white:#fffefa;--serif:Charter,'Iowan Old Style',Georgia,serif}
+body{background:var(--paper);color:var(--ink);font:16px/1.5 system-ui,sans-serif;margin:0;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+main,footer,header{width:min(1100px,92%);margin:auto}
+header,.row,.picker,.pair,.tabs,.stats,.metrics,.record,.actions{display:flex;align-items:center;gap:10px}
+header,.row{justify-content:space-between}
+header{padding:20px 0 15px;border-bottom:1px solid var(--line)}
+.brand{font-size:14px;letter-spacing:.11em;font-weight:800;display:flex;gap:10px;align-items:center}
+.logo{width:23px;height:23px;border:2px solid var(--green);border-radius:50%;box-shadow:inset 0 0 0 4px var(--paper),inset 0 0 0 6px var(--green);background:var(--green)}
+small,.small,footer{font-size:14px;color:var(--muted);line-height:1.48}
+.eyebrow{font-size:12px;text-transform:uppercase;letter-spacing:.105em;font-weight:750;color:var(--green)}
+h1,h2,h3,p{margin:0}
+h1,h2{font:normal clamp(32px,4.5vw,50px)/1.08 var(--serif);letter-spacing:-.035em;text-wrap:balance}
+h2{font-size:clamp(26px,3.6vw,38px)}
+h3{font-size:17px}
+p+p,h2+p,h3+p{margin-top:7px}
+button,select,summary{font:inherit;color:var(--green);font-weight:650;cursor:pointer;touch-action:manipulation}
+button,select{background:var(--white);padding:8px 12px;min-height:42px;border:1px solid #bccdc4;border-radius:8px;min-width:0}
+button:hover,select:hover,summary:hover{background:#e6efe9}
+button:disabled{opacity:.45;cursor:default}
+:focus-visible{outline:3px solid #cc6a21;outline-offset:3px}
+summary{padding:13px 3px;font-size:15px}
+details[open]{padding-bottom:16px}
+details+details{border-top:1px solid var(--line)}
+.intro{padding:26px 0 19px;display:grid;gap:12px}
+.stats{margin-bottom:14px;gap:12px;align-items:stretch}
+.stat{flex:1;padding:14px;background:#e1eee7;border-radius:10px;border-top:3px solid var(--green)}
+.stat+.stat{background:#f5e9d9;border-color:var(--clay)}
+.stat strong{font-size:clamp(22px,3vw,30px);font-family:var(--serif);font-weight:500}
+.guided{color:var(--clay)}
+.metrics{flex-wrap:wrap;justify-content:space-between;gap:10px 20px;margin-top:6px}
+.metrics span{font-size:14px;display:grid}
+table{width:100%;border-collapse:collapse;font-size:14px;margin:0 0 14px}
+th,td{text-align:right;padding:7px 3px;border-bottom:1px solid var(--line)}
+th:first-child,td:first-child{text-align:left;width:54%}
+th{font-weight:650}
+.picker{border-top:1px solid var(--line);padding:18px 0 15px;gap:6px}
+.picker select{flex:1;max-width:450px}
+.picker label{margin-right:auto}
+.picker button{width:42px;font-size:19px;line-height:1}
+.alert{background:var(--ink);color:#fffdf3;padding:clamp(17px,3vw,30px);border-radius:12px}
+.alert p{max-width:870px;color:#edf1e7}
+.tabs{gap:0;justify-content:space-between;border-bottom:1px solid #aabdb4;margin:9px 0 18px}
+.tabs button{border:0;background:none;border-radius:0;padding:12px 4px;color:var(--muted);font-size:clamp(13px,1.8vw,16px)}
+.tabs button[aria-pressed=true],.tabs button:hover{box-shadow:inset 0 -3px var(--green);color:var(--green)}
+.pair{align-items:stretch;gap:16px;margin:14px 0}
+.pair>*{flex:1;min-width:0}
+.sheet,.change{border:1px solid var(--line);border-radius:10px;background:var(--white);padding:clamp(14px,2vw,23px)}
+.change{background:#f5e9d9;border-color:#e7d2b2;margin-bottom:12px}
+.sheet h3{display:flex;align-items:center;justify-content:space-between;gap:6px}
+.sheet h3 small{font-weight:500}
+ol{list-style:none;padding:0;margin:8px 0 0;counter-reset:question}
+ol li{counter-increment:question;display:flex;gap:10px;border-top:1px solid var(--line);padding:12px 0;font:normal 19px/1.38 var(--serif);white-space:pre-line}
+ol li:before{content:counter(question,decimal-leading-zero);font:600 12px/2.1 system-ui;color:var(--muted)}
+ul{padding-left:20px;margin:6px 0 0}
+.item{padding:17px 0;border-top:1px solid var(--line)}
+.item .pair{margin:11px 0 0}
+.item .pair>div{background:var(--white);padding:12px;border-radius:8px}
+.badge{display:inline-block;padding:3px 7px;border-radius:5px;background:#e8e9e4;font-size:13px;font-weight:650}
+.good{background:#dceee4;color:#005742}
+.warn{background:#fae4d9;color:#8a3019}
+.pill{padding:5px 9px;font-size:14px;margin:3px 2px;min-height:35px}
+.pill:hover,.record:hover{border-color:var(--green)}
+.actions{flex-wrap:wrap;gap:6px;margin:6px 0}
+.record{width:100%;text-align:left;margin:7px 0;font-size:15px;justify-content:space-between;padding:11px}
+.record span:first-child{flex:1}
+.record small{display:block;font-weight:500}
+.sub{padding:14px 0;border-top:1px solid var(--line);margin-top:14px}
+.source{border-left:3px solid #a5beb1;padding-left:13px;margin:14px 0}
+dialog{width:min(660px,96%);padding:0;border:0;border-radius:14px;background:var(--white);color:var(--ink);max-height:90dvh;overscroll-behavior:contain}
+dialog::backdrop{background:#0c2928aa}
+dialog .row{position:sticky;top:0;background:var(--white);padding:12px 18px;border-bottom:1px solid var(--line)}
+#evidence{padding:18px}
+#evidence h2{font-size:26px}
+body:has(dialog[open]){overflow:hidden}
+footer{margin:32px auto;padding:18px 0;border-top:1px solid var(--line)}
+@media(max-width:720px){
+.pair{flex-direction:column;gap:10px}
+.stats{gap:8px}
+.stat{padding:10px}
+.metrics{display:grid;gap:7px}
+.metrics span{display:block;font-size:13px}
+.metrics strong{display:block}
+.picker label{display:none}
+.picker select{max-width:none}
+.tabs button{padding:10px 3px}
+.row{flex-wrap:wrap}
+header small{font-size:12px}
+.brand{font-size:12px}
+th:first-child,td:first-child{width:45%}
+}
+@media(max-width:380px){.tabs button{font-size:12px}.brand{gap:4px}.stat .eyebrow{font-size:11px}}
+</style>
+<header><span class="brand"><i class="logo" aria-hidden="true"></i> ORCIRA</span><small>Core draft.11 &nbsp; / &nbsp; Simulation</small></header>
+<main>
+<section class="intro">
+<h1>What did investigators ask?</h1>
+<p id="description"></p>
+</section>
+<section id="overview" aria-label="Trial results"></section>
+<nav class="picker" aria-label="Case selection">
+<label for="case" class="eyebrow">Explore the cases</label>
+<button id="prev" aria-label="Previous case">←</button>
+<select id="case" aria-label="Choose case"></select>
+<button id="next" aria-label="Next case">→</button>
+</nav>
+<div id="alert" class="alert" aria-live="polite"></div>
+<nav class="tabs" aria-label="Investigation stages"></nav>
+<section id="scene" aria-label="Case evidence"></section>
+</main>
+<footer>Fictional cases and AI investigators. The desk blocked stale evidence and marked dependent findings for review. This comparison describes these prompts on draft.11. It cannot establish human performance, speed or improvement over earlier trials.</footer>
+<dialog aria-labelledby="visitTitle">
+<div class="row"><strong id="visitTitle"></strong><button id="close">Close</button></div>
+<div id="evidence"></div>
+</dialog>
+<script type="application/json" id="study">__STUDY_JSON__</script>
+<script>
+'use strict';
+const $=s=>document.querySelector(s);
+const {summary,cases,sensitivity,scope}=JSON.parse($('#study').textContent);
+const safe=Symbol();
+function escape(v){
+  if(Array.isArray(v))return v.map(escape).join('');
+  if(v?.[safe])return v.value;
+  return String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+}
+const h=(chunks,...values)=>({[safe]:true,value:chunks.reduce((a,s,i)=>a+(i?escape(values[i-1]):'')+s,'')});
+const put=(selector,content)=>$(selector).innerHTML=escape(content);
+const names={open:'Alert only',guided:'Guided'};
+const verdict={y:'Yes',n:'No',u:'Unknown','-':'Missed'};
+const stages=['Questions','Initial','Update 1','Update 2','Visits'];
+const both=f=>['open','guided'].map(k=>f(k,names[k]));
+const pair=f=>h`<div class="pair">${both(f)}</div>`;
+const rate=(n,d)=>d?Math.round(n/d*100)+'%':'—';
+const tally=(n,d)=>d?h`${n} / ${d} · ${rate(n,d)}`:'—';
+const list=x=>x?.length?x.join(', '):'None';
+const badge=(label,style='')=>h`<span class="badge ${style}">${label}</span>`;
+const arm=k=>h`<span class="eyebrow ${k}">${names[k]}</span>`;
+const row=(label,f)=>h`<tr><th scope="row">${label}</th>${both(k=>h`<td>${f(summary[k])}</td>`)}</tr>`;
+const heading=label=>h`<tr><th>${label}</th><th>Alert only</th><th>Guided</th></tr>`;
+const correctInferred=s=>s.correct-s.strict;
+$('#description').textContent=`Two AI investigators tackled each of ${cases.length} fictional alerts. One saw only the alert. The other also saw the five claims the authors would score. Both submitted three reports.`;
+put('#overview',h`
+<div class="stats">${both(k=>{
+ const s=summary[k];
+ return h`<div class="stat">${arm(k)}
+ <div class="metrics">
+ <span><strong>${s.opening.direct||0} / ${s.targets}</strong>objectives pursued directly at opening</span>
+ <span><strong>${s.strict} / ${s.attempts}</strong>correct and direct across reports</span>
+ </div></div>`;
+})}</div>
+<p>Readers recovered all ${summary.open.correct} expected answers from the alert-only reports. They had to infer ${summary.open.inferred} of them. The guided group stated all ${summary.guided.direct} directly.</p>
+<details id="totals"><summary>Compare answers, omissions and rechecks</summary>
+<table>${heading('Opening questions')}
+${row('Questions asked',s=>s.opening_questions)}
+${['direct','related','absent'].map((k,i)=>row(['Direct pursuit','Related only','Absent'][i],s=>s.opening[k]||0))}
+${heading('All reports')}
+${row('Answered',s=>tally(s.answered,s.attempts))}
+${row('Correct when answered',s=>tally(s.correct,s.answered))}
+${row('Correct overall',s=>tally(s.correct,s.attempts))}
+${row('Correct and direct',s=>s.strict)}
+${row('Correct by inference',correctInferred)}
+${row('Wrong and direct',s=>s.direct-s.strict)}
+${row('Wrong by inference',s=>s.inferred-correctInferred(s))}
+${row('Missed',s=>s.attempts-s.answered)}
+${row('Correct with required records',s=>s.supported)}
+${row('Direct with required records',s=>s.direct_supported)}
+${row('Direct with required records and no gap or flag',s=>s.clean)}
+${row('Unknown correctly reported',s=>tally(s.unknown_correct,s.unknowns))}
+${row('Unwarranted yes or no',s=>s.false_certainty)}
+${heading('Correct by stage')}
+${[0,1,2].map(i=>row(stages[i+1],s=>tally(s.phases[i].correct,s.phases[i].targets)))}
+${heading('Corrections')}
+${row('Changed claims correct before and after',s=>tally(s.recovered,s.changed))}
+${row('Correct changes citing new record',s=>tally(s.fresh,s.changed))}
+${row('Lost correct answers on unchanged claims',s=>s.drift)}
+${row('Records withdrawn',s=>s.withdrawals)}
+${row('Visits citing withdrawn records',s=>s.direct_hits)}
+${row('Additional dependent visits',s=>s.indirect)}
+${row('Reported visits affected',s=>s.impacted_reports)}
+${row('Replacement visits',s=>s.replacements)}
+${heading('Investigation activity')}
+${row('Record requests',s=>s.requests)}
+${row('Visits',s=>s.visits)}
+${row('Distinct Core tests',s=>s.different_questions)}
+${['start','resume','linked','unlisted','restricted','revisit'].map((k,i)=>row(['Independent starts','Resumed entries','Listed leads','Unlisted leads','Outside entry points','Revisits'][i],s=>s.routes[k]||0))}
+${row('Visits without a fitting test',s=>s.gap_visits)}
+${row('Reader flags',s=>s.flagged)}
+</table>
+<p class="small">Independent AI readers mapped reported findings to each claim without the answer key. They could infer an answer from a reported fact. Silence counted as a miss. A correct answer with the required records can still have a disputed interpretation.</p>
+<p class="small">Reviewers checked the 38 uses of newly added links. They found ${scope.consistent} consistent, ${scope.changed} changes of scope and ${scope.unclear} unclear cases. See the Visits tab for individual notes.</p>
+<p class="small">Six other readers saw the alert-only reports on their own. They agreed on ${sensitivity.report_agree} of 180 verdicts and ${sensitivity.grade_agree} of 180 direct or inferred ratings. They rated ${sensitivity.repeat.strict} as correct and direct. These totals cover 60 objectives at three points in time.</p>
+</details>`);
+let pos=0,tab=0,caseData;
+put('#case',cases.map((c,i)=>h`<option value="${i}">${c.id} · ${c.title}</option>`));
+put('.tabs',stages.map((s,i)=>h`<button data-tab="${i}" aria-controls="scene">${s}</button>`));
+const visits=(k,ids)=>ids.length?ids.map(id=>h`<button class="pill" data-arm="${k}" data-visit="${id}" aria-label="Inspect ${names[k]} visit ${id}">#${id} ↗</button>`):h`<small>None</small>`;
+function record(key){
+ const c=caseData,source=c.sources[key]||c.corrections.find(u=>u.id===key);
+ const correction=c.corrections.find(u=>u.withdraws.includes(key));
+ return h`<div class="source"><strong>${key} · ${source.label||'Correction'}</strong>
+ ${correction?badge('Later withdrawn by '+correction.id,'warn'):''}
+ <p>${source.text}</p></div>`;
+}
+function questions(c){
+ return h`<p>Investigators recorded these questions before seeing record labels or Core tests.</p>
+ ${pair((k,name)=>h`<article class="sheet"><h3>${arm(k)}<small>${c[k].opening.length} questions</small></h3>
+ <ol>${c[k].opening.map(x=>h`<li>${x}</li>`)}</ol></article>`)}
+ <details id="mapping"><summary>Which claims did they pursue?</summary>
+ ${c.claims.map((claim,j)=>h`<div class="item"><b>${j+1}. ${claim}</b>
+ ${pair(k=>{
+ const p=c[k].plans[j];
+ return h`<div>${arm(k)}<div class="actions">${badge(({direct:'Direct',related:'Related only',absent:'Absent'})[p.opening],p.opening==='direct'?'good':'')} ${p.question?'Question '+p.question:''}</div>${p.text}</div>`;
+ })}</div>`)}
+ </details>
+ ${pair(k=>h`<div><h3 class="${k}">${names[k]} · Record requests</h3>
+ ${c[k].requests.map(r=>h`<details><summary>${r.source} · ${c.sources[r.source].label}</summary>
+ <small>${stages[r.phase+1]} · ${r.q} · After ${r.at} visits</small><p>${r.question}</p>${record(r.source)}</details>`)}</div>`)}
+ `;
+}
+function effects(c,i){
+ const u=c.corrections[i];
+ return h`<div class="change"><h3>${u.id} replaced ${list(u.withdraws)} in full</h3><p>${u.text}</p>
+ <details><summary>Read the withdrawn record</summary>${u.withdraws.map(record)}</details></div>
+ <p class="small">The desk marked both direct citations and findings that relied on them for rechecking.</p>
+ ${pair(k=>{
+ const e=c[k].effects[i];
+ return h`<div class="sheet">${arm(k)}
+ ${[['Cited the old record','direct'],['Relied on other findings','indirect'],['In the previous report','reported'],['Replacement visits','replacements']].map(([title,key])=>h`<div class="actions"><small>${title}</small> ${visits(k,e[key])}</div>`)}</div>`;
+ })}`;
+}
+function result(c,k,i,j){
+ const s=c[k].reports[i].scores[j];
+ if(!s.answered)return h`<div>${arm(k)}<p>${badge('Missed')} No answer in report</p></div>`;
+ return h`<div>${arm(k)}
+ <div class="actions"><b>${verdict[s.a]}</b>${badge(s.correct?'Correct':'Wrong',s.correct?'good':'warn')}${badge(s.direct?'Direct':'Inferred')}${visits(k,[s.visit])}</div>
+ <p class="small">Cited records · ${list(s.refs)} ${s.missing.length?badge('Missing '+list(s.missing),'warn'):''}</p>
+ ${s.flags.length?h`<p class="small">Reader flags ${visits(k,s.flags)}</p>`:''}
+ ${s.gaps.length?h`<p class="small">No fitting test ${visits(k,s.gaps)}</p>`:''}
+ ${s.recovered?badge('Correct before and after','good'):s.drift?badge('Previously correct','warn'):''}</div>`;
+}
+function report(c,i){
+ return h`${i?effects(c,i-1):''}
+ <h2>${i?'After correction '+i:'Initial report'}</h2>
+ <p class="small">Answers below use the wording of each scored claim. Open a visit to see the original finding and its evidence.</p>
+ ${pair(k=>{
+ const r=c[k].reports[i];
+ return h`<div>${arm(k)} · <b>${r.scores.filter(s=>s.correct).length} / ${r.scores.length} correct</b>
+ <div class="actions"><small>Submitted</small>${visits(k,r.ids)}</div></div>`;
+ })}
+ ${c.claims.map((claim,j)=>{
+ const s=c.open.reports[i].scores[j];
+ return h`<article class="item"><h3>${j+1}. ${claim}</h3>
+ <div class="actions"><b>Key · ${verdict[s.expected]}</b>
+ ${s.changed?badge('Changed from '+verdict[c.open.reports[i-1].scores[j].expected]):''}
+ <small>Required records · ${list(s.needs)}</small></div>
+ ${pair(k=>result(c,k,i,j))}</article>`;
+ })}`;
+}
+function ledger(c){
+ return h`<p>Inspect a finding, its evidence and any later reassessment. Visit numbers belong to one investigator.</p>
+ ${[0,1,2].map(i=>h`<div class="sub"><h2>${stages[i+1]}</h2>
+ ${pair(k=>h`<div>${arm(k)}
+ ${c[k].steps.filter(s=>s.phase===i).map(s=>h`<button class="record" data-arm="${k}" data-visit="${s.id}">
+ <span><small>#${s.id} · ${s.q} · ${s.route} ${s.added?'· New link · '+s.scope_review:''} ${s.flag?'· Flagged':''}</small>${s.claim}</span>${verdict[s.a]} ↗</button>`)}
+ </div>`)}</div>`)}`;
+}
+function render(){
+ const c=caseData=cases[pos];
+ $('#case').value=pos;
+ $('#prev').disabled=pos===0;
+ $('#next').disabled=pos===cases.length-1;
+ put('#alert',h`<h2>${c.title}</h2><p>${c.alert}</p>`);
+ document.querySelectorAll('[data-tab]').forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.tab===tab)));
+ put('#scene',h`${tab===0?questions(c):tab===4?ledger(c):report(c,tab-1)}
+ <details id="sources"><summary>All original records and corrections</summary>${Object.keys(c.sources).map(record)}${c.corrections.map(u=>record(u.id))}</details>
+ <details id="review"><summary>Reader notes and additional questions</summary>
+ ${pair(k=>h`<div>${arm(k)}<p>${c[k].note}</p><ul>${c[k].extra.map(x=>h`<li>${x}</li>`)}</ul></div>`)}
+ <b>Case author</b><p>${c.notes}</p></details>`);
+}
+function inspect(k,id){
+ const r=caseData[k],s=r.steps[id-1],dialog=$('dialog');
+ const seen=new Set(),refs=new Set();
+ function trace(v){if(seen.has(v.id))return;seen.add(v.id);v.refs.forEach(x=>refs.add(x));v.uses.forEach(x=>trace(r.steps[x-1]));}
+ trace(s);
+ const replacement=r.steps.find(x=>x.replaces===id);
+ $('#visitTitle').textContent=names[k]+' · Visit '+id;
+ put('#evidence',h`<div class="eyebrow">${stages[s.phase+1]} · ${s.q} · ${s.route}</div>
+ <h2>${s.claim}</h2><p><b>${verdict[s.a]}.</b> ${s.basis}</p>
+ ${s.reopen?h`<p><b>Reopen if</b> · ${s.reopen}</p>`:''}
+ ${s.flag?h`<p class="change"><b>Reader flag</b> · ${s.flag}</p>`:''}
+ <div class="sub"><h3>Evidence</h3>
+ <p>Direct records · ${list(s.refs)}</p>
+ <div class="actions">Relied on visits ${visits(k,s.uses)}</div>
+ ${[...refs].map(record)}</div>
+ <div class="sub"><h3>Report history</h3>
+ ${r.reports.map((p,i)=>i<s.phase?'':h`<p>${stages[i+1]} · ${p.stale.includes(id)?'Stale':p.ids.includes(id)?'Submitted':'Available but omitted'}</p>`)}
+ ${s.replaces?h`<div>Rechecked ${visits(k,[s.replaces])}</div>`:''}
+ ${replacement?h`<div>Replaced by ${visits(k,[replacement.id])}</div>`:''}</div>
+ <div class="sub"><h3>Core test</h3><p>${s.prompt}</p>
+ ${s.parent?h`<p>Navigation from ${visits(k,[s.parent])}</p><small>Navigation alone provides no evidence.</small>`:''}
+ ${s.added?h`<p class="change"><b>New link · ${s.scope_review}</b> ${s.scope_note}</p>`:''}
+ ${s.guidance?h`<p>${s.guidance}</p>`:''}</div>`);
+ if(!dialog.open)dialog.showModal();
+ dialog.scrollTop=0;
+ $('#close').focus({preventScroll:true});
+}
+$('#case').onchange=e=>{pos=+e.target.value;render()};
+$('#prev').onclick=()=>{pos--;render()};
+$('#next').onclick=()=>{pos++;render()};
+$('#close').onclick=()=>$('dialog').close();
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button');
+ if(!b)return;
+ if(b.hasAttribute('data-tab')){tab=+b.dataset.tab;render()}
+ if(b.dataset.visit)inspect(b.dataset.arm,+b.dataset.visit);
+});
+render();
+</script>
+</html>

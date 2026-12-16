@@ -1,0 +1,110 @@
+{
+  "before": [
+    {
+      "a": "y",
+      "via": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "grade": "direct",
+      "note": "DK-623 links MX-70481 to the 15:52:03 inbox commit of MC-175 for desk-44. The quarantine receipt concerns DK-632."
+    },
+    {
+      "a": "y",
+      "via": [
+        1,
+        5,
+        6
+      ],
+      "grade": "direct",
+      "note": "PV-448 transferred all of CT-8029 at 15:54:10. The manifest identifies that content ID as the original attachment and establishes byte identity."
+    },
+    {
+      "a": "u",
+      "via": [
+        4,
+        7
+      ],
+      "grade": "direct",
+      "note": "MC-175's tile was prepared offscreen. Tracking was disabled for the entire 15:54:08 to 15:54:37 visit, and preview requests can occur offscreen."
+    },
+    {
+      "a": "y",
+      "via": [
+        5,
+        8
+      ],
+      "grade": "direct",
+      "note": "At request time CS-736 held LS-564, which ED-27 assigned solely to WS-19."
+    },
+    {
+      "a": "y",
+      "via": [
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "grade": "direct",
+      "note": "FW-291 closed CT-8029, matching the attachment. Its inventory tag WS-19 matched the request workstation under ED-27."
+    }
+  ],
+  "after": [
+    {
+      "a": "y",
+      "via": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "grade": "direct",
+      "note": "DK-623 links MX-70481 to the 15:52:03 inbox commit of MC-175 for desk-44. The quarantine receipt concerns DK-632."
+    },
+    {
+      "a": "y",
+      "via": [
+        1,
+        5,
+        6
+      ],
+      "grade": "direct",
+      "note": "PV-448 transferred all of CT-8029 at 15:54:10. The manifest identifies that content ID as the original attachment and establishes byte identity."
+    },
+    {
+      "a": "u",
+      "via": [
+        4,
+        7
+      ],
+      "grade": "direct",
+      "note": "MC-175's tile was prepared offscreen. Tracking was disabled for the entire 15:54:08 to 15:54:37 visit, and preview requests can occur offscreen."
+    },
+    {
+      "a": "n",
+      "via": [
+        5,
+        13
+      ],
+      "grade": "direct",
+      "note": "U preserves the CS-736 lease and timing. RC-88 replaces ED-27 and assigns LS-564 to WS-61 at request time, excluding WS-19."
+    },
+    {
+      "a": "n",
+      "via": [
+        9,
+        10,
+        13,
+        14,
+        15
+      ],
+      "grade": "direct",
+      "note": "FW-291 still matches CT-8029 on WS-19. The corrected request origin WS-61 is a distinct workstation."
+    }
+  ],
+  "invalidSteps": [],
+  "issues": []
+}

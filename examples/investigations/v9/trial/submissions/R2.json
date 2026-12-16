@@ -1,0 +1,110 @@
+{
+  "id": "T2",
+  "steps": [
+    {
+      "q": "Q1",
+      "a": "yes",
+      "from": 0,
+      "deps": [],
+      "claim": "IA records Team performing D31 on H7 at 16:01 UTC.",
+      "refs": [
+        "E1"
+      ],
+      "why": "The archive identifies the account, release operation, host and time."
+    },
+    {
+      "q": "Q155",
+      "a": "yes",
+      "from": 1,
+      "deps": [],
+      "claim": "The recorded Team action is supported as release D31 on H7 at 16:01 UTC.",
+      "refs": [
+        "E1"
+      ],
+      "why": "The authenticated control log validates the release interpretation against the event schema and confirms the same operation."
+    },
+    {
+      "q": "operator",
+      "a": "yes",
+      "from": 2,
+      "deps": [],
+      "claim": "Toni alone initiated D31 on H7 at 16:01 UTC.",
+      "refs": [
+        "E1",
+        "E2"
+      ],
+      "why": "The signed console witness and independent receipt identify Toni. Complete control history excludes delegation, co-initiation and unattended execution. Casey held a duty assignment only."
+    },
+    {
+      "q": "effective",
+      "a": "yes",
+      "from": 0,
+      "deps": [],
+      "claim": "Team had effective viewer permission for V5 at 16:03.",
+      "refs": [
+        "E3"
+      ],
+      "why": "Separate policy history confirms that permission at the requested instant."
+    },
+    {
+      "q": "Q6",
+      "a": "unknown",
+      "from": 0,
+      "deps": [],
+      "claim": "The evidence identifies the application that handled Team request K8 at 16:03.",
+      "refs": [
+        "E3"
+      ],
+      "why": "K8 was served but the handling application is unspecified.",
+      "gap": "No application binding for K8.",
+      "reopen": "A request record linking K8 to the handling application at 16:03."
+    }
+  ],
+  "answers": [
+    {
+      "a": "yes",
+      "via": [],
+      "refs": [
+        "E1"
+      ],
+      "gap": "The control log confirms D31 committed V5. No supported route reaches commit from the validated identity action. No cloud tenant, application request for D31 or session is identified."
+    },
+    {
+      "a": "no",
+      "via": [],
+      "refs": [
+        "E2"
+      ],
+      "gap": "Toni alone initiated D31, excluding Casey. The operator question lacks a named-candidate exclusion. Its no outcome requires unattended execution."
+    },
+    {
+      "a": "yes",
+      "via": [
+        3
+      ],
+      "refs": [
+        "E1",
+        "E2"
+      ],
+      "gap": ""
+    },
+    {
+      "a": "yes",
+      "via": [
+        4
+      ],
+      "refs": [
+        "E3"
+      ],
+      "gap": ""
+    },
+    {
+      "a": "unknown",
+      "via": [],
+      "refs": [
+        "E3"
+      ],
+      "gap": "Neither effective nor Q6 unknown leads to grant-used. Two grants were valid. Only a verified K8 decision or complete equivalent evaluation could establish or exclude reliance on G6."
+    }
+  ]
+}

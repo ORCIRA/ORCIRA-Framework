@@ -1,0 +1,57 @@
+[
+  {
+    "token": "16599737fb",
+    "supported": true,
+    "refs": [
+      "E2",
+      "E4",
+      "E5"
+    ],
+    "note": "Brindlewake’s signed 09:13 receipt for P311 records B76 with all 86,410 bytes and the exact C84 digest despite the sender’s pending acknowledgment."
+  },
+  {
+    "token": "1ee77151f5",
+    "supported": true,
+    "refs": [
+      "E1",
+      "E4"
+    ],
+    "note": "Each of three distinct carriers supplied a receipt at 08:12, 08:18 or 08:26 matching one decline in the North Quay portal queue."
+  },
+  {
+    "token": "6423996a05",
+    "supported": false,
+    "refs": [
+      "E1",
+      "E4"
+    ],
+    "note": "F14 is QN4738. The application explicitly recorded a completed 32-sheet export to that serial during the 14:12–14:19 connection."
+  },
+  {
+    "token": "7b83a1d705",
+    "supported": false,
+    "refs": [
+      "E1",
+      "E3",
+      "E4"
+    ],
+    "note": "CR-218 approved only R-901. J-407 cited that change but selected and published R-902."
+  },
+  {
+    "token": "8544495e9a",
+    "supported": false,
+    "refs": [
+      "E2"
+    ],
+    "note": "AR-91 assigned only P11 and P12 throughout 09:00–12:00. P15 belonged to the review group but had no assignment."
+  },
+  {
+    "token": "cdb013f71f",
+    "supported": true,
+    "refs": [
+      "E2",
+      "E3"
+    ],
+    "note": "The gateway marked acceptance by the next service. Nell’s TR-905 copy remained in quarantine Q-118 through 15:00."
+  }
+]

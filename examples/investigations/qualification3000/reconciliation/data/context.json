@@ -1,0 +1,625 @@
+{
+  "digest": "c710bbcb7ca4769b964f18456459acb7d351f424612af423397a0fa71e4207f6",
+  "matching": [
+    34,
+    40,
+    21,
+    37
+  ],
+  "measures": {
+    "changed_answer": {
+      "accounts": 4,
+      "history": {
+        "both_different": 7,
+        "complete_accounts": 0,
+        "complete_objectives": 0,
+        "proof": 0,
+        "unknown_offered": 0,
+        "verdict": 0
+      },
+      "history_verdicts": {
+        "unn": 4,
+        "uyy": 3,
+        "yyu": 1
+      },
+      "isolated": {
+        "both_different": 8,
+        "complete_accounts": 0,
+        "complete_objectives": 0,
+        "proof": 0,
+        "unknown_offered": 0,
+        "verdict": 0
+      },
+      "jointly_repeated": 0,
+      "n": 8,
+      "objectives": 4
+    },
+    "changed_answer_determinate": {
+      "accounts": 1,
+      "history": {
+        "both_different": 0,
+        "complete_accounts": 0,
+        "complete_objectives": 0,
+        "proof": 0,
+        "unknown_offered": 0,
+        "verdict": 0
+      },
+      "history_verdicts": {
+        "yyu": 1
+      },
+      "isolated": {
+        "both_different": 1,
+        "complete_accounts": 0,
+        "complete_objectives": 0,
+        "proof": 0,
+        "unknown_offered": 0,
+        "verdict": 0
+      },
+      "jointly_repeated": 0,
+      "n": 1,
+      "objectives": 1
+    },
+    "changed_answer_unknown": {
+      "accounts": 3,
+      "history": {
+        "both_different": 7,
+        "complete_accounts": 0,
+        "complete_objectives": 0,
+        "proof": 0,
+        "unknown_offered": 0,
+        "verdict": 0
+      },
+      "history_verdicts": {
+        "unn": 4,
+        "uyy": 3
+      },
+      "isolated": {
+        "both_different": 7,
+        "complete_accounts": 0,
+        "complete_objectives": 0,
+        "proof": 0,
+        "unknown_offered": 0,
+        "verdict": 0
+      },
+      "jointly_repeated": 0,
+      "n": 7,
+      "objectives": 3
+    },
+    "comparison": {
+      "accounts": 40,
+      "history": {
+        "both_different": 0,
+        "complete_accounts": 40,
+        "complete_objectives": 40,
+        "proof": 120,
+        "unknown_offered": 27,
+        "verdict": 120
+      },
+      "history_verdicts": {
+        "nnn": 31,
+        "uuu": 27,
+        "yyy": 62
+      },
+      "isolated": {
+        "both_different": 0,
+        "complete_accounts": 40,
+        "complete_objectives": 40,
+        "proof": 120,
+        "unknown_offered": 27,
+        "verdict": 120
+      },
+      "jointly_repeated": 120,
+      "n": 120,
+      "objectives": 40
+    },
+    "comparison_determinate": {
+      "accounts": 36,
+      "history": {
+        "both_different": 0,
+        "complete_accounts": 36,
+        "complete_objectives": 36,
+        "proof": 93,
+        "unknown_offered": 0,
+        "verdict": 93
+      },
+      "history_verdicts": {
+        "nnn": 31,
+        "yyy": 62
+      },
+      "isolated": {
+        "both_different": 0,
+        "complete_accounts": 36,
+        "complete_objectives": 36,
+        "proof": 93,
+        "unknown_offered": 0,
+        "verdict": 93
+      },
+      "jointly_repeated": 93,
+      "n": 93,
+      "objectives": 36
+    },
+    "comparison_unknown": {
+      "accounts": 14,
+      "history": {
+        "both_different": 0,
+        "complete_accounts": 14,
+        "complete_objectives": 14,
+        "proof": 27,
+        "unknown_offered": 27,
+        "verdict": 27
+      },
+      "history_verdicts": {
+        "uuu": 27
+      },
+      "isolated": {
+        "both_different": 0,
+        "complete_accounts": 14,
+        "complete_objectives": 14,
+        "proof": 27,
+        "unknown_offered": 27,
+        "verdict": 27
+      },
+      "jointly_repeated": 27,
+      "n": 27,
+      "objectives": 14
+    },
+    "disputed": {
+      "accounts": 33,
+      "history": {
+        "both_different": 7,
+        "complete_accounts": 8,
+        "complete_objectives": 14,
+        "proof": 17,
+        "unknown_offered": 15,
+        "verdict": 54
+      },
+      "history_verdicts": {
+        "nnn": 13,
+        "unn": 4,
+        "uuu": 23,
+        "uyy": 3,
+        "yyu": 1,
+        "yyy": 18
+      },
+      "isolated": {
+        "both_different": 8,
+        "complete_accounts": 0,
+        "complete_objectives": 0,
+        "proof": 0,
+        "unknown_offered": 3,
+        "verdict": 54
+      },
+      "jointly_repeated": 0,
+      "n": 62,
+      "objectives": 40
+    },
+    "disputed_determinate": {
+      "accounts": 20,
+      "history": {
+        "both_different": 0,
+        "complete_accounts": 6,
+        "complete_objectives": 10,
+        "proof": 11,
+        "unknown_offered": 0,
+        "verdict": 31
+      },
+      "history_verdicts": {
+        "nnn": 13,
+        "yyu": 1,
+        "yyy": 18
+      },
+      "isolated": {
+        "both_different": 1,
+        "complete_accounts": 0,
+        "complete_objectives": 0,
+        "proof": 0,
+        "unknown_offered": 0,
+        "verdict": 31
+      },
+      "jointly_repeated": 0,
+      "n": 32,
+      "objectives": 24
+    },
+    "disputed_unknown": {
+      "accounts": 15,
+      "history": {
+        "both_different": 7,
+        "complete_accounts": 3,
+        "complete_objectives": 4,
+        "proof": 6,
+        "unknown_offered": 15,
+        "verdict": 23
+      },
+      "history_verdicts": {
+        "unn": 4,
+        "uuu": 23,
+        "uyy": 3
+      },
+      "isolated": {
+        "both_different": 7,
+        "complete_accounts": 0,
+        "complete_objectives": 0,
+        "proof": 0,
+        "unknown_offered": 3,
+        "verdict": 23
+      },
+      "jointly_repeated": 0,
+      "n": 30,
+      "objectives": 16
+    },
+    "neighbor": {
+      "accounts": 28,
+      "history": {
+        "both_different": 0,
+        "complete_accounts": 22,
+        "complete_objectives": 28,
+        "proof": 49,
+        "unknown_offered": 4,
+        "verdict": 58
+      },
+      "history_verdicts": {
+        "nnn": 14,
+        "uuu": 4,
+        "yyy": 40
+      },
+      "isolated": {
+        "both_different": 0,
+        "complete_accounts": 26,
+        "complete_objectives": 32,
+        "proof": 55,
+        "unknown_offered": 4,
+        "verdict": 58
+      },
+      "jointly_repeated": 48,
+      "n": 58,
+      "objectives": 34
+    },
+    "neighbor_determinate": {
+      "accounts": 28,
+      "history": {
+        "both_different": 0,
+        "complete_accounts": 23,
+        "complete_objectives": 28,
+        "proof": 47,
+        "unknown_offered": 0,
+        "verdict": 54
+      },
+      "history_verdicts": {
+        "nnn": 14,
+        "yyy": 40
+      },
+      "isolated": {
+        "both_different": 0,
+        "complete_accounts": 26,
+        "complete_objectives": 31,
+        "proof": 51,
+        "unknown_offered": 0,
+        "verdict": 54
+      },
+      "jointly_repeated": 46,
+      "n": 54,
+      "objectives": 33
+    },
+    "neighbor_unknown": {
+      "accounts": 4,
+      "history": {
+        "both_different": 0,
+        "complete_accounts": 2,
+        "complete_objectives": 2,
+        "proof": 2,
+        "unknown_offered": 4,
+        "verdict": 4
+      },
+      "history_verdicts": {
+        "uuu": 4
+      },
+      "isolated": {
+        "both_different": 0,
+        "complete_accounts": 4,
+        "complete_objectives": 4,
+        "proof": 4,
+        "unknown_offered": 4,
+        "verdict": 4
+      },
+      "jointly_repeated": 2,
+      "n": 4,
+      "objectives": 4
+    },
+    "other_support": {
+      "accounts": 26,
+      "history": {
+        "both_different": 0,
+        "complete_accounts": 7,
+        "complete_objectives": 9,
+        "proof": 12,
+        "unknown_offered": 14,
+        "verdict": 43
+      },
+      "history_verdicts": {
+        "nnn": 9,
+        "uuu": 22,
+        "yyy": 12
+      },
+      "isolated": {
+        "both_different": 0,
+        "complete_accounts": 0,
+        "complete_objectives": 0,
+        "proof": 0,
+        "unknown_offered": 2,
+        "verdict": 43
+      },
+      "jointly_repeated": 0,
+      "n": 43,
+      "objectives": 29
+    },
+    "other_support_determinate": {
+      "accounts": 15,
+      "history": {
+        "both_different": 0,
+        "complete_accounts": 4,
+        "complete_objectives": 5,
+        "proof": 6,
+        "unknown_offered": 0,
+        "verdict": 21
+      },
+      "history_verdicts": {
+        "nnn": 9,
+        "yyy": 12
+      },
+      "isolated": {
+        "both_different": 0,
+        "complete_accounts": 0,
+        "complete_objectives": 0,
+        "proof": 0,
+        "unknown_offered": 0,
+        "verdict": 21
+      },
+      "jointly_repeated": 0,
+      "n": 21,
+      "objectives": 16
+    },
+    "other_support_unknown": {
+      "accounts": 13,
+      "history": {
+        "both_different": 0,
+        "complete_accounts": 4,
+        "complete_objectives": 4,
+        "proof": 6,
+        "unknown_offered": 14,
+        "verdict": 22
+      },
+      "history_verdicts": {
+        "uuu": 22
+      },
+      "isolated": {
+        "both_different": 0,
+        "complete_accounts": 0,
+        "complete_objectives": 0,
+        "proof": 0,
+        "unknown_offered": 2,
+        "verdict": 22
+      },
+      "jointly_repeated": 0,
+      "n": 22,
+      "objectives": 13
+    },
+    "previously_absent": {
+      "accounts": 14,
+      "history": {
+        "both_different": 7,
+        "complete_accounts": 3,
+        "complete_objectives": 4,
+        "proof": 6,
+        "unknown_offered": 13,
+        "verdict": 20
+      },
+      "history_verdicts": {
+        "unn": 4,
+        "uuu": 20,
+        "uyy": 3
+      },
+      "isolated": {
+        "both_different": 7,
+        "complete_accounts": 0,
+        "complete_objectives": 0,
+        "proof": 0,
+        "unknown_offered": 0,
+        "verdict": 20
+      },
+      "jointly_repeated": 0,
+      "n": 27,
+      "objectives": 15
+    },
+    "previously_absent_unknown": {
+      "accounts": 14,
+      "history": {
+        "both_different": 7,
+        "complete_accounts": 3,
+        "complete_objectives": 4,
+        "proof": 6,
+        "unknown_offered": 13,
+        "verdict": 20
+      },
+      "history_verdicts": {
+        "unn": 4,
+        "uuu": 20,
+        "uyy": 3
+      },
+      "isolated": {
+        "both_different": 7,
+        "complete_accounts": 0,
+        "complete_objectives": 0,
+        "proof": 0,
+        "unknown_offered": 0,
+        "verdict": 20
+      },
+      "jointly_repeated": 0,
+      "n": 27,
+      "objectives": 15
+    },
+    "targets": {
+      "accounts": 33,
+      "history": {
+        "both_different": 7,
+        "complete_accounts": 8,
+        "complete_objectives": 14,
+        "proof": 66,
+        "unknown_offered": 19,
+        "verdict": 112
+      },
+      "history_verdicts": {
+        "nnn": 27,
+        "unn": 4,
+        "uuu": 27,
+        "uyy": 3,
+        "yyu": 1,
+        "yyy": 58
+      },
+      "isolated": {
+        "both_different": 8,
+        "complete_accounts": 0,
+        "complete_objectives": 0,
+        "proof": 55,
+        "unknown_offered": 7,
+        "verdict": 112
+      },
+      "jointly_repeated": 48,
+      "n": 120,
+      "objectives": 40
+    },
+    "targets_determinate": {
+      "accounts": 30,
+      "history": {
+        "both_different": 0,
+        "complete_accounts": 16,
+        "complete_objectives": 20,
+        "proof": 58,
+        "unknown_offered": 0,
+        "verdict": 85
+      },
+      "history_verdicts": {
+        "nnn": 27,
+        "yyu": 1,
+        "yyy": 58
+      },
+      "isolated": {
+        "both_different": 1,
+        "complete_accounts": 10,
+        "complete_objectives": 11,
+        "proof": 51,
+        "unknown_offered": 0,
+        "verdict": 85
+      },
+      "jointly_repeated": 46,
+      "n": 86,
+      "objectives": 35
+    },
+    "targets_unknown": {
+      "accounts": 17,
+      "history": {
+        "both_different": 7,
+        "complete_accounts": 5,
+        "complete_objectives": 6,
+        "proof": 8,
+        "unknown_offered": 19,
+        "verdict": 27
+      },
+      "history_verdicts": {
+        "unn": 4,
+        "uuu": 27,
+        "uyy": 3
+      },
+      "isolated": {
+        "both_different": 7,
+        "complete_accounts": 2,
+        "complete_objectives": 2,
+        "proof": 4,
+        "unknown_offered": 7,
+        "verdict": 27
+      },
+      "jointly_repeated": 2,
+      "n": 34,
+      "objectives": 18
+    },
+    "unresolved": {
+      "accounts": 10,
+      "history": {
+        "both_different": 0,
+        "complete_accounts": 5,
+        "complete_objectives": 5,
+        "proof": 5,
+        "unknown_offered": 1,
+        "verdict": 11
+      },
+      "history_verdicts": {
+        "nnn": 4,
+        "uuu": 1,
+        "yyy": 6
+      },
+      "isolated": {
+        "both_different": 0,
+        "complete_accounts": 0,
+        "complete_objectives": 0,
+        "proof": 0,
+        "unknown_offered": 1,
+        "verdict": 11
+      },
+      "jointly_repeated": 0,
+      "n": 11,
+      "objectives": 10
+    },
+    "unresolved_determinate": {
+      "accounts": 9,
+      "history": {
+        "both_different": 0,
+        "complete_accounts": 5,
+        "complete_objectives": 5,
+        "proof": 5,
+        "unknown_offered": 0,
+        "verdict": 10
+      },
+      "history_verdicts": {
+        "nnn": 4,
+        "yyy": 6
+      },
+      "isolated": {
+        "both_different": 0,
+        "complete_accounts": 0,
+        "complete_objectives": 0,
+        "proof": 0,
+        "unknown_offered": 0,
+        "verdict": 10
+      },
+      "jointly_repeated": 0,
+      "n": 10,
+      "objectives": 9
+    },
+    "unresolved_unknown": {
+      "accounts": 1,
+      "history": {
+        "both_different": 0,
+        "complete_accounts": 0,
+        "complete_objectives": 0,
+        "proof": 0,
+        "unknown_offered": 1,
+        "verdict": 1
+      },
+      "history_verdicts": {
+        "uuu": 1
+      },
+      "isolated": {
+        "both_different": 0,
+        "complete_accounts": 0,
+        "complete_objectives": 0,
+        "proof": 0,
+        "unknown_offered": 1,
+        "verdict": 1
+      },
+      "jointly_repeated": 0,
+      "n": 1,
+      "objectives": 1
+    }
+  },
+  "roles": 8,
+  "snapshots": 438
+}

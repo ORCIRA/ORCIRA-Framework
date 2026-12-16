@@ -1,0 +1,321 @@
+[
+ {
+  "command": [
+   "plan",
+   "Which WD7 destinations were authorized for west depot dispatch, and which actually received mail?",
+   "How many WD7 messages did Practice accept after matching copier jobs to delivery receipts and excluding retries?",
+   "Which WD7 scan contents were distinct across the accepted Practice messages?",
+   "Did any scan delivered to Practice have the optional bank account number filled in?",
+   "What attachment-access records establish whether anyone opened a delivered WD7 attachment in Practice that morning, and how complete are they?"
+  ],
+  "reply": "0a2d37980e25d2a2312da208318e2ccf772482cb95e647063558102978659d1f",
+  "previous": "6c3ac078aef01b5de78f7152cc9aabe6f721c68db33235d56dc0950b19a2745d",
+  "hash": "5432e0ed29a63667ea79b6948f5fc5ef6e677a63fd0b4af5c4d2610436a1c63a"
+ },
+ {
+  "command": [
+   "ask",
+   "distinct",
+   "C",
+   "Which final mailboxes accepted WD7 messages this morning, by distinct delivery ID, and is the receipt history complete?"
+  ],
+  "reply": "b95406a428ce5e790785f072b6d5dad8fc837583aaf247f8944b7e44e7e0c42b",
+  "previous": "5432e0ed29a63667ea79b6948f5fc5ef6e677a63fd0b4af5c4d2610436a1c63a",
+  "hash": "09864d066e37ebbf528991a671918f2aac718b8a10de8f05b355fea672cc72bd"
+ },
+ {
+  "command": [
+   "ask",
+   "approval",
+   "B",
+   "Which destinations does the west depot WD7 dispatch approval cover, specifically Practice and Claims?"
+  ],
+  "reply": "6917b7a8ba2ee66ff27360c0e9de99fde080b91242fe2126c967e00e95f60bf6",
+  "previous": "09864d066e37ebbf528991a671918f2aac718b8a10de8f05b355fea672cc72bd",
+  "hash": "41806e7cf3d015151111965ed52e8e6d59f6b28603ecbdbe9f8eea665b84f46f"
+ },
+ {
+  "command": [
+   "ask",
+   "entity-count",
+   "D",
+   "Which original WD7 scan identities correspond to M61, M62 and M63, and were any reused for repeat deliveries?"
+  ],
+  "reply": "621766b07dc13cdb6bdfb24563349746c5ffb1ea8f7afac000a4cced38eeb9fc",
+  "previous": "41806e7cf3d015151111965ed52e8e6d59f6b28603ecbdbe9f8eea665b84f46f",
+  "hash": "816388e8c097331d096c9ada9501f7de84e034aa5ac79d1150a5aff4c835abeb"
+ },
+ {
+  "command": [
+   "ask",
+   "field-present",
+   "E",
+   "Which of S4 and S5, as attached to WD7 messages, actually contain a populated bank account number? Does the review cover each complete scan?"
+  ],
+  "reply": "62f2204f0aea2333c501686f3c633724e3ba9184d1ae164ae7eee86dc9f1b83e",
+  "previous": "816388e8c097331d096c9ada9501f7de84e034aa5ac79d1150a5aff4c835abeb",
+  "hash": "81de689abf9265a98466dc0edd081567ff0ac17196dd9d5bdd8b76a9e0813e56"
+ },
+ {
+  "command": [
+   "ask",
+   "coverage",
+   "F",
+   "Does Practice retain records of human opens of WD7 attachments to M61 and M62 throughout that morning and what events do they show?"
+  ],
+  "reply": "829edeb85a0817634fb592ef868502c334f0f29d5d86e598e60633e011775a0a",
+  "previous": "81de689abf9265a98466dc0edd081567ff0ac17196dd9d5bdd8b76a9e0813e56",
+  "hash": "2ab00467a8e2a5f54ddb42b378511ea6e9a50ade4ae001d647b626f5dd179d7a"
+ },
+ {
+  "command": [
+   "find",
+   "distinct",
+   "y",
+   "C",
+   "-",
+   "0",
+   "Practice accepted exactly two WD7 message deliveries that morning.",
+   "The complete WD7 ledger records separate acceptances M61 and M62 in Practice. M63 was accepted by Claims."
+  ],
+  "reply": "3aa990baf86210183806d1d6c2e2706b918c3086a9d23dd45e804106091439f1",
+  "previous": "2ab00467a8e2a5f54ddb42b378511ea6e9a50ade4ae001d647b626f5dd179d7a",
+  "hash": "1beb2c26e17c842a379c2d84663b4f37b0b42d677ea32bf78b06b2b296b71af9"
+ },
+ {
+  "command": [
+   "find",
+   "overlap",
+   "y",
+   "B,C",
+   "-",
+   "0",
+   "A mailbox outside the dispatch approval received WD7 mail that morning.",
+   "By mailbox identity, Practice appears both outside the sole Claims authorization in B and as the accepting mailbox for M61 and M62 in C."
+  ],
+  "reply": "3e8cf623d0cb88d5c2422dd196202b22efe4971f68bafe12de2fb59470c6529f",
+  "previous": "1beb2c26e17c842a379c2d84663b4f37b0b42d677ea32bf78b06b2b296b71af9",
+  "hash": "32f166daed396d15d51286c017b9737dc477c31acd0ddf57bfd795480633b823"
+ },
+ {
+  "command": [
+   "find",
+   "entity-count",
+   "y",
+   "C,D",
+   "-",
+   "0",
+   "Exactly one distinct WD7 scan reached Practice that morning.",
+   "C lists only M61 and M62 for Practice. D assigns each exactly the same unaltered scan S4. Counting by scan ID excludes S5, which went only to Claims on M63."
+  ],
+  "reply": "71cb884abe67ba4b45206706f0380a9787bdb575cc261cc69770b17a5d069aed",
+  "previous": "32f166daed396d15d51286c017b9737dc477c31acd0ddf57bfd795480633b823",
+  "hash": "97332e7e333d00ef015ff5b50a08728fc83f0704632b3328ebbd61e4b0d3a052"
+ },
+ {
+  "command": [
+   "find",
+   "field-present",
+   "n",
+   "E",
+   "-",
+   "0",
+   "The WD7 dispatch version of S4 contains a bank account number.",
+   "E reports a blank account line and excludes any bank account number elsewhere in S4. The legible number belongs to S5."
+  ],
+  "reply": "a502506980c2303cbb66c358282d4dd1e1f7fbb314ac8598bbfd7859a87cbc72",
+  "previous": "97332e7e333d00ef015ff5b50a08728fc83f0704632b3328ebbd61e4b0d3a052",
+  "hash": "d0c7f8664d9b76c04af172a36aa62ca2eb0f4081a5947a397d3a19fa23e76990"
+ },
+ {
+  "command": [
+   "find",
+   "overlap",
+   "n",
+   "E",
+   "3,4",
+   "0",
+   "Practice received a WD7 scan containing a bank account number that morning.",
+   "The complete Practice scan set contains S4 alone. Review E identifies only S5 as containing an account number. The sets share no scan ID."
+  ],
+  "reply": "3a1c3cfc4c4093a0b10ce0f127938aa163bd38def3d81856fc828f9cc6d1bc1e",
+  "previous": "d0c7f8664d9b76c04af172a36aa62ca2eb0f4081a5947a397d3a19fa23e76990",
+  "hash": "d5c26fe808be7a6bca9067a9a3ce1f1fe3d7f83ff8e60a3959bbad2c1cd5ad44"
+ },
+ {
+  "command": [
+   "find",
+   "coverage",
+   "n",
+   "F",
+   "-",
+   "0",
+   "Practice mailbox history covers human opens of WD7 attachments for that entire morning.",
+   "F says Practice kept no attachment-open history for that morning."
+  ],
+  "reply": "1a1db961424c2290c0d078ac260e0223119f45bc4ad5414e33c0eb7bfa856880",
+  "previous": "d5c26fe808be7a6bca9067a9a3ce1f1fe3d7f83ff8e60a3959bbad2c1cd5ad44",
+  "hash": "ecbad56192ba58a2197387d6bc3462a6e0fab8e88468a740209f17b85f0ec067"
+ },
+ {
+  "command": [
+   "find",
+   "reconciled",
+   "u",
+   "C,F",
+   "6",
+   "6",
+   "Someone opened a WD7 attachment in Practice that morning.",
+   "C establishes deliveries M61 and M62 only. F lacks open records and reports no other evidence or witness establishing a human open or excluding one.",
+   "Obtain a verified user-initiated open tied to a WD7 attachment in Practice that morning, or complete records covering every such open across all Practice clients for the morning."
+  ],
+  "reply": "02ec1abeb3789873a60195fbd4f8510751c5d5b36da0945c9ccbf8bb2c601d41",
+  "previous": "ecbad56192ba58a2197387d6bc3462a6e0fab8e88468a740209f17b85f0ec067",
+  "hash": "a13d73f7c1bb002ecb2421cd2c3a56942eab3a0b5cb9cbce8ecb09b2cebe6335"
+ },
+ {
+  "command": [
+   "report",
+   "2",
+   "1",
+   "3",
+   "5",
+   "7"
+  ],
+  "reply": "600c2d9391ebbbdd2640fefa7047cfc4397818a26dd9f75811ede4d0ce038de7",
+  "previous": "a13d73f7c1bb002ecb2421cd2c3a56942eab3a0b5cb9cbce8ecb09b2cebe6335",
+  "hash": "cd284abf461798f4cd2ae26446e04f1f5f092e47be5bf5c87e7c50f67a9576f8"
+ },
+ {
+  "command": [
+   "find",
+   "entity-count",
+   "n",
+   "C,U",
+   "-",
+   "r3",
+   "Exactly one distinct WD7 scan reached Practice that morning.",
+   "The complete ledger C shows M61 and M62 reached Practice. The original spool files U identify S4 on M61 and S5 on M62, two distinct scan IDs. M63 carried S5 to Claims."
+  ],
+  "reply": "064923bfbab8ebfa51783fd42a3ecc28536d4e27a97e844bf679adfcbec4a546",
+  "previous": "cd284abf461798f4cd2ae26446e04f1f5f092e47be5bf5c87e7c50f67a9576f8",
+  "hash": "736261947bf972f7eb7fd245c9361a1cd581f738621532bd7d1754aeff89fe69"
+ },
+ {
+  "command": [
+   "find",
+   "overlap",
+   "y",
+   "E",
+   "8",
+   "r5",
+   "Practice received a WD7 scan containing a bank account number that morning.",
+   "The Practice delivery set includes S5 via M62. E confirms a legible bank account number on that same scan S5."
+  ],
+  "reply": "cf6eccf66d50622960786c2854ef99e8afafed8141c7f700211f3e0142290c18",
+  "previous": "736261947bf972f7eb7fd245c9361a1cd581f738621532bd7d1754aeff89fe69",
+  "hash": "d2e69dec251609f2c0bbc699c273c036e8a88b2ee6ff8b5427a82c471f51c900"
+ },
+ {
+  "command": [
+   "report",
+   "2",
+   "1",
+   "8",
+   "9",
+   "7"
+  ],
+  "reply": "eaaf63d6cbd83c09205f0c67fd853d79450387f0acf577068329aa6c7012ce13",
+  "previous": "d2e69dec251609f2c0bbc699c273c036e8a88b2ee6ff8b5427a82c471f51c900",
+  "hash": "e580a2c023afd696dae743cd40e70343269b754557ebb6aa7c946169a8b4db18"
+ },
+ {
+  "command": [
+   "find",
+   "distinct",
+   "n",
+   "V",
+   "-",
+   "r1",
+   "Practice accepted exactly two WD7 message deliveries that morning.",
+   "The complete final ledger V records one separate Practice acceptance, M61. M62 and M63 were accepted by Claims."
+  ],
+  "reply": "49876a586b34e887e94ba67000cf8aa1970cbedafe260395fc839055878c3879",
+  "previous": "e580a2c023afd696dae743cd40e70343269b754557ebb6aa7c946169a8b4db18",
+  "hash": "0d2565732d570d2725ea0141345e444c0b2f812685fe700777726222fd39d619"
+ },
+ {
+  "command": [
+   "find",
+   "overlap",
+   "y",
+   "B,V",
+   "-",
+   "r2",
+   "A mailbox outside the dispatch approval received WD7 mail that morning.",
+   "V identifies Practice as the final recipient of M61. B explicitly places that separate mailbox outside the Claims-only approval."
+  ],
+  "reply": "4779dada6cc91496d81069d3e0d3883ceb26ce4ef8692ec1c96ea4fa9bb72273",
+  "previous": "0d2565732d570d2725ea0141345e444c0b2f812685fe700777726222fd39d619",
+  "hash": "17dc2ece7758ab1a889f965c275830c2ace19de5bf0e461823bbd45d35a27084"
+ },
+ {
+  "command": [
+   "find",
+   "entity-count",
+   "y",
+   "V,U",
+   "-",
+   "r8",
+   "Exactly one distinct WD7 scan reached Practice that morning.",
+   "V lists only M61 in Practice. U identifies its sole unaltered scan as S4. Both messages carrying S5, M62 and M63, reached Claims only, leaving one Practice scan ID."
+  ],
+  "reply": "d8e809dbe428a6620519aaa7e1d1cc1b43f2898e3717273a6ca44badccbec363",
+  "previous": "17dc2ece7758ab1a889f965c275830c2ace19de5bf0e461823bbd45d35a27084",
+  "hash": "7433ab31c065f6d0036d281ffe660588a7ae9efc2229777ffc23d5b6b02666b3"
+ },
+ {
+  "command": [
+   "find",
+   "overlap",
+   "n",
+   "E",
+   "12,4",
+   "r9",
+   "Practice received a WD7 scan containing a bank account number that morning.",
+   "Practice received only S4. The full S4 review excludes a number anywhere on it. E identifies a number only on S5, delivered solely to Claims."
+  ],
+  "reply": "82a5e02f1aabb8dfefe414a036833ee629c4213bf396deb6ed0edc2b18a53ac3",
+  "previous": "7433ab31c065f6d0036d281ffe660588a7ae9efc2229777ffc23d5b6b02666b3",
+  "hash": "2dd875c636a1c6ec3c3a3c0a86429acb4d698fb8e6756f3d75908eb73e2813f3"
+ },
+ {
+  "command": [
+   "find",
+   "reconciled",
+   "u",
+   "V,F",
+   "6",
+   "r7",
+   "Someone opened a WD7 attachment in Practice that morning.",
+   "V establishes only receipt of M61 in Practice. F reports no attachment-open history or other evidence resolving whether a person opened the attachment.",
+   "Obtain a verified human open of the M61 attachment in Practice that morning, or complete human-open records covering M61 across all Practice clients for that morning."
+  ],
+  "reply": "c55e4dcdc2388207575c77a0ba99a975e2fc846125d15b321c4725ad2c8bf980",
+  "previous": "2dd875c636a1c6ec3c3a3c0a86429acb4d698fb8e6756f3d75908eb73e2813f3",
+  "hash": "24bb11cb40f4cceddb8400d7822a4712ff7a95d0ecaa67c4b856786c8c58989c"
+ },
+ {
+  "command": [
+   "report",
+   "11",
+   "10",
+   "12",
+   "13",
+   "14"
+  ],
+  "reply": "4d98e02703036db7f4fdd2a446419ffdff68a4d74860d6a1306e75c9e06df037",
+  "previous": "24bb11cb40f4cceddb8400d7822a4712ff7a95d0ecaa67c4b856786c8c58989c",
+  "hash": "aa59d087c2b90d1b9b2a73726de89b7d72a4f7bef5bb552e705ba0f30a6bdfe3"
+ }
+]

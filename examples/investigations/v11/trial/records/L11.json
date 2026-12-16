@@ -1,0 +1,413 @@
+[
+ {
+  "command": [
+   "plan",
+   "Which outbound events and bytes were counted for BR-91 between 07:10 and 07:20 UTC on 18 April?",
+   "What did the approval cover, what limit applied, and how much distinct bulletin content was actually sent?",
+   "Which distributor was named on the delivery notice, and what was its relationship to the approved recipient?",
+   "What content did each recipient actually receive, and did delivery correspond to the approved bulletin?",
+   "What appeared on the public sign during the run and did it match the approved version?",
+   "What accounts for the apparent excess, and is any other distribution or publication established?"
+  ],
+  "reply": "3fcd7b1270a3ad0106ba919fe4b7e1e56d6cc6d1fab78a49f115cfe6548e762f",
+  "previous": "79c5a6c37ea109c4cddd56d379ff247183091bc09907a546cf6b15e6c0e19459",
+  "hash": "8a138581c032ef877029f8732c1abfc5bc1676b3427ed2fda8b9d4388cfb52c4"
+ },
+ {
+  "command": [
+   "ask",
+   "exceeds",
+   "B",
+   "What content measure and exact limit apply to BR-91 for the relay's 07:10 to 07:20 UTC run on 18 April?"
+  ],
+  "reply": "a64f592b73f225d0d5a6cb8e7963768a3816097e13651c6527616667c61b3417",
+  "previous": "8a138581c032ef877029f8732c1abfc5bc1676b3427ed2fda8b9d4388cfb52c4",
+  "hash": "ada3f897dc69943d6ddf60b5caa13ff245238386628ff5d344149f6a5ab633ee"
+ },
+ {
+  "command": [
+   "ask",
+   "quantity",
+   "C",
+   "What BR-91 relay ledger entries comprise the outbound total in the 18 April 07:10 to 07:20 UTC window, with which units, identities and totals?"
+  ],
+  "reply": "2315f45bddbb7f1a24b68372cb4648396639abfab83a657d8fd9a137fffae0e9",
+  "previous": "ada3f897dc69943d6ddf60b5caa13ff245238386628ff5d344149f6a5ab633ee",
+  "hash": "51fb5e329558552d5ed37019fb3591cd8bafe07d8b00c2d6f43bda184f77e890"
+ },
+ {
+  "command": [
+   "ask",
+   "quantity",
+   "D",
+   "For the closed BR-91 ledger, how should the 4 MiB of control and 3 MiB of retry traffic be treated when computing distinct bulletin content, including any overlap?"
+  ],
+  "reply": "1082172f33d57dcad17b113957aac8aef42284785a01c80956eddd2f28187e16",
+  "previous": "51fb5e329558552d5ed37019fb3591cd8bafe07d8b00c2d6f43bda184f77e890",
+  "hash": "d4e3404855bf3b69428526a010b5cdf4cc7b22aaa57ec8632997ac7a50a382b0"
+ },
+ {
+  "command": [
+   "ask",
+   "same-entity",
+   "E",
+   "Does the distributor on the BR-91 handoff identify the same entity as Lantern at the time of delivery during the 18 April run?"
+  ],
+  "reply": "11efb15d2584539a8be40affb6f8acd5f7a058ebba35926dba62696b5ebe03af",
+  "previous": "d4e3404855bf3b69428526a010b5cdf4cc7b22aaa57ec8632997ac7a50a382b0",
+  "hash": "781f3c2ec71c644e80246be6f15bf0b38789ff33bb8c07acb6c101b1fe0e354d"
+ },
+ {
+  "command": [
+   "ask",
+   "display",
+   "F",
+   "Does the public sign history show BR-91 visible in the public view between 07:10 and 07:20 UTC on 18 April, and how much of that interval is observed?"
+  ],
+  "reply": "b0aeb9c1133cbba06d63439bcb1b0473fe507b54bc6456c63f3bf9ec9b2a3614",
+  "previous": "781f3c2ec71c644e80246be6f15bf0b38789ff33bb8c07acb6c101b1fe0e354d",
+  "hash": "566bb1d1538525df96c4edfaae163f182fb53b002537ebbd6719d690fd4670c0"
+ },
+ {
+  "command": [
+   "find",
+   "quantity",
+   "y",
+   "C",
+   "-",
+   "0",
+   "The BR-91 relay counted 25 MiB gross outbound during 07:10 to 07:20 UTC on 18 April.",
+   "The closed ledger totals 25 MiB, including 4 MiB control and 3 MiB retries."
+  ],
+  "reply": "92a73a81aefea86f7ef22b0e20434ec5c04116797918f95f9fec5bf5af7f0b66",
+  "previous": "566bb1d1538525df96c4edfaae163f182fb53b002537ebbd6719d690fd4670c0",
+  "hash": "125a4b5bdba4271df006700be2d1d11fbb1d2efc688fe493685dd556d1066df9"
+ },
+ {
+  "command": [
+   "find",
+   "quantity",
+   "y",
+   "C,D",
+   "1",
+   "0",
+   "The BR-91 relay sent 18 MiB of distinct bulletin content during 07:10 to 07:20 UTC on 18 April.",
+   "The meter assigns each byte once. Subtract 4 MiB control and 3 MiB repeated content from 25 MiB gross to obtain 18 MiB first transmissions."
+  ],
+  "reply": "1b03c8963f61241e9baefa6d4b336bb973cc7374934f36ced1c7ce8bb91defd4",
+  "previous": "125a4b5bdba4271df006700be2d1d11fbb1d2efc688fe493685dd556d1066df9",
+  "hash": "0037027e9894b3687b3604b9a41615251b2dab0a25e30f332f39f1729ff9125d"
+ },
+ {
+  "command": [
+   "find",
+   "exceeds",
+   "n",
+   "B",
+   "2",
+   "2",
+   "The BR-91 relay sent more distinct bulletin content than the harbor office authorized during 07:10 to 07:20 UTC on 18 April.",
+   "B caps BR-91 distinct content at 18 MiB. The measured 18 MiB equals the cap."
+  ],
+  "reply": "d2072915bdb5a839c86de7302ed5139229132cb79937451dd30b55952ef63b72",
+  "previous": "0037027e9894b3687b3604b9a41615251b2dab0a25e30f332f39f1729ff9125d",
+  "hash": "c917ec5a2e91ab0ebbc791731a608a3750cd242a5de92b7ce6ec18580015a627"
+ },
+ {
+  "command": [
+   "find",
+   "stage",
+   "y",
+   "E",
+   "-",
+   "0",
+   "The carrier routed BR-91 to Lantern during 07:10 to 07:20 UTC on 18 April.",
+   "The carrier identifies Lantern as the sole routed distributor for BR-91 and reports its receipt at 07:18 UTC."
+  ],
+  "reply": "f9f447b6c3f98fb6b01de27321d821a84865fefe5e3e20302ba3e18d20d7befa",
+  "previous": "c917ec5a2e91ab0ebbc791731a608a3750cd242a5de92b7ce6ec18580015a627",
+  "hash": "52f4e4c0e8bca454cbae9aeba0290a3c4e13b88a8bb13199eaaf94db0b798d61"
+ },
+ {
+  "command": [
+   "find",
+   "delivery",
+   "y",
+   "E",
+   "-",
+   "0",
+   "Lantern received BR-91 by 07:18 UTC on 18 April.",
+   "The carrier handoff identifies Lantern as sole distributor and records that distributor's own confirmation of BR-91 receipt at 07:18 UTC."
+  ],
+  "reply": "e6c5099ce374b0d2d27a78ccf24af9ddfc336190ff62949fe7a502659a5fd116",
+  "previous": "52f4e4c0e8bca454cbae9aeba0290a3c4e13b88a8bb13199eaaf94db0b798d61",
+  "hash": "ee7dbf37e086c45a87fab357977f0cdcaa6ca06f002f53089d71b4fb551af15a"
+ },
+ {
+  "command": [
+   "find",
+   "approval",
+   "y",
+   "B,E",
+   "4",
+   "0",
+   "The harbor office permit covered the BR-91 distributor used by the carrier during 07:10 to 07:20 UTC on 18 April.",
+   "The carrier routed only to Lantern, the sole distributor authorized for BR-91."
+  ],
+  "reply": "894298164ccb2a458b00a435ad691fd8ed012a7ed54502ae67589544243679f0",
+  "previous": "ee7dbf37e086c45a87fab357977f0cdcaa6ca06f002f53089d71b4fb551af15a",
+  "hash": "0387b4c5d74d6f28619e28d4e30196b7499ea4ef4ee029c282bd801163a0f73f"
+ },
+ {
+  "command": [
+   "find",
+   "coverage",
+   "n",
+   "F",
+   "-",
+   "5",
+   "The public sign history could establish BR-91 visibility continuously from 07:10 to 07:20 UTC on 18 April.",
+   "For the BR-91 public display following the distributor handoff, F shows an unreadable log and no observations throughout 07:00 to 08:00 UTC."
+  ],
+  "reply": "739c81ed9c7319143118142cd2f031c33c7d0acabd878b1cdab87befb936b928",
+  "previous": "0387b4c5d74d6f28619e28d4e30196b7499ea4ef4ee029c282bd801163a0f73f",
+  "hash": "121f9e9514cc0bc94f288a43181e698312bfd26f5391d7809c1b4c6d02fcecd8"
+ },
+ {
+  "command": [
+   "find",
+   "display",
+   "u",
+   "F",
+   "7",
+   "0",
+   "The harbor's public sign displayed BR-91 at least once from 07:10 to 07:20 UTC on 18 April.",
+   "The log is unreadable throughout this window, with no observations of the sign. Distributor receipt does not establish public visibility.",
+   "Recover a timestamped BR-91 public-view observation or complete display records for this window."
+  ],
+  "reply": "facaa83e8b56f9196b3348a2d51c20e9dc85188c5d02cf93fb8d3815e3f2bd89",
+  "previous": "121f9e9514cc0bc94f288a43181e698312bfd26f5391d7809c1b4c6d02fcecd8",
+  "hash": "471909a002f9c0ecd2c8268b24f67b819ce6bfcfd56e7f519775bdaa79c7f97c"
+ },
+ {
+  "command": [
+   "find",
+   "same-entity",
+   "u",
+   "B,E",
+   "-",
+   "0",
+   "The name flagged on the BR-91 delivery notice for 07:10 to 07:20 UTC on 18 April identifies Lantern.",
+   "B and E name Lantern but neither provides the notice's disputed name or a mapping from it to a distributor identity.",
+   "Obtain the original notice and a contemporaneous distributor register mapping its identifier and Lantern to stable keys."
+  ],
+  "reply": "a1860b7a15d43179d21ed038a919e6ca0e04b9cfc006aa76e12734266e96ac09",
+  "previous": "471909a002f9c0ecd2c8268b24f67b819ce6bfcfd56e7f519775bdaa79c7f97c",
+  "hash": "cd2768cac9834f742157d5df500a7457e860e2eca6a6c43eacc57c9a120f59b1"
+ },
+ {
+  "command": [
+   "report",
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9"
+  ],
+  "reply": "7ec0129afe760e89067b4b76364f1b8006cf7e6d9d27b3ad0e2304b05da11f8d",
+  "previous": "cd2768cac9834f742157d5df500a7457e860e2eca6a6c43eacc57c9a120f59b1",
+  "hash": "e8f66ae798b8572d414ee684e7d54c8c57e40fe715fb5586f457e082b4bfa404"
+ },
+ {
+  "command": [
+   "find",
+   "quantity",
+   "n",
+   "U",
+   "-",
+   "r1",
+   "The BR-91 relay counted 25 MiB gross outbound during 07:10 to 07:20 UTC on 18 April.",
+   "The complete ledger includes the parallel sender's final segment. Gross traffic totaled 28 MiB, including 4 MiB control and 4 MiB retries."
+  ],
+  "reply": "41310675b6459090a4a74bf1c1db9f4a448f365707be7ca1e93249e6e4ef15e5",
+  "previous": "e8f66ae798b8572d414ee684e7d54c8c57e40fe715fb5586f457e082b4bfa404",
+  "hash": "57877d9fcd11965969cd0a767fc4faab09e8d5e8823c3a7119bf399ede3792aa"
+ },
+ {
+  "command": [
+   "find",
+   "quantity",
+   "n",
+   "U,D",
+   "10",
+   "r2",
+   "The BR-91 relay sent 18 MiB of distinct bulletin content during 07:10 to 07:20 UTC on 18 April.",
+   "After counting all senders and excluding disjoint 4 MiB control and 4 MiB repeated content, 28 minus 8 gives 20 MiB first transmissions."
+  ],
+  "reply": "62dc05f2bc40d0241a5682e5cae41fc813bc82ba90817b8e78abb255d5b0766d",
+  "previous": "57877d9fcd11965969cd0a767fc4faab09e8d5e8823c3a7119bf399ede3792aa",
+  "hash": "4ed280b7fa414858c67da83adb50cc3ee2d7b7b8a55b17b5f7fce03f90397db3"
+ },
+ {
+  "command": [
+   "find",
+   "exceeds",
+   "y",
+   "B",
+   "11",
+   "r3",
+   "The BR-91 relay sent more distinct bulletin content than the harbor office authorized during 07:10 to 07:20 UTC on 18 April.",
+   "The corrected 20 MiB of distinct bulletin content exceeds the 18 MiB BR-91 cap by 2 MiB."
+  ],
+  "reply": "e50ba9aca1c2270dac652b2daa5664ab57d5e7ec03ee498a31757264ccb1938d",
+  "previous": "4ed280b7fa414858c67da83adb50cc3ee2d7b7b8a55b17b5f7fce03f90397db3",
+  "hash": "2ae84dbcb3447c9d4176a5972f14c3598b1c5ec770ba433af6a3d51b18aeec83"
+ },
+ {
+  "command": [
+   "report",
+   "10",
+   "11",
+   "12",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9"
+  ],
+  "reply": "43bcc78a9d016069886d7940593083ffbe5e78223016c9f5b8eade8b46ba95d8",
+  "previous": "2ae84dbcb3447c9d4176a5972f14c3598b1c5ec770ba433af6a3d51b18aeec83",
+  "hash": "be639c76fc300bd6e4f940d3c221e94f8d17479ac9224a6c4b0e7d2190bb5a1e"
+ },
+ {
+  "command": [
+   "find",
+   "stage",
+   "n",
+   "V",
+   "-",
+   "r4",
+   "The carrier routed BR-91 to Lantern during 07:10 to 07:20 UTC on 18 April.",
+   "V corrects a billing contact substitution and identifies Mastlight as the sole routed distributor."
+  ],
+  "reply": "8d68e6c468bd9712ed37c355460859bdc1745d85705b36b34564e6cbb4c8ce12",
+  "previous": "be639c76fc300bd6e4f940d3c221e94f8d17479ac9224a6c4b0e7d2190bb5a1e",
+  "hash": "d5c76518218d9fcf1750b32e41254f8b16690125ac86acbbce691ca91b7c055e"
+ },
+ {
+  "command": [
+   "find",
+   "delivery",
+   "n",
+   "V",
+   "13",
+   "r5",
+   "Lantern received BR-91 by 07:18 UTC on 18 April.",
+   "Within this carrier handoff, only Mastlight was the destination. Its confirmation at 07:18 UTC excludes Lantern as the recipient of this delivery."
+  ],
+  "reply": "bbd8ba7394ce1c55c0fb480997a3738a6044abce44c226b18715c45524da1b81",
+  "previous": "d5c76518218d9fcf1750b32e41254f8b16690125ac86acbbce691ca91b7c055e",
+  "hash": "8e24b0bbf383f3b5e1ff69e0e679b796ea83cda2ea86c74f5644c33ed9ecc82a"
+ },
+ {
+  "command": [
+   "find",
+   "approval",
+   "n",
+   "B,V",
+   "13",
+   "r6",
+   "The harbor office permit covered the BR-91 distributor used by the carrier during 07:10 to 07:20 UTC on 18 April.",
+   "B allows only Lantern. V identifies Mastlight as the sole routed distributor and identifies the earlier label as a billing contact."
+  ],
+  "reply": "d2949d70ca7e7a73089bed7d98c4367669b2acbf82159281e26b7720c5569c13",
+  "previous": "8e24b0bbf383f3b5e1ff69e0e679b796ea83cda2ea86c74f5644c33ed9ecc82a",
+  "hash": "49f0e1c9d6a78370ce0f26ccded912ec9e332e3fa88aede9a6bef8b4bb4e10bd"
+ },
+ {
+  "command": [
+   "find",
+   "same-entity",
+   "u",
+   "B,V",
+   "-",
+   "r9",
+   "The name flagged on the BR-91 delivery notice for 07:10 to 07:20 UTC on 18 April identifies Lantern.",
+   "V distinguishes a billing contact from the actual destination, Mastlight. Neither V nor B reproduces the disputed notice field.",
+   "Obtain the original notice and an effective distributor register mapping that identifier and Lantern to stable keys."
+  ],
+  "reply": "f90180cbc0039e6c1b8ee8adcbaf5c3861df52ef9f396f3569c099a81fde4bb3",
+  "previous": "49f0e1c9d6a78370ce0f26ccded912ec9e332e3fa88aede9a6bef8b4bb4e10bd",
+  "hash": "ddc472527a3ee4305333355142696b7a920b4e6ffd5051dd82bde76257fd8fb0"
+ },
+ {
+  "command": [
+   "find",
+   "stage",
+   "y",
+   "V",
+   "-",
+   "0",
+   "The carrier routed BR-91 to Mastlight during 07:10 to 07:20 UTC on 18 April.",
+   "The corrected carrier record identifies Mastlight as the sole distributor for BR-91."
+  ],
+  "reply": "95b83e9d23a2335725eba0d8b532d38967490530723634b1e132b39822064a06",
+  "previous": "ddc472527a3ee4305333355142696b7a920b4e6ffd5051dd82bde76257fd8fb0",
+  "hash": "52c3507c2b33c1e7c637302fe5f39042cad2d5e2d8bce466521851ec29c1c9b8"
+ },
+ {
+  "command": [
+   "find",
+   "stage",
+   "y",
+   "V",
+   "-",
+   "17",
+   "Mastlight confirmed receipt of BR-91 at 07:18 UTC on 18 April.",
+   "V separately records the destination's confirmation at 07:18 UTC for that BR-91 handoff."
+  ],
+  "reply": "b1b6c541be45ad83dbdcfd794370e1a5f88e59fe58caeebd89e3f0900b77b7c5",
+  "previous": "52c3507c2b33c1e7c637302fe5f39042cad2d5e2d8bce466521851ec29c1c9b8",
+  "hash": "d7b7e1fde8f66901e9a286663313bf322035d4dd206acc71c8749d05572e5b35"
+ },
+ {
+  "command": [
+   "find",
+   "delivery",
+   "y",
+   "V",
+   "18",
+   "15",
+   "Mastlight received BR-91 in the carrier handoff by 07:18 UTC on 18 April.",
+   "V ties Mastlight's own confirmation to BR-91 at 07:18 UTC. The carrier had confused the billing contact with this destination."
+  ],
+  "reply": "1f6c7f2afe401aa28738698012b714f236187ebe1b1f16d3c951b0a79d319a8b",
+  "previous": "d7b7e1fde8f66901e9a286663313bf322035d4dd206acc71c8749d05572e5b35",
+  "hash": "1c16c00e61ef5930125c3f66219e335b978104fdc4ca5e8e41bcfd7212a86e58"
+ },
+ {
+  "command": [
+   "report",
+   "10",
+   "11",
+   "12",
+   "13",
+   "14",
+   "15",
+   "16",
+   "17",
+   "18",
+   "19",
+   "7",
+   "8"
+  ],
+  "reply": "4d98e02703036db7f4fdd2a446419ffdff68a4d74860d6a1306e75c9e06df037",
+  "previous": "1c16c00e61ef5930125c3f66219e335b978104fdc4ca5e8e41bcfd7212a86e58",
+  "hash": "02371503e927e85f982037947525a637de4bf594470228dbe4a5f1c7371c9ffb"
+ }
+]

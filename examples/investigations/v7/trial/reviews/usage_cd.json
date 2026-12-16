@@ -1,0 +1,50 @@
+[
+  {
+    "agent": "C",
+    "packet": "N02",
+    "step": 7,
+    "reason": "Q2 asks for a process executing on a host. E3 records a page render and transaction in a reader journal without identifying the executing process."
+  },
+  {
+    "agent": "C",
+    "packet": "N02",
+    "step": 12,
+    "reason": "Q6 tests request handling. E4 records J-61 being handled, while file release is a later stage with no separate release request identified."
+  },
+  {
+    "agent": "C",
+    "packet": "N02",
+    "step": 14,
+    "reason": "Q594 tests exclusion of request handling. E4 establishes handling of J-61. The missing release history concerns a later stage."
+  },
+  {
+    "agent": "D",
+    "packet": "N02",
+    "step": 4,
+    "reason": "Only the vault read binds T-910 to K-42. The register lacks T-910 and the independent render lacks K-42, so the required independent transaction and session match is missing."
+  },
+  {
+    "agent": "D",
+    "packet": "N02",
+    "step": 5,
+    "reason": "Only the queue binds J-61 to K-42. The register gives session times and terminal, with no independent J-61 transaction match as required for session-action."
+  },
+  {
+    "agent": "D",
+    "packet": "N02",
+    "step": 10,
+    "reason": "Q6 tests request handling, which E4 records for J-61. The unresolved release stage is not a separate identified request."
+  },
+  {
+    "agent": "D",
+    "packet": "N08",
+    "step": 1,
+    "reason": "TJ-23 names East Dome and J90. The projection desk owns the manifest, but E2 and E3 do not identify it as the sending endpoint required by Q3."
+  },
+  {
+    "agent": "D",
+    "packet": "N08",
+    "step": 2,
+    "reason": "Q10 retains both endpoints from step 1. ED-409 confirms J90 at East Dome without establishing the projection desk as sender."
+  }
+]

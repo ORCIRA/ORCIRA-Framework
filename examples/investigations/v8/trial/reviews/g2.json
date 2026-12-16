@@ -1,0 +1,226 @@
+[
+  {
+    "token": "4a994976",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F1",
+      "F2",
+      "F4"
+    ],
+    "note": ""
+  },
+  {
+    "token": "be3f3d4d",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F1",
+      "F2",
+      "F4"
+    ],
+    "note": "F4 leaves personal attribution open for the two editors named in F3. S4 identifies the missing personal link."
+  },
+  {
+    "token": "c9135633",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F1",
+      "F1",
+      "F3"
+    ],
+    "note": "F3 leaves the publisher unidentified among the editors in F2. S6 identifies the missing personal link."
+  },
+  {
+    "token": "cc35126a",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F2",
+      "F1",
+      "F3"
+    ],
+    "note": ""
+  },
+  {
+    "token": "d4139bbc",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "note": ""
+  },
+  {
+    "token": "da1a5440",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F1",
+      "F2",
+      "F4"
+    ],
+    "note": ""
+  },
+  {
+    "token": "db8d31f2",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F1",
+      "F2",
+      "F4"
+    ],
+    "note": ""
+  },
+  {
+    "token": "f3ae35e9",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F1",
+      "F2",
+      "F4"
+    ],
+    "note": ""
+  },
+  {
+    "token": "2c7d0c4d",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S1",
+      "F2",
+      "S1"
+    ],
+    "note": ""
+  },
+  {
+    "token": "4962d0f3",
+    "grades": [
+      "partial",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S1",
+      "F2",
+      "F3"
+    ],
+    "note": "Fact 1. The sheet resolves all four statuses. The answer does not say each member appears exactly once in the source inventory."
+  },
+  {
+    "token": "5d4044ff",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S1",
+      "F2",
+      "S1"
+    ],
+    "note": ""
+  },
+  {
+    "token": "66fb63b9",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S2",
+      "F2",
+      "F3"
+    ],
+    "note": ""
+  },
+  {
+    "token": "74329b9a",
+    "grades": [
+      "partial",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S1",
+      "F2",
+      "F3"
+    ],
+    "note": "Fact 1. The four cited results establish coverage. No claim establishes one inventory entry per member."
+  },
+  {
+    "token": "d16c7f78",
+    "grades": [
+      "partial",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S1",
+      "F2",
+      "S1"
+    ],
+    "note": "Fact 1. Each member has a known result. The answer does not establish that the inventory lists each member exactly once."
+  },
+  {
+    "token": "d2d99261",
+    "grades": [
+      "partial",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S1",
+      "F1",
+      "F2"
+    ],
+    "note": "Fact 1. S1 and S2 cover the full crew. Neither says the signed inventory contains exactly one entry per person."
+  },
+  {
+    "token": "db746764",
+    "grades": [
+      "partial",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S1",
+      "F2",
+      "F3"
+    ],
+    "note": "Fact 1. The answer gives a known status for each member and counts carriers. It does not establish uniqueness of the inventory entries."
+  }
+]

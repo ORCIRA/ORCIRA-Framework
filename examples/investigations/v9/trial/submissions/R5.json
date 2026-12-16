@@ -1,0 +1,159 @@
+{
+  "id": "T1",
+  "steps": [
+    {
+      "q": "Q5",
+      "a": "no",
+      "from": 0,
+      "deps": [],
+      "claim": "The transport archive records M17 delivery to Bay on 11 December, 09:00–10:00 UTC.",
+      "refs": [
+        "E1"
+      ],
+      "why": "The searchable archive has no match. Dropped events at 09:10 prevent excluding delivery."
+    },
+    {
+      "q": "Q12",
+      "a": "yes",
+      "from": 1,
+      "deps": [],
+      "claim": "An independent source records the same M17 delivery to Bay in that hour.",
+      "refs": [
+        "E1",
+        "E2"
+      ],
+      "why": "The separate mailbox journal records deposit at 09:10."
+    },
+    {
+      "q": "Q147",
+      "a": "yes",
+      "from": 2,
+      "deps": [],
+      "claim": "The 09:10 journal record is reliable evidence of final M17 deposit in Bay.",
+      "refs": [
+        "E1",
+        "E2"
+      ],
+      "why": "The journal is signed and its schema confirms final deposit. The transport gap overlaps the deposit."
+    },
+    {
+      "q": "Q5",
+      "a": "yes",
+      "from": 0,
+      "deps": [],
+      "claim": "The mailbox journal records M17 delivered to Bay on 11 December, 09:00–10:00 UTC.",
+      "refs": [
+        "E2"
+      ],
+      "why": "The signed journal contains the 09:10 deposit row."
+    },
+    {
+      "q": "part",
+      "a": "yes",
+      "from": 4,
+      "deps": [
+        3
+      ],
+      "claim": "Bay’s delivered M17 r3 included A8.",
+      "refs": [
+        "E2"
+      ],
+      "why": "The delivered copy and complete r3 part list agree on A8."
+    },
+    {
+      "q": "bytes",
+      "a": "yes",
+      "from": 5,
+      "deps": [],
+      "claim": "A8 and C9’s X4 have identical bytes.",
+      "refs": [
+        "E2",
+        "E3"
+      ],
+      "why": "Independent acquisition receipts match every byte."
+    },
+    {
+      "q": "relation",
+      "a": "no",
+      "from": 4,
+      "deps": [
+        5,
+        6
+      ],
+      "claim": "The 09:10 M17 delivery created file instance X4 on C9.",
+      "refs": [
+        "E2",
+        "E3"
+      ],
+      "why": "Device history uniquely identifies X4 as created at 07:00 and unchanged through 10:00. Equal bytes do not establish origin."
+    },
+    {
+      "q": "use",
+      "a": "unknown",
+      "from": 6,
+      "deps": [],
+      "claim": "P40 opened X4 on C9 during 09:05–09:45 UTC on 11 December.",
+      "refs": [
+        "E3",
+        "E4"
+      ],
+      "why": "The 09:17 in-client preview identifies A8 only. No detached file-use records cover this interval.",
+      "gap": "No process-specific open record or complete trace excluding an open.",
+      "reopen": "A verified C9 record of P40 opening X4, or complete operation coverage for the interval that excludes it."
+    }
+  ],
+  "answers": [
+    {
+      "a": "yes",
+      "via": [
+        3,
+        4,
+        5
+      ],
+      "refs": [
+        "E1",
+        "E2"
+      ],
+      "gap": "Neither Q12 nor Q147 leads directly to part. The journal is scoped separately at Q5 to reach part."
+    },
+    {
+      "a": "yes",
+      "via": [],
+      "refs": [
+        "E5"
+      ],
+      "gap": "No direct test for intrinsic attachment capability. Two independent analyses satisfy H2 and rule out benign conversion. The behavior question requires observed system behavior and follows confirmed file use."
+    },
+    {
+      "a": "no",
+      "via": [
+        6,
+        7
+      ],
+      "refs": [
+        "E2",
+        "E3"
+      ],
+      "gap": "No direct arrow from part or bytes to relation. The delivery record at Q5 supports the relationship inquiry."
+    },
+    {
+      "a": "yes",
+      "via": [],
+      "refs": [
+        "E4"
+      ],
+      "gap": "No direct test for an in-client presentation. The record shows A8’s first page visible on C9 at 09:17 without identifying a local file or process."
+    },
+    {
+      "a": "unknown",
+      "via": [
+        8
+      ],
+      "refs": [
+        "E3",
+        "E4"
+      ],
+      "gap": "The preview does not identify P40 or X4, and detached file-use records are missing for 09:05–09:45."
+    }
+  ]
+}

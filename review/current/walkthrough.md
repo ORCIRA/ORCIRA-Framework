@@ -1,9 +1,9 @@
 # First-hour technical review
 
-Review the current public dataset at source **5afe3b4bfcfa964e4a1584ccc34b168fe3e6a563**, graph **0.20261016a**, dataset **urn:tensor:dataset:sha256:b70e55f518abdbbe922dd51c9cf5e198780aedf5f6a0ab07a665aa897c719a10**.
+Review the current public dataset at source **0946d64eb678717a885fca7917728404a9307220**, graph **0.20261016a**, dataset **urn:tensor:dataset:sha256:b538f59bbd7ee14003735912ef1ee41a27e1ff59c24e72513e030b52d84f08db**.
 
 1. Follow the package README’s standalone Core checks or full-history reproduction. Historical Python checks require a verified full clone. Read the charter and logical contract in `proposals/founding-core-v0.1.0/`, then the binding and coverage notes in `core/v0.1.0-draft.1/`.
-2. Open the website's five-minute introduction and follow the SOC sign-in case into the graph and Lab. Check how human and agent assessments, vendor evidence mappings and company policy remain distinct. Repeat with workload/cloud/network and attachment/host/tool cases.
+2. Open the website's five-minute introduction and follow the SOC sign-in case into the graph and Lab. Check how human and agent assessments, Vendor mappings and Business responses remain distinct. Repeat with workload/cloud/network and attachment/host/tool cases.
 3. Use `dataset.json` to identify the exact current graph, criteria, event profiles and example records. Challenge yes, no and unknown criteria; multiple routes per answer; independently bound cross-domain leads; and retained parallel findings.
 4. Inspect `drafts/core/reviews/2026-10-16-contextual-routing/` for all 602 shared-destination dispositions and the current answer/context repair. The 13 October AI review pins the archived baseline, not this repair. Neither is institutional approval. Follow `parallel-followup` through both branches and the later identity context; confirm negative, unknown and historical answers remain separate.
 5. Export and reimport a reference case. Independently implement an exchange direction where possible; disclose shared code, omissions, unsupported meaning and losses. CASE/UCO reuse and loss analysis remain open review questions.
@@ -13,9 +13,17 @@ The reference cases use fictional observations. No graph position, route, valida
 
 ## Reuse exercise
 
-Open `cloud-review`. Use the dataset to resolve Q4 and the two layer files. Compare question text and answer criteria. Q4 records the resource change. Q9001 records whether the export documents its origin and gaps. Q9002 stays open because the reviewer lacks a resource classification. A documented gap still counts as a gap.
+Compare the five v3 bundles with the single Core definition in `examples/investigations/v3/`. Check the same identity-to-mailbox selection in the sign-in and parallel investigations. Compare the shared approval check across all five, including the cloud case that found a match. Verify the different evidence and answers.
+
+Start with the v3 `cloud-review` bundle alone. Check the change, log coverage and resource classification. Add Vendor and Business independently and verify that the Core answers stay the same. For the separate v1 comparison, use the dataset to resolve Q4 and the two layer files. Compare question text and answer criteria. Q4 records the resource change. Q9001 records whether the export documents its origin and gaps. Q9002 stays open because the reviewer lacks a resource classification. A documented gap still counts as a gap.
 
 Keep a copy of the original record. In separate trials change one policy version, one vendor mapping, then one public predicate. Record which source digest and version changed and whether a second reviewer can reconstruct the earlier assessment. A changed definition requires new pins. Retain old evidence and decisions. Report a discrepancy if a policy change silently alters the original technical finding.
+
+## Replay the organization’s response
+
+Use the v3 records with the response interpreter described in `examples/investigations/v2/README.md`. At the sign-in approval check, find the three tasks proposed by a negative finding. Identify the separate trigger for the CISO call. Change only the Vendor mapping and compare action keys. Change only the Business playbook and verify that the record and selected transitions remain identical. No proposal grants authority or establishes execution.
+
+In the cloud case, check the shared Q4 rule against a second definition with different identifiers. Reject a merely related predicate. Compare unknown with a negative answer and test the deadline. In the attachment case, identify which proposal needs review after new evidence and which decisions still require reconciliation for a current handoff. In the parallel case ensure that a context fact cannot leak to a different subject.
 
 ## Optional team comparison
 

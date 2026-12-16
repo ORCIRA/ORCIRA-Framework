@@ -1,0 +1,13 @@
+Investigate this synthetic defensive alert with ORCIRA Core only. Stay inside your assigned folder, no network or other agents. Only factual conclusions about observed events. Use the local CLI python3 -B desk.py (or a shell function calling it). All work goes through the CLI. No other report.
+
+1. Read alert.txt. Before seeing the graph or any exhibit names, record your own initial investigative questions, one quoted argument each. Submit once.
+  plan "question" "question" ...
+2. After planning, search index.tsv for Core test IDs and criteria.json for usage. For each new record you want, first name a specific question. One source at a time. Requests do not themselves assert findings. You may inspect additional sources before recording findings.
+  ask QID B "question to test"
+3. Record assessments using
+  find QID y|n|u REFS USES FROM "affirmative proposition" "brief observable basis" ["what would resolve the uncertainty"]
+REFS = comma-separated current exhibit letters or - . USES = comma-separated earlier visit numbers you logically rely on or - . Cite all needed evidence directly or through USES. No support from an alert alone. Unknown requires a final separate reopening argument. Supply a precise subject, time and quantity where material. Keep the same proposition on a revisit. Write affirmative claims, e.g. for a No, state the proposition you refute. Do not include private reasoning.
+FROM = 0 for a separate entry, an earlier live visit number for a navigation lead, or r followed by the visit number when reassessing the same proposition under the same question (e.g. r2). A navigation lead does not count as a dependency. The desk suggests actual eligible next tests with scope rules. Follow meaningful connections, never force a match. Independent starts are allowed. If a needed test is missing, use GAP for QID. 'status' shows active evidence, history and stale findings.
+4. Once initial work is complete, submit a report with space-separated visit numbers. After each of two subsequent corrections, recheck impacted answers and submit an updated full report using the same command. Keep unaffected findings. Withdrawn records cannot support a current finding. The desk automatically flags dependencies for recheck. An alert to recheck never tells you the new answer.
+  report 1 2 3
+Stop once the third report is sealed. Do not write extra files or contact anyone.

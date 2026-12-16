@@ -1,0 +1,56 @@
+1	y	Q256	y	Replica digest matches and O648 bounds confirmed
+2	y	Q7	y	F3542 inventoried on elm3542 at 09:14
+3	y	Q2	n	PID 1314 reservation cancelled before dispatch
+4	y	Q299	u	Distinct sessions but recipient count truncated
+5	y	Q348	u	X505 submission versus monitoring unresolved
+6	n	Q256	y	Owner alone signed and adjacent operation excluded
+7	n	Q305	y	P247 consumed indexed page from cache247
+8	y	Q159	n	F1149 closed after 29 of 32 segments
+9	y	Q5	y	east3381 recorded N3381 at 09:33
+10	y	Q1	y	G81 added P62 to Finance at 09:12
+11	y	Q4	n	Complete journal lacks proposed refresh W3290
+12	y	Q5	n	Destination journal contains no N4004 delivery
+13	y	Q434	y	Dedicated policy engine identity distinguishes caller
+14	y	Q161	n	L349 accepted M885 on first attempt
+15	y	Q425	y	Broker instance key differs from identity service
+16	y	Q6	n	R91 cancelled before handler entry
+17	u	-	-	Shared App707 alias and independently numbered requests
+18	y	Q289	y	Distinct writers P361 and P369 confirmed
+19	y	Q377	y	Unique TR414 links sign-in and relay
+20	n	Q241	y	hub691 also acknowledged under distinct certificate
+21	y	Q345	y	Unique handler span ties P34 to R1820
+22	u	Q516	u	Later maximum cannot establish median change
+23	n	Q512	u	One parent and later stream timings missing
+24	y	Q379	u	E1842 initiator field unreadable
+25	y	-	-	GI2407 extract omits distinguishing boot prefixes
+26	y	Q2	n	P12 launch failed before execution
+27	n	Q268	n	P534 loaded another component beyond reported lifetime
+28	u	Q268	y	Boot B751 confirmed and B759 excluded
+29	u	Q509	y	Pool 19 median rose from 14 to 37 ms
+30	u	Q474	n	Pool 27 startup median remained 630 ms
+31	y	Q346	n	J512 digest conflicts for same immutable revision
+32	u	order	y	Latest issuance 09:17:25 precedes earliest admission 09:17:28
+33	u	-	-	Two directories share elm-19 without realm binding
+34	u	Q471	y	Six endpoints showed higher median response time
+35	y	Q253	y	Ledger isolates U626 and excludes U632
+36	y	Q7	u	Temporary volume absent from both snapshots
+37	y	Q299	n	B490 receipt contradicts B488-only scope
+38	u	-	-	Missing site codes leave C591 ambiguous
+39	y	Q7	u	Both inventories omit relevant volume
+40	y	Q493	u	Later histogram lacks handshake duration scale
+41	y	Q1	u	Directory archive skips expected renewal interval
+42	y	controller	u	Two operators with uncertain handoff timing
+43	y	Q430	n	Exclusive browser registration excludes queue worker
+44	y	custody	n	Mara retained X40 after cancellation
+45	y	order	y	Latest connection 09:29:24 precedes earliest registration 09:29:25
+46	y	Q356	y	Unique dispatch receipt matches independent transfer journal
+47	y	-	-	Shared pool and J585 lack tenant binding
+48	y	Q379	y	Single-use approval links X574 to E1710
+49	y	Q223	y	Signed delegation tied to O1039 and session
+50	y	Q346	y	F1358 digest uniquely matches build 278 member
+51	y	Q346	n	A380 handle resolved to another inode
+52	y	Q255	y	Independent receipts identify worker507 alongside worker499
+53	y	Q439	u	Shared runtime and missing owning process
+54	y	Q454	n	Route average remained 28 ms
+55	n	Q256	u	Confirmation stops before proposed 09:37 completion
+56	n	Q506	y	One session and lower median connection time

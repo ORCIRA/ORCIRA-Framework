@@ -1,0 +1,145 @@
+{
+  "id": "T3",
+  "steps": [
+    {
+      "q": "Q3",
+      "a": "unknown",
+      "from": 0,
+      "deps": [],
+      "claim": "A record identifies the communication delivering V8 B to R6 at 11:02 UTC on 9 December.",
+      "refs": [
+        "E1"
+      ],
+      "why": "The signed receipt names R6 and the revision only on the receiving side.",
+      "gap": "No sending endpoint or communication identifier is supplied.",
+      "reopen": "A matching transfer record identifies both endpoints and the communication."
+    },
+    {
+      "q": "delivery",
+      "a": "yes",
+      "from": 1,
+      "deps": [],
+      "claim": "R6 received all of V8 revision B at 11:02 UTC on 9 December.",
+      "refs": [
+        "E1"
+      ],
+      "why": "The signed destination receipt records the complete object for that revision."
+    },
+    {
+      "q": "Q7",
+      "a": "yes",
+      "from": 0,
+      "deps": [],
+      "claim": "A record places V8 B on R6 at 11:02 UTC on 9 December.",
+      "refs": [
+        "E1"
+      ],
+      "why": "The station storage receipt identifies the stored revision."
+    },
+    {
+      "q": "Q86",
+      "a": "yes",
+      "from": 3,
+      "deps": [],
+      "claim": "The storage record supports the presence of V8 B on R6 at 11:02 UTC.",
+      "refs": [
+        "E1"
+      ],
+      "why": "The signed receipt identifies the station, timestamp, version and completed storage."
+    },
+    {
+      "q": "use",
+      "a": "yes",
+      "from": 4,
+      "deps": [],
+      "claim": "The page display service presented V8 B page 3 on R6 before 11:06 UTC.",
+      "refs": [
+        "E1",
+        "E2"
+      ],
+      "why": "The signed display report and local presentation trace agree on page 3. Stable page and display IDs identify the second record as a copy."
+    },
+    {
+      "q": "coverage",
+      "a": "no",
+      "from": 5,
+      "deps": [],
+      "claim": "Per-page review records cover Priya's reading of V8 B on R6 from receipt through noon.",
+      "refs": [
+        "E3"
+      ],
+      "why": "No per-page records survived from 11:06 through noon."
+    },
+    {
+      "q": "member",
+      "a": "unknown",
+      "from": 0,
+      "deps": [],
+      "claim": "Priya personally read page 3 of the 28-page V8 B manifest by noon on 9 December.",
+      "refs": [
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "why": "The display is confirmed. The statement and review record confirm only pages 1, 2, 4 and 5.",
+      "gap": "Page 3 lacks personal confirmation and later records are missing.",
+      "reopen": "Attributable evidence establishes her review of page 3 or an exhaustive account excludes it through noon."
+    }
+  ],
+  "answers": [
+    {
+      "a": "yes",
+      "via": [
+        2
+      ],
+      "refs": [
+        "E1"
+      ],
+      "gap": ""
+    },
+    {
+      "a": "yes",
+      "via": [
+        3,
+        4,
+        5
+      ],
+      "refs": [
+        "E1",
+        "E2"
+      ],
+      "gap": "No direct link from delivery to use. The file-presence entry leads to the display operation."
+    },
+    {
+      "a": "yes",
+      "via": [],
+      "refs": [
+        "E1",
+        "E3"
+      ],
+      "gap": "No direct lower-bound test for distinct pages personally read. Pages 1, 2, 4 and 5 meet four, counting page 4 once. The distinct question tests exact event counts."
+    },
+    {
+      "a": "unknown",
+      "via": [],
+      "refs": [
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "gap": "No direct lower-bound test for distinct pages personally read. Four are confirmed. Display of page 3 and a reread of page 4 add no confirmed fifth page. The 11:06 to noon gap prevents exclusion."
+    },
+    {
+      "a": "unknown",
+      "via": [
+        7
+      ],
+      "refs": [
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "gap": "The page-level member test is a separate entry. No link from display establishes personal reading, and no evidence resolves page 3 through noon."
+    }
+  ]
+}

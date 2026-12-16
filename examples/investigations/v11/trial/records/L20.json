@@ -1,0 +1,321 @@
+[
+ {
+  "command": [
+   "plan",
+   "How many positive TraceCut installation records are present in the Mill Bay inventory at 16:00 UTC on 23 March?",
+   "Did anyone launch TraceCut on any Mill Bay terminal between 14:00 and 16:00 UTC on 23 March, and how complete is the execution history?",
+   "Which physical terminals do the 16:00 positive records identify after accounting for rebuilds and duplicate identifiers?",
+   "What allowance and counting rules apply to Mill Bay at 16:00, and do the distinct physical terminals exceed that allowance?",
+   "Which terminal was assigned to the stencil desk as of 16:00, and does it match one of the TraceCut records?"
+  ],
+  "reply": "c7ed96ea4b29ee3f4791a0c641acf83afe006090956b26a028e739a06bac5f0d",
+  "previous": "f2dce6238c722f09d0d4c82e2c303a19e9aae12f606ab56111cee4c9f85ecb47",
+  "hash": "24096eb4cd83de66802c54eaaaa803d686d6bfbd16b4092107dce977b7d369a5"
+ },
+ {
+  "command": [
+   "ask",
+   "entity-count",
+   "C",
+   "Does the complete Mill Bay inventory for 23 March at 16:00 UTC show exactly five distinct positive TraceCut installation records by row ID?"
+  ],
+  "reply": "ba702404f59e728320bbe3458e09800390b907941eebc69318393749da6a7fa9",
+  "previous": "24096eb4cd83de66802c54eaaaa803d686d6bfbd16b4092107dce977b7d369a5",
+  "hash": "96636631dfcca06edc1ee07ef86caf636a2a484ceb4dfe8296344a91921d7c4b"
+ },
+ {
+  "command": [
+   "find",
+   "entity-count",
+   "y",
+   "C",
+   "-",
+   "0",
+   "The Mill Bay inventory at 16:00 UTC on 23 March contains exactly five positive TraceCut installation records.",
+   "The complete inventory contains one positive record per reporting registration Q7, Q9, Q10, Q11 and Q13."
+  ],
+  "reply": "9bdf4bccaf73685e2842946dba5b4236afe1236425ecbf76174b47434cc12047",
+  "previous": "96636631dfcca06edc1ee07ef86caf636a2a484ceb4dfe8296344a91921d7c4b",
+  "hash": "d03f3d113e8ed16e5b739fc9f61f1c1645c98dfe910e8bcb6cc21ddbc4b83438"
+ },
+ {
+  "command": [
+   "ask",
+   "coverage",
+   "F",
+   "Does Mill Bay application history capture process starts for TraceCut across all terminals from 14:00 to 16:00 UTC on 23 March, and is there a launch record?"
+  ],
+  "reply": "cd60e0652a3fe2bc07c393a91563baa3b2a3a9eacb4fa7afcfdd419f67a9fc43",
+  "previous": "d03f3d113e8ed16e5b739fc9f61f1c1645c98dfe910e8bcb6cc21ddbc4b83438",
+  "hash": "8ce2c789845acd9c585ff628965b654c1262f42cffb9070d4188c73b9a587e7c"
+ },
+ {
+  "command": [
+   "find",
+   "coverage",
+   "n",
+   "F",
+   "-",
+   "0",
+   "The Mill Bay application recorder covered TraceCut launches on all shop terminals throughout 14:00 to 16:00 UTC on 23 March.",
+   "The recorder was offline from 14:00 to 16:15 UTC. Mill Bay retained no alternative terminal launch records for the interval."
+  ],
+  "reply": "010765cc4c13bc90e8f87b79d2d03be039a14657023a64f13055b4bce6f1d8c9",
+  "previous": "8ce2c789845acd9c585ff628965b654c1262f42cffb9070d4188c73b9a587e7c",
+  "hash": "2ebbb07073b3ec946c5f288ea128932c4755e14d844fd0ab08a8e66dc07913f0"
+ },
+ {
+  "command": [
+   "find",
+   "reconciled",
+   "u",
+   "C",
+   "2",
+   "2",
+   "Someone launched TraceCut on a Mill Bay terminal between 14:00 and 16:00 UTC on 23 March.",
+   "F documents a recorder outage and no alternative launch records for the whole interval. C records installation status only.",
+   "Recover a verified user launch event on a shop terminal in this interval or a complete audit of launches covering all terminals for both hours."
+  ],
+  "reply": "981ef46e03e97b82f568fcf2b3d9ea50565c2b839b0c660272e992151794d046",
+  "previous": "2ebbb07073b3ec946c5f288ea128932c4755e14d844fd0ab08a8e66dc07913f0",
+  "hash": "6b6c6696d022dbc90d3763a7885e381bd8e45eb29b3cfaf1c094bd91bcc0d480"
+ },
+ {
+  "command": [
+   "ask",
+   "entity-count",
+   "D",
+   "Do registrations Q7, Q9, Q10, Q11 and Q13 map to exactly two distinct physical terminals in the 16:00 UTC Mill Bay inventory on 23 March?"
+  ],
+  "reply": "edc373ceb0fde6c4da23ea92d817b2e578e47f94fd4a02fdc057350f3d330b63",
+  "previous": "6b6c6696d022dbc90d3763a7885e381bd8e45eb29b3cfaf1c094bd91bcc0d480",
+  "hash": "0b3a1d76c7baf6d1d9996b8ff624192f8f9b95b0a2c3935541304844c30f16df"
+ },
+ {
+  "command": [
+   "find",
+   "entity-count",
+   "n",
+   "D",
+   "1",
+   "0",
+   "The positive Mill Bay TraceCut records at 16:00 UTC on 23 March represent exactly two physical terminals.",
+   "D maps the five registrations to three distinct chassis. Q7, Q9 and Q10 belong to Birch, Q11 to Elm and Q13 to Larch."
+  ],
+  "reply": "bbe451366d2781f54a512df003ca584d66ee67c593232ab60e8f7a2dee11a4fa",
+  "previous": "0b3a1d76c7baf6d1d9996b8ff624192f8f9b95b0a2c3935541304844c30f16df",
+  "hash": "d89152532e69aa7641da9bbdc9dd03d12bec5770a876da1bbb0bce73b14658d0"
+ },
+ {
+  "command": [
+   "ask",
+   "exceeds",
+   "B",
+   "What is Mill Bay's licensed allowance for TraceCut at 16:00 UTC on 23 March and does a count of three physical chassis exceed it?"
+  ],
+  "reply": "1d295e18b9469abd55609c2b4b14eaf0f3fad7595d1510769139a20786f60c95",
+  "previous": "d89152532e69aa7641da9bbdc9dd03d12bec5770a876da1bbb0bce73b14658d0",
+  "hash": "cf33bee5dcd44dfa02f13d48f7f8233619bea84f1850716f7de4afab30c0e124"
+ },
+ {
+  "command": [
+   "find",
+   "exceeds",
+   "y",
+   "B",
+   "4",
+   "4",
+   "The physical terminals represented in the 16:00 UTC TraceCut inventory on 23 March exceed Mill Bay's licensed allowance.",
+   "B counts each physical chassis once and permits two terminals. D resolves the 16:00 inventory to three distinct chassis, one over the limit."
+  ],
+  "reply": "3a1c3cfc4c4093a0b10ce0f127938aa163bd38def3d81856fc828f9cc6d1bc1e",
+  "previous": "cf33bee5dcd44dfa02f13d48f7f8233619bea84f1850716f7de4afab30c0e124",
+  "hash": "63e72eceba676c6481e3b6e725572157565158b82072f08555db53de82390cdc"
+ },
+ {
+  "command": [
+   "ask",
+   "overlap",
+   "E",
+   "Which chassis was assigned to the Mill Bay stencil desk at 16:00 UTC on 23 March, and does it match a chassis reporting a positive TraceCut record?"
+  ],
+  "reply": "3a66aefc51c80d2995fec22f7b85f5677c917fca5dcfd290f36f6f4a245d1687",
+  "previous": "63e72eceba676c6481e3b6e725572157565158b82072f08555db53de82390cdc",
+  "hash": "4e02d5ff31d9dcea4efe4ceac4acf8ef659e7392a1b9a963d0f8b04029bbacb7"
+ },
+ {
+  "command": [
+   "find",
+   "overlap",
+   "y",
+   "C,D,E",
+   "-",
+   "0",
+   "The Mill Bay TraceCut records at 16:00 UTC on 23 March include the terminal assigned to the stencil desk.",
+   "E places only Larch at the stencil desk through 16:00. D maps Q13 to Larch and C lists Q13 as positive at that time."
+  ],
+  "reply": "a082e24b91af59b7288ab70867eabb10085168855cc542bb6852f81a1f802439",
+  "previous": "4e02d5ff31d9dcea4efe4ceac4acf8ef659e7392a1b9a963d0f8b04029bbacb7",
+  "hash": "213399306d673e18c569b5b40e54fa37557f5dfcebd898a007008092afaaa4d8"
+ },
+ {
+  "command": [
+   "report",
+   "1",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "reply": "5210e4c2abde41cdbe20e645a12aa8acd52fcfb31a1a30999e33e06025a369a0",
+  "previous": "213399306d673e18c569b5b40e54fa37557f5dfcebd898a007008092afaaa4d8",
+  "hash": "dd16da6bdb8032df325521e39010fe685edbff0a4ca4adf9267a8f48988fc810"
+ },
+ {
+  "command": [
+   "find",
+   "entity-count",
+   "y",
+   "U",
+   "1",
+   "r4",
+   "The positive Mill Bay TraceCut records at 16:00 UTC on 23 March represent exactly two physical terminals.",
+   "U maps Q7, Q9 and Q10 to Birch, and Q11 and Q13 to Elm. These two chassis cover the entire positive inventory."
+  ],
+  "reply": "e33a3f2dc1242cfe9259e98bdda5386cfe10abf7a8f261ae12ee92605f639fa2",
+  "previous": "dd16da6bdb8032df325521e39010fe685edbff0a4ca4adf9267a8f48988fc810",
+  "hash": "4ed5cea765ee19110083087b29b0c38b1cfca8d9fced214f3bb48903de81bd42"
+ },
+ {
+  "command": [
+   "find",
+   "exceeds",
+   "n",
+   "B",
+   "7",
+   "r5",
+   "The physical terminals represented in the 16:00 UTC TraceCut inventory on 23 March exceed Mill Bay's licensed allowance.",
+   "B permits two physical terminals counted once per chassis. U resolves the positive inventory to exactly two chassis, equaling the allowance."
+  ],
+  "reply": "fb1228fcc775bd2ef6bba0ca71c0da15e3f1b04679692acd9b00acb940224d25",
+  "previous": "4ed5cea765ee19110083087b29b0c38b1cfca8d9fced214f3bb48903de81bd42",
+  "hash": "563b63c799faf07f5af7fda5e54c3bd2337281ebecddf0415ff4c476f8ae47e9"
+ },
+ {
+  "command": [
+   "find",
+   "overlap",
+   "n",
+   "C,U,E",
+   "-",
+   "r6",
+   "The Mill Bay TraceCut records at 16:00 UTC on 23 March include the terminal assigned to the stencil desk.",
+   "E identifies Larch as the sole stencil desk chassis through 16:00. U maps all five positive registrations in C to Birch or Elm, excluding Larch."
+  ],
+  "reply": "cf6eccf66d50622960786c2854ef99e8afafed8141c7f700211f3e0142290c18",
+  "previous": "563b63c799faf07f5af7fda5e54c3bd2337281ebecddf0415ff4c476f8ae47e9",
+  "hash": "1207d5c16d1ad4f7986ade7d43d3a1ddc82c8ad0064b5ee89868d84edc678ffb"
+ },
+ {
+  "command": [
+   "report",
+   "1",
+   "3",
+   "7",
+   "8",
+   "9"
+  ],
+  "reply": "a1f1e38651b5565b20678d83da692bb1ffa9595ddc9f7ad5820e8b6fdb225051",
+  "previous": "1207d5c16d1ad4f7986ade7d43d3a1ddc82c8ad0064b5ee89868d84edc678ffb",
+  "hash": "7d7b7ce948f1853bc59913656722dd927df6934fbef81545aa7a8fcee75fc3f7"
+ },
+ {
+  "command": [
+   "find",
+   "entity-count",
+   "n",
+   "V",
+   "-",
+   "r1",
+   "The Mill Bay inventory at 16:00 UTC on 23 March contains exactly five positive TraceCut installation records.",
+   "After removing standalone driver entries, the complete inventory in V contains three positive records, one each for Q7, Q9 and Q10."
+  ],
+  "reply": "a80c04aa5395914f7b18b2eff563a202a0af69c42052f59ac4850573327cf356",
+  "previous": "7d7b7ce948f1853bc59913656722dd927df6934fbef81545aa7a8fcee75fc3f7",
+  "hash": "c8dc96e843bf844c6a43dc7d2f1cb3463a85da4f601f24f6d3ceef70f47715fb"
+ },
+ {
+  "command": [
+   "find",
+   "reconciled",
+   "u",
+   "V",
+   "2",
+   "r3",
+   "Someone launched TraceCut on a Mill Bay terminal between 14:00 and 16:00 UTC on 23 March.",
+   "V establishes installations only. F documents a recorder outage for the full interval and no other retained launch records for any shop terminal.",
+   "Recover a verified user launch event on a shop terminal in this interval or a complete audit of launches covering all terminals for both hours."
+  ],
+  "reply": "d714de208484c462aa21d476561df6dcba18a23a52159b5ec5c7f1e42725427b",
+  "previous": "c8dc96e843bf844c6a43dc7d2f1cb3463a85da4f601f24f6d3ceef70f47715fb",
+  "hash": "d4257591d1ad782e28f167109e07d80a529b0d999ef26270c827e3ee643e9ea5"
+ },
+ {
+  "command": [
+   "find",
+   "entity-count",
+   "n",
+   "U",
+   "10",
+   "r7",
+   "The positive Mill Bay TraceCut records at 16:00 UTC on 23 March represent exactly two physical terminals.",
+   "U resolves the only positive registrations Q7, Q9 and Q10 to a single chassis, Birch."
+  ],
+  "reply": "a9fdaaa9cb577bef0df905f97d4dc545e5f7ee065ede532ccc53c89142bec478",
+  "previous": "d4257591d1ad782e28f167109e07d80a529b0d999ef26270c827e3ee643e9ea5",
+  "hash": "630ea4c60e59c0a6dbb7a3b8f631c4e18f9ff74c0589c2e6580970b18358bb6a"
+ },
+ {
+  "command": [
+   "find",
+   "exceeds",
+   "n",
+   "B",
+   "12",
+   "r8",
+   "The physical terminals represented in the 16:00 UTC TraceCut inventory on 23 March exceed Mill Bay's licensed allowance.",
+   "B permits two physical terminals counted once per chassis. The inventory represents one chassis, below the allowance."
+  ],
+  "reply": "82a5e02f1aabb8dfefe414a036833ee629c4213bf396deb6ed0edc2b18a53ac3",
+  "previous": "630ea4c60e59c0a6dbb7a3b8f631c4e18f9ff74c0589c2e6580970b18358bb6a",
+  "hash": "e658eaa392bbd3c5171af082faf24fe7fd3d36d1461b2d3a31d85d9072ee0992"
+ },
+ {
+  "command": [
+   "find",
+   "overlap",
+   "n",
+   "V,U,E",
+   "-",
+   "r9",
+   "The Mill Bay TraceCut records at 16:00 UTC on 23 March include the terminal assigned to the stencil desk.",
+   "E places only Larch at the stencil desk through 16:00. U maps every positive registration from V (Q7, Q9 and Q10) to Birch, excluding Larch."
+  ],
+  "reply": "a8e49a153012d3b3c04b7b912bb15bca30f1dc2397659d1bbde3f5b69af1be56",
+  "previous": "e658eaa392bbd3c5171af082faf24fe7fd3d36d1461b2d3a31d85d9072ee0992",
+  "hash": "87302e8e2e24eecc8f137a5664a56bb950302361353c9e6079f8c575e565d66f"
+ },
+ {
+  "command": [
+   "report",
+   "10",
+   "11",
+   "12",
+   "13",
+   "14"
+  ],
+  "reply": "4d98e02703036db7f4fdd2a446419ffdff68a4d74860d6a1306e75c9e06df037",
+  "previous": "87302e8e2e24eecc8f137a5664a56bb950302361353c9e6079f8c575e565d66f",
+  "hash": "6c8c134fb96085cf96d8f8eda9478452caca56d015c299a8022a760a9584e5ef"
+ }
+]

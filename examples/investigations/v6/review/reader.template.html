@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>ORCIRA · Review the Core connections</title>
+<style>
+:root{--ink:#112b3b;--slate:#4c6372;--line:#d7e3e7;--teal:#076856;--mint:#e5f7ef;--blue:#205697;--ice:#ebf3ff;--amber:#8a4c0b;--wheat:#fff4df;--red:#993f34;--rose:#ffefeb;--paper:#f5f8f9;--mono:ui-monospace,SFMono-Regular,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.48 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;overflow-wrap:anywhere}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(32px,3.7vw,52px);font-weight:730;line-height:1.06;letter-spacing:-.045em}h2{font-size:22px;line-height:1.2;letter-spacing:-.03em}h3{font-size:16px;line-height:1.3}p{color:var(--slate)}button,input,select{font:inherit;color:inherit;min-width:0;max-width:100%;border:1px solid #bccfd6;border-radius:9px;background:#fff;padding:10px 12px;min-height:44px}
+button,select,summary{cursor:pointer}button{font-weight:600;font-size:14px}button:disabled{opacity:.4;cursor:default}button:enabled:hover{background:#edf6f4;border-color:#739b95}
+button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid #387cc6;outline-offset:2px}
+[hidden]{display:none!important}.wrap{width:min(1230px,94%);margin:auto}header{background:#0d2638;color:white}header .wrap,.line{display:flex;align-items:center;gap:10px;min-width:0;flex-wrap:wrap}header .wrap{padding:15px 0;flex-wrap:nowrap}header strong{font-size:17px;letter-spacing:.17em}header small{margin-left:auto;color:#91efd3;text-align:right}
+small,.kicker{font:650 12px/1.35 var(--mono);letter-spacing:.065em;text-transform:uppercase}
+.hero{display:grid;grid-template-columns:1.4fr 1fr;align-items:center;gap:32px;padding:30px 0 26px}.hero p{margin-top:11px;font-size:17px;max-width:57ch}
+.metrics{border-left:1px solid #bcd3d6;padding:3px 0 3px 30px}.counts{display:flex;align-items:baseline;gap:24px}.counts b{font-size:30px;letter-spacing:-.04em;color:var(--teal);margin-right:4px}.metrics p{font-size:14px;margin:4px 0 0}.metrics small{color:var(--teal);display:block}
+.tools{display:flex;align-items:center;gap:9px;flex-wrap:wrap}.search{position:relative;flex:1 1 300px}.search input{width:100%;padding-left:40px}.search svg{position:absolute;top:13px;left:14px;pointer-events:none;stroke:var(--slate)}
+.tools select{font-size:15px;background:white;padding-right:4px}.tools>select{flex:0 1 170px}.tools button{white-space:nowrap}.tools button[aria-expanded=true]{background:var(--ink);color:#fff;border-color:var(--ink)}.muted,.fine{font-size:14px;color:var(--slate)}.more{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px;margin-top:12px}.more label{font-size:13px;font-weight:650;color:var(--slate)}.more select{display:block;margin-top:4px;font-size:15px;width:100%;color:var(--ink);font-weight:400}
+summary{font-weight:600;padding:10px 0}
+.preset{margin:10px 0 17px;display:flex;align-items:center;gap:5px;flex-wrap:wrap}.preset button{min-height:36px;padding:7px 10px;background:transparent;font-size:13px;color:var(--slate);border:1px solid transparent}.preset button[aria-pressed=true],.preset button:enabled:hover{color:var(--teal);background:#dbf1ea}.preset span{font-size:13px;color:var(--slate);margin-left:auto}.body{display:grid;grid-template-columns:minmax(270px, .85fr) minmax(0,2.15fr);gap:17px;align-items:start}
+.panel{background:white;border:1px solid var(--line);border-radius:16px;min-width:0}.side{position:sticky;top:10px;overflow:hidden}.sideTitle{display:flex;align-items:center;justify-content:space-between;gap:7px;padding:14px 17px;border-bottom:1px solid var(--line)}.sideTitle strong{font-size:16px}.sideTitle small{color:var(--slate);font-size:11px}.sideTitle button{display:none}
+#list{max-height:min(80vh,820px);overflow:auto;scrollbar-width:thin;scrollbar-color:#b7cbd1 transparent;padding:0 6px}
+.hit{display:block;width:100%;text-align:left;background:transparent;padding:14px 11px;border:0;border-radius:0;border-bottom:1px solid var(--line);font-weight:600}
+.hit:last-child{border-bottom:0}.hit[aria-current=true]{background:#e6f7f1;border-color:#e6f7f1;box-shadow:inset 3px 0 var(--teal)}
+.hit .name{font:650 14px/1.4 var(--mono);letter-spacing:-.03em}.hit .name i{font:500 13px/1.4 system-ui;color:var(--slate)}.hit .subline{display:flex;align-items:center;flex-wrap:wrap;gap:5px;margin-top:7px;font-size:13px;color:var(--slate);font-weight:500}.hit .subline>span:last-child{margin-left:auto}
+.chip{display:inline-block;background:#edf2f6;color:#415564;font:650 12px/1.36 system-ui;letter-spacing:0;border-radius:6px;padding:4px 7px;white-space:normal}.yes,.add{background:var(--mint);color:var(--teal)}.no,.retire{background:var(--rose);color:var(--red)}.proof,.unknown{background:var(--wheat);color:var(--amber)}.redirect{background:var(--ice);color:var(--blue)}
+#detail{padding:clamp(16px,2.3vw,30px);scroll-margin-top:12px}.rail{display:flex;align-items:center;gap:8px;margin-bottom:15px;flex-wrap:wrap}.rail .controls{margin-left:auto;display:flex;align-items:center;gap:6px}.controls button{padding:8px 11px;min-width:40px;min-height:39px;font-size:17px}.controls span{font-size:13px;color:var(--slate);margin-right:2px}.back{padding:8px 10px;min-height:39px}
+.routeId{font:550 13px/1.35 var(--mono);color:var(--slate)}.heading{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}.heading .chip{font-size:13px}
+.arc{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:12px;margin:21px 0}
+.arc .box{align-self:stretch;border:1px solid var(--line);background:#f6f9fb;padding:18px;border-radius:12px}.arc .box:last-child{background:#f1faf6;border-color:#c8e4db}.arc.prior .box:last-child{background:#f6f9fb;border-color:var(--line)}.arc h3{font-size:clamp(17px,1.35vw,20px);line-height:1.35;letter-spacing:-.018em;font-weight:620;margin-top:9px}
+.arc .kicker{color:var(--slate);font-size:11px;letter-spacing:.025em}.arc .kicker b{font-size:14px;color:var(--ink);text-transform:none;letter-spacing:0}.bridge{text-align:center;font-size:22px;line-height:1.1}.bridge .chip{display:block;font-size:13px;padding:5px 10px;margin-bottom:5px}
+.note{border-left:3px solid #29856f;padding:2px 0 2px 14px}.note p{margin-top:4px;color:var(--ink)}.note h3{color:var(--teal)}.section{padding-top:18px;border-top:1px solid var(--line);margin-top:20px}.section p{margin-top:6px}.illustrations{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;margin-top:18px}.case{border:1px solid #c8e4db;padding:16px;border-radius:12px}.case h3{color:var(--teal)}.case p{margin-top:7px;color:var(--ink);font-size:15px}.case:last-child{border-color:#ebd2c4}.case:last-child h3{color:var(--red)}.measure{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin:12px 0}.measure .chip{font-weight:550}
+.next{display:flex;gap:7px;flex-wrap:wrap;padding-top:10px}.next button{font:600 13px/1.35 var(--mono);text-align:left;padding:8px 11px}.next .chip{margin-right:6px;font-size:12px}
+.alternative{background:#edf5ff;padding:14px;border-radius:10px;margin-top:15px}.alternative h3{color:var(--blue);font-size:14px}.alternative .next{padding-top:6px}.alternative .next button{background:#fff;border-color:#c1d7ea}.alternative .next button:hover{background:#e1eefa}.alternative .routeId{color:#284f75;margin-top:6px;display:block}
+.section details p,.section .fine{font-size:14px}.section details+details{border-top:1px solid var(--line)}.section details[open]{padding-bottom:10px}.section details .next{padding-top:2px}
+footer{padding:22px 0 35px;font-size:13px;color:var(--slate);max-width:96ch}
+#empty{padding:24px}#empty p{margin:8px 0 18px}
+@media(max-width:1010px){.body{grid-template-columns:260px minmax(0,1fr);gap:12px}.hero{gap:20px}.metrics{padding-left:20px}.tools>select{flex:1 1 150px}.search{flex-basis:240px}.arc .box{padding:13px}.arc{gap:6px}.bridge .chip{padding:4px 6px}.counts{gap:14px}.more{grid-template-columns:1fr 1fr}}
+@media(max-width:840px){.body{display:block}.side{position:static;margin-bottom:10px}.sideTitle{border:0;padding:9px 14px}.sideTitle button{display:block;min-height:40px;padding:7px 11px}.sideTitle small{display:none}#list{display:none;border-top:1px solid var(--line)}.side.expanded #list{display:block;max-height:48vh}.hero{display:block;padding:22px 0}.metrics{border:0;padding:0;margin-top:12px}.metrics small{display:none}.counts b{font-size:24px}.metrics p{margin-top:0}.tools>select{flex:1 0 25%}.tools button{flex:1 0 auto}.search{flex:1 0 100%}.preset span{display:none}.hero p{font-size:16px;margin-top:8px}.preset{margin:8px 0 11px}.wrap{width:94%}}
+@media(max-width:610px){.wrap{width:calc(100% - 28px)}header .wrap{padding:12px 0;gap:7px}header strong{font-size:15px}header small{font-size:10px;letter-spacing:.03em}.hero{padding:17px 0}.hero p{font-size:15px}.metrics{margin-top:9px}.metrics p{font-size:13px}.counts{gap:13px;font-size:14px}.counts b{font-size:22px}.tools{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:7px}.search{grid-column:1/-1}.tools select{width:100%;font-size:15px}.tools button{min-width:0}.preset{gap:4px}.preset button{font-size:13px;min-height:40px;padding:5px 8px}.arc,.illustrations{display:block}.arc{margin:16px 0}.box{padding:14px}.arc h3{font-size:17px;margin-top:5px}.bridge{display:flex;align-items:center;gap:8px;margin:7px 0 7px 13px}.bridge .arrow{display:inline-block;transform:rotate(90deg);order:-1}.bridge .chip{margin:0;padding:4px 9px}.case+.case{margin-top:10px}.case{padding:14px}.more{gap:9px}.more label{font-size:12px}.rail{gap:5px;margin-bottom:10px}.rail .kicker{font-size:11px}.controls button{min-height:44px;min-width:44px}.sideTitle strong{font-size:15px}.sideTitle button{font-size:13px;min-height:44px}.sideTitle{padding:6px 10px}.controls span{font-size:12px}.back{font-size:13px}.heading .routeId{font-size:12px}.rail .controls{gap:5px}.panel{border-radius:13px}.next button{font-size:13px}input,select{font-size:16px}}
+@media(max-width:355px){.wrap{width:calc(100% - 20px)}.hero h1{font-size:29px}.controls span{font-size:11px}.preset button{font-size:12px;padding:5px}.tools select,.more select{font-size:14px}.tools select{padding-left:7px}.counts{gap:9px;font-size:13px}.counts b{font-size:20px}.more{grid-template-columns:1fr}.rail .kicker{font-size:10px}}
+@media print{header,.tools,.more,.preset,.side,.controls,.rail button,.section details,footer{display:none!important}body{background:white;font-size:12px}.body,.hero{display:block}.panel{border:0}.hero{padding-bottom:0}.hero h1{font-size:23px}.metrics{display:none}.arc h3{font-size:15px}.case p{font-size:13px}#detail{padding:14px 0}.case,.note,.arc{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><svg width="34" height="32" viewBox="0 0 44 38" aria-hidden="true"><g stroke="#80ebce" stroke-width="1.6" stroke-linejoin="round" fill="none"><path d="M4 12 21 3 39 12 22 21Z M4 19 22 28 39 19 M4 26 22 35 39 26 M4 12V26 M39 12V26 M22 21V35"/></g><g fill="#fff"><circle cx="4" cy="12" r="3"/><circle cx="21" cy="3" r="3"/><circle cx="39" cy="19" r="3"/><circle cx="22" cy="28" r="3"/></g></svg><strong>ORCIRA</strong><small>Core · draft.6 candidate</small></div></header>
+<main class="wrap">
+<div class="hero"><div><h1>Review the connections</h1><p>We challenged all 866 original routes. Compare the evidence that makes a follow-up useful with an example where it could mislead.</p></div>
+<div class="metrics"><small>Proposed Core</small><div class="counts"><span><b>522</b> questions</span><span><b>804</b> routes</span></div><p>69 removed · 48 redirected · 7 new. The list includes both versions of each redirect.</p></div></div>
+<div class="tools" role="search" aria-label="Review filters">
+<label class="search"><svg width="19" height="19" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="m15 15 7 7"/></svg><input id="search" type="search" aria-label="Search all fields" placeholder="Search a question, ID or example" autocomplete="off"></label>
+<select id="domain" aria-label="Domain"><option value="">All domains</option></select>
+<select id="decision" aria-label="Review decision"><option value="">All decisions</option><option value="retain">Retain</option><option value="require proof">Require proof</option><option value="redirect">Redirect</option><option value="retire">Retire</option><option value="add">Add</option></select>
+<button id="filters" aria-controls="more" aria-expanded="false">More filters</button>
+<button id="reset">Reset</button>
+</div>
+<div class="more" hidden id="more">
+<label>Version<select id="scope"><option value="">Both versions</option><option value="original">Original 866</option><option value="candidate">Proposed 804</option><option value="edits">Route changes</option></select></label>
+<label>Loops<select id="loop"><option value="">All routes</option><option value="yes">On a loop</option><option value="no">Outside loops</option></select></label>
+<label>Earlier examples<select id="previous"><option value="">Any coverage</option><option value="yes">Used previously</option><option value="no">Not used before</option></select></label>
+<label>Removal test<select id="loss"><option value="">Any impact</option><option value="yes">Access lost</option><option value="no">No access lost</option></select></label>
+</div>
+<div class="preset" aria-label="Quick filters"><button data-preset="all">All entries</button><button data-preset="edits">Route changes</button><button data-preset="loops">Loops</button><button data-preset="gaps">Earlier gaps</button><span>Synthetic scenarios · Offline review</span></div>
+<div class="body" id="browser">
+<aside class="side panel" id="side"><div class="sideTitle"><strong id="count" aria-live="polite"></strong><small>Routes</small><button aria-expanded="false" id="browse" aria-controls="list">Browse routes</button></div><div id="list" aria-label="Matching routes"></div></aside>
+<article id="detail" class="panel" tabindex="-1" aria-label="Selected route"></article>
+</div>
+<div class="panel" id="empty" hidden><h2>No matching routes</h2><p>Try a shorter search or remove a filter.</p><button id="clear">Clear filters</button></div>
+<footer>These examples are synthetic. They illustrate when a lead is worth opening. They cannot establish a real incident outcome. A question can recur with new evidence or a different scope. The case record preserves each visit separately.</footer>
+</main>
+<script>
+'use strict';
+const rows=/*ROWS*/;
+const $=id=>document.getElementById(id),all=sel=>Array.from(document.querySelectorAll(sel)),val=id=>$(id).value;
+const str=x=>String(x??''), esc=x=>str(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'","&#39;");
+const cap=s=>str(s).slice(0,1).toUpperCase()+str(s).slice(1);
+const label=(s,cls='')=>'<span class="chip '+cls+'">'+esc(s)+'</span>';
+const status=r=>label(cap(r.decision),r.decision==='require proof'?'proof':esc(r.decision));
+const active=r=>r.decision!=='redirect'&&r.decision!=='retire';
+const byID=new Map(rows.map((r,i)=>[r.edge,i])),nav=[],replaced=new Map(),outgoing=new Map(),incoming=new Map();
+const original=rows.findIndex(r=>r.edge==='Q5-yes-Q7'&&r.decision!=='add'),initial=original<0?(byID.get('Q1-yes-Q150')??0):original;
+const fields=['search','domain','decision','scope','loop','previous','loss'];
+const normalize=s=>str(s).toLowerCase().replace(/\s+/g,' ').trim();
+const contains=new Array(rows.length);
+const paths=rows.map(r=>[...new Set(str(r.path).split(/[^a-z0-9_-]+/i).map(id=>byID.get(id)).filter(i=>i!==undefined))]);
+rows.forEach((r,i)=>{
+ contains[i]=normalize(Object.values(r).join(' '));
+ if(r.decision==='redirect'&&paths[i].length)replaced.set(paths[i][0],i);
+ if(!active(r))return;
+ for(const [map,key] of [[outgoing,r.source],[incoming,r.target]]){
+   if(!map.has(key))map.set(key,[]);
+   map.get(key).push(i)
+ }
+});
+for(const domain of [...new Set(rows.map(r=>r.domain))].sort())$('domain').add(new Option(domain,domain));
+let current=initial,filtered=[],mode='all',expanded=false;
+const snapshot=()=>({id:current,fields:fields.map(val),mode});
+function filters(show){
+ $('filters').setAttribute('aria-expanded',String(show));$('more').hidden=!show;
+ const n=['scope','loop','previous','loss'].filter(k=>val(k)).length;
+ $('filters').textContent=(show?'Hide filters':'More filters')+(n?' ('+n+')':'');
+}
+function browse(show){
+ expanded=show;$('side').classList.toggle('expanded',show);
+ $('browse').setAttribute('aria-expanded',String(show));$('browse').textContent=show?'Hide list':'Browse routes';alignList()
+}
+function alignList(){
+ const list=$('list'),el=list.querySelector('[aria-current="true"]');
+ if(!el||!list.clientHeight)return;
+ const y=el.getBoundingClientRect().top-list.getBoundingClientRect().top;
+ if(y<0||y+el.offsetHeight>list.clientHeight)list.scrollTop+=y-65;
+}
+function choose(id,remember=true){
+ if(remember&&current!==id)nav.push(snapshot());
+ current=id;browse(false);paint();alignList();
+ if(matchMedia('(max-width:840px)').matches||$('detail').getBoundingClientRect().top<0){
+  $('detail').scrollIntoView({block:'start'});
+ }
+}
+function follow(id){
+ if(id===current)return;
+ nav.push(snapshot());
+ if(!filtered.includes(id)){fields.forEach(k=>$(k).value='');mode='all';current=id;refresh()}
+ choose(id,false)
+}
+function restore(){
+ const obj=nav.pop();if(!obj)return;
+ fields.forEach((k,i)=>$(k).value=obj.fields[i]);current=obj.id;mode=obj.mode;refresh();choose(current,false);
+}
+function refresh(){
+ const [term,domain,decision,scope,loop,previous,loss]=fields.map(val);
+ const words=normalize(term).split(' ').filter(Boolean);
+ filtered=rows.map((r,i)=>i).filter(i=>{
+  const r=rows[i];
+  if(domain&&r.domain!==domain||decision&&r.decision!==decision||loop&&r.onLoop!==loop||previous&&r.previous!==previous)return false;
+  if(scope==='original'&&r.decision==='add'||scope==='candidate'&&!active(r)||scope==='edits'&&r.decision==='retain')return false;
+  const impact=scope==='candidate'?r.newLoss:r.lost;
+  if(loss&&(str(impact)===''||!Number.isFinite(Number(impact))||(loss==='yes')!==(Number(impact)>0)))return false;
+  return words.every(w=>contains[i].includes(w))
+ });
+ if(term&&filtered.length){
+  const exact=filtered.find(i=>normalize(rows[i].edge)===normalize(term));
+  if(exact!==undefined)current=exact
+ }
+ if(!filtered.includes(current))current=filtered[0];
+ $('count').textContent=filtered.length.toLocaleString()+' '+(filtered.length===1?'entry':'entries');
+ $('browser').hidden=!filtered.length;$('empty').hidden=!!filtered.length;
+ $('list').innerHTML=filtered.map(i=>{
+  const r=rows[i];
+  return '<button class="hit" data-id="'+i+'"><span class="name">'+esc(r.source)+' <i>'+esc(r.answer)+' →</i> '+esc(r.target)+'</span><span class="subline">'+status(r)+'<span>'+esc(r.domain)+(r.onLoop==='yes'?' · Loop':'')+'</span></span></button>'
+ }).join('');
+ all('[data-preset]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.preset===mode)));
+ filters(!$('more').hidden);
+ if(filtered.length){paint();alignList()}
+}
+function links(ids,full=false){
+ return '<div class="next">'+ids.map(i=>{
+  const r=rows[i];
+  return '<button data-go="'+i+'" title="'+esc(r.nextQuestion)+'">'+(full?esc(r.edge):label(cap(r.answer),esc(r.answer))+'→ '+esc(r.target))+'</button>'
+ }).join('')+'</div>'
+}
+function paint(){
+ const r=rows[current];if(!r)return;
+ const n=filtered.indexOf(current);
+ const prev=$('list').querySelector('[aria-current="true"]');if(prev)prev.removeAttribute('aria-current');
+ const mark=$('list').querySelector('[data-id="'+current+'"]');if(mark)mark.setAttribute('aria-current','true');
+ const stem=r.decision==='redirect'?'Redirected route':r.decision==='retire'?'Retired route':r.decision==='add'?'New route':'Candidate route';
+ const controls='<div class="rail"><span class="kicker">'+esc(r.domain)+'</span>'+(nav.length?'<button id="back" class="back">↶ Back</button>':'')+'<div class="controls"><span>'+(n+1)+' of '+filtered.length+'</span><button id="prev" aria-label="Previous route" '+(n<=0?'disabled':'')+'>←</button><button id="next" aria-label="Next route" '+(n>=filtered.length-1?'disabled':'')+'>→</button></div></div>';
+ const head='<div class="heading"><div class="routeId">'+esc(r.edge)+'</div>'+status(r)+'</div>';
+ const box=(title,id,copy)=>'<div class="box"><div class="kicker">'+title+' · <b>'+esc(id)+'</b></div><h3>'+esc(copy)+'</h3></div>';
+ const arc='<div class="arc '+(active(r)?'':'prior')+'">'+box('From',r.source,r.question)+'<div class="bridge">'+label(cap(r.answer),esc(r.answer))+'<span class="arrow">→</span></div>'+box(active(r)?'Follow-up':'Old follow-up',r.target,r.nextQuestion)+'</div>';
+ let proposal='<div class="note"><h3>'+stem+'</h3><p>'+esc(r.change||r.why)+'</p></div>';
+ const ids=paths[current].filter(i=>i!==current),replaces=replaced.get(current);
+ if(ids.length||replaces!==undefined||r.path&&r.path!=='none'&&r.path!=='—'){
+   proposal+='<div class="alternative"><h3>'+(replaces!==undefined?'Replaces an original route':r.decision==='redirect'?'Proposed path':'Related path')+'</h3>';
+   if(replaces!==undefined)proposal+=links([replaces],true);
+   if(ids.length)proposal+=links(ids,true);
+   else if(replaces===undefined)proposal+='<span class="routeId">'+esc(r.path)+'</span>';
+   proposal+='</div>'
+ }
+ const review='<div class="section"><h3>'+(!active(r)?'What the original lead needs':'When to follow this lead')+'</h3><p>'+esc(r.condition)+'</p><div class="illustrations"><div class="case"><h3>Relevant evidence</h3><p>'+esc(r.example)+'</p></div><div class="case"><h3>Hold this lead</h3><p>'+esc(r.counterexample)+'</p></div></div><p class="fine" style="margin-top:10px">Synthetic examples for the same '+esc(cap(r.answer))+' answer.</p>'+(r.why&&r.change&&r.change!==r.why?'<div class="section"><h3>Why it matters</h3><p>'+esc(r.why)+'</p></div>':'')+'</div>';
+ let notes='<div class="measure">';
+ if(['yes','no'].includes(r.onLoop))notes+=label(r.onLoop==='yes'?'On a loop':'Outside loops');
+ if(r.decision==='add')notes+=label('Added in draft.6','add');
+ else if(['yes','no'].includes(r.previous))notes+=label(r.previous==='yes'?'Used in earlier simulations':'No earlier simulation');
+ if(r.decision!=='add')notes+=label('Original · '+r.lost+' unreachable if removed');
+ if(active(r))notes+=label('Proposed · '+r.newLoss+' unreachable if removed');
+ notes+='</div>';
+ const after=outgoing.get(r.target)||[],peers=(outgoing.get(r.source)||[]).filter(i=>i!==current),before=(incoming.get(r.source)||[]).filter(i=>i!==current);
+ const related=(title,ids,full)=>ids.length?'<details><summary>'+title+' ('+ids.length+')</summary>'+links(ids,full)+'</details>':'';
+ const next=active(r)?'<h3>Continue from '+esc(r.target)+'</h3>'+(after.length?'<p class="fine">Choose a possible answer to the follow-up. Each lead needs its own evidence.</p>'+links(after):'<p class="fine">No further arrow here. Other leads can continue.</p>'):'<h3>Candidate routes from '+esc(r.source)+'</h3>'+(peers.length?links(peers):'<p class="fine">No onward route from this question.</p>');
+ const browse='<div class="section">'+next+'<div style="margin-top:12px">'+(active(r)?related('Other routes from '+esc(r.source),peers,false):'')+related('Routes leading to '+esc(r.source),before,true)+'</div><p class="fine">Links explore the proposed graph across all filters. Back restores your prior selection.</p></div>';
+ $('detail').innerHTML=controls+head+arc+proposal+review+notes+browse;
+}
+function preset(m){
+ fields.forEach(k=>$(k).value='');mode=m;nav.length=0;current=initial;
+ if(m==='loops')$('loop').value='yes';
+ if(m==='edits')$('scope').value='edits';
+ if(m==='gaps'){$('scope').value='original';$('previous').value='no'}
+ filters(false);browse(false);refresh()
+}
+$('filters').onclick=()=>filters($('more').hidden);$('browse').onclick=()=>browse(!expanded);
+$('reset').onclick=$('clear').onclick=()=>preset('all');
+all('[data-preset]').forEach(b=>b.onclick=()=>preset(b.dataset.preset));
+fields.forEach(k=>$(k).addEventListener(k==='search'?'input':'change',()=>{mode=fields.some(v=>val(v))?'':'all';nav.length=0;refresh()}));
+$('list').onclick=e=>{const btn=e.target.closest('[data-id]');if(btn)choose(Number(btn.dataset.id))};
+$('detail').onclick=e=>{
+ const b=e.target.closest('button');if(!b)return;
+ if(b.dataset.go!==undefined)follow(Number(b.dataset.go));
+ if(b.id==='back')restore();
+ if(b.id==='prev'||b.id==='next'){const i=filtered.indexOf(current)+(b.id==='next'?1:-1);if(i>=0&&i<filtered.length)choose(filtered[i],false)}
+};
+preset('all');
+</script>
+</body></html>
+

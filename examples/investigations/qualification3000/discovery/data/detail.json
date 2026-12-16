@@ -1,0 +1,201 @@
+{
+  "identity": {
+    "cells": {
+      "hh": 35,
+      "uh": 11,
+      "cc": 35,
+      "ch": 11,
+      "uc": 1,
+      "uu": 3,
+      "cu": 4
+    },
+    "n": 100,
+    "observed": 0.73,
+    "expected": 0.39,
+    "kappa": 0.5573770491803278
+  },
+  "identity_clear": {
+    "cells": {
+      "00": 49,
+      "11": 35,
+      "10": 15,
+      "01": 1
+    },
+    "n": 100,
+    "observed": 0.84,
+    "expected": 0.5,
+    "kappa": 0.6799999999999999
+  },
+  "stages": [
+    {
+      "cells": {
+        "yy": 629,
+        "nn": 214,
+        "uu": 21,
+        "yu": 1
+      },
+      "n": 865,
+      "observed": 0.9988439306358381,
+      "expected": 0.5914370677269538,
+      "kappa": 0.9971704007563044
+    },
+    {
+      "cells": {
+        "yy": 544,
+        "nn": 295,
+        "uu": 21,
+        "uy": 1,
+        "yn": 1,
+        "ny": 2,
+        "yu": 1
+      },
+      "n": 865,
+      "observed": 0.9942196531791907,
+      "expected": 0.5173016138193726,
+      "kappa": 0.9880249302954034
+    },
+    {
+      "cells": {
+        "yy": 474,
+        "nn": 370,
+        "uu": 18,
+        "yn": 1,
+        "ny": 2
+      },
+      "n": 865,
+      "observed": 0.9965317919075144,
+      "expected": 0.48706739282969697,
+      "kappa": 0.9932384721813284
+    }
+  ],
+  "corrections": {
+    "same_same_support": {
+      "due": 1168,
+      "same": 1162,
+      "backed": 1052
+    },
+    "same_new_support": {
+      "due": 256,
+      "same": 254,
+      "backed": 232
+    },
+    "verdict_changed": {
+      "due": 306,
+      "same": 304,
+      "backed": 276
+    }
+  },
+  "flags": {
+    "0 2": 29,
+    "0 0": 49,
+    "1 2": 4,
+    "0 1": 11,
+    "1 0": 4,
+    "2 2": 3
+  },
+  "follow": {
+    "cells": {
+      "00": 662,
+      "11": 195,
+      "10": 4,
+      "01": 4
+    },
+    "n": 865,
+    "observed": 0.9907514450867052,
+    "expected": 0.6457375789368172,
+    "kappa": 0.9738934914814312
+  },
+  "mapper": {
+    "cells": {
+      "11": 520,
+      "00": 212,
+      "01": 14,
+      "10": 9
+    },
+    "n": 755,
+    "observed": 0.9695364238410596,
+    "expected": 0.5831884566466383,
+    "kappa": 0.9269128299234406
+  },
+  "opening": {
+    "cells": {
+      "aa": 763,
+      "ee": 98,
+      "ea": 4
+    },
+    "n": 865,
+    "observed": 0.9953757225433526,
+    "expected": 0.7955053626917037,
+    "kappa": 0.9773868033044024
+  },
+  "answers": {
+    "cells": {
+      "yy": 1647,
+      "nn": 879,
+      "uu": 60,
+      "uy": 1,
+      "yn": 2,
+      "ny": 4,
+      "yu": 2
+    },
+    "n": 2595,
+    "observed": 0.9965317919075144,
+    "expected": 0.5211084009934623,
+    "kappa": 0.992757843111718
+  },
+  "signals": {
+    "new + new": 109,
+    "absent + new": 1
+  },
+  "support": {
+    "same_proof": 2336,
+    "same_no_proof": 247,
+    "different_no_proof": 7,
+    "different_proof": 5
+  },
+  "misses": {
+    "1": 22,
+    "3": 20,
+    "2": 34,
+    "4": 11,
+    "5": 9,
+    "0": 4
+  },
+  "positions": {
+    "lists": 200,
+    "later": 220,
+    "late_first": 24,
+    "late_last": 24,
+    "late_interior": 172,
+    "shared_order": 0
+  },
+  "only": {
+    "timing_conflict": 2,
+    "identity": 24,
+    "omitted_addition": 9,
+    "evidence": 2
+  },
+  "overlap": {
+    "identity + omitted_addition": 28,
+    "omitted_addition + timing_conflict": 6,
+    "identity + reference_gap": 7,
+    "identity + timing_conflict": 6,
+    "omitted_addition + reference_gap": 6,
+    "reference_gap + timing_conflict": 2,
+    "omitted_addition + omitted_issue": 7,
+    "evidence + omitted_addition": 10,
+    "evidence + identity": 11,
+    "evidence + timing_conflict": 2,
+    "identity + omitted_issue": 7,
+    "evidence + omitted_issue": 2,
+    "identity + novelty": 1,
+    "omitted_issue + reference_gap": 1
+  },
+  "indicators": {
+    "credited_questions": 429,
+    "reader_flags": 15,
+    "author_y": 1656,
+    "author_n": 881,
+    "author_u": 58
+  }
+}

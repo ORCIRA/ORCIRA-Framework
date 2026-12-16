@@ -1,0 +1,6 @@
+{
+  "green-F": "The audit establishes a workload read. Using the read as a separate identity action made the entry questionable. The direct read entry avoids this assumption.",
+  "alpha-J": "The ledger identifies a client. Binding that client as a process identifier requires a mapping the packet does not supply.",
+  "jade-J": "The ledger identifies a client. Binding that client as a process identifier requires a mapping the packet does not supply.",
+  "pine-L5": "A service copy was treated as an identity action en route to the finding. The copy is supported, but a separate identity event is not supplied. The other reader used history directly."
+}

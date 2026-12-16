@@ -1,0 +1,76 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ORCIRA · Core v4 review</title>
+<style>/*STYLE*/
+option{font:inherit}h1{letter-spacing:-.04em}.tag{font-size:13px;min-height:36px}.quiet{color:#abcac4}.sheet{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.sheet>button{min-height:110px;text-align:left}p strong{color:#123239}.click{font-weight:600}.rail{border-left:3px solid #9fc5b8;padding-left:12px}.left{flex:1}.big{font-size:24px;line-height:1.2}.area{padding-block:14px}.welcome{max-width:920px}#filter{margin-left:auto}.claim{display:grid;grid-template-columns:120px 1fr;align-items:start;column-gap:12px;padding:15px 0}.claim h3{font-size:17px}.claim .hint{margin-bottom:12px}.detailHead{position:sticky;top:0;padding:10px 0;background:var(--bg);z-index:10}.bay{padding-top:14px}.path li{scroll-margin-top:160px}.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.grid4 span{padding:8px;font-size:13px;border-radius:5px;background:#f1f5f4}.meter{display:flex;height:12px;background:#f7d9b9;margin:10px 0}.meter i{display:block;min-width:3px;background:var(--teal)}.stat b{font-weight:620}.callout{padding:16px 0;border-block:1px solid var(--faint);margin-top:18px}.bad{color:#803c1a}.story li{padding:6px 0}
+@media(max-width:650px){.sheet{grid-template-columns:1fr;gap:9px}.claim{grid-template-columns:1fr}.grid4{grid-template-columns:1fr 1fr}.claim h3{margin-top:8px}.big{font-size:21px}.tag{min-height:42px}.nav{gap:14px}#filter{margin:2px 0}#picker{font-size:14px}.detailHead{position:static}.wrap .quiet{width:100%}}
+@media print{#cases,#checks{display:none}.decision{padding:9px 14px}.welcome{font-size:11pt}#overview{display:block!important}.grid{gap:18px 24px}.quiet{color:var(--muted)}.noshow,.smallScreen{display:none}section{margin:21px 0}.stats{margin:20px 0}.stats .stat{padding:14px 0}h2{font-size:18pt}h3{font-size:14pt}.hint{font-size:10pt}.brand{margin-bottom:15px}.story li{padding:5px 0}body{font-size:11pt}}
+</style></head><body>
+<header><div class="wrap"><div class="brand"><strong>ORCIRA</strong><small class="quiet">CORE 4.0.0-DRAFT.1 &nbsp; / &nbsp; 14 DEC 2026</small></div>
+<h1>One graph, twenty investigations</h1><p class="deck">Follow the evidence across branches, see what changed and inspect what remains unknown.</p>
+<nav class="nav" aria-label="Sections"><button data-tab="overview" aria-pressed="true">Findings</button><button data-tab="checks">46 checks</button><button data-tab="cases">20 cases</button></nav></div></header>
+<main>
+<div id="overview"><section class="welcome"><h2>All 26 outstanding questions now have a route.</h2>
+<p>The same Core definition supports all 20 fictional cases without a Vendor or Business layer. Every case starts at one primary question and ends in a handoff that accounts for all its leads. Some facts remain uncertain. The handoff preserves those limitations for the next investigator.</p></section>
+<div class="stats"><div class="stat"><b>46 / 46</b>follow-up checks passed</div><div class="stat"><b>57</b>decisions opened parallel leads</div><div class="stat"><b>48</b>assessments combined earlier findings before handoff</div><div class="stat"><b>89</b>answers correctly left open in these fixtures</div></div>
+<section><div class="between"><h2>What a late receipt changes</h2><button class="ghost" onclick="showCase('16',16)">Trace case 16 →</button></div>
+<p>A workstation read 240 reports. One matching file was verified on the removable drive. The initial inventory keeps all 240 source slots in view. The other 239 are unverified, and their individual names are unavailable.</p>
+<div class="flow"><div><small>ORIGINAL</small><strong>1 confirmed copy</strong>239 unknown</div><span>→</span><div class="hit"><small>TEST RECEIPT</small><strong>2 confirmed copies</strong>238 unknown</div><span>→</span><div><small>AFTER REVIEW</small><strong>Handoff reconciled</strong>Operator still unknown</div></div>
+<p class="hint">A separate test added a receipt for one more report. Only that row changed. The inventory and handoff assessments and their two decisions required review. The earlier history stayed intact. A recorded review acknowledged the corrected count and retained the unresolved findings.</p></section>
+<section><h3>Why the shared graph matters</h3><p>A mailbox rule, a software distribution and a bulk file copy can all raise the same question about population coverage. The same inventory check serves eight investigations. Each visit retains its own scope, evidence and result.</p>
+<div class="row noshow" id="inventoryCases"></div></section>
+<section class="printpage"><h2>Five changes to Core</h2><div class="grid">
+<div class="rule"><small>01 &nbsp; / &nbsp; PARALLEL LEADS</small><h3>Follow independent evidence</h3>Ruling out the scheduled converter leaves the availability check open. The incident sample shows 8 successful reads out of 100, down from 100. The cause remains uncertain.</div>
+<div class="rule"><small>02 &nbsp; / &nbsp; SCOPE</small><h3>Account for every member</h3>Inventory entries distinguish confirmed, excluded and unresolved results. A complete search of one register cannot establish that a separate exception register was empty.</div>
+<div class="rule"><small>03 &nbsp; / &nbsp; RECONCILIATION</small><h3>Identify shared sources</h3>Two consoles derived from one incomplete feed count as one origin. A copied result cannot prove a launch never occurred. Conflicting assertions remain available for review.</div>
+<div class="rule"><small>04 &nbsp; / &nbsp; REPLAY</small><h3>Review affected decisions</h3>An explicit correction follows recorded evidence dependencies. Deleting an unknown lead from each handoff was rejected in all 20 tests. An unchanged sibling remains intact.</div>
+</div><div class="callout"><small>05 &nbsp; / &nbsp; CONSOLIDATION</small><h3>Retain the meaning behind each ID</h3>
+The 633-question review draft gained 13 checks and consolidated 41 equivalent IDs across 39 groups. Core now has 605 active questions and 1,894 routes. The alias index preserves 41 question lookups and 139 route lookups. Q43 and Q76 remain distinct because only Q43 gained a new incoming route. Historical records keep their original version.</div></section>
+<section><h3>What the tests establish</h3>
+<p class="hint">The 20 cases made 312 assessments and 292 selections across 119 questions and 204 distinct routes. They shared 72 questions and 43 routes. Each history was checked for its pin, bindings, route selections, dependency references, current view and handoff. The 20 earlier checks, 12 partial checks and 14 open checks now have explicit expected results.</p>
+<p class="hint">The graph includes evidence-qualified resumptions. From the seven primary entries, 150 questions are reachable. All 605 are structurally reachable including resumptions. The 20 paths exercise a subset. These rehearsals do not establish real evidence authenticity, independent interoperability or production readiness.</p></section>
+<section class="decision"><h3>Next validation</h3><p>Give an independent analyst a new de-identified case without the expected route. Compare their scope, evidence, unresolved questions and final handoff against an independently reconstructed history.</p></section></div>
+<div id="checks" hidden><section><h2>Follow-up checks</h2><p>Each check identifies the original question, its former coverage and the steps that now test it. An unknown answer can be the correct result.</p><div class="between"><strong id="total"></strong><select id="filter" aria-label="Prior coverage"><option value="">All checks</option><option value="remaining">Previously partial or open</option><option value="open">Previously open</option><option value="partial">Previously partial</option><option value="covered">Previously covered</option></select></div><div id="list"></div></section></div>
+<div id="cases" hidden><div class="detailHead"><div class="slot"><button id="back" aria-label="Previous case">←</button><select id="picker" aria-label="Choose an investigation"></select><button id="next" aria-label="Next case">→</button></div></div><div id="trace"></div></div>
+<footer>ORCIRA &nbsp; / &nbsp; Local draft · Fictional evidence · No live actions<br>Shared Core SHA-256 &nbsp; <span class="num" id="hash"></span></footer>
+</main><script>
+const db=/*DATA*/null, $=id=>document.getElementById(id), {catalog,cases,nodes}=db;
+const esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const num=n=>String(n).padStart(2,'0');
+function tab(id){document.querySelectorAll('[data-tab]').forEach(b=>{let on=b.dataset.tab===id; b.setAttribute('aria-pressed',on);$(b.dataset.tab).hidden=!on});document.querySelector('nav').scrollIntoView({block:'start'})}
+document.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>tab(b.dataset.tab));
+$('hash').textContent=catalog.core.sha256;
+const openButton=(c,n,label)=>'<button class="tag" onclick="showCase(\''+c+'\','+n+')">'+esc(label)+'</button>';
+const jumpButton=(n,label)=>'<button class="tag" onclick="jump('+n+')">'+esc(label)+'</button>';
+$('inventoryCases').innerHTML=catalog.reused.questions.inventory.map(id=>openButton(id,cases[+id-1].steps.findIndex(s=>s.q==='inventory')+1,'Case '+id)).join('');
+function list(){
+ const f=$('filter').value,checks=catalog.checks.filter(c=>!f||(f==='remaining'?c.previous!=='covered':f===c.previous));
+ $('total').textContent=checks.length+' passed';
+ $('list').innerHTML=checks.map(c=>'<div class="claim rule"><div><small>CASE '+c.case+' · '+c.gap+'</small><p class="hint">Was '+c.previous+'</p></div><div><h3>'+esc(c.question)+'</h3><p>'+esc(c.finding)+'</p><div class="row">'+c.steps.map(n=>openButton(c.case,n,num(n)+' · '+cases[+c.case-1].steps[n-1].q)).join('')+'</div></div></div>').join('')
+}
+$('filter').onchange=list;list();
+let index=15;
+$('picker').innerHTML=cases.map((c,i)=>'<option value="'+i+'">'+c.id+' · '+esc(c.title)+'</option>').join('');
+function jump(n){const el=$('s'+n);el.querySelector('details').open=true;document.querySelectorAll('.active').forEach(x=>x.classList.remove('active'));el.classList.add('active');el.scrollIntoView({block:'center'})}
+function showCase(id,n){index=+id-1;render();tab('cases');if(n)jump(n)}
+$('picker').onchange=e=>showCase(+e.target.value+1);
+$('back').onclick=()=>showCase((index+19)%20+1);$('next').onclick=()=>showCase((index+1)%20+1);
+function proof(p){
+ if(!p)return '';
+ if(p.rows)return '<div class="decision"><b>'+p.counts.yes+' verified · '+p.counts.no+' excluded · '+p.counts.unknown+' unknown</b><p>Source population '+(p.complete?'bounded':'incomplete')+'</p></div>';
+ if(p.independentOrigins)return '<p class="decision">'+p.independentOrigins+' distinct source group(s) · '+esc(p.reason.replaceAll('_',' '))+'</p>';
+ return '<p class="decision">Change · '+p.changed+' &nbsp; Recovery · '+p.recovered+'<br>'+esc(p.reason)+'</p>'
+}
+function render(){
+ const c=cases[index],stats=catalog.scenarios[index];$('picker').value=index;
+ let h='<small class="eyebrow">CASE '+c.id+' / '+c.steps.length+' ASSESSMENTS</small><h2>'+esc(c.title)+'</h2><p>'+esc(c.trigger)+'</p><p class="hint">'+esc(c.scope)+'</p><div class="decision"><h3>Supported conclusion</h3><p>'+esc(c.conclusion)+'</p></div><h3>What this case tested</h3>';
+ for(const test of catalog.checks.filter(x=>x.case===c.id))h+='<div class="rail area"><p>'+esc(test.finding)+'</p><div class="row">'+test.steps.map(n=>jumpButton(n,num(n)+' · '+c.steps[n-1].q)).join('')+'</div></div>';
+ h+='<section><h3>Follow the investigation</h3><p class="hint">'+stats.parallel+' decisions opened parallel leads. '+stats.joins+' assessments combined earlier findings before handoff. Select a step to see its evidence, criterion, inputs and other cases that used it.</p><ol class="path">';
+ c.steps.forEach((s,i)=>{
+ const q=nodes[s.q],uses=(catalog.reused.questions[s.q]||[]).filter(id=>id!==c.id);
+ const related=uses.map(id=>openButton(id,cases[+id-1].steps.findIndex(x=>x.q===s.q)+1,'Case '+id)).join('');
+ const branches=c.steps.flatMap((x,j)=>x.from===i+1?[jumpButton(j+1,'↓ '+num(j+1)+' · '+x.q)]:[]).join('');
+ h+='<li id="s'+(i+1)+'"><details><summary><b class="sid">'+num(i+1)+'</b><span class="parent num">'+(s.from?'from '+num(s.from):'start')+'</span><span class="status '+s.answer+'">'+s.answer.toUpperCase()+'</span><small>'+esc(s.q)+'</small><strong>'+esc(q.title)+'</strong></summary><div class="explain"><p><b>'+esc(q.prompt)+'</b></p><p>'+esc(s.evidence)+'</p>'+proof(s.proof)+'<p class="hint">Criterion · '+esc(q.criteria[s.answer])+'</p><p class="hint">'+Object.entries(s.params).map(([k,v])=>esc(k)+' = '+esc(v)).join(' · ')+'</p><p class="hint">'+esc(s.time.start)+' → '+esc(s.time.end)+'</p>'+(s.inputs?.length?'<p class="hint">Earlier inputs</p><div class="row">'+s.inputs.map(n=>jumpButton(n,num(n)+' · '+c.steps[n-1].q)).join('')+'</div>':'')+(branches?'<p class="hint">Leads selected</p><div class="row">'+branches+'</div>':'')+(related?'<p class="hint">Same question in other cases</p><div class="row">'+related+'</div>':'')+'</div></details></li>'
+ });
+ $('trace').innerHTML=h+'</ol></section>'
+}
+render()
+</script></body></html>

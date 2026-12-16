@@ -1,0 +1,113 @@
+{
+  "id": "T3",
+  "steps": [
+    {
+      "q": "display",
+      "a": "yes",
+      "from": 0,
+      "deps": [],
+      "claim": "Page 3 of V8 revision B appeared on R6 before 11:06 UTC on 9 December.",
+      "refs": [
+        "E1",
+        "E2"
+      ],
+      "why": "The signed display report and local trace agree on page 3. Stable IDs identify the second record as a forwarded copy."
+    },
+    {
+      "q": "threshold",
+      "a": "yes",
+      "from": 1,
+      "deps": [],
+      "claim": "Priya personally read at least four distinct pages of V8 revision B by noon UTC on 9 December.",
+      "refs": [
+        "E3"
+      ],
+      "why": "Her signed statement and the independent review record establish pages 1, 2, 4 and 5. Page 4 counts once."
+    },
+    {
+      "q": "threshold",
+      "a": "unknown",
+      "from": 1,
+      "deps": [],
+      "claim": "Priya personally read at least five distinct pages of V8 revision B by noon UTC on 9 December.",
+      "refs": [
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "why": "Four of 28 pages are confirmed. Reading page 4 twice adds no distinct page. Visibility of page 3 alone cannot establish reading.",
+      "gap": "Page 3 is unconfirmed and per-page records are missing from 11:06 to noon. A fifth distinct page remains possible.",
+      "reopen": "A verified personal review of a fifth distinct page by noon or complete evidence bounding her total below five."
+    },
+    {
+      "q": "member",
+      "a": "unknown",
+      "from": 0,
+      "deps": [],
+      "claim": "Priya personally read page 3 of the 28-page V8 revision B manifest by noon UTC on 9 December.",
+      "refs": [
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "why": "The display trace confirms visibility. Neither Priya's statement nor the review record confirms she read this specific page.",
+      "gap": "No determination for page 3 survives, including the interval from 11:06 to noon.",
+      "reopen": "Attributable evidence confirming Priya read page 3 by noon or reliable evidence excluding that reading throughout the interval."
+    }
+  ],
+  "answers": [
+    {
+      "a": "yes",
+      "via": [],
+      "refs": [
+        "E1"
+      ],
+      "gap": "The signed 11:02 UTC storage receipt confirms complete V8 revision B on R6. The exact received question is not an entry and the exhibits support no incoming route from a storage receipt alone."
+    },
+    {
+      "a": "yes",
+      "via": [
+        1
+      ],
+      "refs": [
+        "E1",
+        "E2"
+      ],
+      "gap": ""
+    },
+    {
+      "a": "yes",
+      "via": [
+        2
+      ],
+      "refs": [
+        "E3"
+      ],
+      "gap": ""
+    },
+    {
+      "a": "unknown",
+      "via": [
+        3
+      ],
+      "refs": [
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "gap": "Only four distinct pages are confirmed. Missing records prevent excluding a fifth."
+    },
+    {
+      "a": "unknown",
+      "via": [
+        4
+      ],
+      "refs": [
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "gap": "Page 3 was visible, but personal reading is unresolved. No display or threshold arrow reaches member, so this manifest item is assessed separately."
+    }
+  ]
+}

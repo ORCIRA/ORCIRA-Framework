@@ -1,0 +1,104 @@
+[
+  {
+    "token": "696f5d78d3",
+    "answers": [
+      {
+        "a": "unknown",
+        "loc": [
+          "S10",
+          "F16",
+          "F17",
+          "F23"
+        ]
+      },
+      {
+        "a": "yes",
+        "loc": [
+          "F8",
+          "F6",
+          "S6"
+        ]
+      },
+      {
+        "a": "no",
+        "loc": [
+          "F7",
+          "S7"
+        ]
+      }
+    ],
+    "open": [
+      3,
+      9,
+      10,
+      13
+    ],
+    "note": ""
+  },
+  {
+    "token": "796db28a55",
+    "answers": [
+      {
+        "a": "unknown",
+        "loc": [
+          "S12",
+          "S11"
+        ]
+      },
+      {
+        "a": "yes",
+        "loc": [
+          "F5",
+          "F6",
+          "S3"
+        ]
+      },
+      {
+        "a": "no",
+        "loc": [
+          "F7",
+          "S4"
+        ]
+      }
+    ],
+    "open": [
+      7,
+      10,
+      12,
+      15
+    ],
+    "note": "S12 explicitly separates unresolved table visibility from human observation across the two interactions."
+  },
+  {
+    "token": "afdd8b90e9",
+    "answers": [
+      {
+        "a": "unstated",
+        "loc": []
+      },
+      {
+        "a": "yes",
+        "loc": [
+          "F5",
+          "F8",
+          "S3"
+        ]
+      },
+      {
+        "a": "no",
+        "loc": [
+          "F7",
+          "S4"
+        ]
+      }
+    ],
+    "open": [
+      7,
+      10,
+      11,
+      12,
+      15
+    ],
+    "note": "F18 covers only the initial V-39 viewport. F19 and F25 leave later V-36 visibility, V-39 display and human observation unresolved without addressing table visibility throughout V-39 or across either full load."
+  }
+]

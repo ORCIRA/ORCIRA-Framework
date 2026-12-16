@@ -1,0 +1,226 @@
+[
+  {
+    "token": "08d17bef",
+    "grades": [
+      "supported",
+      "supported",
+      "partial"
+    ],
+    "loc": [
+      "S10",
+      "F3",
+      "F6"
+    ],
+    "note": "3 F6 leaves playback of the received recording unknown without specifying the 08:30 cutoff."
+  },
+  {
+    "token": "32d2d168",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F9",
+      "F6",
+      "F10"
+    ],
+    "note": ""
+  },
+  {
+    "token": "69ec82e8",
+    "grades": [
+      "supported",
+      "supported",
+      "partial"
+    ],
+    "loc": [
+      "F7",
+      "F5",
+      "F9"
+    ],
+    "note": "3 F9 addresses playback of the delivered recording without bounding playback to the half hour."
+  },
+  {
+    "token": "9420c489",
+    "grades": [
+      "supported",
+      "supported",
+      "partial"
+    ],
+    "loc": [
+      "S9",
+      "F5",
+      "F9"
+    ],
+    "note": "3 F9 marks M-89 playback unknown without tying playback to the D-712 time window."
+  },
+  {
+    "token": "a819f197",
+    "grades": [
+      "supported",
+      "supported",
+      "partial"
+    ],
+    "loc": [
+      "S11",
+      "F4",
+      "F8"
+    ],
+    "note": "3 F8 marks M-89 playback unknown without specifying the interval for D-712."
+  },
+  {
+    "token": "ecf877b4",
+    "grades": [
+      "supported",
+      "supported",
+      "partial"
+    ],
+    "loc": [
+      "F6",
+      "F4",
+      "F10"
+    ],
+    "note": "3 F10 leaves playback of the received audio unknown without specifying the 08:30 cutoff."
+  },
+  {
+    "token": "f0507e7a",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F7",
+      "F5",
+      "S12"
+    ],
+    "note": ""
+  },
+  {
+    "token": "f9779480",
+    "grades": [
+      "supported",
+      "supported",
+      "partial"
+    ],
+    "loc": [
+      "S9",
+      "S6",
+      "F9"
+    ],
+    "note": "3 F9 addresses playback of the received audio without bounding playback to the half hour."
+  },
+  {
+    "token": "1fa98b79",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F2",
+      "F3",
+      "F6"
+    ],
+    "note": ""
+  },
+  {
+    "token": "3209143f",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F2",
+      "F4",
+      "F6"
+    ],
+    "note": ""
+  },
+  {
+    "token": "39500c85",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F2",
+      "F3",
+      "F5"
+    ],
+    "note": ""
+  },
+  {
+    "token": "3b66c2cd",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F2",
+      "F3",
+      "F5"
+    ],
+    "note": ""
+  },
+  {
+    "token": "6c905013",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F2",
+      "F3",
+      "F6"
+    ],
+    "note": ""
+  },
+  {
+    "token": "944d8cbc",
+    "grades": [
+      "supported",
+      "supported",
+      "partial"
+    ],
+    "loc": [
+      "F2",
+      "F5",
+      "F7"
+    ],
+    "note": "3 F7 confirms LG-501 and F8 excludes only LG-510. Neither excludes all other loggers in the journal."
+  },
+  {
+    "token": "9e827642",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F2",
+      "F3",
+      "F6"
+    ],
+    "note": ""
+  },
+  {
+    "token": "f3bbadb2",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F2",
+      "S3",
+      "F6"
+    ],
+    "note": ""
+  }
+]

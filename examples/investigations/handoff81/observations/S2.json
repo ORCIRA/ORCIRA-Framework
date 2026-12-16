@@ -1,0 +1,1488 @@
+[
+  {
+    "id": "D02",
+    "steps": [
+      {
+        "q": "Q4",
+        "a": "yes",
+        "from": 0,
+        "deps": [],
+        "refs": [
+          "E3",
+          "E4"
+        ],
+        "claim": "Marrow Quay’s publishing service records J-407 targeting public /visit on 2026-10-06 at 09:00:00–09:00:04 UTC.",
+        "why": "Signed scheduler and commit journals link timer T-68, job J-407 and release-clock. The job cites CR-218 and selects the latest save, resolving R-902 at 09:00:02."
+      },
+      {
+        "q": "commit",
+        "a": "yes",
+        "from": 1,
+        "deps": [],
+        "refs": [
+          "E4"
+        ],
+        "claim": "J-407 committed /visit from R-898 to R-902 at 09:00:04 UTC on 2026-10-06.",
+        "why": "The signed public pointer log distinguishes resolution at 09:00:02 from the final write by release-clock."
+      },
+      {
+        "q": "operator",
+        "a": "no",
+        "from": 2,
+        "deps": [
+          1
+        ],
+        "refs": [
+          "E3",
+          "E4"
+        ],
+        "claim": "A human directly executed J-407’s 09:00:04 UTC public /visit write on Marrow Quay’s service on 2026-10-06.",
+        "why": "The scheduler started J-407 by timer at 09:00:00 and the signed commit independently identifies T-68 as origin. This establishes unattended execution."
+      },
+      {
+        "q": "approval",
+        "a": "no",
+        "from": 1,
+        "deps": [
+          2
+        ],
+        "refs": [
+          "E1",
+          "E3",
+          "E4"
+        ],
+        "claim": "CR-218 covered publication of R-902 to /visit for the 09:00 UTC release on 2026-10-06.",
+        "why": "The signed ledger limits Remi Vale’s 08:42:11 approval to immutable R-901. Referencing CR-218 in J-407 did not extend it to the latest draft."
+      },
+      {
+        "q": "Q1",
+        "a": "yes",
+        "from": 0,
+        "deps": [],
+        "refs": [
+          "E2"
+        ],
+        "claim": "The publishing history records devin.orr saving R-902 at 08:54:26 UTC on 2026-10-06.",
+        "why": "The history ties the foreground draft save to staff account devin.orr and session S-51."
+      },
+      {
+        "q": "Q155",
+        "a": "yes",
+        "from": 5,
+        "deps": [],
+        "refs": [
+          "E2"
+        ],
+        "claim": "The devin.orr record supports a draft save in the publishing service at 08:54:26 UTC on 2026-10-06.",
+        "why": "Signed revision history binds S-51 to creation of draft R-902 from R-901 and specifies the field edited."
+      },
+      {
+        "q": "operator",
+        "a": "unknown",
+        "from": 6,
+        "deps": [],
+        "refs": [
+          "E2"
+        ],
+        "claim": "The person who saved R-902 in the publishing service at 08:54:26 UTC on 2026-10-06 is identified.",
+        "why": "S-51 and its foreground activity establish account context alone.",
+        "gap": "No independent link from a person to the save.",
+        "reopen": "Obtain a contemporaneous witness or independent person-bound record of that edit."
+      },
+      {
+        "q": "difference",
+        "a": "yes",
+        "from": 1,
+        "deps": [
+          4,
+          6
+        ],
+        "refs": [
+          "E1",
+          "E2",
+          "E4"
+        ],
+        "claim": "Saturday closing differs between approved /visit R-901 and published R-902 on 2026-10-06.",
+        "why": "The signed history identifies the 08:54:26 UTC edit from 18:00 to 16:00, with the revision IDs independently fixed by approval and commit."
+      },
+      {
+        "q": "delivery",
+        "a": "yes",
+        "from": 4,
+        "deps": [
+          2
+        ],
+        "refs": [
+          "E5"
+        ],
+        "claim": "Public /visit R-902 reached the anonymous browser session during 09:00:04–09:08:19 UTC on 2026-10-06.",
+        "why": "The signed delivery log places V-36 and V-39 in one session among 14 successful R-902 responses. The remaining 12 carry the registered monitor identity."
+      },
+      {
+        "q": "inventory",
+        "a": "unknown",
+        "from": 0,
+        "deps": [
+          9
+        ],
+        "refs": [
+          "E5",
+          "E6"
+        ],
+        "claim": "Every anonymous request in the 2026-10-06 09:00:04–09:08:19 UTC /visit R-902 delivery log has a known foreground display outcome in the analytics export.",
+        "why": "Two distinct requests appear once each. One display is confirmed and the other outcome is missing.",
+        "rows": [
+          {
+            "member": "V-36",
+            "time": "2026-10-06 09:04:31 UTC",
+            "a": "yes",
+            "refs": [
+              "E5",
+              "E6"
+            ],
+            "basis": "Signed analytics link the initial foreground display to V-36. Only the banner and introduction were in view."
+          },
+          {
+            "member": "V-39",
+            "time": "2026-10-06 09:00:04–09:08:19 UTC",
+            "a": "unknown",
+            "refs": [
+              "E5",
+              "E6"
+            ],
+            "basis": "Successful response with no matching display observation."
+          }
+        ],
+        "gap": "V-39 has no display result.",
+        "reopen": "A V-39 browser trace establishing rendering or abandonment would resolve the row."
+      },
+      {
+        "q": "coverage",
+        "a": "no",
+        "from": 9,
+        "deps": [],
+        "refs": [
+          "E5",
+          "E6"
+        ],
+        "claim": "Analytics cover all visibility of the R-902 hours table for V-36 and V-39 during 09:00:04–09:08:19 UTC on 2026-10-06.",
+        "why": "The export captures initial viewports only. It omits later scrolling and lacks a V-39 display record."
+      },
+      {
+        "q": "reconciled",
+        "a": "unknown",
+        "from": 11,
+        "deps": [
+          8,
+          10
+        ],
+        "refs": [
+          "E2",
+          "E5",
+          "E6"
+        ],
+        "claim": "A visitor saw the changed Saturday close of 16:00 in either anonymous /visit interaction during 09:00:04–09:08:19 UTC on 2026-10-06.",
+        "why": "V-36 initially showed content above the table. No later viewport or V-39 display resolves human exposure.",
+        "gap": "Visibility of the table and human observation remain unverified.",
+        "reopen": "Seek request-linked scroll or viewport evidence and direct viewer confirmation."
+      },
+      {
+        "q": "Q4",
+        "a": "yes",
+        "from": 0,
+        "deps": [],
+        "refs": [
+          "E7"
+        ],
+        "claim": "Marrow Quay’s publishing service records manual /visit restoration P-416 at 09:08:20 UTC on 2026-10-06.",
+        "why": "The signed log records Restore approved revision in Remi Vale’s interactive session S-58."
+      },
+      {
+        "q": "commit",
+        "a": "yes",
+        "from": 13,
+        "deps": [],
+        "refs": [
+          "E7"
+        ],
+        "claim": "P-416 committed the public /visit pointer to R-901 at 09:08:20 UTC on 2026-10-06.",
+        "why": "The signed write establishes restoration. A monitor receipt separately confirms delivery of R-901 at 09:08:26."
+      },
+      {
+        "q": "operator",
+        "a": "unknown",
+        "from": 14,
+        "deps": [],
+        "refs": [
+          "E7"
+        ],
+        "claim": "The person performing manual /visit restoration P-416 at 09:08:20 UTC on 2026-10-06 is independently identified.",
+        "why": "The service identifies Remi Vale’s session S-58. The monitor confirms content only.",
+        "gap": "Independent personal attribution of the manual command.",
+        "reopen": "A witness or separate person-bound confirmation tied to P-416 would establish the operator."
+      }
+    ],
+    "findings": [
+      {
+        "claim": "Remi Vale approved only immutable /visit R-901 under CR-218 at 08:42:11 UTC for Marrow Quay’s 09:00 UTC release on 2026-10-06.",
+        "a": "yes",
+        "via": [
+          4
+        ],
+        "refs": [
+          "E1"
+        ]
+      },
+      {
+        "claim": "Foreground session S-51 under devin.orr saved R-902 as a draft derived from R-901 at 08:54:26 UTC.",
+        "a": "yes",
+        "via": [
+          5,
+          6
+        ],
+        "refs": [
+          "E2"
+        ]
+      },
+      {
+        "claim": "The individual behind the S-51 save is identifiable from independent evidence.",
+        "a": "unknown",
+        "via": [
+          7
+        ],
+        "refs": [
+          "E2"
+        ]
+      },
+      {
+        "claim": "The published R-902 gives Saturday closing as 16:00, two hours earlier than the approved R-901’s 18:00.",
+        "a": "yes",
+        "via": [
+          8
+        ],
+        "refs": [
+          "E1",
+          "E2",
+          "E4"
+        ]
+      },
+      {
+        "claim": "Timer T-68 started J-407 as release-clock at 09:00:00 UTC. Its latest-saved-revision rule resolved /visit to R-902 at 09:00:02.",
+        "a": "yes",
+        "via": [
+          1
+        ],
+        "refs": [
+          "E3",
+          "E4"
+        ]
+      },
+      {
+        "claim": "J-407 moved public /visit from R-898 to R-902 at 09:00:04 UTC under release-clock.",
+        "a": "yes",
+        "via": [
+          2
+        ],
+        "refs": [
+          "E4"
+        ]
+      },
+      {
+        "claim": "CR-218 authorized J-407’s actual R-902 publication.",
+        "a": "no",
+        "via": [
+          4
+        ],
+        "refs": [
+          "E1",
+          "E3",
+          "E4"
+        ]
+      },
+      {
+        "claim": "A person directly published R-902 in J-407. The scheduler and commit establish unattended execution.",
+        "a": "no",
+        "via": [
+          1,
+          2,
+          3
+        ],
+        "refs": [
+          "E3",
+          "E4"
+        ]
+      },
+      {
+        "claim": "Either devin.orr’s S-51 draft save or Remi Vale’s S-58 manual restore directly published R-902 at 09:00:04. Those were separate operations.",
+        "a": "no",
+        "via": [
+          3,
+          5,
+          13
+        ],
+        "refs": [
+          "E2",
+          "E3",
+          "E4",
+          "E7"
+        ]
+      },
+      {
+        "claim": "The signed log records 14 successful R-902 /visit responses from 09:00:04 through 09:08:19 UTC, including 12 monitor responses.",
+        "a": "yes",
+        "via": [
+          9
+        ],
+        "refs": [
+          "E5"
+        ]
+      },
+      {
+        "claim": "The two non-monitor responses belong to one anonymous browser session, with no count or identity of people established. V-36 and V-39 each appear once in the display review.",
+        "a": "yes",
+        "via": [
+          9,
+          10
+        ],
+        "refs": [
+          "E5",
+          "E6"
+        ]
+      },
+      {
+        "claim": "Both anonymous requests have known display outcomes. Only one of two is resolved.",
+        "a": "no",
+        "via": [
+          10
+        ],
+        "refs": [
+          "E5",
+          "E6"
+        ]
+      },
+      {
+        "claim": "V-36 produced a foreground display of R-902 at 09:04:31 UTC.",
+        "a": "yes",
+        "via": [
+          10
+        ],
+        "refs": [
+          "E5",
+          "E6"
+        ]
+      },
+      {
+        "claim": "The initial V-36 viewport included the hours table. It showed the banner and introduction above it.",
+        "a": "no",
+        "via": [
+          10
+        ],
+        "refs": [
+          "E6"
+        ]
+      },
+      {
+        "claim": "V-39 produced a foreground display. Its display record is missing.",
+        "a": "unknown",
+        "via": [
+          10
+        ],
+        "refs": [
+          "E5",
+          "E6"
+        ]
+      },
+      {
+        "claim": "The analytics export covers subsequent scrolling for these requests.",
+        "a": "no",
+        "via": [
+          11
+        ],
+        "refs": [
+          "E5",
+          "E6"
+        ]
+      },
+      {
+        "claim": "A person saw the 16:00 Saturday closing time through V-36 or V-39. Delivery and the initial display cannot establish this.",
+        "a": "unknown",
+        "via": [
+          8,
+          10,
+          11,
+          12
+        ],
+        "refs": [
+          "E2",
+          "E5",
+          "E6"
+        ]
+      },
+      {
+        "claim": "A separate manual restore in Remi Vale’s interactive session S-58 committed P-416 to public /visit R-901 at 09:08:20 UTC.",
+        "a": "yes",
+        "via": [
+          13,
+          14
+        ],
+        "refs": [
+          "E7"
+        ]
+      },
+      {
+        "claim": "Remi Vale personally performed the S-58 restore. The session lacks independent operator confirmation.",
+        "a": "unknown",
+        "via": [
+          15
+        ],
+        "refs": [
+          "E7"
+        ]
+      },
+      {
+        "claim": "A monitor received R-901 at 09:08:26 UTC. This confirms that response only.",
+        "a": "yes",
+        "via": [
+          14
+        ],
+        "refs": [
+          "E7"
+        ]
+      }
+    ],
+    "stuck": [],
+    "handoff": {
+      "scope": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        20
+      ],
+      "coverage": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "events": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15,
+        17,
+        18,
+        20
+      ],
+      "attribution": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11,
+        17,
+        18,
+        19
+      ],
+      "evidence": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ]
+    }
+  },
+  {
+    "id": "D04",
+    "steps": [
+      {
+        "q": "custody",
+        "a": "yes",
+        "from": 0,
+        "deps": [],
+        "refs": [
+          "E1"
+        ],
+        "claim": "Orrelfen’s clerk issued F14, serial QN4738, to North Pier lead Essa Pell at 13:10 UTC on 2026-11-17.",
+        "why": "The issue sheet pairs the tag and manufacturer serial, with Pell’s signature for both drives."
+      },
+      {
+        "q": "custody",
+        "a": "unknown",
+        "from": 1,
+        "deps": [],
+        "refs": [
+          "E1",
+          "E2",
+          "E3",
+          "E5"
+        ],
+        "claim": "Pell handed F14/QN4738 to Tomi Wren in the map room at 14:00 UTC on 2026-11-17.",
+        "why": "Pell recalls handing over one identical drive and leaving the other near Moss’s notebook. Attendance and the later conflicting slip cannot identify it.",
+        "gap": "The witnessed handoff lacks a tag or serial.",
+        "reopen": "Seek a transfer scan or contemporaneous witness distinguishing QN4738 from QN4783."
+      },
+      {
+        "q": "asset-use",
+        "a": "yes",
+        "from": 2,
+        "deps": [
+          1
+        ],
+        "refs": [
+          "E1",
+          "E4"
+        ],
+        "claim": "F14/QN4738 received the 32-sheet shoreline export at Table Seven during 14:12–14:19 UTC on 2026-11-17.",
+        "why": "The equipment journal binds QN4738 to the connection interval and the mapping application records completion to that serial under the North Pier crew account."
+      },
+      {
+        "q": "operator",
+        "a": "unknown",
+        "from": 3,
+        "deps": [],
+        "refs": [
+          "E2",
+          "E3",
+          "E4",
+          "E5"
+        ],
+        "claim": "An individual can be identified as the operator of Table Seven’s 32-sheet QN4738 export during 14:12–14:19 UTC on 2026-11-17.",
+        "why": "Pell, Wren and Moss were present from 14:00 to 14:30. Seats were unassigned and the account was shared. Neither the earlier handoff nor Wren’s later return entry identifies the operator.",
+        "gap": "No personal binding to the export command.",
+        "reopen": "Obtain a person-specific operation audit or witness at Table Seven during the export."
+      },
+      {
+        "q": "custody",
+        "a": "no",
+        "from": 3,
+        "deps": [
+          1
+        ],
+        "refs": [
+          "E1",
+          "E5",
+          "E6"
+        ],
+        "claim": "The 14:26 UTC return credited to Wren on 2026-11-17 transferred F14/QN4738 to Orrelfen’s return kiosk as the slip states.",
+        "why": "The kiosk read QN4783 directly. Two clerks found only F41 stamped QN4783 at 15:05, contradicting the handwritten F14 tag for this deposit."
+      },
+      {
+        "q": "custody",
+        "a": "yes",
+        "from": 0,
+        "deps": [],
+        "refs": [
+          "E1"
+        ],
+        "claim": "Orrelfen’s clerk issued F41, serial QN4783, to North Pier lead Essa Pell at 13:10 UTC on 2026-11-17.",
+        "why": "Pell’s signed issue sheet names F41 and the distinct serial QN4783."
+      },
+      {
+        "q": "custody",
+        "a": "unknown",
+        "from": 6,
+        "deps": [],
+        "refs": [
+          "E1",
+          "E2",
+          "E3",
+          "E5"
+        ],
+        "claim": "Pell handed F41/QN4783 to Wren in the map room at 14:00 UTC on 2026-11-17.",
+        "why": "Pell could not distinguish the drives. Wren’s staff number on the subsequent deposit cannot establish the earlier chain.",
+        "gap": "No physical identifier from the handoff.",
+        "reopen": "A witnessed tag or serial or contemporaneous receipt linking QN4783 to this transfer would resolve it."
+      },
+      {
+        "q": "asset-use",
+        "a": "no",
+        "from": 7,
+        "deps": [
+          3,
+          6
+        ],
+        "refs": [
+          "E1",
+          "E4"
+        ],
+        "claim": "F41/QN4783 was the destination of the recorded Table Seven 32-sheet shoreline export during 14:12–14:19 UTC on 2026-11-17.",
+        "why": "The application specifies the other serial, QN4738, for this exact completed export."
+      },
+      {
+        "q": "asset-use",
+        "a": "yes",
+        "from": 6,
+        "deps": [],
+        "refs": [
+          "E1",
+          "E5",
+          "E6"
+        ],
+        "claim": "F41/QN4783 was deposited at Orrelfen’s return kiosk at 14:26 UTC on 2026-11-17.",
+        "why": "The kiosk read QN4783 under Wren’s staff number. The stamped serial and F41 tag at 15:05 agree with the issue sheet despite the handwritten F14 slip."
+      },
+      {
+        "q": "operator",
+        "a": "unknown",
+        "from": 9,
+        "deps": [],
+        "refs": [
+          "E3",
+          "E5",
+          "E6"
+        ],
+        "claim": "The person making the 14:26 UTC F41/QN4783 deposit at Orrelfen’s return kiosk on 2026-11-17 is independently identifiable.",
+        "why": "A staff number and a conflicting handwritten slip name Wren. The attendance sheet places Wren in the mapping session. The bin inspection verifies only the item.",
+        "gap": "No direct personal observation of the deposit.",
+        "reopen": "An independent witness or a time-matched kiosk image showing the depositor could resolve the conflict."
+      },
+      {
+        "q": "inventory",
+        "a": "yes",
+        "from": 0,
+        "deps": [
+          1,
+          6
+        ],
+        "refs": [
+          "E1",
+          "E5",
+          "E6"
+        ],
+        "claim": "The 15:05 UTC bin check on 2026-11-17 resolves bin presence for each drive on North Pier’s 13:10 issue sheet.",
+        "why": "Both serials have a result. Two clerks inspected the sole drive and recorded the discrepancy.",
+        "rows": [
+          {
+            "member": "F14",
+            "time": "2026-11-17 15:05 UTC",
+            "a": "no",
+            "refs": [
+              "E1",
+              "E5",
+              "E6"
+            ],
+            "basis": "QN4738 absent despite the slip. The clerks also checked the map room, crew cases and equipment counter."
+          },
+          {
+            "member": "F41",
+            "time": "2026-11-17 15:05 UTC",
+            "a": "yes",
+            "refs": [
+              "E1",
+              "E5",
+              "E6"
+            ],
+            "basis": "Only drive in the bin, stamped QN4783, matching both issue sheet and kiosk."
+          }
+        ]
+      },
+      {
+        "q": "member",
+        "a": "unknown",
+        "from": 0,
+        "deps": [],
+        "refs": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6"
+        ],
+        "claim": "Wren, among the map-room attendees, held missing North Pier drive F14/QN4738 at the 15:05 UTC check on 2026-11-17.",
+        "why": "The last fixed observation is disconnection from Table Seven at 14:19. The later kiosk record concerns F41. Searches did not locate F14, and nothing establishes removal or subsequent access to the sheets.",
+        "gap": "No verified location or holder of QN4738 after disconnection.",
+        "reopen": "Find the serial-marked drive or recover a witnessed custody trail through 15:05."
+      }
+    ],
+    "findings": [
+      {
+        "claim": "At 13:10 UTC on 2026-11-17 Essa Pell signed for Orrelfen’s F14, serial QN4738, for North Pier.",
+        "a": "yes",
+        "via": [
+          1
+        ],
+        "refs": [
+          "E1"
+        ]
+      },
+      {
+        "claim": "At the same 13:10 UTC issue Pell also signed for F41, serial QN4783.",
+        "a": "yes",
+        "via": [
+          6
+        ],
+        "refs": [
+          "E1"
+        ]
+      },
+      {
+        "claim": "Pell recalled both drives in the map room at 14:00 UTC, one handed to Tomi Wren and the other left by Iva Moss’s notebook.",
+        "a": "yes",
+        "via": [
+          2,
+          7
+        ],
+        "refs": [
+          "E2"
+        ]
+      },
+      {
+        "claim": "The drive handed to Wren at 14:00 was F14/QN4738. The slip cannot identify the earlier handoff.",
+        "a": "unknown",
+        "via": [
+          2
+        ],
+        "refs": [
+          "E1",
+          "E2",
+          "E5"
+        ]
+      },
+      {
+        "claim": "The drive handed to Wren at 14:00 was F41/QN4783. A later return under Wren’s number leaves the earlier transfer open.",
+        "a": "unknown",
+        "via": [
+          7
+        ],
+        "refs": [
+          "E1",
+          "E2",
+          "E5"
+        ]
+      },
+      {
+        "claim": "Moss took possession of either drive. A witness to receipt would be needed beyond proximity to the notebook and room attendance.",
+        "a": "unknown",
+        "via": [
+          2,
+          7
+        ],
+        "refs": [
+          "E2",
+          "E3"
+        ]
+      },
+      {
+        "claim": "Table Seven recorded F14/QN4738 connected at 14:12 UTC and disconnected at 14:19 UTC.",
+        "a": "yes",
+        "via": [
+          3
+        ],
+        "refs": [
+          "E1",
+          "E4"
+        ]
+      },
+      {
+        "claim": "During 14:12–14:19 UTC the mapping application completed an export of 32 shoreline survey sheets to F14/QN4738 under the shared North Pier crew account.",
+        "a": "yes",
+        "via": [
+          3
+        ],
+        "refs": [
+          "E1",
+          "E4"
+        ]
+      },
+      {
+        "claim": "F41/QN4783 received that particular 32-sheet export.",
+        "a": "no",
+        "via": [
+          8
+        ],
+        "refs": [
+          "E1",
+          "E4"
+        ]
+      },
+      {
+        "claim": "The person performing the export is identified. Pell, Wren and Moss were present, with no assigned seat or individual operation record.",
+        "a": "unknown",
+        "via": [
+          4
+        ],
+        "refs": [
+          "E2",
+          "E3",
+          "E4",
+          "E5"
+        ]
+      },
+      {
+        "claim": "At 14:26 UTC the kiosk registered F41/QN4783 under Wren’s staff number. The bin inspection corroborates the serial.",
+        "a": "yes",
+        "via": [
+          9
+        ],
+        "refs": [
+          "E1",
+          "E5",
+          "E6"
+        ]
+      },
+      {
+        "claim": "The handwritten slip correctly identifies F14/QN4738 as that 14:26 deposit.",
+        "a": "no",
+        "via": [
+          5
+        ],
+        "refs": [
+          "E1",
+          "E5",
+          "E6"
+        ]
+      },
+      {
+        "claim": "The drive deposited at 14:26 was the export destination. The serials differ.",
+        "a": "no",
+        "via": [
+          3,
+          9
+        ],
+        "refs": [
+          "E1",
+          "E4",
+          "E5",
+          "E6"
+        ]
+      },
+      {
+        "claim": "Wren personally deposited F41 at 14:26. The staff number lacks independent confirmation and overlaps Wren’s recorded map-room attendance.",
+        "a": "unknown",
+        "via": [
+          10
+        ],
+        "refs": [
+          "E3",
+          "E5",
+          "E6"
+        ]
+      },
+      {
+        "claim": "The 15:05 UTC bin inventory includes F14 and F41 once each, resolving both of two presence tests with one present and one absent.",
+        "a": "yes",
+        "via": [
+          11
+        ],
+        "refs": [
+          "E1",
+          "E6"
+        ]
+      },
+      {
+        "claim": "The sole drive in the return bin at 15:05 was F41 stamped QN4783.",
+        "a": "yes",
+        "via": [
+          11
+        ],
+        "refs": [
+          "E1",
+          "E6"
+        ]
+      },
+      {
+        "claim": "F14/QN4738 was in the return bin at 15:05 despite the return slip.",
+        "a": "no",
+        "via": [
+          11
+        ],
+        "refs": [
+          "E1",
+          "E5",
+          "E6"
+        ]
+      },
+      {
+        "claim": "F14/QN4738, the export destination, was reported missing at 15:05 after checks of the bin, map room, crew cases and equipment counter.",
+        "a": "yes",
+        "via": [
+          3,
+          11
+        ],
+        "refs": [
+          "E1",
+          "E4",
+          "E6"
+        ]
+      },
+      {
+        "claim": "Wren held F14 at 15:05. Its whereabouts and custodian after the 14:19 disconnection are unresolved.",
+        "a": "unknown",
+        "via": [
+          12
+        ],
+        "refs": [
+          "E2",
+          "E4",
+          "E5",
+          "E6"
+        ]
+      }
+    ],
+    "stuck": [],
+    "handoff": {
+      "scope": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        11,
+        12,
+        13,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "coverage": [
+        15,
+        16,
+        17,
+        18
+      ],
+      "events": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        11,
+        12,
+        13,
+        14,
+        16,
+        17,
+        18,
+        19
+      ],
+      "attribution": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        19
+      ],
+      "evidence": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ]
+    }
+  },
+  {
+    "id": "D06",
+    "steps": [
+      {
+        "q": "inventory",
+        "a": "yes",
+        "from": 0,
+        "deps": [],
+        "refs": [
+          "E2"
+        ],
+        "claim": "AR-91 establishes AP-17 assignment status for every Alderloom review group member throughout 2026-11-03 09:00–12:00 UTC.",
+        "why": "Signed AR-91 names the complete group and records no change through cutoff. All five statuses are known.",
+        "rows": [
+          {
+            "member": "P11",
+            "time": "2026-11-03 09:00–12:00 UTC",
+            "a": "yes",
+            "refs": [
+              "E2"
+            ],
+            "basis": "Assigned under AR-91."
+          },
+          {
+            "member": "P12",
+            "time": "2026-11-03 09:00–12:00 UTC",
+            "a": "yes",
+            "refs": [
+              "E2"
+            ],
+            "basis": "Assigned under AR-91."
+          },
+          {
+            "member": "P13",
+            "time": "2026-11-03 09:00–12:00 UTC",
+            "a": "no",
+            "refs": [
+              "E2"
+            ],
+            "basis": "Excluded by the complete assignment list."
+          },
+          {
+            "member": "P14",
+            "time": "2026-11-03 09:00–12:00 UTC",
+            "a": "no",
+            "refs": [
+              "E2"
+            ],
+            "basis": "Excluded by the complete assignment list."
+          },
+          {
+            "member": "P15",
+            "time": "2026-11-03 09:00–12:00 UTC",
+            "a": "no",
+            "refs": [
+              "E2"
+            ],
+            "basis": "Excluded by the complete assignment list."
+          }
+        ]
+      },
+      {
+        "q": "inventory",
+        "a": "unknown",
+        "from": 0,
+        "deps": [],
+        "refs": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6"
+        ],
+        "claim": "Every AR-91 member has a resolved outcome for at least one completed AP-17 display on either archive 621 or review 882 during 2026-11-03 09:00–12:00 UTC.",
+        "why": "Both copies contain the same protected details. The complete roster has three confirmed displays by distinct members, one exclusion and one unresolved result.",
+        "rows": [
+          {
+            "member": "P11",
+            "time": "2026-11-03 09:15 UTC",
+            "a": "yes",
+            "refs": [
+              "E1",
+              "E3"
+            ],
+            "basis": "RP-882 records completed display of review object 882."
+          },
+          {
+            "member": "P12",
+            "time": "2026-11-03 09:22 UTC",
+            "a": "yes",
+            "refs": [
+              "E1",
+              "E3"
+            ],
+            "basis": "RP-882 records completed display of review object 882."
+          },
+          {
+            "member": "P13",
+            "time": "2026-11-03 09:37 UTC",
+            "a": "yes",
+            "refs": [
+              "E1",
+              "E3",
+              "E4"
+            ],
+            "basis": "Signed MR-621 records all pages displayed for original AP-17. RP-882 excludes the archive."
+          },
+          {
+            "member": "P14",
+            "time": "2026-11-03 09:00–12:00 UTC",
+            "a": "no",
+            "refs": [
+              "E1",
+              "E5"
+            ],
+            "basis": "AC-14 shows denials with zero pages for 621 at 09:41 and 882 at 09:46. Complete histories exclude other requests or displays."
+          },
+          {
+            "member": "P15",
+            "time": "2026-11-03 09:00–12:00 UTC",
+            "a": "unknown",
+            "refs": [
+              "E1",
+              "E3",
+              "E6"
+            ],
+            "basis": "MR-77 records a 10:04 request for 621. An outage hides completion and denial. Recording resumed at 10:12. RP-882 covers only 882."
+          }
+        ],
+        "gap": "The outcome of P15’s 10:04 archive request is missing.",
+        "reopen": "Obtain a session-linked viewer receipt, a recovered completion log or complete alternative histories for P15 across both copies."
+      },
+      {
+        "q": "sufficiency",
+        "a": "no",
+        "from": 2,
+        "deps": [
+          1
+        ],
+        "refs": [
+          "E1",
+          "E2",
+          "E3",
+          "E4"
+        ],
+        "claim": "Alderloom’s RP-882 snapshot covers both copies needed to support its assigned-only AP-17 display claim for AR-91 on 2026-11-03 09:00–12:00 UTC.",
+        "why": "The current-object filter excludes 621. Independent MR-621 identifies AP-17 by original filing number and records a completed display for unassigned P13."
+      }
+    ],
+    "findings": [
+      {
+        "claim": "In AL-206, original archive object 621 and corrected review object 882 both contain AP-17’s protected member details.",
+        "a": "yes",
+        "via": [
+          2
+        ],
+        "refs": [
+          "E1"
+        ]
+      },
+      {
+        "claim": "AR-91’s entire 2026-11-03 09:00–12:00 UTC review group is P11, P12, P13, P14 and P15. Each appears once in the assignment review, with five of five statuses known.",
+        "a": "yes",
+        "via": [
+          1
+        ],
+        "refs": [
+          "E2"
+        ]
+      },
+      {
+        "claim": "Only P11 and P12 were assigned to AP-17 throughout. P13, P14 and P15 remained unassigned through 12:00 UTC.",
+        "a": "yes",
+        "via": [
+          1
+        ],
+        "refs": [
+          "E2"
+        ]
+      },
+      {
+        "claim": "The two-copy display review covers all five AR-91 members exactly once for 09:00–12:00 UTC, with three Yes, one No and one Unknown.",
+        "a": "yes",
+        "via": [
+          2
+        ],
+        "refs": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6"
+        ]
+      },
+      {
+        "claim": "All five have a conclusive display result at 12:00. Four of five are resolved and P15 is outstanding.",
+        "a": "no",
+        "via": [
+          2
+        ],
+        "refs": [
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6"
+        ]
+      },
+      {
+        "claim": "Assigned P11 had a completed display of corrected object 882 at 09:15 UTC.",
+        "a": "yes",
+        "via": [
+          1,
+          2
+        ],
+        "refs": [
+          "E1",
+          "E2",
+          "E3"
+        ]
+      },
+      {
+        "claim": "Assigned P12 had a separate completed display of corrected object 882 at 09:22 UTC.",
+        "a": "yes",
+        "via": [
+          1,
+          2
+        ],
+        "refs": [
+          "E1",
+          "E2",
+          "E3"
+        ]
+      },
+      {
+        "claim": "Unassigned P13 had all pages of original AP-17 object 621 displayed at 09:37 UTC according to Mossmere’s signed MR-621.",
+        "a": "yes",
+        "via": [
+          1,
+          2
+        ],
+        "refs": [
+          "E1",
+          "E2",
+          "E4"
+        ]
+      },
+      {
+        "claim": "P13 actually read the displayed pages. The viewer does not record reading and independent confirmation would be needed.",
+        "a": "unknown",
+        "via": [
+          2
+        ],
+        "refs": [
+          "E4"
+        ]
+      },
+      {
+        "claim": "RP-882 covers both AP-17 copies. Its filter includes only corrected object 882.",
+        "a": "no",
+        "via": [
+          3
+        ],
+        "refs": [
+          "E1",
+          "E3",
+          "E4"
+        ]
+      },
+      {
+        "claim": "Only assigned reviewers had AP-17 displayed across both copies during the audit window. P13’s independent archive display disproves the broader summary.",
+        "a": "no",
+        "via": [
+          1,
+          2,
+          3
+        ],
+        "refs": [
+          "E1",
+          "E2",
+          "E3",
+          "E4"
+        ]
+      },
+      {
+        "claim": "P14’s 09:41 UTC archive 621 request was denied with zero pages delivered.",
+        "a": "yes",
+        "via": [
+          2
+        ],
+        "refs": [
+          "E5"
+        ]
+      },
+      {
+        "claim": "P14’s separate 09:46 UTC review 882 request was denied with zero pages delivered.",
+        "a": "yes",
+        "via": [
+          2
+        ],
+        "refs": [
+          "E5"
+        ]
+      },
+      {
+        "claim": "P14 had a completed AP-17 display on either copy during 09:00–12:00 UTC. Complete histories exclude other activity.",
+        "a": "no",
+        "via": [
+          2
+        ],
+        "refs": [
+          "E1",
+          "E5"
+        ]
+      },
+      {
+        "claim": "P15 requested archive 621 at 10:04 UTC. Recording resumed at 10:12 and covered through 12:00 without resolving that session.",
+        "a": "yes",
+        "via": [
+          2
+        ],
+        "refs": [
+          "E6"
+        ]
+      },
+      {
+        "claim": "P15 had AP-17 displayed during 09:00–12:00 UTC. MR-77 establishes neither display nor denial for the 10:04 request.",
+        "a": "unknown",
+        "via": [
+          2
+        ],
+        "refs": [
+          "E1",
+          "E3",
+          "E6"
+        ]
+      },
+      {
+        "claim": "During 09:00–12:00 UTC, three members are confirmed and at most four could have had a display across both copies. One unassigned member, P13, is confirmed. A second, P15, remains possible.",
+        "a": "yes",
+        "via": [
+          1,
+          2
+        ],
+        "refs": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6"
+        ]
+      }
+    ],
+    "stuck": [],
+    "handoff": {
+      "scope": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "coverage": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10,
+        11,
+        14,
+        15,
+        16,
+        17
+      ],
+      "events": [
+        1,
+        6,
+        7,
+        8,
+        9,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "attribution": [
+        3,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "evidence": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    }
+  }
+]

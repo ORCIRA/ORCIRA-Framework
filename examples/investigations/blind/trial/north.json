@@ -1,0 +1,422 @@
+[
+  {
+    "id": "G",
+    "steps": [
+      {
+        "q": "effective",
+        "from": 0,
+        "answer": "yes",
+        "refs": [
+          "G1",
+          "G3",
+          "G4"
+        ],
+        "why": "The visible gate is a single setting. The synchronized frame shows Alder displaying EAST at 15:12 UTC. The earlier acknowledgement establishes queuing only.",
+        "bindings": {
+          "subject": "Alder passenger board at the review endpoint",
+          "resourceId": "Alder",
+          "accessContext": "Passenger-facing display",
+          "stateId": "Displayed gate EAST",
+          "instantId": "2026-08-06T15:12:00Z"
+        }
+      },
+      {
+        "q": "handoff",
+        "from": 1,
+        "answer": "yes",
+        "refs": [
+          "G1",
+          "G2",
+          "G3",
+          "G4"
+        ],
+        "why": "Step 1 records Alder at 15:12. Claims 2 through 5 retain Birch WEST, Elm EAST, the earlier Cedar WEST frame, two distinct WEST observations and the open Cedar endpoint and EAST total. The queue acknowledgement cannot resolve those gaps. No assessment revisions.",
+        "bindings": {
+          "subject": "Gate correction on the harbor shuttle boards"
+        }
+      }
+    ],
+    "claims": [
+      {
+        "answer": "yes",
+        "refs": [
+          "G1",
+          "G4"
+        ],
+        "why": "The endpoint frame shows EAST on Alder.",
+        "step": 1,
+        "gap": ""
+      },
+      {
+        "answer": "no",
+        "refs": [
+          "G1",
+          "G4"
+        ],
+        "why": "The endpoint frame shows WEST on Birch. Each board shows only one gate.",
+        "step": 0,
+        "gap": "Birch needs a separate effective visit. The Alder root permits only a cloud read or handoff. No cloud read is identified."
+      },
+      {
+        "answer": "unknown",
+        "refs": [
+          "G1",
+          "G2",
+          "G3",
+          "G4"
+        ],
+        "why": "Cedar showed WEST at 15:02. Its camera stopped then, and queuing EAST does not establish the 15:12 display.",
+        "step": 0,
+        "gap": "No edge permits another effective visit for Cedar from this root. A separate root would be required."
+      },
+      {
+        "answer": "yes",
+        "refs": [
+          "G1",
+          "G2",
+          "G4"
+        ],
+        "why": "Cedar showed WEST at 15:02 and Birch showed WEST at 15:12. These are distinct boards and both observations fall in the inclusive window.",
+        "step": 0,
+        "gap": "No reachable question counts distinct boards with a qualifying observation at any time in the window."
+      },
+      {
+        "answer": "unknown",
+        "refs": [
+          "G1",
+          "G2",
+          "G3",
+          "G4"
+        ],
+        "why": "Alder and Elm showed EAST, Birch showed WEST and Cedar was unobserved at 15:12. The EAST total could be two or three.",
+        "step": 0,
+        "gap": "No reachable question tests the exact number of boards displaying EAST simultaneously. The inventory question tests coverage and is also unreachable here."
+      }
+    ]
+  },
+  {
+    "id": "H",
+    "steps": [
+      {
+        "q": "Q1",
+        "from": 0,
+        "answer": "yes",
+        "refs": [
+          "H1",
+          "H3"
+        ],
+        "why": "The complete P41 register records the independent supervisor signing grants of approval at 09:12 for revision 1 and at 09:37 for revision 2. The identity action here is signing in the independent approver role.",
+        "bindings": {
+          "subject": "Independent approval signatures for booking P41",
+          "principalId": "Independent supervisor signing the P41 register",
+          "identityAction": "Sign a revision-specific authorization for P41"
+        }
+      },
+      {
+        "q": "reconciled",
+        "from": 1,
+        "answer": "no",
+        "refs": [
+          "H1",
+          "H2",
+          "H3"
+        ],
+        "why": "The first signature at 09:12 covers revision 1 only. Booking history specifies Lark Hall on that revision. Wren Hall appears on revision 2, created at 09:20.",
+        "bindings": {
+          "subject": "Destination covered by the first P41 signature",
+          "claimId": "The first P41 approval was for a Wren Hall booking",
+          "evidenceSet": "P41 booking history, complete signature register and revision rule",
+          "scopeId": "First independent approval of P41"
+        }
+      },
+      {
+        "q": "approval",
+        "from": 1,
+        "answer": "no",
+        "refs": [
+          "H1",
+          "H2",
+          "H3",
+          "H4"
+        ],
+        "why": "The release was revision 2 at 09:28. The only earlier signature was for revision 1. The complete register dates the revision 2 signature to 09:37, too late for this release.",
+        "bindings": {
+          "subject": "P41 revision 2 release at 09:28 UTC",
+          "activity": "Release P41 revision 2 with prior independent approval at 09:28 UTC",
+          "approvalSource": "Complete P41 independent approval register, evaluated at release"
+        },
+        "window": [
+          "2026-09-17T09:00:00Z",
+          "2026-09-17T09:28:00Z"
+        ]
+      },
+      {
+        "q": "reconciled",
+        "from": 1,
+        "answer": "yes",
+        "refs": [
+          "H1",
+          "H3",
+          "H4"
+        ],
+        "why": "The shop released revision 2. The complete register identifies the supervisor signature for that exact revision at 09:37, before 10:00. This establishes the signature event only.",
+        "bindings": {
+          "subject": "Approval of the revision released for P41",
+          "claimId": "Independent supervisor signed P41 revision 2 by 10:00 UTC",
+          "evidenceSet": "P41 release record and independent signature register under the revision rule",
+          "scopeId": "Approval event for P41 revision 2 through 10:00 UTC"
+        }
+      },
+      {
+        "q": "handoff",
+        "from": 4,
+        "answer": "yes",
+        "refs": [
+          "H1",
+          "H2",
+          "H3",
+          "H4"
+        ],
+        "why": "Step 1 indexes both P41 signatures. Step 2 links the first to Lark Hall. Steps 3 and 4 separate missing approval at release from the later revision 2 signature. Claim 2 records the $12 reduction and claim 4 leaves collection unresolved despite reservation acceptance. Both booking revisions are retained.",
+        "bindings": {
+          "subject": "Revised courier booking for a print shop"
+        },
+        "also": [
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "claims": [
+      {
+        "answer": "no",
+        "refs": [
+          "H1",
+          "H2",
+          "H3"
+        ],
+        "why": "Revision 1 was approved first and specified Lark Hall. Only revision 2 specified Wren Hall.",
+        "step": 2,
+        "gap": ""
+      },
+      {
+        "answer": "yes",
+        "refs": [
+          "H2",
+          "H3",
+          "H4"
+        ],
+        "why": "The first approved revision cost $86 and the released revision cost $74. The reduction was $12.",
+        "step": 0,
+        "gap": "The signature route cannot compare the two prices. The difference question only tests whether fields differ, and no relevant edge leads to it here."
+      },
+      {
+        "answer": "no",
+        "refs": [
+          "H1",
+          "H3",
+          "H4"
+        ],
+        "why": "At 09:28 only revision 1 had approval. The 09:37 signature for revision 2 had no retroactive effect.",
+        "step": 3,
+        "gap": ""
+      },
+      {
+        "answer": "unknown",
+        "refs": [
+          "H4"
+        ],
+        "why": "The carrier accepted a reservation at 09:30. Collection records are unavailable.",
+        "step": 0,
+        "gap": "Collection is a separate transaction stage. The stage question requires a matching mailbox delivery through Q5, which the evidence does not supply."
+      },
+      {
+        "answer": "yes",
+        "refs": [
+          "H1",
+          "H3",
+          "H4"
+        ],
+        "why": "The independent supervisor signed revision 2 at 09:37, after release and before 10:00.",
+        "step": 4,
+        "gap": ""
+      }
+    ]
+  },
+  {
+    "id": "I",
+    "steps": [
+      {
+        "q": "service-effect",
+        "from": 0,
+        "answer": "yes",
+        "refs": [
+          "I1",
+          "I2",
+          "I3"
+        ],
+        "why": "Using the first observed degraded interval as the comparison baseline, the reported delay fell from 4.1 seconds at 14:02 to 1.8 at 14:04. Both intervals used the same order statistic, population definition and size.",
+        "bindings": {
+          "subject": "Change in reported preview delay from the first interval",
+          "serviceId": "Gallery catalogue preview service",
+          "populationId": "All 100 gallery previews in each reported interval",
+          "metricId": "95th smallest delay in seconds among 100 previews per two-minute interval",
+          "baselineId": "Initial degraded interval closing at 14:02 UTC with 4.1 seconds"
+        }
+      },
+      {
+        "q": "recovery",
+        "from": 1,
+        "answer": "yes",
+        "refs": [
+          "I1",
+          "I2",
+          "I3"
+        ],
+        "why": "For the single follow-up interval closing at 14:06, the reported 2.0 seconds meets the inclusive limit. This checks the interval alone. Only two consecutive passes had occurred.",
+        "bindings": {
+          "subject": "Reported delay in the interval closing at 14:06 UTC",
+          "serviceId": "Gallery catalogue preview service",
+          "populationId": "All 100 gallery previews in each reported interval",
+          "metricId": "95th smallest delay in seconds among 100 previews per two-minute interval",
+          "criterionId": "Interval passes at or below 2.0 seconds",
+          "followupId": "One two-minute interval closing at 14:06 UTC"
+        },
+        "window": [
+          "2026-10-03T14:04:00Z",
+          "2026-10-03T14:06:00Z"
+        ]
+      },
+      {
+        "q": "stable",
+        "from": 1,
+        "answer": "no",
+        "refs": [
+          "I1",
+          "I2",
+          "I3",
+          "I4"
+        ],
+        "why": "Starting with zero, the consecutive pass counts through 14:12 are 0, 1, 2, 0, 1, 2. The 2.1-second interval at 14:08 broke the previous run. No three-pass run had finished by this cutoff.",
+        "bindings": {
+          "subject": "First qualifying run through 14:12 UTC",
+          "serviceId": "Gallery catalogue preview service",
+          "populationId": "All 100 gallery previews in each reported interval",
+          "metricId": "95th smallest delay in seconds among 100 previews per two-minute interval",
+          "baselineId": "Initial degraded interval closing at 14:02 UTC with 4.1 seconds",
+          "threshold": "At most 2.0 seconds per interval",
+          "minimumDuration": "Three consecutive passing two-minute intervals, six minutes"
+        },
+        "window": [
+          "2026-10-03T14:00:00Z",
+          "2026-10-03T14:12:00Z"
+        ]
+      },
+      {
+        "q": "stable",
+        "from": 1,
+        "answer": "yes",
+        "refs": [
+          "I1",
+          "I2",
+          "I3",
+          "I4"
+        ],
+        "why": "The earlier run ended after two passes. After the 14:08 reset, 2.0, 1.7 and 1.9 seconds at 14:10, 14:12 and 14:14 form the first three-pass run. Recovery occurs at its close.",
+        "bindings": {
+          "subject": "First qualifying run through 14:14 UTC",
+          "serviceId": "Gallery catalogue preview service",
+          "populationId": "All 100 gallery previews in each reported interval",
+          "metricId": "95th smallest delay in seconds among 100 previews per two-minute interval",
+          "baselineId": "Initial degraded interval closing at 14:02 UTC with 4.1 seconds",
+          "threshold": "At most 2.0 seconds per interval",
+          "minimumDuration": "Three consecutive passing two-minute intervals, six minutes"
+        },
+        "window": [
+          "2026-10-03T14:00:00Z",
+          "2026-10-03T14:14:00Z"
+        ]
+      },
+      {
+        "q": "handoff",
+        "from": 4,
+        "answer": "yes",
+        "refs": [
+          "I1",
+          "I2",
+          "I3",
+          "I4"
+        ],
+        "why": "Step 1 compares the first two reported delays. Step 2 records only the 14:06 interval pass. Steps 3 and 4 distinguish the 14:12 cutoff from first recovery at 14:14. Claim 2 leaves the individual maximum unresolved and claim 5 records two failures across eight intervals. No assessment revisions.",
+        "bindings": {
+          "subject": "Catalogue preview delay during a gallery opening"
+        },
+        "also": [
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "claims": [
+      {
+        "answer": "yes",
+        "refs": [
+          "I1",
+          "I2",
+          "I3"
+        ],
+        "why": "The 14:06 reading was 2.0 seconds, exactly the inclusive limit.",
+        "step": 2,
+        "gap": ""
+      },
+      {
+        "answer": "unknown",
+        "refs": [
+          "I2",
+          "I3"
+        ],
+        "why": "The 95th smallest delay was 2.1 seconds. The five largest could all be at most 3.0 seconds or could include a larger delay. Individual values were not retained.",
+        "step": 0,
+        "gap": "The reachable questions compare aggregate measurements and follow-up periods. None tests an individual maximum against a threshold from a single order statistic."
+      },
+      {
+        "answer": "no",
+        "refs": [
+          "I1",
+          "I2",
+          "I3",
+          "I4"
+        ],
+        "why": "The 14:08 failure reset the count. Only two successive passes followed by 14:12, and no earlier run reached three.",
+        "step": 3,
+        "gap": ""
+      },
+      {
+        "answer": "yes",
+        "refs": [
+          "I1",
+          "I2",
+          "I3",
+          "I4"
+        ],
+        "why": "The first three successive passing intervals closed at 14:10, 14:12 and 14:14. Recovery occurred at the third close.",
+        "step": 4,
+        "gap": ""
+      },
+      {
+        "answer": "no",
+        "refs": [
+          "I1",
+          "I2",
+          "I3",
+          "I4"
+        ],
+        "why": "Two intervals failed, at 14:02 with 4.1 seconds and at 14:08 with 2.1 seconds. The other six passed.",
+        "step": 0,
+        "gap": "No reachable question tests an exact failure count in a single time series. The stable question tests consecutive passes."
+      }
+    ]
+  }
+]

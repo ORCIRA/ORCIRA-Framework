@@ -1,0 +1,92 @@
+{
+  "version": "3.0.0",
+  "bindingVersion": "0.1.0-draft.1",
+  "illustrative": true,
+  "core": {
+    "id": "urn:orcira:core:investigation",
+    "version": "3.0.0",
+    "sha256": "ab61b5283978fa4bc3bd4620b0748cdbbac2169215aa5e55239bda88278393bb",
+    "artifact": "core.definition.json"
+  },
+  "questions": 620,
+  "routes": 1814,
+  "scenarios": [
+    {
+      "id": "soc-signin",
+      "title": "Suspicious sign-in and mailbox forwarding",
+      "description": "Trace a sign-in, an external mailbox rule, delivery evidence and the response plan.",
+      "domains": [
+        "Identity",
+        "Email"
+      ],
+      "frames": 7,
+      "questions": 7,
+      "overlays": "soc-signin.layers.json",
+      "bundle": "soc-signin.bundle.json",
+      "definition": "core.definition.json"
+    },
+    {
+      "id": "workload-cloud-egress",
+      "title": "Workload identity, cloud read, and network egress",
+      "description": "Compare workload, storage and connection records. Check which data, if any, reached the destination.",
+      "domains": [
+        "Identity",
+        "Cloud",
+        "Network"
+      ],
+      "frames": 7,
+      "questions": 7,
+      "overlays": "workload-cloud-egress.layers.json",
+      "bundle": "workload-cloud-egress.bundle.json",
+      "definition": "core.definition.json"
+    },
+    {
+      "id": "attachment-host-tool",
+      "title": "Email attachment, host execution, and an application tool",
+      "description": "An attachment is traced across mail, file, endpoint, and application records, with a later evidence-driven revision.",
+      "domains": [
+        "Email",
+        "File",
+        "Host",
+        "Application"
+      ],
+      "frames": 10,
+      "questions": 9,
+      "overlays": "attachment-host-tool.layers.json",
+      "bundle": "attachment-host-tool.bundle.json",
+      "definition": "core.definition.json"
+    },
+    {
+      "id": "parallel-followup",
+      "title": "Parallel leads and a return to identity",
+      "description": "A SOC investigation across all seven domains, with two open branches, a bounded negative finding, an evidence gap, and a new identity context.",
+      "domains": [
+        "Identity",
+        "Email",
+        "Cloud",
+        "Host",
+        "File",
+        "Network",
+        "Application"
+      ],
+      "frames": 9,
+      "questions": 8,
+      "overlays": "parallel-followup.layers.json",
+      "bundle": "parallel-followup.bundle.json",
+      "definition": "core.definition.json"
+    },
+    {
+      "id": "cloud-review",
+      "title": "A cloud resource change",
+      "description": "Check the settings change, log coverage, environment and approval record. Hand off the open question.",
+      "domains": [
+        "Cloud"
+      ],
+      "frames": 5,
+      "questions": 5,
+      "overlays": "cloud-review.layers.json",
+      "bundle": "cloud-review.bundle.json",
+      "definition": "core.definition.json"
+    }
+  ]
+}

@@ -1,0 +1,261 @@
+[
+{
+"id":"N01",
+"steps":[
+{"q":"inventory","a":"yes","from":0,"refs":["E1","E2","E5"],"deps":[],"claim":"For each press on the signed proof-room roster, the BR-9 impression count is determined for March 4, 10:00–10:15 UTC.","why":"Only LP and RP. Each strip has a single BR-9 run, 0416 to 0417, verified against photographs. Counters advance separately."},
+{"q":"sufficiency","a":"yes","from":1,"refs":["E1","E2","E3","E4","E5"],"deps":[],"claim":"The packet supplies a checked counter change and corresponding strip line for every rostered press in the interval.","why":"Both presses have both forms of support. Neither a desk ticket nor a posting is needed as another impression record."}
+],
+"findings":[
+{"via":[1],"claim":"LP/0417 made one BR-9 proof impression at 10:07:12 UTC.","a":"yes","refs":["E1","E2","E5"]},
+{"via":[1],"claim":"RP/0417 made one separate BR-9 proof impression at 10:12:39 UTC.","a":"yes","refs":["E1","E5"]},
+{"via":[1],"claim":"Exactly two finished BR-9 impressions occurred in the proof room in the interval.","a":"yes","refs":["E1","E2","E5"]},
+{"via":[1],"claim":"0417 alone uniquely identifies a run across the two presses.","a":"no","refs":["E1","E2","E5"]},
+{"via":[],"claim":"CT-820 came from the LP/0417 controller feed and AC-785 was posted from CT-820 under the same key.","a":"yes","refs":["E2","E3","E4"]},
+{"via":[],"claim":"The desk and accounting records independently witness additional impressions.","a":"no","refs":["E3","E4"]}
+],
+"stuck":[{"at":1,"wanted":"Trace the controller, ticket and posting back to one physical run and count distinct origins.","why":"Inventory leads only to sufficiency. The copied records cannot satisfy a test requiring independent origins."}]
+},
+{
+"id":"N02",
+"steps":[
+{"q":"Q1","a":"yes","from":0,"refs":["E2"],"deps":[],"claim":"The April 18 register records R-208 opening vault session K-42 on ST-6 during 13:00–14:00 UTC.","why":"It gives start 13:08:11 and close 13:49:02."},
+{"q":"Q155","a":"yes","from":1,"refs":["E2"],"deps":[],"claim":"The register reliably binds K-42 to R-208 and ST-6 for that session.","why":"Signed register with both endpoints in time and explicit account and terminal fields."},
+{"q":"controller","a":"unknown","from":1,"refs":["E2","E3","E4"],"deps":[],"claim":"A specific person controlled K-42 during the read and export request.","why":"The account and terminal have no independent human identification."},
+{"q":"session-action","a":"yes","from":2,"refs":["E2","E3"],"deps":[],"claim":"The vault's 13:14:23 full read T-910 of V-78 belongs to K-42.","why":"The vault names K-42 and T-910 inside the signed session. ST-6 separately records rendering page 1 from T-910 a second later."},
+{"q":"session-action","a":"yes","from":2,"refs":["E2","E4"],"deps":[],"claim":"The queue's J-61 request for V-83 at 13:27:10 belongs to K-42.","why":"The queue specifies this session and job within the separately registered interval."},
+{"q":"inventory","a":"unknown","from":4,"refs":["E1","E2","E3","E4","E5"],"deps":[5],"claim":"A completed full vault read by K-42 is confirmed or excluded for each S-17 River.pdf version over the session.","why":"The catalog distinguishes three objects. Only V-78 has a proven full read. V-83 preparation and silence for V-71 cannot settle those reads with the post-13:28 gap."},
+{"q":"sufficiency","a":"no","from":6,"refs":["E1","E3","E4","E5"],"deps":[],"claim":"This packet gives a definite full-read disposition for all three versions during K-42.","why":"V-71 and V-83 lack decisive evidence."},
+{"q":"Q6","a":"yes","from":0,"refs":["E4"],"deps":[],"claim":"The export queue records handling J-61 for V-83 on April 18 at 13:27 UTC.","why":"The queue accepted J-61 and the worker logged 2 of 9 pages prepared temporarily."},
+{"q":"Q6","a":"unknown","from":0,"refs":["E4","E5"],"deps":[],"claim":"The queue audit for 13:27:10–14:00 UTC contains a release record for J-61.","why":"A release would generate a separate record. The audit partition after 13:28 is unreadable."},
+{"q":"coverage","a":"no","from":9,"refs":["E5"],"deps":[],"claim":"The April 18 audit export covers J-61 releases throughout 13:27:10–14:00 UTC.","why":"The documented read error affects releases as well as worker progress and reads."}
+],
+"findings":[
+{"via":[2],"claim":"R-208 had session K-42 at ST-6 from 13:08:11 to 13:49:02 UTC.","a":"yes","refs":["E2"]},
+{"via":[3],"claim":"The human using K-42 is identified.","a":"unknown","refs":["E2","E3","E4"]},
+{"via":[6],"claim":"The three S-17 objects named River.pdf have distinct content.","a":"yes","refs":["E1"]},
+{"via":[4],"claim":"K-42 fully read the marked rehearsal part V-78 in T-910.","a":"yes","refs":["E1","E2","E3"]},
+{"via":[],"claim":"ST-6 rendered page 1 from T-910 at 13:14:24.","a":"yes","refs":["E3"]},
+{"via":[],"claim":"A person saw the rendered page.","a":"unknown","refs":["E2","E3"]},
+{"via":[5,8],"claim":"The queue accepted K-42's J-61 for the clean part V-83 and the worker prepared at least two pages temporarily.","a":"yes","refs":["E1","E2","E4"]},
+{"via":[8,10],"claim":"J-61 finished preparing all nine pages by 14:00 UTC.","a":"unknown","refs":["E4","E5"]},
+{"via":[9,10],"claim":"J-61 released a file by 14:00 UTC.","a":"unknown","refs":["E4","E5"]},
+{"via":[6],"claim":"K-42 fully read draft V-71 during the session.","a":"unknown","refs":["E1","E2","E5"]},
+{"via":[6],"claim":"K-42 fully read V-83 during the session.","a":"unknown","refs":["E1","E2","E4","E5"]},
+{"via":[7],"claim":"The packet resolves every version's full-read status for K-42.","a":"no","refs":["E1","E3","E4","E5"]}
+],
+"stuck":[{"at":5,"wanted":"Check job preparation and release as distinct transaction stages.","why":"No session-action or Q6 edge to stage. A file release need not commit a change to the source object."},{"at":4,"wanted":"Test full reads directly for all versions.","why":"The read prompt specifies a cloud context. The vault hosting arrangement is unspecified."}]
+},
+{
+"id":"N03",
+"steps":[
+{"q":"Q6","a":"yes","from":0,"refs":["E1","E2"],"deps":[],"claim":"The listening application records Q-340 for B-7 during May 12, 08:00–08:30 UTC.","why":"A-204 selected at 08:03:20 maps to M-62. Staging records M-62 ready in S-8 at 08:04:17."},
+{"q":"Q85","a":"yes","from":1,"refs":["E1","E2"],"deps":[],"claim":"The application record supports Q-340 processing for the selected A-204 in that window.","why":"The signed catalog resolves the selection and the checksum-verified staging journal retains the request and master."},
+{"q":"reconciled","a":"yes","from":2,"refs":["E1","E2","E3"],"deps":[],"claim":"The application staged M-62 for Q-340 in S-8 at 08:04:17.","why":"The verified staging entry matches the selection. The different switch output describes a later operation."},
+{"q":"Q3","a":"yes","from":0,"refs":["E3"],"deps":[],"claim":"The switch recorded dispatch D-712 to B-7 during May 12, 08:00–08:30 UTC.","why":"The 08:05:01 dispatch carries tag Q-340 and outgoing digest for M-89."},
+{"q":"Q10","a":"yes","from":4,"refs":["E4","E5"],"deps":[],"claim":"B-7 independently recorded D-712 from the switch in the same interval.","why":"Its signed receiver log identifies D-712 at 08:05:09. The switch was the sole input."},
+{"q":"Q82","a":"yes","from":5,"refs":["E4","E5"],"deps":[],"claim":"The receiver record reliably establishes this transfer to B-7.","why":"Signed completion with local digest and audited input ledger."},
+{"q":"relation","a":"yes","from":6,"refs":["E3","E4","E5"],"deps":[4],"claim":"The D-712 dispatch and B-7 receipt describe the same transfer of M-89 in this interval.","why":"Two separately computed matches to M-89, same dispatch and destination, and one transfer in each checked ledger."},
+{"q":"relation","a":"no","from":7,"refs":["E1","E2","E3","E4"],"deps":[3],"claim":"D-712 carried the same master as S-8 held ready for Q-340.","why":"Staged M-62 differs from the switch and receiver match to M-89. The application supplied the tag."},
+{"q":"received","a":"yes","from":6,"refs":["E1","E3","E4","E5"],"deps":[],"claim":"D-712 delivered M-89 to B-7 by 08:05:09.","why":"B-7 signed for completion with the matching local digest."},
+{"q":"received","a":"no","from":6,"refs":["E3","E4","E5"],"deps":[],"claim":"D-712 delivered M-62 to B-7.","why":"Both endpoints identify the single completed payload as M-89."},
+{"q":"delivery","a":"no","from":4,"refs":["E1","E3","E4","E5"],"deps":[9],"claim":"M-62 reached B-7 by any transfer during 08:00–08:30 UTC.","why":"The only input and both reconciled ledgers account for one transfer, D-712 of M-89."}
+],
+"findings":[
+{"via":[1],"claim":"Q-340 selected A-204, dawn, corresponding to M-62.","a":"yes","refs":["E1"]},
+{"via":[3],"claim":"The application verified and staged M-62 for Q-340.","a":"yes","refs":["E1","E2"]},
+{"via":[4],"claim":"The switch dispatched M-89 under Q-340 on D-712.","a":"yes","refs":["E3"]},
+{"via":[9],"claim":"B-7 received M-89, the dusk recording A-240, on D-712.","a":"yes","refs":["E1","E3","E4"]},
+{"via":[8],"claim":"The dispatched content matched the staged selection.","a":"no","refs":["E1","E2","E3","E4"]},
+{"via":[10],"claim":"D-712 delivered the requested M-62.","a":"no","refs":["E3","E4","E5"]},
+{"via":[11],"claim":"B-7 received M-62 at any time in the half-hour examined.","a":"no","refs":["E3","E4","E5"]},
+{"via":[],"claim":"The listener played M-89.","a":"unknown","refs":["E4"]},
+{"via":[],"claim":"The precise cause of the change between staging and dispatch is identified.","a":"unknown","refs":["E2","E3"]}
+],
+"stuck":[{"at":9,"wanted":"Distinguish receipt from Play at B-7.","why":"Received leads only to inventory and the receiver logs completion regardless of playback."},{"at":1,"wanted":"Follow the requested audio through staging to dispatch.","why":"The content question specifies a report. No Q6 edge to stage or received. The switch communication supplies a separate entry."}]
+},
+{
+"id":"N04",
+"steps":[
+{"q":"Q1","a":"yes","from":0,"refs":["E4"],"deps":[],"claim":"H-29 records P-27 signing acceptance for T-4 on June 11 at 06:22:14 UTC.","why":"The electronic handoff names the accepting lead and releasing custodian."},
+{"q":"Q155","a":"yes","from":1,"refs":["E2","E3","E4"],"deps":[],"claim":"The signed H-29 is a reliable record of P-27 accepting LG-501 at that time.","why":"Two signatures cover the electronic reading. The earlier serial was copied before opening."},
+{"q":"reconciled","a":"yes","from":1,"refs":["E1","E2","E3","E4","E5"],"deps":[2],"claim":"C-11 handed LG-501 to P-27 for T-4 under H-29 at 06:22:14.","why":"The cradle read and photo, dual signatures and later station read agree. Both LG-510 entries derive from the shelf list."},
+{"q":"reconciled","a":"no","from":1,"refs":["E1","E2","E3","E4"],"deps":[],"claim":"The logger accepted in the signed H-29 serial field was LG-510.","why":"The single device read for H-29 was LG-501 and both parties signed that serial. The prefilled slip was not a device check."},
+{"q":"Q3","a":"yes","from":1,"refs":["E5"],"deps":[],"claim":"The T-4 sled station recorded an H-29 serial read from attached LG-501 during 06:00–06:40 UTC.","why":"The connection journal records the direct read at 06:31:42."},
+{"q":"Q152","a":"yes","from":5,"refs":["E5"],"deps":[],"claim":"The sled journal reliably identifies the H-29 connection to LG-501 in the window.","why":"It records the serial directly and covers the interval with a single connection."},
+{"q":"relation","a":"yes","from":6,"refs":["E3","E4","E5"],"deps":[],"claim":"The logger read at the desk under H-29 and the one connected to the T-4 sled under H-29 are the same device.","why":"Separate electronic reads agree on factory serial LG-501 across the signed handoff."}
+],
+"findings":[
+{"via":[],"claim":"The 06:00 inventory and handwritten H-29 independently verified LG-510 in BLUE-3.","a":"no","refs":["E1","E2"]},
+{"via":[],"claim":"LG-501 was in the open BLUE-3 case at 06:21:08, contrary to the copied shelf pairing.","a":"yes","refs":["E1","E2","E3"]},
+{"via":[3],"claim":"C-11 released and P-27 accepted LG-501 for T-4 at 06:22:14 under H-29.","a":"yes","refs":["E3","E4","E5"]},
+{"via":[4],"claim":"The signed H-29 handoff was for LG-510.","a":"no","refs":["E2","E3","E4"]},
+{"via":[7],"claim":"The T-4 sled connected to the same LG-501 at 06:31:42.","a":"yes","refs":["E3","E4","E5"]},
+{"via":[6],"claim":"An additional logger connected to the T-4 sled between 06:00 and 06:40.","a":"no","refs":["E5"]},
+{"via":[],"claim":"LG-510's actual location at handoff is known.","a":"unknown","refs":["E1","E2","E3","E4","E5"]}
+],
+"stuck":[{"at":3,"wanted":"Trace which serial physically occupied which case across the issue process.","why":"Reconciled has no onward relation edge. The photo ties BLUE-3 to the cradle only at the instant shown. No inspection of BLUE-8 is supplied."}]
+},
+{
+"id":"N05",
+"steps":[
+{"q":"inventory","a":"yes","from":0,"refs":["E1","E2","E3","E4"],"deps":[],"claim":"Each active recorder in the signed deployment register has a known result against the 24-hour configured limit at its July 2 field check.","why":"R-11 and R-12 returned 72 hours at 09:10 UTC, R-13 12 at 09:12, R-14 48 at 09:14. All four readings verified."},
+{"q":"inventory","a":"unknown","from":0,"refs":["E1","E2","E3","E4","E5"],"deps":[],"claim":"Each register member has a known result against the configured limit at its July 8 check through 10:00 UTC.","why":"R-11 returned 24 and R-12 72 at 09:10, R-13 12 at 09:12. R-14 timed out and no later reading or device acknowledgment followed by cutoff."},
+{"q":"sufficiency","a":"no","from":2,"refs":["E1","E2","E3","E4","E5"],"deps":[],"claim":"The July 8 evidence through 10:00 provides four definite configuration dispositions.","why":"R-14 lacks a July 8 settings response. Its older value and CO-28 queue receipt cannot substitute."},
+{"q":"Q6","a":"yes","from":0,"refs":["E4"],"deps":[],"claim":"The relay records processing CO-28 for R-14 at 16:03 UTC July 7.","why":"The relay accepted the 24-hour request into its queue."},
+{"q":"commit","a":"unknown","from":4,"refs":["E4","E5"],"deps":[],"claim":"CO-28 committed the 24-hour configuration on R-14 by July 8 at 10:00 UTC.","why":"No device acknowledgment or final result. The later poll failed."},
+{"q":"history","a":"unknown","from":5,"refs":["E4","E5"],"deps":[],"claim":"R-14 changed from above the limit to within the limit at least once after July 2 09:14 through July 8 10:00.","why":"48 hours is the last verified value. No state observation settles a later transition."}
+],
+"findings":[
+{"via":[1],"claim":"R-11 exceeded the limit at 72 hours July 2.","a":"yes","refs":["E1","E2"]},
+{"via":[2],"claim":"R-11 met the limit at 24 hours July 8.","a":"yes","refs":["E1","E2"]},
+{"via":[1,2],"claim":"R-11's configuration changed from above the limit to within it between the checks.","a":"yes","refs":["E1","E2"]},
+{"via":[1,2],"claim":"R-12 exceeded the limit at 72 hours on both checks.","a":"yes","refs":["E1","E2"]},
+{"via":[1,2],"claim":"R-13 met the limit at 12 hours on both checks.","a":"yes","refs":["E1","E3"]},
+{"via":[1],"claim":"R-14 exceeded the limit at 48 hours July 2.","a":"yes","refs":["E1","E4"]},
+{"via":[4],"claim":"The relay queued CO-28 for 24 hours on R-14.","a":"yes","refs":["E4"]},
+{"via":[5],"claim":"R-14 applied CO-28 by the July 8 cutoff.","a":"unknown","refs":["E4","E5"]},
+{"via":[2],"claim":"R-14 met the configuration limit at the July 8 poll.","a":"unknown","refs":["E1","E4","E5"]},
+{"via":[1],"claim":"Three of four exceeded the configured limit at their July 2 checks.","a":"yes","refs":["E1","E2","E3","E4"]},
+{"via":[2],"claim":"At the July 8 checks two were confirmed within limit, one above and one unresolved.","a":"yes","refs":["E1","E2","E3","E4","E5"]},
+{"via":[3],"claim":"All four July 8 settings are resolved by 10:00.","a":"no","refs":["E1","E2","E3","E4","E5"]},
+{"via":[2],"claim":"All four complied at their July 8 checks.","a":"no","refs":["E1","E2"]},
+{"via":[],"claim":"R-12 and R-13 remained unchanged continuously between their matching readings.","a":"unknown","refs":["E2","E3"]},
+{"via":[],"claim":"Any recorder actually retained audio longer than 24 hours.","a":"unknown","refs":["E1","E2","E3","E4","E5"]}
+],
+"stuck":[{"at":2,"wanted":"Compare each recorder's configuration over time and check actual audio retention separately.","why":"Inventory cannot enter history. Only R-14 has a recorded change request. Settings observations do not measure retained audio."}]
+},
+{
+"id":"N06",
+"steps":[
+{"q":"Q1","a":"yes","from":0,"refs":["E2"],"deps":[],"claim":"L-801 records Mira Bell signing for gauge G-14 at 08:16 CDT June 12.","why":"D. Vu checked stamp 8K206 and Bell signed the borrower line."},
+{"q":"reconciled","a":"yes","from":1,"refs":["E1","E2","E5"],"deps":[],"claim":"Bell received G-14, stamped 8K206, at 08:16.","why":"The register identifies the bed stamp and the desk checked it at signed checkout. The open loan is consistent."},
+{"q":"reconciled","a":"unknown","from":1,"refs":["E2","E3","E4","E5"],"deps":[],"claim":"The relief crew accepted custody of G-14 after Bell's bench note and before 13:27.","why":"Bell reports leaving it at 10:04. No recipient signed and the desk does not track internal exchanges."},
+{"q":"reconciled","a":"yes","from":1,"refs":["E1","E2","E4"],"deps":[],"claim":"The gauge checked out on L-801 was used for a film reading at 13:27 CDT.","why":"The clip shows a measurement and the same distinctive bed stamp 8K206."},
+{"q":"reconciled","a":"unknown","from":1,"refs":["E2","E3","E4","E5"],"deps":[],"claim":"Bell personally took the 13:27 reading.","why":"Neither wrists and gloves nor the open loan distinguish Bell from another operator. The camera began at 13:26."}
+],
+"findings":[
+{"via":[2],"claim":"Bell received G-14, factory number 8K206, at 08:16.","a":"yes","refs":["E1","E2"]},
+{"via":[],"claim":"At 10:04 Bell reported leaving the gauge for the relief crew, with no receiving signature.","a":"yes","refs":["E3"]},
+{"via":[3],"claim":"The relief crew took custody before the observed measurement.","a":"unknown","refs":["E3","E4","E5"]},
+{"via":[4],"claim":"G-14 was used to measure film at 13:27.","a":"yes","refs":["E1","E4"]},
+{"via":[5],"claim":"Mira Bell made the 13:27 measurement.","a":"unknown","refs":["E2","E3","E4","E5"]},
+{"via":[],"claim":"The operator is identifiable from the supplied snapshot.","a":"no","refs":["E2","E3","E4","E5"]},
+{"via":[],"claim":"L-801 remained open under Bell at 14:00 before its 17:00 due time.","a":"yes","refs":["E2","E5"]},
+{"via":[],"claim":"Bell retained uninterrupted physical control from checkout through 14:00.","a":"unknown","refs":["E2","E3","E4","E5"]}
+],
+"stuck":[{"at":4,"wanted":"Identify the human taking the measurement and test identification sufficiency.","why":"No reconciled-to-operator edge. The physical measurement is neither a host process nor a file use. The image omits the person's identity."}]
+},
+{
+"id":"N07",
+"steps":[
+{"q":"Q6","a":"yes","from":0,"refs":["E1","E2"],"deps":[],"claim":"K2 recorded originating berth request R81 for Coracle Club on August 3, 09:00–09:30 BST.","why":"The paper roll records a press at 09:04:18. New presses get new numbers."},
+{"q":"Q6","a":"yes","from":0,"refs":["E1","E2"],"deps":[],"claim":"K2 recorded originating R82 for the same booking details in the interval.","why":"The roll records another press at 09:05:03 with a new number."},
+{"q":"Q3","a":"yes","from":0,"refs":["E3"],"deps":[],"claim":"IN-66 records R81 traffic from K2 to the berth office in the interval.","why":"R81 occurs at 09:04:19 and 09:04:49."},
+{"q":"Q152","a":"yes","from":3,"refs":["E2","E3","E5"],"deps":[],"claim":"IN-66 reliably records the two numbered R81 transmissions.","why":"The destination ledger covers this kiosk, club and interval. The documented tear concerns only the last row."},
+{"q":"relation","a":"yes","from":4,"refs":["E1","E2","E3"],"deps":[1],"claim":"The two R81 arrivals correspond to one K2 press and a resend.","why":"The roll and intake agree on R81 and booking fields. Only resends preserve the number across attempts."},
+{"q":"relation","a":"no","from":5,"refs":["E1","E2","E3"],"deps":[2],"claim":"The 09:05:04 R82 arrival is another resend of R81.","why":"R82 is independently recorded as a new press. A resend would retain R81."},
+{"q":"relation","a":"yes","from":6,"refs":["E1","E2","E3"],"deps":[2],"claim":"The 09:05:04 and 09:05:34 R82 arrivals trace to a single K2 press.","why":"Both match the second paper request number and its booking body under the resend rule."},
+{"q":"relation","a":"unknown","from":7,"refs":["E1","E2","E3","E5"],"deps":[],"claim":"The 09:06:04 arrival was a retry of R82.","why":"The number is lost. Matching fields and cadence do not rule out R81 or a new press during the jam."},
+{"q":"inventory","a":"unknown","from":0,"refs":["E1","E2","E3","E5"],"deps":[5,7,8],"claim":"Every one of the five IN-66 K2 transmissions for Coracle Club from 09:00 to 09:30 has a known originating request.","why":"Two R81, two R82 and one unreadable. The local queue was cleared and the counter spans clubs."},
+{"q":"sufficiency","a":"no","from":9,"refs":["E1","E2","E3","E4","E5"],"deps":[],"claim":"The surviving packet uniquely assigns all five transmissions to individual originating presses.","why":"The last row has no recoverable request identifier and the forwarded comment supplies none."},
+{"q":"Q6","a":"no","from":0,"refs":["E1","E2","E5"],"deps":[],"claim":"The surviving K2 roll records a new Coracle Club press for the 09:06:04 arrival.","why":"The two recorded presses precede the jam. No third press is visible in the surviving roll."},
+{"q":"coverage","a":"no","from":11,"refs":["E1","E2"],"deps":[],"claim":"The roll could record new presses throughout the half-hour.","why":"Printing stopped 09:05:20–09:12 while the kiosk remained available."}
+],
+"findings":[
+{"via":[1,2],"claim":"There were at least two distinct presses, R81 and R82, with identical booking details.","a":"yes","refs":["E1","E2"]},
+{"via":[5],"claim":"The two R81 arrivals include one resend.","a":"yes","refs":["E1","E2","E3"]},
+{"via":[7],"claim":"The two R82 arrivals include one resend.","a":"yes","refs":["E1","E2","E3"]},
+{"via":[9],"claim":"The berth office received five K2 transmissions for Coracle Club in the half-hour.","a":"yes","refs":["E3"]},
+{"via":[8],"claim":"The fifth arrival was another R82 transmission.","a":"unknown","refs":["E1","E2","E3","E5"]},
+{"via":[9,12],"claim":"A third distinct originating request is represented in the five arrivals.","a":"unknown","refs":["E1","E2","E3","E5"]},
+{"via":[9],"claim":"The five transmissions represent two or three distinct requests.","a":"yes","refs":["E1","E2","E3","E5"]},
+{"via":[10],"claim":"The exact number of requests represented by the arrivals is established.","a":"no","refs":["E1","E2","E3","E4","E5"]},
+{"via":[],"claim":"M301 references R81 and M302 references R82. Their dock and cashier copies retain the original IDs.","a":"yes","refs":["E4"]},
+{"via":[],"claim":"The M302 forward independently establishes a third request.","a":"no","refs":["E4"]},
+{"via":[],"claim":"A berth booking was confirmed.","a":"unknown","refs":["E1","E3","E4"]}
+],
+"stuck":[{"at":8,"wanted":"Bound the distinct request count after resolving retries and dependent copies.","why":"Pairwise relations have no count or partition test. Inventory can test assignments but cannot return a range."},{"at":10,"wanted":"Count original notices independently of copies and forwarding.","why":"The mail journal documents duplication, not a scoped mailbox delivery event. Sufficiency has no onward edge."}]
+},
+{
+"id":"N08",
+"steps":[
+{"q":"Q7","a":"yes","from":0,"refs":["E1","E2","E3"],"deps":[],"claim":"A record places tide-loop.zip revision 18 on East Dome as DO-91 on September 21 during 15:53–16:07 UTC.","why":"ED-409 ties the stored object and successful readback to J90."},
+{"q":"Q86","a":"yes","from":1,"refs":["E1","E2","E3"],"deps":[],"claim":"ED-409 reliably identifies DO-91 as revision 18 on East Dome in this interval.","why":"Signed destination evidence reports full SHA-256 comparison with PM-52 revision 18. Size alone fits either version."},
+{"q":"Q184","a":"yes","from":2,"refs":["E1","E3"],"deps":[],"claim":"The stored East Dome object meets the full-digest criterion for revision 18 rather than 17.","why":"The station matched the full revision 18 digest at 16:04:51. The manifest shows different prefixes."},
+{"q":"Q245","a":"yes","from":3,"refs":["E1","E2","E3","E4"],"deps":[],"claim":"The East Dome file scope for 15:53–16:07 identifies the object, exclusions and unresolved attempt attribution.","why":"Include DO-91, J90 and ED-409. Exclude revision 17 by digest and T-7 by location. Job evidence does not label the writing attempt."},
+{"q":"Q346","a":"yes","from":4,"refs":["E1","E2","E3"],"deps":[],"claim":"East Dome's stored DO-91 matches the version and destination specified by J90.","why":"The transfer journal pins J90 to revision 18 for East Dome. The separate station signs J90 and verifies the stored content."},
+{"q":"relation","a":"unknown","from":5,"refs":["E1","E3","E4"],"deps":[],"claim":"The T-7 item in V-116 contains the same revision as East Dome DO-91.","why":"The desk scan spans replacement. No item time or digest distinguishes the equal-sized revisions and East Dome is outside the copy set."},
+{"q":"recoverable","a":"unknown","from":6,"refs":["E1","E4","E5"],"deps":[],"claim":"As of September 22 08:40 UTC, T-7 holds a readable tide-loop.zip matching PM-52 revision 18.","why":"Write verification lacks a version-specific restore. The still is another item and the earlier package restore was from T-6."},
+{"q":"inventory","a":"yes","from":0,"refs":["E2","E3"],"deps":[],"claim":"The reply outcome is known for both J90 attempts in TJ-23 on September 21.","why":"Attempt 1 lost its reply after upload at 15:53. Attempt 2 reused the job at 16:05 and returned ED-409."}
+],
+"findings":[
+{"via":[],"claim":"Revision 18 replaced 17 at 15:46. The versions have different digest prefixes despite identical names and sizes.","a":"yes","refs":["E1"]},
+{"via":[8],"claim":"J90 had two attempts under one job, with a lost first reply and ED-409 returned on retry.","a":"yes","refs":["E2"]},
+{"via":[5],"claim":"East Dome received and read back revision 18 as DO-91 under J90 by 16:04:51.","a":"yes","refs":["E1","E2","E3"]},
+{"via":[3],"claim":"The East Dome readback was revision 17.","a":"no","refs":["E1","E3"]},
+{"via":[],"claim":"The receipt register lists two stored objects for the two attempts.","a":"no","refs":["E2","E3"]},
+{"via":[5,8],"claim":"The recorded readback time precedes the logged retry.","a":"yes","refs":["E2","E3"]},
+{"via":[],"claim":"The retry created another stored copy.","a":"unknown","refs":["E2","E3"]},
+{"via":[],"claim":"V-116 lists tide-loop.zip on T-7 and T-7 passed drive write verification.","a":"yes","refs":["E4","E5"]},
+{"via":[6],"claim":"T-7's entry is revision 18.","a":"unknown","refs":["E1","E4"]},
+{"via":[7],"claim":"Revision 18 is recoverable from T-7.","a":"unknown","refs":["E1","E4","E5"]},
+{"via":[],"claim":"There is a recorded restore test of tide-loop.zip from T-7 by September 22 08:40 UTC.","a":"no","refs":["E5"]}
+],
+"stuck":[{"at":5,"wanted":"Separate the original write from return of a receipt on retry.","why":"No transfer-attempt accounting edge. The receipt identifies J90 but gives no attempt-level write history."}]
+},
+{
+"id":"N09",
+"steps":[
+{"q":"inventory","a":"yes","from":0,"refs":["E1","E2","E3","E4","E5"],"deps":[],"claim":"Card presence or absence in the underside slot is known at the October 7 09:00 CEST handover for every Hall C pillow on DL-12.","why":"All six slots were opened. P04 LC-32, P07 bare, P09 LC-18, P11 LC-22, P16 empty, P20 LC-40. Unchanged contents and intact seals carry the observations to handover."},
+{"q":"sufficiency","a":"yes","from":1,"refs":["E1","E2","E3","E4","E5"],"deps":[],"claim":"The handover packet supports a definite slot disposition for each of the six listed pillows.","why":"IC-6, IC-7 and IC-8 cover each member once and HC-21 verifies the seals. Observed empty slots count as resolved."},
+{"q":"sufficiency","a":"no","from":1,"refs":["E1","E2","E4","E5"],"deps":[],"claim":"The handover packet establishes a card inside every listed pillow.","why":"P07 and P16 had verified empty slots. LC-11 was in a satchel."}
+],
+"findings":[
+{"via":[1],"claim":"P04 contained LC-32 at handover.","a":"yes","refs":["E1","E2","E5"]},
+{"via":[1],"claim":"P07 contained a card at handover.","a":"no","refs":["E1","E2","E5"]},
+{"via":[1],"claim":"P09 contained LC-18 at handover.","a":"yes","refs":["E1","E3","E5"]},
+{"via":[1],"claim":"P11 contained LC-22 at handover.","a":"yes","refs":["E1","E3","E5"]},
+{"via":[1],"claim":"P16 contained a card at handover.","a":"no","refs":["E1","E4","E5"]},
+{"via":[1],"claim":"P20 contained LC-40 at handover.","a":"yes","refs":["E1","E4","E5"]},
+{"via":[1],"claim":"Exactly four of six Hall C pillows contained cards and two were empty at 09:00.","a":"yes","refs":["E1","E2","E3","E4","E5"]},
+{"via":[2],"claim":"All six slot dispositions are known.","a":"yes","refs":["E1","E2","E3","E4","E5"]},
+{"via":[3],"claim":"All six pillows contained cards.","a":"no","refs":["E1","E2","E4","E5"]},
+{"via":[],"claim":"LC-11 was loose in the satchel and gallery pillow P21 was outside the class set.","a":"yes","refs":["E1","E4","E5"]}
+],
+"stuck":[]
+},
+{
+"id":"N10",
+"steps":[
+{"q":"inventory","a":"yes","from":0,"refs":["E1","E3","E4","E5"],"deps":[],"claim":"For each winter peal edition in SR-19, C14's successful cabinet displays and print issues are determined for November 4, 12:00 inclusive to 13:00 exclusive GMT.","why":"CR-28 and counters cover all successful events. C14 had W6 display 8801 and print 8802 only. The W7 tile names an editor, not the viewing account."},
+{"q":"inventory","a":"yes","from":0,"refs":["E1","E3","E4","E5"],"deps":[],"claim":"For both SR-19 editions, C32's successful cabinet displays and print issues are determined in the same noon hour.","why":"The reconciled roll shows C32 only on W7 preview display 8803 and print 8804. All four releases are accounted for."},
+{"q":"Q1","a":"yes","from":0,"refs":["E3","E4"],"deps":[],"claim":"The cabinet roll records C32 as the account performing W7 preview 8803 at 12:31 GMT.","why":"CR-28 binds 8803 to C32. The linked tile's name field describes the catalog editor."},
+{"q":"Q155","a":"yes","from":3,"refs":["E3","E4","E5"],"deps":[],"claim":"The C32 binding of 8803 is supported by the reconciled transaction roll.","why":"RC-28 matches all four releases with consecutive counters. DL-3's name field does not identify the viewer."},
+{"q":"assignment","a":"unknown","from":4,"refs":["E2","E4"],"deps":[],"claim":"C32 was still assigned to Tom Pike at the 12:31 preview.","why":"DS-8 establishes the noon mapping only. No intervening assignment history is supplied."},
+{"q":"reconciled","a":"yes","from":3,"refs":["E2","E3","E4","E5"],"deps":[4],"claim":"C32 displayed a W7 page in preview event 8803 at 12:31.","why":"The roll is reconciled. The linked tile displays Vale as editor, consistent with DS-8."},
+{"q":"Q1","a":"no","from":0,"refs":["E3","E4","E5"],"deps":[],"claim":"The examined cabinet records show C14 successfully displaying W7 during the noon hour.","why":"The only W7 display was 8803 under C32. Vale's name labels the editor."},
+{"q":"coverage","a":"yes","from":7,"refs":["E4","E5"],"deps":[],"claim":"CR-28 covers successful cabinet displays across all accounts and terminals for 12:00–13:00 exclusive of the end.","why":"Every display including repeat views and previews is recorded, and RC-28 reconciles all events, 8801 through 8804."},
+{"q":"Q589","a":"yes","from":7,"refs":["E3","E4","E5"],"deps":[8],"claim":"A successful W7 cabinet display under C14 can be excluded in the noon hour.","why":"Complete records show W6 only for C14 and C32 for 8803. The tile supplies no contrary account observation."},
+{"q":"Q1","a":"no","from":0,"refs":["E4","E5"],"deps":[],"claim":"The cabinet roll contains a W7 print issue for C14 in the noon hour.","why":"The only W7 issue was 8804 under C32."},
+{"q":"coverage","a":"yes","from":10,"refs":["E4","E5"],"deps":[],"claim":"CR-28 covers cabinet print releases across all accounts and terminals in the noon hour.","why":"Prints are recorded before release and opening and closing counters reconcile to all four events."},
+{"q":"Q589","a":"yes","from":10,"refs":["E4","E5"],"deps":[11],"claim":"A W7 cabinet print issue under C14 can be excluded in the noon hour.","why":"C14's sole print was W6, 8802. The only W7 print was 8804 under C32."}
+],
+"findings":[
+{"via":[],"claim":"W7 became default at 11:30 while saved bookmarks retained their edition.","a":"yes","refs":["E1"]},
+{"via":[],"claim":"At noon DS-8 assigned C14 to Ana Vale and C32 to Tom Pike.","a":"yes","refs":["E2"]},
+{"via":[1],"claim":"C14 displayed W6 via bookmark at 12:06 in 8801.","a":"yes","refs":["E1","E4"]},
+{"via":[1],"claim":"C14 was issued a W6 print at 12:17 in 8802.","a":"yes","refs":["E4"]},
+{"via":[6],"claim":"C32 displayed W7 in preview 8803 at 12:31.","a":"yes","refs":["E3","E4","E5"]},
+{"via":[2],"claim":"C32 was issued a W7 print at 12:52 in 8804.","a":"yes","refs":["E4"]},
+{"via":[9],"claim":"C14 successfully displayed W7 in the cabinet during the noon hour.","a":"no","refs":["E3","E4","E5"]},
+{"via":[12],"claim":"C14 was issued a W7 print during the noon hour.","a":"no","refs":["E4","E5"]},
+{"via":[2],"claim":"C32 displayed or printed W6 through the cabinet in the noon hour.","a":"no","refs":["E4","E5"]},
+{"via":[],"claim":"The 8803 tile names Ana Vale as editor and independently identifies her as the viewer.","a":"no","refs":["E2","E3","E4"]},
+{"via":[],"claim":"Tom Pike personally operated the cabinet for 8803.","a":"unknown","refs":["E2","E3","E4","E5"]},
+{"via":[],"claim":"Ana Vale personally viewed W7 during the hour, including via another account or paper.","a":"unknown","refs":["E2","E3","E4","E5"]},
+{"via":[],"claim":"The individuals who handled the issued paper copies are known.","a":"unknown","refs":["E5"]},
+{"via":[],"claim":"The cabinet provided a file export path.","a":"no","refs":["E5"]}
+],
+"stuck":[{"at":4,"wanted":"Identify the person operating the cabinet for 8803 independently of the displayed name and assigned account.","why":"Q155 leads to assignment but not operator. There is no session or independent human identification."},{"at":12,"wanted":"Follow the W7 print beyond release to readers.","why":"The absence test ends at cabinet activity and paper handling was not logged."}]
+}
+]

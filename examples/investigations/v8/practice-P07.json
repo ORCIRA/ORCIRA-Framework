@@ -1,0 +1,123 @@
+{
+  "version": "4.0.0-draft.8",
+  "id": "P07",
+  "steps": [
+    {
+      "q": "custody",
+      "a": "yes",
+      "from": 0,
+      "deps": [],
+      "refs": [
+        "E1",
+        "E2"
+      ],
+      "claim": "T-09 released BD-381 to B-14 under TS-71 at 08:42 CDT on 8 April 2026.",
+      "why": "Clerk checked the permanent engraving. Printed Heron is stale. BD-381 became Reed at 08:15 and Heron moved to BD-402 at 08:20."
+    },
+    {
+      "q": "custody",
+      "a": "unknown",
+      "from": 1,
+      "deps": [],
+      "refs": [
+        "E1",
+        "E3"
+      ],
+      "claim": "B-14 passed BD-381 to B-26 at the foil bench at 08:55 CDT.",
+      "why": "B-14 reported handing over Reed at 09:03. B-26 denied taking the die at 09:11, acknowledging only foil. No receipt.",
+      "gap": "Conflicting parties and no independent physical confirmation.",
+      "reopen": "Obtain a witnessed or recorded 08:55 transfer identifying both parties and the engraving."
+    },
+    {
+      "q": "asset-use",
+      "a": "yes",
+      "from": 2,
+      "deps": [],
+      "refs": [
+        "E1",
+        "E4",
+        "E5"
+      ],
+      "claim": "Press 3 used BD-381 to impress a cover during 09:05:10–09:06:02 CDT on 8 April.",
+      "why": "Continuous V-520 shows the engraving, clamping, strike and impression. C-983 records the 09:05:44 stroke."
+    },
+    {
+      "q": "operator",
+      "a": "unknown",
+      "from": 3,
+      "deps": [],
+      "refs": [
+        "E2",
+        "E3",
+        "E4",
+        "E5"
+      ],
+      "claim": "The person operating BD-381 for the Press 3 stroke at 09:05:44 CDT can be identified.",
+      "why": "Only gloved hands and shared AM-2 appear. Checkout and disputed transfer do not place either binder at the controls.",
+      "gap": "No person-specific observation of this stroke.",
+      "reopen": "Obtain a wider synchronized recording or an independent eyewitness identifying the operator."
+    }
+  ],
+  "findings": [
+    {
+      "claim": "Despite the printed Heron label, the checked die was BD-381, then named Reed. Heron then denoted BD-402.",
+      "a": "yes",
+      "via": [
+        1
+      ],
+      "refs": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "claim": "B-14 received BD-381 from T-09 at 08:42.",
+      "a": "yes",
+      "via": [
+        1
+      ],
+      "refs": [
+        "E1",
+        "E2"
+      ]
+    },
+    {
+      "claim": "B-26 received BD-381 from B-14 at 08:55.",
+      "a": "unknown",
+      "via": [
+        2
+      ],
+      "refs": [
+        "E1",
+        "E3"
+      ]
+    },
+    {
+      "claim": "BD-381 made the fresh Press 3 impression.",
+      "a": "yes",
+      "via": [
+        3
+      ],
+      "refs": [
+        "E1",
+        "E4",
+        "E5"
+      ]
+    },
+    {
+      "claim": "The Press 3 operator's individual identity is established.",
+      "a": "unknown",
+      "via": [
+        3,
+        4
+      ],
+      "refs": [
+        "E2",
+        "E3",
+        "E4",
+        "E5"
+      ]
+    }
+  ],
+  "stuck": []
+}

@@ -1,0 +1,93 @@
+{
+  "id": "W2",
+  "steps": [
+    {
+      "q": "distinct",
+      "a": "yes",
+      "from": 0,
+      "deps": [],
+      "claim": "Exactly two R8 deliveries were assigned to L at 10:18 UTC.",
+      "refs": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7"
+      ],
+      "why": "The complete ledger has three distinct receipts. C5 moved R8/D2 to L. R8/D3 remained in L after C6 changed its destination. R8/D1 remained in K. Neither correction added a delivery."
+    }
+  ],
+  "answers": [
+    {
+      "a": "unknown",
+      "via": [],
+      "refs": [
+        "E1",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7"
+      ],
+      "gap": "No direct test for record overlap between deliveries or supported route from distinct to relation. R8 provides no record identifiers to compare D2 with D3. Both overlap and disjoint contents are possible."
+    },
+    {
+      "a": "yes",
+      "via": [],
+      "refs": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7"
+      ],
+      "gap": "No test sums receipt quantities by batch and destination as of a given time. At 10:09, D1 and D2 were both K/East, totaling 20 + 12 = 32 before C5."
+    },
+    {
+      "a": "no",
+      "via": [],
+      "refs": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7"
+      ],
+      "gap": "No test sums quantities after applying only corrections posted by the cutoff. At 10:13, C5 applied and C6 was pending, so L/East included D2 and D3 for 12 + 7 = 19."
+    },
+    {
+      "a": "no",
+      "via": [],
+      "refs": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7"
+      ],
+      "gap": "No test sums corrected quantities by destination across batches. C6 moved D3 to West. East had D1 and D2 for 20 + 12 = 32 at close."
+    },
+    {
+      "a": "yes",
+      "via": [],
+      "refs": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7"
+      ],
+      "gap": "No test sums corrected quantities by batch across destinations. L had D2 at East and D3 at West for 12 + 7 = 19 at close. Distinct counts events, while these totals sum delivered records."
+    }
+  ]
+}

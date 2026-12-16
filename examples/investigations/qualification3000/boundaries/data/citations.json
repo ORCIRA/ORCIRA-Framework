@@ -1,0 +1,47 @@
+{
+  "counts": {
+    "events": 75,
+    "expected_y": 38,
+    "small_matches": 133,
+    "small_agree": 72,
+    "small_both": 65,
+    "large_matches": 139,
+    "large_agree": 72,
+    "large_both": 68,
+    "equal": 65,
+    "both_both": 62,
+    "matrix_22": 62,
+    "expected_u": 14,
+    "greater": 7,
+    "matrix_12": 2,
+    "expected_n": 23,
+    "matrix_00": 2,
+    "matrix_02": 4,
+    "lower": 3,
+    "matrix_20": 2,
+    "matrix_21": 1,
+    "matrix_11": 1,
+    "matrix_01": 1
+  },
+  "frame": "4c838623a90ed5a3b03e8f77c939c92c6d8bc77bb7d1ad0cbcb03f613f7f7b68",
+  "votes": [
+    "8ed306aebf7ec8de06763fabf1f679a5befcd9f186b535f4d3aeb3a6d7d40b8b",
+    "103fbb667f584d0c2f8ee28cd463583ad0c3718fea477c1ebd7c98862ce71f88",
+    "af85812b11772041cb30143cd7f0feded5e18baddc9728bdf54a32a320493343",
+    "e5db67e04f323cd1aab2d4401ce6d1908114af113f2c45b25ae96c222143771f"
+  ],
+  "sets": {
+    "smaller": 100,
+    "larger": 185
+  },
+  "comparison": {
+    "all": 534,
+    "reader subset": 68,
+    "reader superset": 104,
+    "readers differ": 356,
+    "nested": 324,
+    "partial": 29,
+    "mixed or nonnested": 6,
+    "disjoint": 3
+  }
+}

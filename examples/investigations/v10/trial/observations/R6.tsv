@@ -1,0 +1,118 @@
+1	n	relation	y	D2 and S3 match start and exclusive end
+2	u	-	-	P7 readings cover retired predecessor
+3	n	coverage	y	F43 verified full-hour B5 review coverage
+4	n	-	-	U18 covers T9’s separate B92
+5	y	interaction	y	CT5 binds L2 user click to R77
+6	y	-	-	E27 identifies H27 instead of H72
+7	y	Q1	n	E92 search found no P92/A92R record
+8	n	Q8	y	Independent G1 records completed rename X56
+9	u	delivery	u	D6 intake missing after H4 forwarding
+10	u	bytes	u	Original MN4 part bytes and digest unavailable
+11	u	inventory	u	C9 pending with no final observation
+12	u	threshold	n	Complete register shows only one distinct form
+13	n	-	-	DM18 excludes both endpoints and F17
+14	n	submitted	n	Portal ledger records only rejected appeal
+15	y	-	-	Mirror77 routing excludes F77
+16	u	relation	y	D43 and I6 match repository and digest
+17	y	Q258	n	R27’s first entry precedes cutoff
+18	u	payload	n	M32 reports zero A32 application bytes
+19	y	commit	u	L72 missing final transaction segment
+20	n	Q303	u	F32 clock corrections conflict across replicas
+21	n	submitted	y	Independent acceptance A16 identifies I13
+22	u	coverage	u	F3 cutover times unresolved
+23	y	received	u	D8 receipt lacks T19 attempt binding
+24	u	Q581	u	Restart erased second interval reads
+25	n	Q13	n	Independent RM8 search found no R82
+26	n	Q279	n	R36 calibrated time within interval
+27	n	Q11	y	Independent D9 records OP67 at 09:04
+28	n	-	-	N33 covers unrelated test endpoints
+29	u	approval	n	Vale permits local previews only
+30	u	Q256	y	D91 verifies O77 inside O78 before O79 unresolved
+31	u	effective	y	Reconstruction confirms G7 listing via C6
+32	y	reconciled	y	L70 distinguishes 09:26 start from completion
+33	n	-	-	Training replay has different UUID
+34	y	Q256	u	OP54 calibration missing at cutoff
+35	n	lineage	y	Import journal traces seal status to I21
+36	n	coverage	y	Lake2 verifies full D44 arrival coverage
+37	n	Q493	y	P81 peak memory rose 44 to 80 MiB
+38	u	-	-	G24 endpoints belong to unrelated customer
+39	y	commit	n	J4 records O22/C4 aborted before commit
+40	n	-	-	Laboratory inventory excludes H14
+41	u	-	-	Archived F22 belongs to separate tenant
+42	n	coverage	n	J81 discarded starts during indexing pause
+43	y	-	-	Assignment uses different pack and transfer
+44	n	-	-	Simulator peers exclude Hub2 and Store6
+45	n	-	-	F6 covers unrelated simulation cluster
+46	n	Q284	n	Original O72 time falls inside interval
+47	y	-	-	Frame digest identifies different take K12
+48	u	-	-	Separate issuer and different principal
+49	n	asset-use	y	K5 receipt binds T68 to C11
+50	y	-	-	OP38 affects separate volume V22
+51	u	received	n	D91 terminal manifest excludes revision 5
+52	u	-	-	Demo measurements concern simulated principal
+53	u	custody	u	H51 missing serial among three scanners
+54	y	-	-	OP65 belongs to unrelated K8 tenant
+55	u	-	-	R5 identifies different organization’s P18
+56	n	-	-	Training Box7 uses isolated storage
+57	n	Q299	y	J60 confirms B6 inside B7 before B9 undated
+58	y	effective	y	EV4 verifies item4 permission for AR2
+59	n	-	-	Inventory uses unrelated customer’s machine serials
+60	y	inventory	y	Both recipients accounted for including K9 rejection
+61	n	coverage	n	Mirror7 discarded aborted decisions including O71
+62	n	grant-used	u	Public sharing disabled and G73 decision trace missing
+63	u	controller	y	WR5 identifies Lia controlling S34 throughout
+64	n	custody	y	Witnessed H49 receipt and N47 scan
+65	n	order	y	D44 latest precedes L67 earliest
+66	u	relation	y	Subscriber receipts match epoch partition and offset
+67	u	order	u	Corrected event bounds overlap
+68	u	-	-	Paz’s card covers unrelated print shop
+69	u	-	-	Mill3 stream differs from Mill1 stream
+70	y	-	-	T20f has different publisher and digest
+71	y	use	y	U22 verifies P38 completed F47 preview
+72	n	delivery	u	V12 deposit gap after relay acceptance
+73	y	Q253	n	E4 places excluded G6 in Elm
+74	n	Q581	n	F31 reads unchanged at five
+75	n	recovery	u	East 10:20–10:30 bin missing
+76	n	coverage	n	M25 dropped North original reads
+77	n	sufficiency	u	Sealed C18 evidence unreadable
+78	y	artifact-risk	n	Restoring hidden layer revealed every annotation
+79	u	-	-	O23/R6 shares no file versions
+80	y	interaction	y	E7 binds tap to R55 excluding preview
+81	y	-	-	Unrelated archive reuses build number
+82	u	delivery	n	Archive9 explicitly rejected I45 version 3
+83	y	threshold	y	Uma certified four distinct O97/R5 rows
+84	u	Q11	u	M4 candidate lacks operation identifier
+85	u	Q493	n	P63 recorded 26 writes both periods
+86	y	submitted	n	Complete I28 ledger records only rejections
+87	u	reconciled	y	S6 and K2 resolve E94 to H43
+88	u	Q12	n	U5 search found LM17 only
+89	y	relation	u	Creator key missing amid concurrent instances
+90	u	coverage	y	K2 confirms continuous capture and calibrated replay
+91	u	threshold	y	Ora verified entries 14 16 and 18
+92	u	member	y	Attestation 82 confirms sole fallback X2 current
+93	u	Q10	n	J8 records different origin Spool only
+94	u	-	-	H18 concerns different camera C88
+95	u	relation	u	E7 edition damaged despite matching publisher
+96	u	Q305	n	Producer history identifies P6 and excludes P4
+97	n	Q253	y	P15 confirms A12 inside A15 before A19 undated
+98	u	Q14	n	C7 search found HD20 only
+99	u	Q299	u	Missing BX8 offset leaves cutoff unresolved
+100	n	Q256	u	O32 delay bounds overlap closing cutoff
+101	n	-	-	IR6 covers independent Cobalt3 volumes
+102	n	-	-	T3 covers separate training network
+103	n	-	-	Preparation sheet names different plant and batch
+104	u	Q279	y	A83 confirms R90 inside R92 before R97 undated
+105	u	-	-	Historical mailbox deleted before label reassignment
+106	n	service-effect	u	Unlabeled West jobs contaminate East comparison
+107	n	Q12	n	B7 records different mailbox HX6 only
+108	u	use	u	U26 missing version and completion
+109	u	Q2	y	E12 records P12 starting on H21
+110	u	-	-	T16 issuer and principal UUID differ
+111	y	part	y	B89 signed R8 inventory confirms A41 digest
+112	y	-	-	LT4 uses separate devices and interval
+113	u	-	-	D35 concerns unrelated bulletin O35/R8
+114	n	-	-	East counters exclude West population
+115	y	part-trace	y	X68 directly binds delivered A6 to F68
+116	n	relation	y	Independent images show unique seal K26
+117	n	received	y	Later retry T902 verified by D81 receipt
+118	u	Q493	y	P24 mean memory rose 86 to 112 MiB

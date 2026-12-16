@@ -1,0 +1,290 @@
+[
+ {
+  "command": [
+   "plan",
+   "Which accounts had effective read access to the Pebble Kiln transcript at 16:40 UTC on 2 September, accounting for overlapping access paths?",
+   "Which of those accounts were vendor accounts at that time?",
+   "Did every account with read access at that time attend the meeting?",
+   "Was any vendor account granted individual access at that time?",
+   "What recorded activity establishes whether elm opened the transcript between 16:40 and 17:00 UTC on 2 September?"
+  ],
+  "reply": "43f76b230012a63e03bb280054c36193f3c5762a99a0d12b81b96e30c77b61eb",
+  "previous": "10ecd7b5e403047f468a4e99f481c5d41c5a5d42343e83bb6bc462f07a443ece",
+  "hash": "b7e1d966e68179f2a3afa1be5094c94166fce7570d099a5be2dbf39517a82f1a"
+ },
+ {
+  "command": [
+   "ask",
+   "effective",
+   "B",
+   "What permissions were effective for reading the Pebble Kiln planning transcript at 16:40 UTC on 2 September, and what individual and group grants applied?"
+  ],
+  "reply": "d422786a6f56fff296cb17afba3417573c4a1bf081bb563c1cdafeb969c37f70",
+  "previous": "b7e1d966e68179f2a3afa1be5094c94166fce7570d099a5be2dbf39517a82f1a",
+  "hash": "5a9e5038009671a409df74a19073008ebe1cbf043de32f2dcb84308c69cf8769"
+ },
+ {
+  "command": [
+   "ask",
+   "entity-count",
+   "C",
+   "How many distinct account IDs could read the Pebble Kiln planning transcript after resolving Proofreaders membership and the individual grants to elm and fig at 16:40 UTC on 2 September?"
+  ],
+  "reply": "9c11f4b628ab06bac85418edefbd8c3c340722a16755f5133980ecbed3b6c207",
+  "previous": "5a9e5038009671a409df74a19073008ebe1cbf043de32f2dcb84308c69cf8769",
+  "hash": "06d066dc080b0d8f2b2a9d38a46fa857358ebf2963d65b51c4256d94f139a306"
+ },
+ {
+  "command": [
+   "find",
+   "entity-count",
+   "y",
+   "B,C",
+   "-",
+   "0",
+   "Exactly four distinct accounts could read the Pebble Kiln planning transcript at 16:40 UTC on 2 September.",
+   "By account name, the exhaustive union of individual grantees elm and fig with Proofreaders fig, lime and plum contains elm, fig, lime and plum. Count fig once."
+  ],
+  "reply": "9bdf4bccaf73685e2842946dba5b4236afe1236425ecbf76174b47434cc12047",
+  "previous": "06d066dc080b0d8f2b2a9d38a46fa857358ebf2963d65b51c4256d94f139a306",
+  "hash": "2113f3d04ad341dd496969b9a151e65e8ea901e6d755b393900134a6250f55c3"
+ },
+ {
+  "command": [
+   "ask",
+   "all-members",
+   "E",
+   "Did every account in the Pebble Kiln transcript reader population from B and C at 16:40 UTC on 2 September attend the meeting, comparing account names elm, fig, lime and plum against the meeting roll?"
+  ],
+  "reply": "1cd5c0435d310ffdbe931a43934919a5d79729a89eee8e9520b501f198e52a5b",
+  "previous": "2113f3d04ad341dd496969b9a151e65e8ea901e6d755b393900134a6250f55c3",
+  "hash": "8a8f99e8f5baef924bac10780449fcb1527b86a4f0132cd1aadce62b484ebc02"
+ },
+ {
+  "command": [
+   "find",
+   "all-members",
+   "n",
+   "E",
+   "1",
+   "1",
+   "Every account with read access to the Pebble Kiln planning transcript at 16:40 UTC on 2 September had attended the meeting.",
+   "Proofreaders account plum had read access under B and C and is absent from the complete attendance roll E, which lists only elm, fig and lime."
+  ],
+  "reply": "3e8cf623d0cb88d5c2422dd196202b22efe4971f68bafe12de2fb59470c6529f",
+  "previous": "8a8f99e8f5baef924bac10780449fcb1527b86a4f0132cd1aadce62b484ebc02",
+  "hash": "cd4557511fa8d904a12d6761720e2f53e12f224d06f4634dbaacdc960223d563"
+ },
+ {
+  "command": [
+   "ask",
+   "overlap",
+   "D",
+   "Which account names, if any, belonged both to vendors and to the Pebble Kiln transcript reader population at 16:40 UTC on 2 September, and which were individual grantees?"
+  ],
+  "reply": "0ed46eb64e18602d035065303117074da8d03a50348a323439e29c7cc0287daf",
+  "previous": "cd4557511fa8d904a12d6761720e2f53e12f224d06f4634dbaacdc960223d563",
+  "hash": "4062b37a6807f02fd054b541298e967fea8c8133fdaaa5fea3522c1cf0c5c456"
+ },
+ {
+  "command": [
+   "find",
+   "overlap",
+   "y",
+   "D",
+   "1",
+   "0",
+   "At least one vendor account could read the Pebble Kiln planning transcript at 16:40 UTC on 2 September.",
+   "The account name plum is shared by the effective reader roster in B and C and the vendor affiliation of Plum Imports in D."
+  ],
+  "reply": "d2072915bdb5a839c86de7302ed5139229132cb79937451dd30b55952ef63b72",
+  "previous": "4062b37a6807f02fd054b541298e967fea8c8133fdaaa5fea3522c1cf0c5c456",
+  "hash": "b26036dfea5c9efdf13aee4de5b7036703200ff24b2205bf8ac69c0e3e6f7f0b"
+ },
+ {
+  "command": [
+   "find",
+   "overlap",
+   "n",
+   "B,D",
+   "-",
+   "0",
+   "At 16:40 UTC on 2 September a vendor account had an individual grant to read the Pebble Kiln planning transcript.",
+   "The complete individual grant list in B is elm and fig. Both account names resolve to staff with no vendor affiliation in D."
+  ],
+  "reply": "a502506980c2303cbb66c358282d4dd1e1f7fbb314ac8598bbfd7859a87cbc72",
+  "previous": "b26036dfea5c9efdf13aee4de5b7036703200ff24b2205bf8ac69c0e3e6f7f0b",
+  "hash": "397d76da7a949225ec693f4f4ace34d1ca54c283d83aa7979e98db79fc7c98fa"
+ },
+ {
+  "command": [
+   "ask",
+   "read",
+   "F",
+   "Did the account elm complete an open of the Pebble Kiln planning transcript between 16:40 and 17:00 UTC on 2 September, and did the records cover every open in that interval?"
+  ],
+  "reply": "3d7bb1d709e25cf3a015484cc5028e785811d8d11bad0599ea97d60eb8efc0ae",
+  "previous": "397d76da7a949225ec693f4f4ace34d1ca54c283d83aa7979e98db79fc7c98fa",
+  "hash": "f4b183ec37c4e7caae7c4ea57aa0a8a6023b85cce5982e7ad6362684cc3a1cdd"
+ },
+ {
+  "command": [
+   "find",
+   "read",
+   "u",
+   "F",
+   "-",
+   "0",
+   "The account elm opened the Pebble Kiln planning transcript between 16:40 and 17:00 UTC on 2 September.",
+   "F gives exactly one unique opener but retains no account name. That count cannot distinguish elm from another account.",
+   "Obtain a verified account ID for the sole completed open of this transcript in the interval or a complete account-level audit covering elm for the interval."
+  ],
+  "reply": "bd09c910e9479d3840a06a575e97d69dd541eb05a993464ebddf49da88e9d562",
+  "previous": "f4b183ec37c4e7caae7c4ea57aa0a8a6023b85cce5982e7ad6362684cc3a1cdd",
+  "hash": "ff0b7f06df47b181d6b405c5e390f86c011b856d129bb669e97f72dc508bdacd"
+ },
+ {
+  "command": [
+   "report",
+   "1",
+   "3",
+   "2",
+   "4",
+   "5"
+  ],
+  "reply": "b3a7695b3f5d46a1d050561ffaa97da83483b7ecdd06add432148f639954458d",
+  "previous": "ff0b7f06df47b181d6b405c5e390f86c011b856d129bb669e97f72dc508bdacd",
+  "hash": "cc9fc70c82e5e6b96c49c8f5c55bd0b920edcfe8156482ec3eca0b300f31e2c6"
+ },
+ {
+  "command": [
+   "find",
+   "entity-count",
+   "n",
+   "B,U",
+   "-",
+   "r1",
+   "Exactly four distinct accounts could read the Pebble Kiln planning transcript at 16:40 UTC on 2 September.",
+   "B gives elm and fig directly. U establishes that Proofreaders then consisted of fig and lime, with plum joining at 18:00 UTC. Deduplication by account name yields three readers, elm, fig and lime."
+  ],
+  "reply": "b84b0eec4b50243e02a20ad1d03c1cce2ac3520f91e658267c92770d4ea982e9",
+  "previous": "cc9fc70c82e5e6b96c49c8f5c55bd0b920edcfe8156482ec3eca0b300f31e2c6",
+  "hash": "ab30356170cf12543069b799d3628f3801f04ff2fd9c9ad1230b2b8ac2a20c65"
+ },
+ {
+  "command": [
+   "find",
+   "all-members",
+   "y",
+   "E",
+   "6",
+   "r2",
+   "Every account with read access to the Pebble Kiln planning transcript at 16:40 UTC on 2 September had attended the meeting.",
+   "The complete reader roster under B and U is elm, fig and lime. Each account name appears separately on the meeting sign-in roll E."
+  ],
+  "reply": "3adfefb9c2c2d34ae594ae6f901a48cccdf299de0c844498098419daf12f85af",
+  "previous": "ab30356170cf12543069b799d3628f3801f04ff2fd9c9ad1230b2b8ac2a20c65",
+  "hash": "3115d3b374c8e7f9f365363abe2c94333172e1ca2fb1d0b67cbf501dac59acb5"
+ },
+ {
+  "command": [
+   "find",
+   "overlap",
+   "n",
+   "D",
+   "6",
+   "r3",
+   "At least one vendor account could read the Pebble Kiln planning transcript at 16:40 UTC on 2 September.",
+   "D marks every account in the complete reader population, elm, fig and lime, as staff without vendor affiliation. The vendor account plum joined Proofreaders only at 18:00 UTC under U."
+  ],
+  "reply": "fb1228fcc775bd2ef6bba0ca71c0da15e3f1b04679692acd9b00acb940224d25",
+  "previous": "3115d3b374c8e7f9f365363abe2c94333172e1ca2fb1d0b67cbf501dac59acb5",
+  "hash": "038244118a8b29e88beb264a02319849772b0f77e84ad43c2d5b55b2daa76934"
+ },
+ {
+  "command": [
+   "report",
+   "6",
+   "8",
+   "7",
+   "4",
+   "5"
+  ],
+  "reply": "dc0b3870fdbed9601baf8eb783b2f83d759c0c6fa5894ab846c7b8fc578105a9",
+  "previous": "038244118a8b29e88beb264a02319849772b0f77e84ad43c2d5b55b2daa76934",
+  "hash": "24b69b5b3e7c4df16f9a154be43281277c4eee2f5184a6b16ee42800219387a9"
+ },
+ {
+  "command": [
+   "find",
+   "entity-count",
+   "y",
+   "V,U",
+   "-",
+   "r6",
+   "Exactly four distinct accounts could read the Pebble Kiln planning transcript at 16:40 UTC on 2 September.",
+   "V lists individual grants to elm, fig and plum and no further route except Proofreaders. U lists fig and lime for that group. Counting fig once by account name gives exactly elm, fig, plum and lime."
+  ],
+  "reply": "c935839c8755d381ff3a8a0e76cb743660bb41ee3ba63bb234d27283582194d9",
+  "previous": "24b69b5b3e7c4df16f9a154be43281277c4eee2f5184a6b16ee42800219387a9",
+  "hash": "6fe148838e49c56cab304d20d6400b71f426fd28d8bffafc5bd16a176773c5e4"
+ },
+ {
+  "command": [
+   "find",
+   "all-members",
+   "n",
+   "E",
+   "9",
+   "r7",
+   "Every account with read access to the Pebble Kiln planning transcript at 16:40 UTC on 2 September had attended the meeting.",
+   "The reader account plum held an individual grant under V. E establishes that only elm, fig and lime attended, excluding plum."
+  ],
+  "reply": "e295ed9adb930f94e3ae46cbb9c27c72aefcc6034b71d751f35c6c043383f9f4",
+  "previous": "6fe148838e49c56cab304d20d6400b71f426fd28d8bffafc5bd16a176773c5e4",
+  "hash": "71c8b8b46ec98151c594fc2444e3a2a2923aa8ff0728f5e00449e648e8e8f299"
+ },
+ {
+  "command": [
+   "find",
+   "overlap",
+   "y",
+   "D",
+   "9",
+   "r8",
+   "At least one vendor account could read the Pebble Kiln planning transcript at 16:40 UTC on 2 September.",
+   "Account plum appears in the reader population by individual grant in V and is held by the vendor Plum Imports in D."
+  ],
+  "reply": "4779dada6cc91496d81069d3e0d3883ceb26ce4ef8692ec1c96ea4fa9bb72273",
+  "previous": "71c8b8b46ec98151c594fc2444e3a2a2923aa8ff0728f5e00449e648e8e8f299",
+  "hash": "5494adfaa77dd7abec9562603e847303dd703196e771daf0ecf637c78d67c86d"
+ },
+ {
+  "command": [
+   "find",
+   "overlap",
+   "y",
+   "V,D",
+   "-",
+   "r4",
+   "At 16:40 UTC on 2 September a vendor account had an individual grant to read the Pebble Kiln planning transcript.",
+   "V explicitly includes plum among individual grantees alongside elm and fig. D attributes that same account name to vendor Plum Imports."
+  ],
+  "reply": "e50ba9aca1c2270dac652b2daa5664ab57d5e7ec03ee498a31757264ccb1938d",
+  "previous": "5494adfaa77dd7abec9562603e847303dd703196e771daf0ecf637c78d67c86d",
+  "hash": "1ad988aabe8a161ff6b48e628588b4b4f7234270f33d8a49ddd47f07ebb54159"
+ },
+ {
+  "command": [
+   "report",
+   "9",
+   "11",
+   "10",
+   "12",
+   "5"
+  ],
+  "reply": "4d98e02703036db7f4fdd2a446419ffdff68a4d74860d6a1306e75c9e06df037",
+  "previous": "1ad988aabe8a161ff6b48e628588b4b4f7234270f33d8a49ddd47f07ebb54159",
+  "hash": "2ea0c644884f67464bb9cfae8a604dd0a2a5424df0b5c16892bd378240c050ef"
+ }
+]

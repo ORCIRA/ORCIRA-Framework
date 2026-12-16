@@ -1,0 +1,35 @@
+[
+  {
+    "token": "1eb349b30",
+    "grades": [
+      "direct",
+      "direct",
+      "direct",
+      "direct",
+      "direct"
+    ],
+    "note": ""
+  },
+  {
+    "token": "2cf571282",
+    "grades": [
+      "absent",
+      "direct",
+      "direct",
+      "direct",
+      "direct"
+    ],
+    "note": "Question 1 cites E1 but has no step for receipt."
+  },
+  {
+    "token": "32f93769a",
+    "grades": [
+      "direct",
+      "direct",
+      "absent",
+      "absent",
+      "direct"
+    ],
+    "note": "Questions 3 and 4 have no cited steps for either distinct-page threshold. Step 6 addresses record coverage only."
+  }
+]

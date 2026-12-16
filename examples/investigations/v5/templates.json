@@ -1,0 +1,1669 @@
+{
+  "contexts": {
+    "imported": {
+      "propositionSuffix": " Apply only to the resolved subject and interval; a different context requires a separate question instance.",
+      "applicabilityCriteria": "Requires a resolved subject, time interval and evidence scope.",
+      "evidenceRequirements": [
+        "Identify the examined material, subject and interval. Apply the source criteria for this question. A missing record in the examined material cannot by itself exclude the event."
+      ]
+    },
+    "direct-test": {
+      "propositionSuffix": "",
+      "applicabilityCriteria": "Requires a resolved subject, time interval and evidence scope.",
+      "evidenceRequirements": [
+        "Identify the source, subject, time and discriminating fields. Retain conflicting material and coverage limits."
+      ]
+    },
+    "independent-test": {
+      "propositionSuffix": "",
+      "applicabilityCriteria": "Resolve the named subjects, interval and evidence scope independently.",
+      "evidenceRequirements": [
+        "Retain records, provenance, method, coverage, competing interpretations and any conflict. A missing event alone cannot support exclusion."
+      ]
+    },
+    "bounded-claim": {
+      "propositionSuffix": "",
+      "applicabilityCriteria": "Resolve the exact subjects, period, source population and claim being tested.",
+      "evidenceRequirements": [
+        "Retain source identities, time bounds, evidence references, alternatives and gaps. Keep contrary observations and earlier versions. A gap cannot exclude an event."
+      ]
+    },
+    "object-history": {
+      "propositionSuffix": "",
+      "applicabilityCriteria": "Resolve the exact subjects, period, source population and claim being tested.",
+      "evidenceRequirements": [
+        "Retain source identities, time bounds, evidence references, alternatives and gaps. Keep contrary observations and earlier versions. A gap cannot exclude an event.",
+        "Bound the interval independently of any particular request. A necessary transition alone does not identify its precise time, count or actor. Test attribution separately."
+      ]
+    },
+    "evidence-test": {
+      "propositionSuffix": "",
+      "applicabilityCriteria": "Identify a bounded subject, interval and test before assessing evidence.",
+      "evidenceRequirements": [
+        "Name input observations, source identities and scope. Preserve limits and counterevidence."
+      ]
+    }
+  },
+  "rubrics": {
+    "primary-match": {
+      "yes": "Examined material contains a record matching every bound subject field and the time interval; retain its identifier and event interpretation.",
+      "no": "The search of available examined material completed with no matching record; disclose its coverage limitations.",
+      "unknown": "Material cannot be examined or searched completely, required bindings or time are unresolved, or conflicting records prevent a determinate match."
+    },
+    "independent-match": {
+      "yes": "A separately originating record matches the same bound proposition, subjects and interval; retain source lineage and record reference.",
+      "no": "A completed search of available independent material found no matching independent record; this is not event exclusion.",
+      "unknown": "Independent evidence is unavailable, copied from the primary origin, redacted, conflicting, or cannot be matched to the bound context."
+    },
+    "restored-event-match": {
+      "yes": "A record matches all bound subject fields and interval in the examined facet material.",
+      "no": "The declared available-material search completed without a matching record; event absence remains unproved.",
+      "unknown": "Bindings, search, time or material counterevidence remain unresolved."
+    },
+    "restored-provenance": {
+      "yes": "The matching selected record has accepted provenance and interpretation assessments with origin and cited basis.",
+      "no": "A cited provenance or interpretation assessment rejects the record for this proposition; the event may still have occurred.",
+      "unknown": "Matching context, assessment basis or material contradiction is unresolved."
+    },
+    "independent-validation": {
+      "yes": "The selected independent matching record has a documented acceptable provenance/integrity basis and supports the same bound event interpretation with no unresolved material contradiction.",
+      "no": "The independent record is demonstrated unsuitable to support the proposition. Do not infer event absence.",
+      "unknown": "The independent record cannot be validated, or material contradictions remain unresolved."
+    },
+    "primary-validation": {
+      "yes": "The selected primary matching record has a documented acceptable provenance/integrity basis and supports the bound event interpretation with no unresolved material contradiction.",
+      "no": "The provenance or interpretation assessment establishes that the selected record cannot support this proposition. Do not infer that the event never occurred.",
+      "unknown": "Provenance, interpretation, integrity, or a material contradiction remains unresolved."
+    },
+    "restored-baseline": {
+      "yes": "Accepted event provenance plus an applicable named operational comparator and assessed discriminator satisfy the criterion.",
+      "no": "The validated discriminator contradicts the named comparator; this can motivate investigation and does not refute the event.",
+      "unknown": "Record, comparator applicability, method, fact or its assessment basis is incomplete; rejected event provenance cannot test the comparator."
+    },
+    "restored-corroboration": {
+      "yes": "Matching independently originating validated records agree on assessed event discriminators; rejected copies cannot hide a valid witness.",
+      "no": "All assessed eligible independent discriminators contradict this event corroboration; this is not event exclusion.",
+      "unknown": "Independent material is missing, copied, unvalidated, context-mismatched, lacks a discriminator, or accepted witnesses disagree."
+    },
+    "hypothesis-test": {
+      "yes": "The validated event satisfies the declared operational criterion for one named hypothesis, with original subjects/time and evaluated alternatives. This supports only that hypothesis, not a maliciousness or policy verdict.",
+      "no": "Assessed counterevidence contradicts the declared criterion. Retain the recorded event and document the refuted hypothesis; do not infer an alternative is true.",
+      "unknown": "Hypothesis, criterion, discriminating evidence, subject/time binding, competing explanations or contradictions are unresolved."
+    },
+    "restored-hypothesis": {
+      "yes": "The validated event satisfies one explicit technical hypothesis criterion; assessed alternatives are retained.",
+      "no": "The assessed discriminator contradicts that exact hypothesis; no alternative or benignness is implied.",
+      "unknown": "Hypothesis, operational criterion, alternatives, validation or bound context is incomplete."
+    },
+    "restored-scope-bound": {
+      "yes": "Exact declared composite subject identities, time bounds and evidence-backed inclusions/exclusions/unknowns are retained; no affirmative technical hypothesis or population completeness is inferred.",
+      "no": "The proposed scope explicitly excludes the retained hypothesis source subject.",
+      "unknown": "Full composite identities, own assessment method/evidence, time bounds or conflicting dispositions are unresolved."
+    },
+    "restored-additional-entities": {
+      "yes": "A valid bounded scope includes at least one evidenced entity other than the source subject.",
+      "no": "The valid proposed scope includes no additional entity, or explicitly excludes the source subject.",
+      "unknown": "The own bounded scope, complete entity dispositions or inclusion evidence is unresolved. No affirmative technical hypothesis is required."
+    },
+    "restored-dependencies": {
+      "yes": "Full validated endpoint bindings, a shared assessed dependency-relation ID, assessed direction on both endpoints and evidenced target inclusion support the documented relation.",
+      "no": "Assessed full endpoints, relation ID or direction contradict the proposed dependency, or its source/target is excluded from scope.",
+      "unknown": "The own bounded scope, full validated endpoint contexts, named dependency relation or direction is unresolved. No affirmative technical hypothesis is required."
+    },
+    "scope-bound": {
+      "yes": "Exact declared composite subject identities, time bounds and evidence-backed inclusions/exclusions/unknowns are retained; no affirmative technical hypothesis or population completeness is inferred.",
+      "no": "Evidence contradicts the stated scope basis; stop and reassess scope without asserting event absence.",
+      "unknown": "Full composite identities, own assessment method/evidence, time bounds or conflicting dispositions are unresolved."
+    },
+    "restored-identifier-relation": {
+      "yes": "Separately validated endpoints share a typed assessed identifier; causation remains separate.",
+      "no": "Typed assessed identifiers contradict this declared relation only.",
+      "unknown": "The named assessment lacks its own full subject/time context, accepted evidence, operational discriminator or method; a supplied hypothesis must retain its exact meaning, but an affirmative unrelated hypothesis or scope is not required."
+    },
+    "restored-temporal": {
+      "yes": "Both entire clock bounds lie within their separately declared source/target intervals and the greatest timestamp separation meets the declared tolerance; causation is separate.",
+      "no": "Both entire clock bounds lie within their separately declared contexts and the smallest timestamp separation exceeds the declared tolerance.",
+      "unknown": "The named assessment lacks its own full subject/time context, accepted evidence, operational discriminator or method; a supplied hypothesis must retain its exact meaning, but an affirmative unrelated hypothesis or scope is not required."
+    },
+    "relationship-test": {
+      "yes": "Separately originating validated records have named endpoints, explicit subject/time bindings and assessed discriminators supporting the declared relation. A shared identifier alone does not prove causation. Same-origin or copied observations do not meet this conservative corroboration test.",
+      "no": "Assessed discriminators contradict this explicit relationship only. Continue with the negative relation retained.",
+      "unknown": "The named assessment lacks its own full subject/time context, accepted evidence, operational discriminator or method; a supplied hypothesis must retain its exact meaning, but an affirmative unrelated hypothesis or scope is not required."
+    },
+    "restored-technical-source": {
+      "yes": "A typed assessed discriminator satisfies the named technical-source criterion with alternatives retained; actor identity/intent is separate.",
+      "no": "The discriminator contradicts this technical source only.",
+      "unknown": "The named assessment lacks its own full subject/time context, accepted evidence, operational discriminator or method; a supplied hypothesis must retain its exact meaning, but an affirmative unrelated hypothesis or scope is not required."
+    },
+    "restored-behavior-pattern": {
+      "yes": "The assessed event discriminator satisfies the named technical behavior-pattern criterion with alternatives retained.",
+      "no": "The discriminator contradicts that named technical pattern only.",
+      "unknown": "The named assessment lacks its own full subject/time context, accepted evidence, operational discriminator or method; a supplied hypothesis must retain its exact meaning, but an affirmative unrelated hypothesis or scope is not required."
+    },
+    "source-test": {
+      "yes": "An assessed discriminator supports the named technical source under the declared criterion, with competing explanations recorded. No human actor, organization or intent is inferred.",
+      "no": "Assessed counterevidence contradicts this named technical-source criterion only. Preserve attribution uncertainty and continue to assess effects.",
+      "unknown": "The named assessment lacks its own full subject/time context, accepted evidence, operational discriminator or method; a supplied hypothesis must retain its exact meaning, but an affirmative unrelated hypothesis or scope is not required."
+    },
+    "restored-metric-change": {
+      "yes": "Assessed comparable observations differ on the named metric and units over explicit baseline and observation intervals; the baseline may precede the event interval when separately bounded. Cause and business loss are not inferred.",
+      "no": "Comparable assessed observations are unchanged on this named metric only.",
+      "unknown": "Comparable values, metric/units, explicit baseline/observation bounds, subject identity, provenance or material counterevidence are unresolved."
+    },
+    "effect-test": {
+      "yes": "Assessed comparable observations differ on the named metric and units over explicit baseline and observation intervals; the baseline may precede the event interval when separately bounded. Cause and business loss are not inferred.",
+      "no": "The named metric is unchanged on the comparable supplied observations. Other effects and later changes remain open.",
+      "unknown": "Comparable values, metric/units, explicit baseline/observation bounds, subject identity, provenance or material counterevidence are unresolved."
+    },
+    "retention": {
+      "yes": "Actual completed assessments and explicitly open questions are retained with exact bounds, hypothesis meaning when supplied, references and limitations; a positive hypothesis or visit to every stage is not required.",
+      "no": "A required retained assessment or preceding answer is demonstrably omitted or changed.",
+      "unknown": "The completeness, exact context, hypothesis meaning or focus disposition of the retained record is unresolved."
+    },
+    "restored-additional-impact": {
+      "yes": "Assessed comparable observations differ on the named metric and units over explicit baseline and observation intervals; the baseline may precede the event interval when separately bounded. Cause and business loss are not inferred.",
+      "no": "That additional subject's bound comparable observations show no change on the named metric.",
+      "unknown": "Comparable values, metric/units, explicit baseline/observation bounds, subject identity, provenance or material counterevidence are unresolved."
+    },
+    "bounded-exclusion": {
+      "yes": "No matching record plus an evidenced, applicable, continuous and complete coverage/search basis excludes this specific event only within the bound context.",
+      "no": "A known coverage gap, unsuitable event logging or counterevidence prevents exclusion. Preserve the event hypothesis as unresolved.",
+      "unknown": "The coverage/search basis cannot be assessed or necessary bounds are unresolved. Preserve uncertainty."
+    },
+    "unresolved-stop": {
+      "yes": "The named unresolved or rejected assessment prerequisites and their evidence/limits are retained, while established event and other findings keep their original answers.",
+      "no": "The record demonstrably drops or changes a required unresolved assessment or misrepresents an established finding.",
+      "unknown": "The retained gap, its exact context or the basis for this handoff cannot be assessed; no event answer is inferred."
+    },
+    "refuted-stop": {
+      "yes": "The retained classification assessment contradicts the exact declared hypothesis. Preserve the event and alternatives; this route ends only.",
+      "no": "The retained assessment does not contradict that hypothesis; do not record refutation.",
+      "unknown": "A refutation basis is not retained or is unresolved."
+    },
+    "controller": {
+      "yes": "Independent evidence links the person to the session at the relevant time.",
+      "no": "Authoritative evidence establishes unattended operation without a human controller.",
+      "unknown": "An account, device or authentication factor alone cannot establish control."
+    },
+    "mail-rule": {
+      "yes": "The mailbox change and sign-in share a discriminating session identifier and matching time and field meanings.",
+      "no": "Complete change records identify a different session or rule.",
+      "unknown": "Session provenance or the link to the mailbox change is missing or ambiguous."
+    },
+    "read": {
+      "yes": "An interpreted completed read identifies the object and access context within the interval.",
+      "no": "A complete authoritative search covers the object, context and interval and excludes the proposed read.",
+      "unknown": "Coverage, object identity, access context or the operation result is unresolved."
+    },
+    "bytes": {
+      "yes": "Independent receipts establish matching size and strong digest or direct byte equality.",
+      "no": "Comparable authenticated bytes, sizes or strong digests differ.",
+      "unknown": "One copy, acquisition basis or reliable comparison is unavailable."
+    },
+    "content": {
+      "yes": "The request body identifies the report digest and a destination outside the internal set.",
+      "no": "The complete body identifies a different object, operation or internal destination.",
+      "unknown": "The request body, report or destination cannot be resolved."
+    },
+    "approval": {
+      "yes": "A matching entry covers the subject, operation, scope and time.",
+      "no": "The complete specified ticket names a different scope, or a complete scoped register search found no matching entry.",
+      "unknown": "Access, completeness or scope is unresolved. An inaccessible register cannot support a negative answer."
+    },
+    "delivery": {
+      "yes": "A destination receipt or complete trace ties the content to successful delivery.",
+      "no": "A complete trace excludes delivery for this content and interval.",
+      "unknown": "Only a request, rule, read or connection is available, or receipt coverage is incomplete."
+    },
+    "plan": {
+      "yes": "The plan names the subject and proposed action. Permission and execution remain separate.",
+      "no": "The complete plan omits the subject or proposed action.",
+      "unknown": "The plan is missing or its scope is unclear."
+    },
+    "handoff": {
+      "yes": "The handoff accounts for each lead, its evidence, changes of assessment, scope and limitations.",
+      "no": "The complete handoff omits a known lead, revision, reference or material gap.",
+      "unknown": "The handoff or comparison record is incomplete or unavailable."
+    },
+    "receipt": {
+      "yes": "The receipt identifies the source and collection window.",
+      "no": "An authenticated receipt explicitly omits one or both fields.",
+      "unknown": "The receipt or its link to the log is missing."
+    },
+    "production": {
+      "yes": "A reliable inventory identifies the resource as production at that time.",
+      "no": "A reliable inventory places the resource outside production at that time.",
+      "unknown": "The classification is unavailable or ambiguous."
+    },
+    "coverage": {
+      "yes": "Collection, retention, query and timing checks establish continuous coverage of the specified event and scope.",
+      "no": "A verified gap, filter or unsupported event class establishes a material blind spot.",
+      "unknown": "No adequate coverage audit is available, or material conflicts remain."
+    },
+    "part": {
+      "yes": "An authenticated delivered copy or its complete part inventory contains the identified part.",
+      "no": "A complete inventory for this exact delivered revision excludes the part.",
+      "unknown": "Only a sender copy, a different revision or an incomplete inventory is available."
+    },
+    "interaction": {
+      "yes": "A discriminating client interaction and request trail tie this link to a human gesture and exclude a preview.",
+      "no": "The identified request is positively traced to an automated fetch or a different origin.",
+      "unknown": "Link mapping, initiator or request context is unresolved. A destination match alone is insufficient."
+    },
+    "confirmation": {
+      "yes": "A separate trusted channel identifies the party and confirms the full instruction revision.",
+      "no": "The independently verified party explicitly rejects this exact revision.",
+      "unknown": "Confirmation is missing, comes from the disputed channel or covers a different instruction."
+    },
+    "rule-match": {
+      "yes": "A verified rule evaluation and queue record tie this version to the attempt for this message and destination.",
+      "no": "Complete evaluations exclude this version as the cause of the identified attempt.",
+      "unknown": "A rule or queue entry alone does not establish evaluation, version, match or causation."
+    },
+    "use": {
+      "yes": "Independent provenance links the exact version to the completed specified operation by the process.",
+      "no": "An authoritative complete trace excludes this operation or establishes that it was blocked before completion.",
+      "unknown": "A matching name, file presence, launch request or incomplete audit alone cannot establish use."
+    },
+    "session-action": {
+      "yes": "Independent session and service records agree on a unique scoped transaction, chronology and session.",
+      "no": "Reliable discriminators bind this action to a different session or preclude the proposed link.",
+      "unknown": "Attribution is missing or ambiguous. An account match or shared address is insufficient."
+    },
+    "effective": {
+      "yes": "A verified historical evaluation or complete state reconstruction resolves all applicable controls and confirms the state.",
+      "no": "The same complete evaluation establishes an incompatible state at that instant.",
+      "unknown": "An intended change, an isolated write response or a current snapshot alone cannot establish the effective state."
+    },
+    "grant-used": {
+      "yes": "A verified decision or equivalent complete evaluation names the grant used for this request and resource.",
+      "no": "The decision excludes this grant or identifies the complete set of other grants used.",
+      "unknown": "Grant existence, eligibility or a later operation alone is insufficient to identify the deciding grant."
+    },
+    "commit": {
+      "yes": "A final system-of-record entry ties this operation to the committed change. A later reversal is separate.",
+      "no": "The authoritative history establishes final rejection or abort before commit for this exact operation.",
+      "unknown": "A request, a queue receipt, incomplete records or ambiguous final status cannot establish commit."
+    },
+    "received": {
+      "yes": "An authenticated receipt or independent complete transfer trace ties the version to the destination and transfer.",
+      "no": "Complete scoped records exclude receipt of that version for this transfer.",
+      "unknown": "A connection, a queue entry or a byte count alone cannot identify the content or confirm receipt."
+    },
+    "service-effect": {
+      "yes": "Reliable comparable aggregate observations with consistent units, denominators and bounded windows differ.",
+      "no": "Reliable comparable observations show no change on the declared measure for the same population.",
+      "unknown": "A single request, inconsistent populations or unreliable counters cannot establish the comparison."
+    },
+    "recovery": {
+      "yes": "Comparable validated observations cover the full follow-up and remain inside the prespecified range.",
+      "no": "A reliable out-of-range observation contradicts sustained recovery for that period.",
+      "unknown": "Follow-up, coverage, metric, population or recovery threshold is incomplete or conflicting."
+    },
+    "inventory": {
+      "yes": "A complete bounded inventory has a supported positive or negative finding for each distinct member.",
+      "no": "The manifest demonstrably loses or duplicates a member, or contains incompatible active results for a member.",
+      "unknown": "Population coverage or at least one member result is unresolved. Retain the individual results and gaps."
+    },
+    "relation": {
+      "yes": "Verified, separately originating records agree on the declared discriminators in compatible contexts.",
+      "no": "Reliable discriminators directly exclude this proposed relationship.",
+      "unknown": "The records are missing, copied, conflicting or compatible with other relationships. Time alone is insufficient."
+    },
+    "operator": {
+      "yes": "Independent records distinguish one operator at the relevant time, including delegation and unattended alternatives.",
+      "no": "Reliable evidence positively establishes that the operation was unattended.",
+      "unknown": "Only an account, device, process or disputed assertion is available."
+    },
+    "behavior": {
+      "yes": "Attributed observations satisfy the defined behavior test and distinguish the named benign explanation.",
+      "no": "Complete observation under the stated conditions contradicts the criterion, without establishing general safety.",
+      "unknown": "A match, launch or reputation alone cannot resolve observed behavior or rule out a benign alternative."
+    },
+    "submitted": {
+      "yes": "An independently scoped service receipt establishes acceptance of the specified submission class.",
+      "no": "Complete records exclude acceptance during this interaction.",
+      "unknown": "A visit, sign-in or missing receipt cannot establish submission. Retain only the class and reference."
+    },
+    "difference": {
+      "yes": "Both revisions have compatible provenance and at least one named field differs.",
+      "no": "The complete fields match across both authenticated revisions.",
+      "unknown": "The prior trusted version, current version, field meanings or custody is unresolved."
+    },
+    "stage": {
+      "yes": "The authoritative history identifies this transaction, revision and completed stage.",
+      "no": "Complete history positively excludes this stage in scope.",
+      "unknown": "A request or another stage cannot resolve this stage. Missing history leaves it open."
+    },
+    "assignment": {
+      "yes": "The effective assignment history identifies this party, activity and time.",
+      "no": "Complete effective records exclude the named assignment or delegation in scope.",
+      "unknown": "Conflicting or incomplete records cannot establish the assignment. Assignment alone cannot identify an operator."
+    },
+    "history": {
+      "yes": "An ordered history establishes the transition. Verified states before and after a gap, an enforced rule and exclusions can also require at least one such transition inside the interval. State the rule and exclude alternative explanations. Identify the first occurrence only with coverage of the preceding interval.",
+      "no": "Continuous authoritative history rules out the specified transition across the interval.",
+      "unknown": "The transition is neither established nor excluded. Missing intervals, uncertain ordering or equal endpoint values cannot exclude an intermediate change."
+    },
+    "recoverable": {
+      "yes": "An independent read result and verified version comparison meet the recovery criterion.",
+      "no": "A reliable scoped check establishes an unreadable or nonmatching copy.",
+      "unknown": "Missing version provenance or a missing read test leaves recoverability unresolved."
+    },
+    "reconciled": {
+      "yes": "A matching observation establishes occurrence and no unresolved authoritative counterevidence remains.",
+      "no": "Authoritative negative evidence covers the full scope without conflicting positives.",
+      "unknown": "The sources are inconclusive, contradictory or lack exclusion coverage. Copies count as one origin."
+    },
+    "comparison": {
+      "yes": "Comparable observations use consistent populations, counting rules, time bounds and units and differ.",
+      "no": "Comparable complete observations establish equal values on this measure only.",
+      "unknown": "Missing counters, different populations, unresolved clock error or unmatched intervals block comparison."
+    },
+    "stable": {
+      "yes": "A contiguous, comparable time series establishes a prior deviation and the first full qualifying interval.",
+      "no": "Complete follow-up after the deviation excludes any qualifying interval before the cutoff.",
+      "unknown": "A gap, incomplete duration, incompatible sample or clock uncertainty prevents identifying the first interval."
+    },
+    "sufficiency": {
+      "yes": "The complete named set meets the stated test. A supported negative counts when the test requires a known disposition.",
+      "no": "At least one identified required item demonstrably lacks the required support in this inspectable snapshot. An unknown result defeats a requirement for a known disposition. Keep the underlying finding unchanged.",
+      "unknown": "The snapshot, test or required population cannot be assessed, and no required failure can be established."
+    },
+    "contribution": {
+      "yes": "Reliable evidence of exposure, timing and mechanism meets the declared causal discriminator against the named alternative. Retain possible other contributors.",
+      "no": "Reliable scoped evidence excludes the proposed contribution under the declared test. This does not identify a different cause.",
+      "unknown": "Only aggregate metrics, correlation or an allegation are available, or the effect, causal link or alternative remains unresolved."
+    }
+  },
+  "bodies": {
+    "primary-match.Identity": {
+      "prompt": "Does the examined evidence contain a record of the bound principal performing the bound identity action within the bound time interval?",
+      "context": "imported",
+      "rubric": "primary-match"
+    },
+    "primary-match.Host": {
+      "prompt": "Does the examined evidence contain a record of the bound process executing on the bound host within the bound time interval?",
+      "context": "imported",
+      "rubric": "primary-match"
+    },
+    "primary-match.Network": {
+      "prompt": "Does the examined evidence contain a record of the bound communication between the bound endpoints within the bound time interval?",
+      "context": "imported",
+      "rubric": "primary-match"
+    },
+    "primary-match.Cloud": {
+      "prompt": "Does the examined evidence contain a record of the bound control-plane operation on the bound cloud resource within the bound time interval?",
+      "context": "imported",
+      "rubric": "primary-match"
+    },
+    "primary-match.Email": {
+      "prompt": "Does the examined evidence contain a record of the bound message being delivered to the bound mailbox within the bound time interval?",
+      "context": "imported",
+      "rubric": "primary-match"
+    },
+    "primary-match.Application": {
+      "prompt": "Does the examined evidence contain a record of the bound application handling the bound request within the bound time interval?",
+      "context": "imported",
+      "rubric": "primary-match"
+    },
+    "primary-match.File": {
+      "prompt": "Does the examined evidence contain a record of the bound file being present on the bound system within the bound time interval?",
+      "context": "imported",
+      "rubric": "primary-match"
+    },
+    "independent-match.Identity": {
+      "prompt": "Does an independent evidence source contain a record of the bound principal performing the bound identity action within the same bound time interval?",
+      "context": "imported",
+      "rubric": "independent-match"
+    },
+    "independent-match.Host": {
+      "prompt": "Does an independent evidence source contain a record of the bound process executing on the bound host within the same bound time interval?",
+      "context": "imported",
+      "rubric": "independent-match"
+    },
+    "independent-match.Network": {
+      "prompt": "Does an independent evidence source contain a record of the bound communication between the bound endpoints within the same bound time interval?",
+      "context": "imported",
+      "rubric": "independent-match"
+    },
+    "independent-match.Cloud": {
+      "prompt": "Does an independent evidence source contain a record of the bound control-plane operation on the bound cloud resource within the same bound time interval?",
+      "context": "imported",
+      "rubric": "independent-match"
+    },
+    "independent-match.Email": {
+      "prompt": "Does an independent evidence source contain a record of the bound message being delivered to the bound mailbox within the same bound time interval?",
+      "context": "imported",
+      "rubric": "independent-match"
+    },
+    "independent-match.Application": {
+      "prompt": "Does an independent evidence source contain a record of the bound application handling the bound request within the same bound time interval?",
+      "context": "imported",
+      "rubric": "independent-match"
+    },
+    "independent-match.File": {
+      "prompt": "Does an independent evidence source contain a record of the bound file being present on the bound system within the same bound time interval?",
+      "context": "imported",
+      "rubric": "independent-match"
+    },
+    "restored-event-match": {
+      "prompt": "Does the examined {facet} evidence contain a record matching every bound subject and the bound event within the stated time interval?",
+      "context": "imported",
+      "rubric": "restored-event-match"
+    },
+    "restored-provenance": {
+      "prompt": "Does the selected {facet} event record have a cited acceptable provenance and event-interpretation basis for the bound subjects and time interval?",
+      "context": "imported",
+      "rubric": "restored-provenance"
+    },
+    "independent-validation.Network": {
+      "prompt": "Is the independent record of the bound communication between the bound endpoints within the same bound time interval supported by verifiable provenance and event interpretation?",
+      "context": "imported",
+      "rubric": "independent-validation"
+    },
+    "independent-validation.Cloud": {
+      "prompt": "Is the independent record of the bound control-plane operation on the bound cloud resource within the same bound time interval supported by verifiable provenance and event interpretation?",
+      "context": "imported",
+      "rubric": "independent-validation"
+    },
+    "primary-validation.Application": {
+      "prompt": "Is the primary record of handling of the bound request by the bound application within the bound time interval supported by verifiable provenance and event interpretation?",
+      "context": "imported",
+      "rubric": "primary-validation"
+    },
+    "primary-validation.File": {
+      "prompt": "Is the primary record of presence of the bound file on the bound system within the bound time interval supported by verifiable provenance and event interpretation?",
+      "context": "imported",
+      "rubric": "primary-validation"
+    },
+    "restored-baseline": {
+      "prompt": "Does the validated {facet} event satisfy the declared operational comparator for the same bound subjects and time interval?",
+      "context": "imported",
+      "rubric": "restored-baseline"
+    },
+    "restored-corroboration": {
+      "prompt": "Does separately originating validated {facet} evidence agree on the declared discriminator for the same bound event, subjects and time interval?",
+      "context": "imported",
+      "rubric": "restored-corroboration"
+    },
+    "independent-validation.Email": {
+      "prompt": "Is the independent record of delivery of the bound message to the bound mailbox within the same bound time interval supported by verifiable provenance and event interpretation?",
+      "context": "imported",
+      "rubric": "independent-validation"
+    },
+    "independent-validation.Application": {
+      "prompt": "Is the independent record of handling of the bound request by the bound application within the same bound time interval supported by verifiable provenance and event interpretation?",
+      "context": "imported",
+      "rubric": "independent-validation"
+    },
+    "independent-validation.File": {
+      "prompt": "Is the independent record of presence of the bound file on the bound system within the same bound time interval supported by verifiable provenance and event interpretation?",
+      "context": "imported",
+      "rubric": "independent-validation"
+    },
+    "independent-validation.Identity": {
+      "prompt": "Is the independent record of the bound identity action by the bound principal within the same bound time interval supported by verifiable provenance and event interpretation?",
+      "context": "imported",
+      "rubric": "independent-validation"
+    },
+    "independent-validation.Host": {
+      "prompt": "Is the independent record of execution of the bound process on the bound host within the same bound time interval supported by verifiable provenance and event interpretation?",
+      "context": "imported",
+      "rubric": "independent-validation"
+    },
+    "primary-validation.Network": {
+      "prompt": "Is the primary record of the bound communication between the bound endpoints within the bound time interval supported by verifiable provenance and event interpretation?",
+      "context": "imported",
+      "rubric": "primary-validation"
+    },
+    "primary-validation.Cloud": {
+      "prompt": "Is the primary record of the bound control-plane operation on the bound cloud resource within the bound time interval supported by verifiable provenance and event interpretation?",
+      "context": "imported",
+      "rubric": "primary-validation"
+    },
+    "primary-validation.Email": {
+      "prompt": "Is the primary record of delivery of the bound message to the bound mailbox within the bound time interval supported by verifiable provenance and event interpretation?",
+      "context": "imported",
+      "rubric": "primary-validation"
+    },
+    "primary-validation.Identity": {
+      "prompt": "Is the primary record of the bound identity action by the bound principal within the bound time interval supported by verifiable provenance and event interpretation?",
+      "context": "imported",
+      "rubric": "primary-validation"
+    },
+    "primary-validation.Host": {
+      "prompt": "Is the primary record of execution of the bound process on the bound host within the bound time interval supported by verifiable provenance and event interpretation?",
+      "context": "imported",
+      "rubric": "primary-validation"
+    },
+    "hypothesis-test.Network.primary": {
+      "prompt": "Does the validated primary record of the bound communication between the bound endpoints satisfy the declared falsifiable criterion for the named technical hypothesis within the bound time interval?",
+      "context": "imported",
+      "rubric": "hypothesis-test"
+    },
+    "restored-hypothesis": {
+      "prompt": "Does the validated {facet} event satisfy the declared criterion for one named technical hypothesis, with competing explanations assessed in the bound context?",
+      "context": "imported",
+      "rubric": "restored-hypothesis"
+    },
+    "hypothesis-test.Email.primary": {
+      "prompt": "Does the validated primary record of delivery of the bound message to the bound mailbox satisfy the declared falsifiable criterion for the named technical hypothesis within the bound time interval?",
+      "context": "imported",
+      "rubric": "hypothesis-test"
+    },
+    "hypothesis-test.File.primary": {
+      "prompt": "Does the validated primary record of presence of the bound file on the bound system satisfy the declared falsifiable criterion for the named technical hypothesis within the bound time interval?",
+      "context": "imported",
+      "rubric": "hypothesis-test"
+    },
+    "hypothesis-test.Network.independent": {
+      "prompt": "Does the validated independent record of the bound communication between the bound endpoints satisfy the declared falsifiable criterion for the named technical hypothesis within the bound time interval?",
+      "context": "imported",
+      "rubric": "hypothesis-test"
+    },
+    "hypothesis-test.Cloud.independent": {
+      "prompt": "Does the validated independent record of the bound control-plane operation on the bound cloud resource satisfy the declared falsifiable criterion for the named technical hypothesis within the bound time interval?",
+      "context": "imported",
+      "rubric": "hypothesis-test"
+    },
+    "hypothesis-test.Application.primary": {
+      "prompt": "Does the validated primary record of handling of the bound request by the bound application satisfy the declared falsifiable criterion for the named technical hypothesis within the bound time interval?",
+      "context": "imported",
+      "rubric": "hypothesis-test"
+    },
+    "hypothesis-test.Host.primary": {
+      "prompt": "Does the validated primary record of execution of the bound process on the bound host satisfy the declared falsifiable criterion for the named technical hypothesis within the bound time interval?",
+      "context": "imported",
+      "rubric": "hypothesis-test"
+    },
+    "hypothesis-test.File.independent": {
+      "prompt": "Does the validated independent record of presence of the bound file on the bound system satisfy the declared falsifiable criterion for the named technical hypothesis within the bound time interval?",
+      "context": "imported",
+      "rubric": "hypothesis-test"
+    },
+    "hypothesis-test.Host.independent": {
+      "prompt": "Does the validated independent record of execution of the bound process on the bound host satisfy the declared falsifiable criterion for the named technical hypothesis within the bound time interval?",
+      "context": "imported",
+      "rubric": "hypothesis-test"
+    },
+    "hypothesis-test.Cloud.primary": {
+      "prompt": "Does the validated primary record of the bound control-plane operation on the bound cloud resource satisfy the declared falsifiable criterion for the named technical hypothesis within the bound time interval?",
+      "context": "imported",
+      "rubric": "hypothesis-test"
+    },
+    "hypothesis-test.Email.independent": {
+      "prompt": "Does the validated independent record of delivery of the bound message to the bound mailbox satisfy the declared falsifiable criterion for the named technical hypothesis within the bound time interval?",
+      "context": "imported",
+      "rubric": "hypothesis-test"
+    },
+    "hypothesis-test.Application.independent": {
+      "prompt": "Does the validated independent record of handling of the bound request by the bound application satisfy the declared falsifiable criterion for the named technical hypothesis within the bound time interval?",
+      "context": "imported",
+      "rubric": "hypothesis-test"
+    },
+    "hypothesis-test.Identity.selected": {
+      "prompt": "Does the validated selected record of the bound identity action by the bound principal satisfy the declared falsifiable criterion for the named technical hypothesis within the bound time interval?",
+      "context": "imported",
+      "rubric": "hypothesis-test"
+    },
+    "restored-scope-bound": {
+      "prompt": "Were evidence-backed full entity inclusions, exclusions and unknown dispositions for the supplied {facet} investigation recorded within its declared subjects and time bounds, without claiming population completeness?",
+      "context": "imported",
+      "rubric": "restored-scope-bound"
+    },
+    "restored-additional-entities": {
+      "prompt": "Were additional named entities included in the bounded {facet} scope using cited evidence, with exclusions and unknowns retained?",
+      "context": "imported",
+      "rubric": "restored-additional-entities"
+    },
+    "restored-dependencies": {
+      "prompt": "Does the bounded {facet} scope include an explicitly evidenced upstream or downstream dependency with named validated endpoints and direction?",
+      "context": "imported",
+      "rubric": "restored-dependencies"
+    },
+    "scope-bound": {
+      "prompt": "Were the investigation subjects and time bounds documented with evidence-backed full entity inclusions, exclusions and unknown dispositions, without claiming population completeness?",
+      "context": "imported",
+      "rubric": "scope-bound"
+    },
+    "restored-identifier-relation": {
+      "prompt": "Does the separately validated {facet} endpoint pair share the declared assessed identifier within explicit subject and time bounds?",
+      "context": "imported",
+      "rubric": "restored-identifier-relation"
+    },
+    "restored-temporal": {
+      "prompt": "Does the independently validated {facet} endpoint pair meet the declared temporal-coincidence tolerance after accounting for both source clock uncertainties?",
+      "context": "imported",
+      "rubric": "restored-temporal"
+    },
+    "relationship-test.Email": {
+      "prompt": "Does validated evidence support the explicitly named relationship between delivery of the bound message to the bound mailbox and the bound target observation within the assessed interval?",
+      "context": "imported",
+      "rubric": "relationship-test"
+    },
+    "relationship-test.Application": {
+      "prompt": "Does validated evidence support the explicitly named relationship between handling of the bound request by the bound application and the bound target observation within the assessed interval?",
+      "context": "imported",
+      "rubric": "relationship-test"
+    },
+    "relationship-test.File": {
+      "prompt": "Does validated evidence support the explicitly named relationship between presence of the bound file on the bound system and the bound target observation within the assessed interval?",
+      "context": "imported",
+      "rubric": "relationship-test"
+    },
+    "relationship-test.Host": {
+      "prompt": "Does validated evidence support the explicitly named relationship between execution of the bound process on the bound host and the bound target observation within the assessed interval?",
+      "context": "imported",
+      "rubric": "relationship-test"
+    },
+    "relationship-test.Network": {
+      "prompt": "Does validated evidence support the explicitly named relationship between the bound communication between the bound endpoints and the bound target observation within the assessed interval?",
+      "context": "imported",
+      "rubric": "relationship-test"
+    },
+    "relationship-test.Cloud": {
+      "prompt": "Does validated evidence support the explicitly named relationship between the bound control-plane operation on the bound cloud resource and the bound target observation within the assessed interval?",
+      "context": "imported",
+      "rubric": "relationship-test"
+    },
+    "relationship-test.Identity": {
+      "prompt": "Does validated evidence support the explicitly named relationship between the bound identity action by the bound principal and the bound target observation within the assessed interval?",
+      "context": "imported",
+      "rubric": "relationship-test"
+    },
+    "restored-technical-source": {
+      "prompt": "Does the assessed {facet} discriminator support the named technical source under its declared criterion, with competing explanations retained?",
+      "context": "imported",
+      "rubric": "restored-technical-source"
+    },
+    "restored-behavior-pattern": {
+      "prompt": "Does the validated {facet} event satisfy the declared technical behavior-pattern discriminator with alternative explanations retained?",
+      "context": "imported",
+      "rubric": "restored-behavior-pattern"
+    },
+    "source-test.File": {
+      "prompt": "Does assessed evidence for presence of the bound file on the bound system satisfy the declared discriminator for the named technical source within the bound interval?",
+      "context": "imported",
+      "rubric": "source-test"
+    },
+    "source-test.Identity": {
+      "prompt": "Does assessed evidence for the bound identity action by the bound principal satisfy the declared discriminator for the named technical source within the bound interval?",
+      "context": "imported",
+      "rubric": "source-test"
+    },
+    "source-test.Host": {
+      "prompt": "Does assessed evidence for execution of the bound process on the bound host satisfy the declared discriminator for the named technical source within the bound interval?",
+      "context": "imported",
+      "rubric": "source-test"
+    },
+    "source-test.Application": {
+      "prompt": "Does assessed evidence for handling of the bound request by the bound application satisfy the declared discriminator for the named technical source within the bound interval?",
+      "context": "imported",
+      "rubric": "source-test"
+    },
+    "source-test.Network": {
+      "prompt": "Does assessed evidence for the bound communication between the bound endpoints satisfy the declared discriminator for the named technical source within the bound interval?",
+      "context": "imported",
+      "rubric": "source-test"
+    },
+    "source-test.Cloud": {
+      "prompt": "Does assessed evidence for the bound control-plane operation on the bound cloud resource satisfy the declared discriminator for the named technical source within the bound interval?",
+      "context": "imported",
+      "rubric": "source-test"
+    },
+    "source-test.Email": {
+      "prompt": "Does assessed evidence for delivery of the bound message to the bound mailbox satisfy the declared discriminator for the named technical source within the bound interval?",
+      "context": "imported",
+      "rubric": "source-test"
+    },
+    "restored-metric-change": {
+      "prompt": "Did the named technical metric for the bound effect subjects change between separately declared comparable baseline and observation contexts, with the same metric and units?",
+      "context": "imported",
+      "rubric": "restored-metric-change"
+    },
+    "effect-test": {
+      "prompt": "Did the named technical metric for the bound effect subjects change between separately declared comparable baseline and observation contexts, with the same metric and units?",
+      "context": "imported",
+      "rubric": "effect-test"
+    },
+    "restored-retention": {
+      "prompt": "Were the bounded investigation assessments and open questions for the supplied evidence focus retained with separate answers, references and limitations, without asserting investigation closure?",
+      "context": "imported",
+      "rubric": "retention"
+    },
+    "findings-stop": {
+      "prompt": "Have the completed assessments and any refuted hypotheses, unresolved questions and limitations been retained separately with their evidence and bounds, without asserting investigation closure?",
+      "context": "imported",
+      "rubric": "retention"
+    },
+    "restored-additional-impact": {
+      "prompt": "Did the named technical metric for the explicitly bound additional effect subject change between its separately declared comparable baseline and observation contexts, with the same metric and units?",
+      "context": "imported",
+      "rubric": "restored-additional-impact"
+    },
+    "bounded-exclusion.Identity": {
+      "prompt": "Does the examined evidence support excluding the bound identity action by the bound principal within the bound time interval?",
+      "context": "imported",
+      "rubric": "bounded-exclusion"
+    },
+    "bounded-exclusion.Host": {
+      "prompt": "Does the examined evidence support excluding execution of the bound process on the bound host within the bound time interval?",
+      "context": "imported",
+      "rubric": "bounded-exclusion"
+    },
+    "bounded-exclusion.Network": {
+      "prompt": "Does the examined evidence support excluding the bound communication between the bound endpoints within the bound time interval?",
+      "context": "imported",
+      "rubric": "bounded-exclusion"
+    },
+    "bounded-exclusion.Cloud": {
+      "prompt": "Does the examined evidence support excluding the bound control-plane operation on the bound cloud resource within the bound time interval?",
+      "context": "imported",
+      "rubric": "bounded-exclusion"
+    },
+    "bounded-exclusion.Email": {
+      "prompt": "Does the examined evidence support excluding delivery of the bound message to the bound mailbox within the bound time interval?",
+      "context": "imported",
+      "rubric": "bounded-exclusion"
+    },
+    "bounded-exclusion.Application": {
+      "prompt": "Does the examined evidence support excluding handling of the bound request by the bound application within the bound time interval?",
+      "context": "imported",
+      "rubric": "bounded-exclusion"
+    },
+    "bounded-exclusion.File": {
+      "prompt": "Does the examined evidence support excluding presence of the bound file on the bound system within the bound time interval?",
+      "context": "imported",
+      "rubric": "bounded-exclusion"
+    },
+    "unresolved-stop": {
+      "prompt": "Were the named unresolved investigation questions and evidence gaps retained separately with their bounds and limitations, preserving every established finding?",
+      "context": "imported",
+      "rubric": "unresolved-stop"
+    },
+    "refuted-stop.Identity": {
+      "prompt": "Is the declared technical hypothesis for the bound identity action by the bound principal contradicted by the retained discriminating evidence within the bound interval?",
+      "context": "imported",
+      "rubric": "refuted-stop"
+    },
+    "refuted-stop.Host": {
+      "prompt": "Is the declared technical hypothesis for execution of the bound process on the bound host contradicted by the retained discriminating evidence within the bound interval?",
+      "context": "imported",
+      "rubric": "refuted-stop"
+    },
+    "refuted-stop.Network": {
+      "prompt": "Is the declared technical hypothesis for the bound communication between the bound endpoints contradicted by the retained discriminating evidence within the bound interval?",
+      "context": "imported",
+      "rubric": "refuted-stop"
+    },
+    "refuted-stop.Cloud": {
+      "prompt": "Is the declared technical hypothesis for the bound control-plane operation on the bound cloud resource contradicted by the retained discriminating evidence within the bound interval?",
+      "context": "imported",
+      "rubric": "refuted-stop"
+    },
+    "refuted-stop.Email": {
+      "prompt": "Is the declared technical hypothesis for delivery of the bound message to the bound mailbox contradicted by the retained discriminating evidence within the bound interval?",
+      "context": "imported",
+      "rubric": "refuted-stop"
+    },
+    "refuted-stop.Application": {
+      "prompt": "Is the declared technical hypothesis for handling of the bound request by the bound application contradicted by the retained discriminating evidence within the bound interval?",
+      "context": "imported",
+      "rubric": "refuted-stop"
+    },
+    "refuted-stop.File": {
+      "prompt": "Is the declared technical hypothesis for presence of the bound file on the bound system contradicted by the retained discriminating evidence within the bound interval?",
+      "context": "imported",
+      "rubric": "refuted-stop"
+    },
+    "controller": {
+      "prompt": "Does the evidence identify the person controlling this session?",
+      "context": "direct-test",
+      "rubric": "controller"
+    },
+    "mail-rule": {
+      "prompt": "Did this session create the forwarding rule?",
+      "context": "direct-test",
+      "rubric": "mail-rule"
+    },
+    "read": {
+      "prompt": "Was the specified object read in this cloud context?",
+      "context": "direct-test",
+      "rubric": "read"
+    },
+    "bytes": {
+      "prompt": "Do the retained file and the original attachment have the same bytes?",
+      "context": "direct-test",
+      "rubric": "bytes"
+    },
+    "content": {
+      "prompt": "Did this request specify an external upload of the restricted report?",
+      "context": "direct-test",
+      "rubric": "content"
+    },
+    "approval": {
+      "prompt": "Does the specified approval record or register cover this activity?",
+      "context": "direct-test",
+      "rubric": "approval"
+    },
+    "delivery": {
+      "prompt": "Did the specified content reach the destination?",
+      "context": "direct-test",
+      "rubric": "delivery"
+    },
+    "plan": {
+      "prompt": "Does the plan identify the affected subject and proposed action?",
+      "context": "direct-test",
+      "rubric": "plan"
+    },
+    "handoff": {
+      "prompt": "Does the handoff preserve the findings, evidence references, revisions and open questions for each lead?",
+      "context": "direct-test",
+      "rubric": "handoff"
+    },
+    "receipt": {
+      "prompt": "Does the audit receipt identify the source and collection window?",
+      "context": "direct-test",
+      "rubric": "receipt"
+    },
+    "production": {
+      "prompt": "Was this resource in production at the time of the change?",
+      "context": "direct-test",
+      "rubric": "production"
+    },
+    "coverage": {
+      "prompt": "Could this source reliably record and return this event for the whole interval?",
+      "context": "independent-test",
+      "rubric": "coverage"
+    },
+    "part": {
+      "prompt": "Did this delivered message revision include this attachment?",
+      "context": "independent-test",
+      "rubric": "part"
+    },
+    "interaction": {
+      "prompt": "Did a person initiate this request through the specified link in the delivered message?",
+      "context": "independent-test",
+      "rubric": "interaction"
+    },
+    "confirmation": {
+      "prompt": "Did the named party independently confirm this exact instruction?",
+      "context": "independent-test",
+      "rubric": "confirmation"
+    },
+    "rule-match": {
+      "prompt": "Did this active rule revision cause the specified forwarding attempt for this message?",
+      "context": "independent-test",
+      "rubric": "rule-match"
+    },
+    "use": {
+      "prompt": "Was this file version used in the specified way by this process on this system?",
+      "context": "independent-test",
+      "rubric": "use"
+    },
+    "session-action": {
+      "prompt": "Does the recorded action belong to the specified session?",
+      "context": "independent-test",
+      "rubric": "session-action"
+    },
+    "effective": {
+      "prompt": "Was the specified setting or permission in effect on this resource for this access context at the stated instant?",
+      "context": "independent-test",
+      "rubric": "effective"
+    },
+    "grant-used": {
+      "prompt": "Did the authorization decision for this operation rely on this specific grant?",
+      "context": "independent-test",
+      "rubric": "grant-used"
+    },
+    "commit": {
+      "prompt": "Did this operation commit the specified change to the named object?",
+      "context": "independent-test",
+      "rubric": "commit"
+    },
+    "received": {
+      "prompt": "Did this exact content version reach this destination in this transfer context?",
+      "context": "independent-test",
+      "rubric": "received"
+    },
+    "service-effect": {
+      "prompt": "Did the declared service metric change for this population compared with the baseline?",
+      "context": "independent-test",
+      "rubric": "service-effect"
+    },
+    "recovery": {
+      "prompt": "Did the measured service return to the declared acceptable range for the full follow-up period?",
+      "context": "independent-test",
+      "rubric": "recovery"
+    },
+    "inventory": {
+      "prompt": "Is the population bounded and is the specified result established for every member?",
+      "context": "bounded-claim",
+      "rubric": "inventory"
+    },
+    "relation": {
+      "prompt": "Do independently sourced records establish this specific relationship between the two observations?",
+      "context": "bounded-claim",
+      "rubric": "relation"
+    },
+    "operator": {
+      "prompt": "Does independent evidence identify the person who performed this particular operation?",
+      "context": "bounded-claim",
+      "rubric": "operator"
+    },
+    "behavior": {
+      "prompt": "Does this artifact meet the specified adverse behavior criterion on the named system?",
+      "context": "bounded-claim",
+      "rubric": "behavior"
+    },
+    "submitted": {
+      "prompt": "Was a submission accepted in this interaction?",
+      "context": "bounded-claim",
+      "rubric": "submitted"
+    },
+    "difference": {
+      "prompt": "Did the named fields differ between these two verified revisions?",
+      "context": "bounded-claim",
+      "rubric": "difference"
+    },
+    "stage": {
+      "prompt": "Did this exact transaction reach the specified stage within the interval?",
+      "context": "bounded-claim",
+      "rubric": "stage"
+    },
+    "assignment": {
+      "prompt": "Was this account assigned or delegated to this party for the specified activity at that time?",
+      "context": "bounded-claim",
+      "rubric": "assignment"
+    },
+    "history": {
+      "prompt": "Did the specified state change occur in this interval, including changes later reversed?",
+      "context": "object-history",
+      "rubric": "history"
+    },
+    "recoverable": {
+      "prompt": "Does this verified recovery copy contain a readable instance of the required object version?",
+      "context": "bounded-claim",
+      "rubric": "recoverable"
+    },
+    "reconciled": {
+      "prompt": "Did the stated event occur after accounting for scope, shared sources and contradictory evidence?",
+      "context": "bounded-claim",
+      "rubric": "reconciled"
+    },
+    "comparison": {
+      "prompt": "Did the specified measure differ across these matched cohorts and intervals?",
+      "context": "bounded-claim",
+      "rubric": "comparison"
+    },
+    "stable": {
+      "prompt": "Can the first sustained recovery interval be established within this observation period?",
+      "context": "bounded-claim",
+      "rubric": "stable"
+    },
+    "sufficiency": {
+      "prompt": "In this fixed evidence snapshot, is the stated evidence requirement met for every required item?",
+      "context": "evidence-test",
+      "rubric": "sufficiency"
+    },
+    "contribution": {
+      "prompt": "Did the proposed factor contribute to the measured change for this population during the interval?",
+      "context": "evidence-test",
+      "rubric": "contribution"
+    }
+  },
+  "shapes": {
+    "Identity": ["principalId", "identityAction", "subject", "window"],
+    "Host": ["hostId", "processId", "subject", "window"],
+    "Network": ["sourceEndpoint", "destinationEndpoint", "communicationId", "subject", "window"],
+    "Cloud": ["tenantId", "resourceId", "operationId", "subject", "window"],
+    "Email": ["messageId", "mailboxId", "subject", "window"],
+    "Application": ["applicationId", "requestId", "subject", "window"],
+    "File": ["fileId", "systemId", "subject", "window"],
+    "subject-only": ["subject", "window"],
+    "mail-rule": ["sessionId", "subject", "window"],
+    "read": ["objectId", "accessContext", "subject", "window"],
+    "bytes": ["attachmentId", "subject", "window"],
+    "content": ["reportId", "subject", "window"],
+    "approval": ["activity", "approvalSource", "subject", "window"],
+    "delivery": ["contentId", "subject", "window"],
+    "coverage": ["sourceId", "eventKind", "scopeId", "subject", "window"],
+    "part": ["mailboxId", "messageId", "revisionId", "partId", "subject", "window"],
+    "interaction": ["messageId", "linkId", "requestId", "subject", "window"],
+    "confirmation": ["partyId", "instructionId", "revisionId", "subject", "window"],
+    "rule-match": ["ruleRevision", "messageId", "destinationId", "subject", "window"],
+    "use": ["fileVersion", "systemId", "processId", "operation", "subject", "window"],
+    "session-action": ["sessionId", "actionId", "serviceId", "subject", "window"],
+    "effective": ["resourceId", "accessContext", "stateId", "instantId", "subject", "window"],
+    "grant-used": ["grantId", "requestId", "resourceId", "subject", "window"],
+    "commit": ["operationId", "objectId", "changeId", "subject", "window"],
+    "received": ["contentId", "destinationId", "transferId", "subject", "window"],
+    "service-effect": ["serviceId", "populationId", "metricId", "baselineId", "subject", "window"],
+    "recovery": ["serviceId", "populationId", "metricId", "criterionId", "followupId", "subject", "window"],
+    "inventory": ["subject", "populationId", "inclusionRule", "disposition", "sourceId", "window"],
+    "relation": ["subject", "leftId", "rightId", "relationKind", "discriminator", "window"],
+    "operator": ["subject", "operationId", "systemId", "operatorBasis", "window"],
+    "behavior": ["subject", "artifactVersion", "systemId", "criterion", "alternative", "window"],
+    "submitted": ["subject", "interactionId", "serviceId", "submissionKind", "window"],
+    "difference": ["subject", "beforeId", "afterId", "fieldSet", "window"],
+    "stage": ["subject", "transactionId", "revisionId", "stageId", "registerId", "window"],
+    "assignment": ["subject", "principalId", "partyId", "activity", "assignmentKind", "window"],
+    "history": ["subject", "entityId", "stateKind", "transitionKind", "historySource", "window"],
+    "recoverable": ["subject", "objectVersion", "copyId", "criterion", "window"],
+    "reconciled": ["subject", "claimId", "evidenceSet", "scopeId", "window"],
+    "comparison": ["subject", "cohortId", "measure", "unit", "baselineId", "method", "window"],
+    "stable": ["subject", "serviceId", "metricId", "populationId", "baselineId", "threshold", "minimumDuration", "window"],
+    "sufficiency": ["subject", "snapshotId", "requiredSet", "requirement", "window"],
+    "contribution": ["subject", "populationId", "effectId", "candidateId", "alternative", "discriminator", "window"]
+  },
+  "assignments": {
+    "Q1": {"body": "primary-match.Identity", "shape": "Identity"},
+    "Q2": {"body": "primary-match.Host", "shape": "Host"},
+    "Q3": {"body": "primary-match.Network", "shape": "Network"},
+    "Q4": {"body": "primary-match.Cloud", "shape": "Cloud"},
+    "Q5": {"body": "primary-match.Email", "shape": "Email"},
+    "Q6": {"body": "primary-match.Application", "shape": "Application"},
+    "Q7": {"body": "primary-match.File", "shape": "File"},
+    "Q8": {"body": "independent-match.Identity", "shape": "Identity"},
+    "Q9": {"body": "independent-match.Host", "shape": "Host"},
+    "Q10": {"body": "independent-match.Network", "shape": "Network"},
+    "Q11": {"body": "independent-match.Cloud", "shape": "Cloud"},
+    "Q12": {"body": "independent-match.Email", "shape": "Email"},
+    "Q13": {"body": "independent-match.Application", "shape": "Application"},
+    "Q14": {"body": "independent-match.File", "shape": "File"},
+    "Q15": {"body": "restored-event-match", "shape": "Identity", "facet": "process ancestry"},
+    "Q16": {"body": "restored-event-match", "shape": "Host", "facet": "content lineage"},
+    "Q17": {"body": "restored-event-match", "shape": "Network", "facet": "control-plane actions"},
+    "Q18": {"body": "restored-event-match", "shape": "Cloud", "facet": "transport metadata"},
+    "Q19": {"body": "restored-event-match", "shape": "Email", "facet": "privileged access events"},
+    "Q20": {"body": "restored-event-match", "shape": "Application", "facet": "session anomalies"},
+    "Q21": {"body": "restored-event-match", "shape": "File", "facet": "collaboration artifacts"},
+    "Q22": {"body": "restored-event-match", "shape": "Identity", "facet": "execution lineage"},
+    "Q23": {"body": "restored-event-match", "shape": "Host", "facet": "process ancestry"},
+    "Q24": {"body": "restored-event-match", "shape": "Network", "facet": "content lineage"},
+    "Q25": {"body": "restored-event-match", "shape": "Cloud", "facet": "control-plane actions"},
+    "Q26": {"body": "restored-event-match", "shape": "Email", "facet": "transport metadata"},
+    "Q27": {"body": "restored-event-match", "shape": "Application", "facet": "privileged access events"},
+    "Q28": {"body": "restored-event-match", "shape": "File", "facet": "session anomalies"},
+    "Q29": {"body": "restored-event-match", "shape": "Identity", "facet": "collaboration artifacts"},
+    "Q30": {"body": "restored-event-match", "shape": "Host", "facet": "execution lineage"},
+    "Q31": {"body": "restored-event-match", "shape": "Network", "facet": "process ancestry"},
+    "Q32": {"body": "restored-event-match", "shape": "Cloud", "facet": "content lineage"},
+    "Q33": {"body": "restored-event-match", "shape": "Email", "facet": "control-plane actions"},
+    "Q34": {"body": "restored-event-match", "shape": "Application", "facet": "transport metadata"},
+    "Q35": {"body": "restored-event-match", "shape": "File", "facet": "privileged access events"},
+    "Q36": {"body": "restored-event-match", "shape": "Identity", "facet": "session anomalies"},
+    "Q37": {"body": "restored-event-match", "shape": "Host", "facet": "collaboration artifacts"},
+    "Q38": {"body": "restored-event-match", "shape": "Network", "facet": "execution lineage"},
+    "Q39": {"body": "restored-event-match", "shape": "Cloud", "facet": "process ancestry"},
+    "Q40": {"body": "restored-event-match", "shape": "Email", "facet": "content lineage"},
+    "Q41": {"body": "restored-event-match", "shape": "Application", "facet": "control-plane actions"},
+    "Q42": {"body": "restored-event-match", "shape": "File", "facet": "transport metadata"},
+    "Q43": {"body": "restored-event-match", "shape": "Identity", "facet": "privileged access events"},
+    "Q44": {"body": "restored-event-match", "shape": "Host", "facet": "session anomalies"},
+    "Q45": {"body": "restored-event-match", "shape": "Network", "facet": "collaboration artifacts"},
+    "Q46": {"body": "restored-event-match", "shape": "Cloud", "facet": "execution lineage"},
+    "Q47": {"body": "restored-event-match", "shape": "Email", "facet": "process ancestry"},
+    "Q48": {"body": "restored-event-match", "shape": "Application", "facet": "content lineage"},
+    "Q49": {"body": "restored-event-match", "shape": "File", "facet": "control-plane actions"},
+    "Q50": {"body": "restored-event-match", "shape": "Identity", "facet": "transport metadata"},
+    "Q51": {"body": "restored-event-match", "shape": "Host", "facet": "privileged access events"},
+    "Q52": {"body": "restored-event-match", "shape": "Network", "facet": "session anomalies"},
+    "Q53": {"body": "restored-event-match", "shape": "Cloud", "facet": "collaboration artifacts"},
+    "Q54": {"body": "restored-event-match", "shape": "Email", "facet": "execution lineage"},
+    "Q55": {"body": "restored-event-match", "shape": "Application", "facet": "process ancestry"},
+    "Q56": {"body": "restored-event-match", "shape": "File", "facet": "content lineage"},
+    "Q57": {"body": "restored-event-match", "shape": "Identity", "facet": "control-plane actions"},
+    "Q58": {"body": "restored-event-match", "shape": "Host", "facet": "transport metadata"},
+    "Q59": {"body": "restored-event-match", "shape": "Network", "facet": "privileged access events"},
+    "Q60": {"body": "restored-event-match", "shape": "Cloud", "facet": "session anomalies"},
+    "Q61": {"body": "restored-event-match", "shape": "Email", "facet": "collaboration artifacts"},
+    "Q62": {"body": "restored-event-match", "shape": "Application", "facet": "execution lineage"},
+    "Q63": {"body": "restored-event-match", "shape": "File", "facet": "process ancestry"},
+    "Q64": {"body": "restored-event-match", "shape": "Identity", "facet": "content lineage"},
+    "Q65": {"body": "restored-event-match", "shape": "Host", "facet": "control-plane actions"},
+    "Q66": {"body": "restored-event-match", "shape": "Network", "facet": "transport metadata"},
+    "Q67": {"body": "restored-event-match", "shape": "Cloud", "facet": "privileged access events"},
+    "Q68": {"body": "restored-event-match", "shape": "Email", "facet": "session anomalies"},
+    "Q69": {"body": "restored-event-match", "shape": "Application", "facet": "collaboration artifacts"},
+    "Q70": {"body": "restored-event-match", "shape": "File", "facet": "execution lineage"},
+    "Q76": {"body": "restored-event-match", "shape": "Identity", "facet": "privileged access events"},
+    "Q81": {"body": "restored-provenance", "shape": "Host", "facet": "endpoint state changes"},
+    "Q82": {"body": "independent-validation.Network", "shape": "Network"},
+    "Q83": {"body": "independent-validation.Cloud", "shape": "Cloud"},
+    "Q84": {"body": "restored-provenance", "shape": "Email", "facet": "workload identity context"},
+    "Q85": {"body": "primary-validation.Application", "shape": "Application"},
+    "Q86": {"body": "primary-validation.File", "shape": "File"},
+    "Q87": {"body": "restored-baseline", "shape": "Identity", "facet": "transport metadata"},
+    "Q88": {"body": "restored-corroboration", "shape": "Host", "facet": "network pivots"},
+    "Q89": {"body": "restored-corroboration", "shape": "Network", "facet": "endpoint state changes"},
+    "Q90": {"body": "restored-corroboration", "shape": "Cloud", "facet": "artifact provenance"},
+    "Q91": {"body": "restored-corroboration", "shape": "Email", "facet": "message delivery paths"},
+    "Q92": {"body": "restored-corroboration", "shape": "Application", "facet": "workload identity context"},
+    "Q93": {"body": "restored-corroboration", "shape": "File", "facet": "authentication pathways"},
+    "Q94": {"body": "restored-corroboration", "shape": "Identity", "facet": "control-plane actions"},
+    "Q95": {"body": "restored-provenance", "shape": "Host", "facet": "api invocation patterns"},
+    "Q96": {"body": "restored-provenance", "shape": "Network", "facet": "network pivots"},
+    "Q97": {"body": "restored-provenance", "shape": "Cloud", "facet": "endpoint state changes"},
+    "Q98": {"body": "restored-provenance", "shape": "Email", "facet": "artifact provenance"},
+    "Q99": {"body": "restored-provenance", "shape": "Application", "facet": "message delivery paths"},
+    "Q100": {"body": "restored-provenance", "shape": "File", "facet": "workload identity context"},
+    "Q101": {"body": "restored-baseline", "shape": "Identity", "facet": "content lineage"},
+    "Q102": {"body": "restored-corroboration", "shape": "Host", "facet": "data access traces"},
+    "Q103": {"body": "restored-corroboration", "shape": "Network", "facet": "api invocation patterns"},
+    "Q104": {"body": "restored-corroboration", "shape": "Cloud", "facet": "network pivots"},
+    "Q105": {"body": "restored-corroboration", "shape": "Email", "facet": "endpoint state changes"},
+    "Q106": {"body": "restored-corroboration", "shape": "Application", "facet": "artifact provenance"},
+    "Q107": {"body": "restored-corroboration", "shape": "File", "facet": "message delivery paths"},
+    "Q108": {"body": "restored-corroboration", "shape": "Identity", "facet": "process ancestry"},
+    "Q109": {"body": "restored-provenance", "shape": "Host", "facet": "authentication pathways"},
+    "Q110": {"body": "restored-provenance", "shape": "Network", "facet": "data access traces"},
+    "Q111": {"body": "restored-provenance", "shape": "Cloud", "facet": "api invocation patterns"},
+    "Q112": {"body": "restored-provenance", "shape": "Email", "facet": "network pivots"},
+    "Q113": {"body": "restored-provenance", "shape": "Application", "facet": "endpoint state changes"},
+    "Q114": {"body": "restored-provenance", "shape": "File", "facet": "artifact provenance"},
+    "Q115": {"body": "restored-baseline", "shape": "Identity", "facet": "execution lineage"},
+    "Q116": {"body": "restored-corroboration", "shape": "Host", "facet": "workload identity context"},
+    "Q117": {"body": "restored-corroboration", "shape": "Network", "facet": "authentication pathways"},
+    "Q118": {"body": "restored-corroboration", "shape": "Cloud", "facet": "data access traces"},
+    "Q119": {"body": "restored-corroboration", "shape": "Email", "facet": "api invocation patterns"},
+    "Q120": {"body": "restored-corroboration", "shape": "Application", "facet": "network pivots"},
+    "Q121": {"body": "restored-corroboration", "shape": "File", "facet": "endpoint state changes"},
+    "Q122": {"body": "restored-corroboration", "shape": "Identity", "facet": "collaboration artifacts"},
+    "Q123": {"body": "restored-provenance", "shape": "Host", "facet": "message delivery paths"},
+    "Q124": {"body": "restored-provenance", "shape": "Network", "facet": "workload identity context"},
+    "Q125": {"body": "restored-provenance", "shape": "Cloud", "facet": "authentication pathways"},
+    "Q126": {"body": "restored-provenance", "shape": "Email", "facet": "data access traces"},
+    "Q127": {"body": "restored-provenance", "shape": "Application", "facet": "api invocation patterns"},
+    "Q128": {"body": "restored-provenance", "shape": "File", "facet": "network pivots"},
+    "Q129": {"body": "restored-baseline", "shape": "Identity", "facet": "session anomalies"},
+    "Q130": {"body": "restored-corroboration", "shape": "Host", "facet": "artifact provenance"},
+    "Q131": {"body": "restored-corroboration", "shape": "Network", "facet": "message delivery paths"},
+    "Q132": {"body": "restored-corroboration", "shape": "Cloud", "facet": "workload identity context"},
+    "Q133": {"body": "restored-corroboration", "shape": "Email", "facet": "authentication pathways"},
+    "Q134": {"body": "restored-corroboration", "shape": "Application", "facet": "data access traces"},
+    "Q135": {"body": "restored-corroboration", "shape": "File", "facet": "api invocation patterns"},
+    "Q136": {"body": "restored-corroboration", "shape": "Identity", "facet": "privileged access events"},
+    "Q138": {"body": "restored-provenance", "shape": "Network", "facet": "artifact provenance"},
+    "Q139": {"body": "restored-provenance", "shape": "Cloud", "facet": "message delivery paths"},
+    "Q141": {"body": "restored-provenance", "shape": "Application", "facet": "authentication pathways"},
+    "Q142": {"body": "restored-provenance", "shape": "File", "facet": "data access traces"},
+    "Q143": {"body": "restored-baseline", "shape": "Identity", "facet": "transport metadata"},
+    "Q147": {"body": "independent-validation.Email", "shape": "Email"},
+    "Q148": {"body": "independent-validation.Application", "shape": "Application"},
+    "Q149": {"body": "independent-validation.File", "shape": "File"},
+    "Q150": {"body": "independent-validation.Identity", "shape": "Identity"},
+    "Q151": {"body": "independent-validation.Host", "shape": "Host"},
+    "Q152": {"body": "primary-validation.Network", "shape": "Network"},
+    "Q153": {"body": "primary-validation.Cloud", "shape": "Cloud"},
+    "Q154": {"body": "primary-validation.Email", "shape": "Email"},
+    "Q155": {"body": "primary-validation.Identity", "shape": "Identity"},
+    "Q156": {"body": "primary-validation.Host", "shape": "Host"},
+    "Q157": {"body": "restored-corroboration", "shape": "Identity", "facet": "authentication pathways"},
+    "Q158": {"body": "restored-corroboration", "shape": "Identity", "facet": "message delivery paths"},
+    "Q159": {"body": "hypothesis-test.Network.primary", "shape": "Network"},
+    "Q160": {"body": "restored-hypothesis", "shape": "Cloud", "facet": "execution lineage"},
+    "Q161": {"body": "hypothesis-test.Email.primary", "shape": "Email"},
+    "Q162": {"body": "restored-hypothesis", "shape": "Application", "facet": "content lineage"},
+    "Q163": {"body": "restored-hypothesis", "shape": "File", "facet": "control-plane actions"},
+    "Q164": {"body": "restored-hypothesis", "shape": "Identity", "facet": "data access traces"},
+    "Q165": {"body": "restored-hypothesis", "shape": "Host", "facet": "api invocation patterns"},
+    "Q166": {"body": "restored-hypothesis", "shape": "Network", "facet": "session anomalies"},
+    "Q167": {"body": "restored-hypothesis", "shape": "Cloud", "facet": "collaboration artifacts"},
+    "Q168": {"body": "restored-hypothesis", "shape": "Email", "facet": "execution lineage"},
+    "Q169": {"body": "restored-hypothesis", "shape": "Application", "facet": "process ancestry"},
+    "Q170": {"body": "restored-hypothesis", "shape": "File", "facet": "content lineage"},
+    "Q171": {"body": "restored-hypothesis", "shape": "Identity", "facet": "authentication pathways"},
+    "Q172": {"body": "restored-hypothesis", "shape": "Host", "facet": "data access traces"},
+    "Q173": {"body": "restored-hypothesis", "shape": "Network", "facet": "privileged access events"},
+    "Q174": {"body": "restored-hypothesis", "shape": "Cloud", "facet": "session anomalies"},
+    "Q175": {"body": "restored-hypothesis", "shape": "Email", "facet": "collaboration artifacts"},
+    "Q176": {"body": "restored-hypothesis", "shape": "Application", "facet": "execution lineage"},
+    "Q177": {"body": "restored-hypothesis", "shape": "File", "facet": "process ancestry"},
+    "Q178": {"body": "restored-hypothesis", "shape": "Identity", "facet": "workload identity context"},
+    "Q179": {"body": "restored-hypothesis", "shape": "Host", "facet": "authentication pathways"},
+    "Q180": {"body": "restored-hypothesis", "shape": "Network", "facet": "transport metadata"},
+    "Q181": {"body": "restored-hypothesis", "shape": "Cloud", "facet": "privileged access events"},
+    "Q182": {"body": "restored-hypothesis", "shape": "Email", "facet": "session anomalies"},
+    "Q183": {"body": "restored-hypothesis", "shape": "Application", "facet": "collaboration artifacts"},
+    "Q184": {"body": "hypothesis-test.File.primary", "shape": "File"},
+    "Q185": {"body": "restored-hypothesis", "shape": "Identity", "facet": "message delivery paths"},
+    "Q186": {"body": "restored-hypothesis", "shape": "Host", "facet": "workload identity context"},
+    "Q187": {"body": "hypothesis-test.Network.independent", "shape": "Network"},
+    "Q188": {"body": "hypothesis-test.Cloud.independent", "shape": "Cloud"},
+    "Q189": {"body": "restored-hypothesis", "shape": "Email", "facet": "privileged access events"},
+    "Q190": {"body": "hypothesis-test.Application.primary", "shape": "Application"},
+    "Q191": {"body": "restored-hypothesis", "shape": "File", "facet": "collaboration artifacts"},
+    "Q192": {"body": "restored-hypothesis", "shape": "Identity", "facet": "artifact provenance"},
+    "Q193": {"body": "restored-hypothesis", "shape": "Host", "facet": "message delivery paths"},
+    "Q194": {"body": "restored-hypothesis", "shape": "Network", "facet": "content lineage"},
+    "Q195": {"body": "restored-hypothesis", "shape": "Cloud", "facet": "control-plane actions"},
+    "Q196": {"body": "restored-hypothesis", "shape": "Email", "facet": "transport metadata"},
+    "Q197": {"body": "restored-hypothesis", "shape": "Application", "facet": "privileged access events"},
+    "Q198": {"body": "restored-hypothesis", "shape": "File", "facet": "session anomalies"},
+    "Q199": {"body": "restored-hypothesis", "shape": "Identity", "facet": "endpoint state changes"},
+    "Q200": {"body": "restored-hypothesis", "shape": "Host", "facet": "artifact provenance"},
+    "Q201": {"body": "restored-hypothesis", "shape": "Network", "facet": "process ancestry"},
+    "Q202": {"body": "restored-hypothesis", "shape": "Cloud", "facet": "content lineage"},
+    "Q203": {"body": "restored-hypothesis", "shape": "Email", "facet": "control-plane actions"},
+    "Q204": {"body": "restored-hypothesis", "shape": "Application", "facet": "transport metadata"},
+    "Q205": {"body": "restored-hypothesis", "shape": "File", "facet": "privileged access events"},
+    "Q206": {"body": "restored-hypothesis", "shape": "Identity", "facet": "network pivots"},
+    "Q207": {"body": "restored-hypothesis", "shape": "Host", "facet": "endpoint state changes"},
+    "Q208": {"body": "restored-hypothesis", "shape": "Network", "facet": "execution lineage"},
+    "Q209": {"body": "restored-hypothesis", "shape": "Cloud", "facet": "process ancestry"},
+    "Q210": {"body": "restored-hypothesis", "shape": "Email", "facet": "content lineage"},
+    "Q211": {"body": "restored-hypothesis", "shape": "Application", "facet": "control-plane actions"},
+    "Q212": {"body": "restored-hypothesis", "shape": "File", "facet": "transport metadata"},
+    "Q213": {"body": "restored-hypothesis", "shape": "Identity", "facet": "api invocation patterns"},
+    "Q214": {"body": "hypothesis-test.Host.primary", "shape": "Host"},
+    "Q215": {"body": "restored-hypothesis", "shape": "Network", "facet": "collaboration artifacts"},
+    "Q217": {"body": "restored-hypothesis", "shape": "Email", "facet": "process ancestry"},
+    "Q219": {"body": "hypothesis-test.File.independent", "shape": "File"},
+    "Q221": {"body": "hypothesis-test.Host.independent", "shape": "Host"},
+    "Q223": {"body": "hypothesis-test.Cloud.primary", "shape": "Cloud"},
+    "Q224": {"body": "hypothesis-test.Email.independent", "shape": "Email"},
+    "Q225": {"body": "hypothesis-test.Application.independent", "shape": "Application"},
+    "Q227": {"body": "restored-hypothesis", "shape": "Identity", "facet": "authentication pathways"},
+    "Q228": {"body": "restored-hypothesis", "shape": "Host", "facet": "data access traces"},
+    "Q231": {"body": "restored-hypothesis", "shape": "Identity", "facet": "process ancestry"},
+    "Q232": {"body": "restored-hypothesis", "shape": "Host", "facet": "content lineage"},
+    "Q233": {"body": "hypothesis-test.Identity.selected", "shape": "Identity"},
+    "Q234": {"body": "restored-hypothesis", "shape": "Host", "facet": "network pivots"},
+    "Q235": {"body": "restored-scope-bound", "shape": "Cloud", "facet": "api invocation patterns"},
+    "Q236": {"body": "restored-scope-bound", "shape": "Email", "facet": "network pivots"},
+    "Q237": {"body": "restored-scope-bound", "shape": "Application", "facet": "endpoint state changes"},
+    "Q238": {"body": "restored-scope-bound", "shape": "File", "facet": "artifact provenance"},
+    "Q239": {"body": "restored-additional-entities", "shape": "Identity", "facet": "execution lineage"},
+    "Q240": {"body": "restored-additional-entities", "shape": "Host", "facet": "process ancestry"},
+    "Q241": {"body": "restored-additional-entities", "shape": "Network", "facet": "content lineage"},
+    "Q242": {"body": "restored-dependencies", "shape": "Cloud", "facet": "data access traces"},
+    "Q243": {"body": "restored-dependencies", "shape": "Email", "facet": "api invocation patterns"},
+    "Q244": {"body": "restored-dependencies", "shape": "Application", "facet": "network pivots"},
+    "Q245": {"body": "scope-bound", "shape": "File"},
+    "Q246": {"body": "restored-additional-entities", "shape": "Identity", "facet": "collaboration artifacts"},
+    "Q247": {"body": "restored-additional-entities", "shape": "Host", "facet": "execution lineage"},
+    "Q248": {"body": "restored-additional-entities", "shape": "Network", "facet": "process ancestry"},
+    "Q249": {"body": "restored-scope-bound", "shape": "Cloud", "facet": "authentication pathways"},
+    "Q250": {"body": "restored-scope-bound", "shape": "Email", "facet": "data access traces"},
+    "Q251": {"body": "restored-scope-bound", "shape": "Application", "facet": "api invocation patterns"},
+    "Q252": {"body": "restored-scope-bound", "shape": "File", "facet": "network pivots"},
+    "Q253": {"body": "scope-bound", "shape": "Identity"},
+    "Q254": {"body": "restored-additional-entities", "shape": "Host", "facet": "collaboration artifacts"},
+    "Q255": {"body": "restored-additional-entities", "shape": "Network", "facet": "execution lineage"},
+    "Q256": {"body": "scope-bound", "shape": "Cloud"},
+    "Q257": {"body": "scope-bound", "shape": "Email"},
+    "Q258": {"body": "scope-bound", "shape": "Application"},
+    "Q259": {"body": "scope-bound", "shape": "File"},
+    "Q260": {"body": "restored-additional-entities", "shape": "Identity", "facet": "privileged access events"},
+    "Q261": {"body": "scope-bound", "shape": "Host"},
+    "Q262": {"body": "restored-additional-entities", "shape": "Network", "facet": "collaboration artifacts"},
+    "Q263": {"body": "restored-scope-bound", "shape": "Cloud", "facet": "message delivery paths"},
+    "Q264": {"body": "restored-scope-bound", "shape": "Email", "facet": "workload identity context"},
+    "Q265": {"body": "restored-scope-bound", "shape": "Application", "facet": "authentication pathways"},
+    "Q266": {"body": "restored-scope-bound", "shape": "File", "facet": "data access traces"},
+    "Q267": {"body": "restored-additional-entities", "shape": "Identity", "facet": "transport metadata"},
+    "Q268": {"body": "scope-bound", "shape": "Host"},
+    "Q269": {"body": "restored-additional-entities", "shape": "Network", "facet": "session anomalies"},
+    "Q270": {"body": "restored-dependencies", "shape": "Cloud", "facet": "artifact provenance"},
+    "Q271": {"body": "restored-dependencies", "shape": "Email", "facet": "message delivery paths"},
+    "Q272": {"body": "restored-dependencies", "shape": "Application", "facet": "workload identity context"},
+    "Q273": {"body": "restored-dependencies", "shape": "File", "facet": "authentication pathways"},
+    "Q274": {"body": "restored-additional-entities", "shape": "Identity", "facet": "control-plane actions"},
+    "Q275": {"body": "restored-additional-entities", "shape": "Host", "facet": "transport metadata"},
+    "Q276": {"body": "restored-additional-entities", "shape": "Network", "facet": "privileged access events"},
+    "Q277": {"body": "restored-scope-bound", "shape": "Cloud", "facet": "endpoint state changes"},
+    "Q278": {"body": "restored-scope-bound", "shape": "Email", "facet": "artifact provenance"},
+    "Q279": {"body": "scope-bound", "shape": "Application"},
+    "Q280": {"body": "restored-scope-bound", "shape": "File", "facet": "workload identity context"},
+    "Q281": {"body": "restored-additional-entities", "shape": "Identity", "facet": "content lineage"},
+    "Q282": {"body": "restored-additional-entities", "shape": "Host", "facet": "control-plane actions"},
+    "Q283": {"body": "scope-bound", "shape": "Network"},
+    "Q284": {"body": "scope-bound", "shape": "Cloud"},
+    "Q285": {"body": "restored-dependencies", "shape": "Email", "facet": "endpoint state changes"},
+    "Q286": {"body": "restored-dependencies", "shape": "Application", "facet": "artifact provenance"},
+    "Q287": {"body": "restored-dependencies", "shape": "File", "facet": "message delivery paths"},
+    "Q288": {"body": "restored-additional-entities", "shape": "Identity", "facet": "process ancestry"},
+    "Q289": {"body": "restored-additional-entities", "shape": "Host", "facet": "content lineage"},
+    "Q290": {"body": "restored-additional-entities", "shape": "Network", "facet": "control-plane actions"},
+    "Q291": {"body": "restored-scope-bound", "shape": "Cloud", "facet": "api invocation patterns"},
+    "Q297": {"body": "restored-additional-entities", "shape": "Network", "facet": "content lineage"},
+    "Q299": {"body": "scope-bound", "shape": "Email"},
+    "Q301": {"body": "restored-scope-bound", "shape": "Identity", "facet": "workload identity context"},
+    "Q302": {"body": "restored-scope-bound", "shape": "Host", "facet": "authentication pathways"},
+    "Q303": {"body": "scope-bound", "shape": "Network"},
+    "Q304": {"body": "restored-dependencies", "shape": "Identity", "facet": "authentication pathways"},
+    "Q305": {"body": "restored-dependencies", "shape": "Host", "facet": "data access traces"},
+    "Q306": {"body": "restored-dependencies", "shape": "Network", "facet": "api invocation patterns"},
+    "Q307": {"body": "restored-scope-bound", "shape": "Identity", "facet": "data access traces"},
+    "Q308": {"body": "restored-scope-bound", "shape": "Host", "facet": "api invocation patterns"},
+    "Q309": {"body": "restored-identifier-relation", "shape": "Email", "facet": "collaboration artifacts"},
+    "Q310": {"body": "restored-identifier-relation", "shape": "Application", "facet": "execution lineage"},
+    "Q311": {"body": "restored-identifier-relation", "shape": "File", "facet": "process ancestry"},
+    "Q312": {"body": "restored-temporal", "shape": "Identity", "facet": "workload identity context"},
+    "Q313": {"body": "restored-temporal", "shape": "Host", "facet": "authentication pathways"},
+    "Q314": {"body": "restored-temporal", "shape": "Network", "facet": "data access traces"},
+    "Q315": {"body": "restored-temporal", "shape": "Cloud", "facet": "api invocation patterns"},
+    "Q316": {"body": "restored-identifier-relation", "shape": "Email", "facet": "session anomalies"},
+    "Q317": {"body": "restored-identifier-relation", "shape": "Application", "facet": "collaboration artifacts"},
+    "Q318": {"body": "restored-identifier-relation", "shape": "File", "facet": "execution lineage"},
+    "Q319": {"body": "restored-identifier-relation", "shape": "Identity", "facet": "message delivery paths"},
+    "Q320": {"body": "restored-identifier-relation", "shape": "Host", "facet": "workload identity context"},
+    "Q321": {"body": "restored-identifier-relation", "shape": "Network", "facet": "authentication pathways"},
+    "Q322": {"body": "restored-identifier-relation", "shape": "Cloud", "facet": "data access traces"},
+    "Q323": {"body": "relationship-test.Email", "shape": "Email"},
+    "Q324": {"body": "restored-identifier-relation", "shape": "Application", "facet": "session anomalies"},
+    "Q325": {"body": "restored-identifier-relation", "shape": "File", "facet": "collaboration artifacts"},
+    "Q326": {"body": "restored-temporal", "shape": "Identity", "facet": "artifact provenance"},
+    "Q327": {"body": "restored-temporal", "shape": "Host", "facet": "message delivery paths"},
+    "Q328": {"body": "restored-temporal", "shape": "Network", "facet": "workload identity context"},
+    "Q329": {"body": "restored-temporal", "shape": "Cloud", "facet": "authentication pathways"},
+    "Q330": {"body": "restored-identifier-relation", "shape": "Email", "facet": "transport metadata"},
+    "Q331": {"body": "restored-identifier-relation", "shape": "Application", "facet": "privileged access events"},
+    "Q332": {"body": "restored-identifier-relation", "shape": "File", "facet": "session anomalies"},
+    "Q333": {"body": "restored-identifier-relation", "shape": "Identity", "facet": "endpoint state changes"},
+    "Q334": {"body": "restored-identifier-relation", "shape": "Host", "facet": "artifact provenance"},
+    "Q335": {"body": "restored-identifier-relation", "shape": "Network", "facet": "message delivery paths"},
+    "Q336": {"body": "restored-identifier-relation", "shape": "Cloud", "facet": "workload identity context"},
+    "Q337": {"body": "restored-identifier-relation", "shape": "Email", "facet": "control-plane actions"},
+    "Q338": {"body": "restored-identifier-relation", "shape": "Application", "facet": "transport metadata"},
+    "Q339": {"body": "restored-identifier-relation", "shape": "File", "facet": "privileged access events"},
+    "Q340": {"body": "restored-temporal", "shape": "Identity", "facet": "network pivots"},
+    "Q341": {"body": "restored-temporal", "shape": "Host", "facet": "endpoint state changes"},
+    "Q342": {"body": "restored-temporal", "shape": "Network", "facet": "artifact provenance"},
+    "Q343": {"body": "restored-temporal", "shape": "Cloud", "facet": "message delivery paths"},
+    "Q344": {"body": "restored-identifier-relation", "shape": "Email", "facet": "content lineage"},
+    "Q345": {"body": "relationship-test.Application", "shape": "Application"},
+    "Q346": {"body": "relationship-test.File", "shape": "File"},
+    "Q347": {"body": "restored-identifier-relation", "shape": "Identity", "facet": "api invocation patterns"},
+    "Q348": {"body": "relationship-test.Host", "shape": "Host"},
+    "Q349": {"body": "restored-identifier-relation", "shape": "Network", "facet": "endpoint state changes"},
+    "Q350": {"body": "restored-identifier-relation", "shape": "Cloud", "facet": "artifact provenance"},
+    "Q351": {"body": "restored-identifier-relation", "shape": "Email", "facet": "process ancestry"},
+    "Q352": {"body": "restored-identifier-relation", "shape": "Application", "facet": "content lineage"},
+    "Q353": {"body": "restored-identifier-relation", "shape": "File", "facet": "control-plane actions"},
+    "Q354": {"body": "restored-temporal", "shape": "Identity", "facet": "data access traces"},
+    "Q355": {"body": "restored-temporal", "shape": "Host", "facet": "api invocation patterns"},
+    "Q356": {"body": "relationship-test.Network", "shape": "Network"},
+    "Q357": {"body": "restored-temporal", "shape": "Cloud", "facet": "endpoint state changes"},
+    "Q358": {"body": "restored-identifier-relation", "shape": "Email", "facet": "execution lineage"},
+    "Q359": {"body": "restored-identifier-relation", "shape": "Application", "facet": "process ancestry"},
+    "Q360": {"body": "restored-identifier-relation", "shape": "File", "facet": "content lineage"},
+    "Q361": {"body": "restored-identifier-relation", "shape": "Identity", "facet": "authentication pathways"},
+    "Q362": {"body": "restored-identifier-relation", "shape": "Host", "facet": "data access traces"},
+    "Q363": {"body": "restored-identifier-relation", "shape": "Network", "facet": "api invocation patterns"},
+    "Q364": {"body": "relationship-test.Cloud", "shape": "Cloud"},
+    "Q368": {"body": "restored-temporal", "shape": "Identity", "facet": "workload identity context"},
+    "Q369": {"body": "restored-temporal", "shape": "Host", "facet": "authentication pathways"},
+    "Q371": {"body": "restored-temporal", "shape": "Cloud", "facet": "api invocation patterns"},
+    "Q376": {"body": "restored-temporal", "shape": "Cloud", "facet": "message delivery paths"},
+    "Q377": {"body": "restored-identifier-relation", "shape": "Identity", "facet": "transport metadata"},
+    "Q378": {"body": "restored-identifier-relation", "shape": "Host", "facet": "privileged access events"},
+    "Q379": {"body": "relationship-test.Identity", "shape": "Identity"},
+    "Q381": {"body": "restored-technical-source", "shape": "Application", "facet": "endpoint state changes"},
+    "Q382": {"body": "restored-technical-source", "shape": "File", "facet": "artifact provenance"},
+    "Q383": {"body": "restored-technical-source", "shape": "Identity", "facet": "execution lineage"},
+    "Q384": {"body": "restored-technical-source", "shape": "Host", "facet": "process ancestry"},
+    "Q385": {"body": "restored-technical-source", "shape": "Network", "facet": "content lineage"},
+    "Q386": {"body": "restored-technical-source", "shape": "Cloud", "facet": "control-plane actions"},
+    "Q387": {"body": "restored-technical-source", "shape": "Email", "facet": "transport metadata"},
+    "Q388": {"body": "restored-behavior-pattern", "shape": "Application", "facet": "network pivots"},
+    "Q389": {"body": "restored-behavior-pattern", "shape": "File", "facet": "endpoint state changes"},
+    "Q390": {"body": "restored-behavior-pattern", "shape": "Identity", "facet": "collaboration artifacts"},
+    "Q391": {"body": "restored-behavior-pattern", "shape": "Host", "facet": "execution lineage"},
+    "Q392": {"body": "restored-behavior-pattern", "shape": "Network", "facet": "process ancestry"},
+    "Q393": {"body": "restored-behavior-pattern", "shape": "Cloud", "facet": "content lineage"},
+    "Q394": {"body": "restored-behavior-pattern", "shape": "Email", "facet": "control-plane actions"},
+    "Q395": {"body": "restored-technical-source", "shape": "Application", "facet": "api invocation patterns"},
+    "Q396": {"body": "restored-technical-source", "shape": "File", "facet": "network pivots"},
+    "Q397": {"body": "restored-technical-source", "shape": "Identity", "facet": "session anomalies"},
+    "Q398": {"body": "restored-technical-source", "shape": "Host", "facet": "collaboration artifacts"},
+    "Q399": {"body": "restored-technical-source", "shape": "Network", "facet": "execution lineage"},
+    "Q400": {"body": "restored-technical-source", "shape": "Cloud", "facet": "process ancestry"},
+    "Q401": {"body": "restored-technical-source", "shape": "Email", "facet": "content lineage"},
+    "Q402": {"body": "restored-behavior-pattern", "shape": "Application", "facet": "data access traces"},
+    "Q403": {"body": "restored-behavior-pattern", "shape": "File", "facet": "api invocation patterns"},
+    "Q404": {"body": "restored-behavior-pattern", "shape": "Identity", "facet": "privileged access events"},
+    "Q405": {"body": "restored-behavior-pattern", "shape": "Host", "facet": "session anomalies"},
+    "Q406": {"body": "restored-behavior-pattern", "shape": "Network", "facet": "collaboration artifacts"},
+    "Q407": {"body": "restored-behavior-pattern", "shape": "Cloud", "facet": "execution lineage"},
+    "Q408": {"body": "restored-behavior-pattern", "shape": "Email", "facet": "process ancestry"},
+    "Q409": {"body": "restored-technical-source", "shape": "Application", "facet": "authentication pathways"},
+    "Q410": {"body": "restored-technical-source", "shape": "File", "facet": "data access traces"},
+    "Q411": {"body": "restored-technical-source", "shape": "Identity", "facet": "transport metadata"},
+    "Q412": {"body": "restored-technical-source", "shape": "Host", "facet": "privileged access events"},
+    "Q413": {"body": "restored-technical-source", "shape": "Network", "facet": "session anomalies"},
+    "Q414": {"body": "restored-technical-source", "shape": "Cloud", "facet": "collaboration artifacts"},
+    "Q415": {"body": "restored-technical-source", "shape": "Email", "facet": "execution lineage"},
+    "Q416": {"body": "restored-behavior-pattern", "shape": "Application", "facet": "workload identity context"},
+    "Q417": {"body": "source-test.File", "shape": "File"},
+    "Q418": {"body": "restored-behavior-pattern", "shape": "Identity", "facet": "control-plane actions"},
+    "Q419": {"body": "restored-behavior-pattern", "shape": "Host", "facet": "transport metadata"},
+    "Q420": {"body": "restored-behavior-pattern", "shape": "Network", "facet": "privileged access events"},
+    "Q421": {"body": "restored-behavior-pattern", "shape": "Cloud", "facet": "session anomalies"},
+    "Q422": {"body": "restored-behavior-pattern", "shape": "Email", "facet": "collaboration artifacts"},
+    "Q423": {"body": "restored-technical-source", "shape": "Application", "facet": "message delivery paths"},
+    "Q424": {"body": "restored-technical-source", "shape": "File", "facet": "workload identity context"},
+    "Q425": {"body": "source-test.Identity", "shape": "Identity"},
+    "Q426": {"body": "source-test.Host", "shape": "Host"},
+    "Q427": {"body": "restored-technical-source", "shape": "Network", "facet": "transport metadata"},
+    "Q428": {"body": "restored-technical-source", "shape": "Cloud", "facet": "privileged access events"},
+    "Q429": {"body": "restored-technical-source", "shape": "Email", "facet": "session anomalies"},
+    "Q430": {"body": "source-test.Application", "shape": "Application"},
+    "Q431": {"body": "restored-technical-source", "shape": "Identity", "facet": "data access traces"},
+    "Q432": {"body": "restored-technical-source", "shape": "Host", "facet": "api invocation patterns"},
+    "Q433": {"body": "restored-technical-source", "shape": "Network", "facet": "network pivots"},
+    "Q434": {"body": "restored-technical-source", "shape": "Cloud", "facet": "endpoint state changes"},
+    "Q435": {"body": "restored-technical-source", "shape": "Email", "facet": "artifact provenance"},
+    "Q436": {"body": "restored-technical-source", "shape": "Application", "facet": "process ancestry"},
+    "Q439": {"body": "source-test.Network", "shape": "Network"},
+    "Q440": {"body": "source-test.Cloud", "shape": "Cloud"},
+    "Q441": {"body": "source-test.Email", "shape": "Email"},
+    "Q442": {"body": "restored-behavior-pattern", "shape": "Identity", "facet": "process ancestry"},
+    "Q443": {"body": "restored-behavior-pattern", "shape": "Host", "facet": "content lineage"},
+    "Q444": {"body": "restored-behavior-pattern", "shape": "Network", "facet": "control-plane actions"},
+    "Q445": {"body": "restored-behavior-pattern", "shape": "Cloud", "facet": "transport metadata"},
+    "Q446": {"body": "restored-behavior-pattern", "shape": "Email", "facet": "privileged access events"},
+    "Q449": {"body": "restored-behavior-pattern", "shape": "Identity", "facet": "message delivery paths"},
+    "Q450": {"body": "restored-behavior-pattern", "shape": "Host", "facet": "workload identity context"},
+    "Q451": {"body": "restored-metric-change", "shape": "File"},
+    "Q452": {"body": "restored-metric-change", "shape": "Identity"},
+    "Q453": {"body": "restored-metric-change", "shape": "Host"},
+    "Q454": {"body": "restored-metric-change", "shape": "Network"},
+    "Q455": {"body": "restored-metric-change", "shape": "Cloud"},
+    "Q456": {"body": "restored-metric-change", "shape": "Email"},
+    "Q457": {"body": "restored-metric-change", "shape": "Application"},
+    "Q458": {"body": "restored-metric-change", "shape": "File"},
+    "Q459": {"body": "restored-metric-change", "shape": "Identity"},
+    "Q460": {"body": "restored-metric-change", "shape": "Host"},
+    "Q461": {"body": "restored-metric-change", "shape": "Network"},
+    "Q462": {"body": "restored-metric-change", "shape": "Cloud"},
+    "Q463": {"body": "restored-metric-change", "shape": "Email"},
+    "Q464": {"body": "restored-metric-change", "shape": "Application"},
+    "Q465": {"body": "restored-metric-change", "shape": "File"},
+    "Q466": {"body": "restored-metric-change", "shape": "Identity"},
+    "Q467": {"body": "restored-metric-change", "shape": "Host"},
+    "Q468": {"body": "restored-metric-change", "shape": "Network"},
+    "Q469": {"body": "restored-metric-change", "shape": "Cloud"},
+    "Q470": {"body": "restored-metric-change", "shape": "Email"},
+    "Q471": {"body": "restored-metric-change", "shape": "Application"},
+    "Q472": {"body": "restored-metric-change", "shape": "File"},
+    "Q473": {"body": "restored-metric-change", "shape": "Identity"},
+    "Q474": {"body": "restored-metric-change", "shape": "Host"},
+    "Q475": {"body": "restored-metric-change", "shape": "Network"},
+    "Q476": {"body": "restored-metric-change", "shape": "Cloud"},
+    "Q477": {"body": "restored-metric-change", "shape": "Email"},
+    "Q478": {"body": "restored-metric-change", "shape": "Application"},
+    "Q479": {"body": "restored-metric-change", "shape": "File"},
+    "Q480": {"body": "restored-metric-change", "shape": "Identity"},
+    "Q481": {"body": "restored-metric-change", "shape": "Host"},
+    "Q482": {"body": "restored-metric-change", "shape": "Network"},
+    "Q483": {"body": "restored-metric-change", "shape": "Cloud"},
+    "Q484": {"body": "restored-metric-change", "shape": "Email"},
+    "Q485": {"body": "restored-metric-change", "shape": "Application"},
+    "Q486": {"body": "restored-metric-change", "shape": "Identity"},
+    "Q487": {"body": "restored-metric-change", "shape": "Host"},
+    "Q488": {"body": "restored-metric-change", "shape": "Network"},
+    "Q489": {"body": "restored-metric-change", "shape": "Cloud"},
+    "Q490": {"body": "restored-metric-change", "shape": "Email"},
+    "Q491": {"body": "restored-metric-change", "shape": "Application"},
+    "Q492": {"body": "effect-test", "shape": "Identity"},
+    "Q493": {"body": "effect-test", "shape": "Host"},
+    "Q494": {"body": "restored-metric-change", "shape": "Network"},
+    "Q495": {"body": "restored-metric-change", "shape": "Cloud"},
+    "Q496": {"body": "restored-metric-change", "shape": "Email"},
+    "Q497": {"body": "restored-metric-change", "shape": "Application"},
+    "Q498": {"body": "restored-metric-change", "shape": "Identity"},
+    "Q499": {"body": "restored-metric-change", "shape": "Host"},
+    "Q500": {"body": "restored-metric-change", "shape": "Network"},
+    "Q501": {"body": "restored-metric-change", "shape": "Cloud"},
+    "Q502": {"body": "restored-metric-change", "shape": "Email"},
+    "Q503": {"body": "restored-metric-change", "shape": "Application"},
+    "Q504": {"body": "restored-metric-change", "shape": "Identity"},
+    "Q505": {"body": "restored-metric-change", "shape": "Host"},
+    "Q506": {"body": "effect-test", "shape": "Network"},
+    "Q507": {"body": "effect-test", "shape": "Cloud"},
+    "Q508": {"body": "effect-test", "shape": "Email"},
+    "Q509": {"body": "effect-test", "shape": "Application"},
+    "Q510": {"body": "restored-metric-change", "shape": "Identity"},
+    "Q511": {"body": "restored-metric-change", "shape": "Host"},
+    "Q512": {"body": "restored-metric-change", "shape": "Network"},
+    "Q513": {"body": "restored-metric-change", "shape": "Cloud"},
+    "Q514": {"body": "restored-metric-change", "shape": "Identity"},
+    "Q515": {"body": "restored-metric-change", "shape": "Host"},
+    "Q516": {"body": "restored-metric-change", "shape": "Cloud"},
+    "Q517": {"body": "restored-retention", "shape": "Identity"},
+    "Q518": {"body": "restored-retention", "shape": "Host"},
+    "Q519": {"body": "restored-retention", "shape": "Network"},
+    "Q520": {"body": "restored-retention", "shape": "Cloud"},
+    "Q521": {"body": "restored-retention", "shape": "Email"},
+    "Q522": {"body": "restored-retention", "shape": "Application"},
+    "Q523": {"body": "restored-retention", "shape": "File"},
+    "Q524": {"body": "restored-retention", "shape": "Identity"},
+    "Q525": {"body": "restored-retention", "shape": "Host"},
+    "Q526": {"body": "restored-retention", "shape": "Network"},
+    "Q527": {"body": "restored-retention", "shape": "Cloud"},
+    "Q528": {"body": "restored-retention", "shape": "Email"},
+    "Q529": {"body": "restored-retention", "shape": "Application"},
+    "Q530": {"body": "restored-retention", "shape": "File"},
+    "Q531": {"body": "restored-retention", "shape": "Identity"},
+    "Q532": {"body": "restored-retention", "shape": "Host"},
+    "Q533": {"body": "restored-retention", "shape": "Network"},
+    "Q534": {"body": "restored-retention", "shape": "Cloud"},
+    "Q535": {"body": "restored-retention", "shape": "Email"},
+    "Q536": {"body": "restored-retention", "shape": "Application"},
+    "Q537": {"body": "restored-retention", "shape": "File"},
+    "Q538": {"body": "restored-retention", "shape": "Identity"},
+    "Q539": {"body": "restored-retention", "shape": "Host"},
+    "Q540": {"body": "restored-retention", "shape": "Network"},
+    "Q541": {"body": "restored-retention", "shape": "Cloud"},
+    "Q542": {"body": "restored-retention", "shape": "Email"},
+    "Q543": {"body": "restored-retention", "shape": "Application"},
+    "Q544": {"body": "restored-retention", "shape": "File"},
+    "Q545": {"body": "restored-retention", "shape": "Identity"},
+    "Q546": {"body": "restored-retention", "shape": "Host"},
+    "Q547": {"body": "restored-retention", "shape": "Network"},
+    "Q548": {"body": "restored-retention", "shape": "Cloud"},
+    "Q549": {"body": "restored-retention", "shape": "Email"},
+    "Q550": {"body": "restored-retention", "shape": "Application"},
+    "Q551": {"body": "restored-retention", "shape": "File"},
+    "Q552": {"body": "restored-retention", "shape": "Identity"},
+    "Q553": {"body": "restored-retention", "shape": "Host"},
+    "Q554": {"body": "restored-retention", "shape": "Network"},
+    "Q555": {"body": "restored-retention", "shape": "Cloud"},
+    "Q556": {"body": "restored-retention", "shape": "Email"},
+    "Q557": {"body": "restored-retention", "shape": "Application"},
+    "Q558": {"body": "findings-stop", "shape": "Identity"},
+    "Q559": {"body": "findings-stop", "shape": "Host"},
+    "Q560": {"body": "findings-stop", "shape": "Network"},
+    "Q561": {"body": "findings-stop", "shape": "Cloud"},
+    "Q562": {"body": "findings-stop", "shape": "Email"},
+    "Q563": {"body": "findings-stop", "shape": "Application"},
+    "Q564": {"body": "restored-retention", "shape": "Identity"},
+    "Q565": {"body": "restored-retention", "shape": "Host"},
+    "Q566": {"body": "restored-retention", "shape": "Network"},
+    "Q567": {"body": "restored-retention", "shape": "Cloud"},
+    "Q568": {"body": "restored-retention", "shape": "Email"},
+    "Q569": {"body": "restored-retention", "shape": "Application"},
+    "Q570": {"body": "restored-retention", "shape": "Identity"},
+    "Q571": {"body": "restored-retention", "shape": "Host"},
+    "Q572": {"body": "restored-retention", "shape": "Network"},
+    "Q573": {"body": "restored-retention", "shape": "Cloud"},
+    "Q574": {"body": "restored-retention", "shape": "Email"},
+    "Q575": {"body": "restored-retention", "shape": "Identity"},
+    "Q576": {"body": "restored-retention", "shape": "Host"},
+    "Q577": {"body": "restored-retention", "shape": "Network"},
+    "Q578": {"body": "restored-retention", "shape": "Cloud"},
+    "Q579": {"body": "restored-retention", "shape": "Host"},
+    "Q580": {"body": "restored-retention", "shape": "Cloud"},
+    "Q581": {"body": "effect-test", "shape": "File"},
+    "Q582": {"body": "restored-additional-impact", "shape": "File"},
+    "Q583": {"body": "restored-retention", "shape": "File"},
+    "Q584": {"body": "restored-retention", "shape": "File"},
+    "Q585": {"body": "restored-retention", "shape": "File"},
+    "Q586": {"body": "restored-retention", "shape": "File"},
+    "Q587": {"body": "restored-retention", "shape": "File"},
+    "Q588": {"body": "findings-stop", "shape": "File"},
+    "Q589": {"body": "bounded-exclusion.Identity", "shape": "Identity"},
+    "Q590": {"body": "bounded-exclusion.Host", "shape": "Host"},
+    "Q591": {"body": "bounded-exclusion.Network", "shape": "Network"},
+    "Q592": {"body": "bounded-exclusion.Cloud", "shape": "Cloud"},
+    "Q593": {"body": "bounded-exclusion.Email", "shape": "Email"},
+    "Q594": {"body": "bounded-exclusion.Application", "shape": "Application"},
+    "Q595": {"body": "bounded-exclusion.File", "shape": "File"},
+    "Q596": {"body": "unresolved-stop", "shape": "Identity"},
+    "Q597": {"body": "unresolved-stop", "shape": "Host"},
+    "Q598": {"body": "unresolved-stop", "shape": "Network"},
+    "Q599": {"body": "unresolved-stop", "shape": "Cloud"},
+    "Q600": {"body": "unresolved-stop", "shape": "Email"},
+    "Q601": {"body": "unresolved-stop", "shape": "Application"},
+    "Q602": {"body": "unresolved-stop", "shape": "File"},
+    "Q603": {"body": "refuted-stop.Identity", "shape": "Identity"},
+    "Q604": {"body": "refuted-stop.Host", "shape": "Host"},
+    "Q605": {"body": "refuted-stop.Network", "shape": "Network"},
+    "Q606": {"body": "refuted-stop.Cloud", "shape": "Cloud"},
+    "Q607": {"body": "refuted-stop.Email", "shape": "Email"},
+    "Q608": {"body": "refuted-stop.Application", "shape": "Application"},
+    "Q609": {"body": "refuted-stop.File", "shape": "File"},
+    "controller": {"body": "controller", "shape": "subject-only"},
+    "mail-rule": {"body": "mail-rule", "shape": "mail-rule"},
+    "read": {"body": "read", "shape": "read"},
+    "bytes": {"body": "bytes", "shape": "bytes"},
+    "content": {"body": "content", "shape": "content"},
+    "approval": {"body": "approval", "shape": "approval"},
+    "delivery": {"body": "delivery", "shape": "delivery"},
+    "plan": {"body": "plan", "shape": "subject-only"},
+    "handoff": {"body": "handoff", "shape": "subject-only"},
+    "receipt": {"body": "receipt", "shape": "subject-only"},
+    "production": {"body": "production", "shape": "subject-only"},
+    "coverage": {"body": "coverage", "shape": "coverage"},
+    "part": {"body": "part", "shape": "part"},
+    "interaction": {"body": "interaction", "shape": "interaction"},
+    "confirmation": {"body": "confirmation", "shape": "confirmation"},
+    "rule-match": {"body": "rule-match", "shape": "rule-match"},
+    "use": {"body": "use", "shape": "use"},
+    "session-action": {"body": "session-action", "shape": "session-action"},
+    "effective": {"body": "effective", "shape": "effective"},
+    "grant-used": {"body": "grant-used", "shape": "grant-used"},
+    "commit": {"body": "commit", "shape": "commit"},
+    "received": {"body": "received", "shape": "received"},
+    "service-effect": {"body": "service-effect", "shape": "service-effect"},
+    "recovery": {"body": "recovery", "shape": "recovery"},
+    "inventory": {"body": "inventory", "shape": "inventory"},
+    "relation": {"body": "relation", "shape": "relation"},
+    "operator": {"body": "operator", "shape": "operator"},
+    "behavior": {"body": "behavior", "shape": "behavior"},
+    "submitted": {"body": "submitted", "shape": "submitted"},
+    "difference": {"body": "difference", "shape": "difference"},
+    "stage": {"body": "stage", "shape": "stage"},
+    "assignment": {"body": "assignment", "shape": "assignment"},
+    "history": {"body": "history", "shape": "history"},
+    "recoverable": {"body": "recoverable", "shape": "recoverable"},
+    "reconciled": {"body": "reconciled", "shape": "reconciled"},
+    "comparison": {"body": "comparison", "shape": "comparison"},
+    "stable": {"body": "stable", "shape": "stable"},
+    "sufficiency": {"body": "sufficiency", "shape": "sufficiency"},
+    "contribution": {"body": "contribution", "shape": "contribution"}
+  }
+}

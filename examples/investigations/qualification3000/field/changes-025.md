@@ -1,0 +1,12 @@
+# First 25 | Help the investigator find the next question
+
+**Keep draft.11 as the comparison baseline.** Both drafts fully supported 18 of 25 cases. The neutral group did as well. Guided runs supported 24. Draft.12 used 383 assessments versus 362 with draft.11 and 331 without Core. The small paired differences do not establish a winner. [Scorecard](cases-001-025.md)
+
+1. **Make the opening prompts specific.** Draft.12 found 46 of 97 alert-signaled questions after seeing Core. A second pass without Core found 47. Six draft.12 shortfalls involved questions absent from the second plan. Four involved later discoveries. Test a small, evidence-triggered list of concrete open questions, refreshed as records arrive. Offer no answer or knowledge derived from hidden keys. Compare with an equally long neutral second look.
+2. **Test an optional link from display to relationship.** Both drafts used this unlisted lead in four separate cases without a reviewer flag on either endpoint. When a second observation exists, ask whether it independently establishes the specific connection. A display alone cannot prove reading, identity or corroboration. Test two independent records, a copied assertion and a different revision. The copied assertion should prompt an origin check. The wrong revision cannot support the link. Keep the graph frozen until comparisons finish.
+3. **Keep revisits.** Both drafts revisited state history in three cases. A second object or interval can merit the same question with new bindings. A repeated visit alone does not justify a new node or a self-loop. Retain explicit dependencies. All 53 and 58 declared dependencies were reassessed after corrections in the two unguided drafts.
+4. **Separate missing findings from unsafe extras.** Draft.12 omitted nine answers and disagreed with an unknown reference once. It also had three unsupported definite findings across all submitted work. These measures can overlap. Require a scoped reason to rule a fact out. Preserve contested labels for independent resolution.
+
+No change to either frozen graph. These recommendations are for the next candidate.
+
+The disputed answer also matched an independent recommendation from before the investigation. If accepted, draft.12 would tie draft.11 on supported answers at 148/157. We have left the frozen score intact. Draft.12 reached the 14-finding initial cap in 11 cases, versus five for draft.11. A larger report could change workload or omissions. [Reference comparison](data/conflicts-001-025.json) · [Work limits](data/effort-001-025.json)

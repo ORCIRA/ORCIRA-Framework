@@ -1,0 +1,23 @@
+{
+  "actual_cases": 0,
+  "advance": 21,
+  "both_pass": 21,
+  "eligible_codes": "1ea40d872337ec103a063a353aeda8fdef4b95a455ed37b086b3273bb44fc6dd",
+  "individual": [
+    {
+      "hold": 41,
+      "pass": 25,
+      "reject": 53
+    },
+    {
+      "hold": 47,
+      "pass": 26,
+      "reject": 46
+    }
+  ],
+  "linked_members": 52,
+  "linked_pairs": 36,
+  "n": 119,
+  "same_family_pass": 21,
+  "same_status": 97
+}

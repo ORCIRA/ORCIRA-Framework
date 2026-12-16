@@ -1,0 +1,132 @@
+[
+  {
+    "case": "level-008",
+    "step": 2,
+    "match": "yes",
+    "source": "Vault connection journal",
+    "primary": "Field gateway",
+    "evidence": "The vault journal lists T33 between Reed-8 and the office vault at the same 08:12 time as the gateway entry.",
+    "validation": "The independently signed vault entry verifies the endpoint identities, transfer reference and time. Its scope is the connection.",
+    "reason": "The journal lists no files. Receipt of individual surveys and physical possession of the tablet require other evidence."
+  },
+  {
+    "case": "level-015",
+    "step": 3,
+    "match": "yes",
+    "source": "Depot connection ledger",
+    "primary": "Gateway entry G91",
+    "evidence": "The depot ledger has an entry for T91 from Juniper to the outside records depot matching the 09:09 transfer.",
+    "validation": "The independent ledger signature verifies. Its clock and endpoint fields support the interpretation of T91 as this connection.",
+    "reason": "The connection entry lacks a content digest. The separate intake receipt bears on which revision arrived."
+  },
+  {
+    "case": "level-020",
+    "step": 2,
+    "match": "yes",
+    "source": "Identity authority decision record",
+    "primary": "Staff portal identity journal",
+    "evidence": "The separate identity authority lists sign-in attempt A20 for Lark at the portal time of 09:42.",
+    "validation": "The signed decision record has a verified outcome field identifying a failed sign-in attempt.",
+    "reason": "Validation concerns the attempted sign-in. The S20 success claim requires separate coverage and reconciliation checks."
+  },
+  {
+    "case": "level-027",
+    "step": 4,
+    "match": "yes",
+    "source": "Workspace gateway audit",
+    "primary": "Identity history H27",
+    "evidence": "The workspace gateway separately records Review2 signing in to the same workspace at 09:04 with session S27.",
+    "validation": "The intact signed gateway audit and its event definitions confirm successful session issuance matching H27.",
+    "reason": "The session match does not resolve which reviewer controlled S27. The sign-in finding is the parent of this lead."
+  },
+  {
+    "case": "level-031",
+    "step": 4,
+    "match": "yes",
+    "source": "Support archive ingress record",
+    "primary": "Host connection ledger",
+    "evidence": "The support archive recorded T31 from Till7 at 08:32, matching the host connection ledger.",
+    "validation": "The independently signed archive entry verifies against its collection manifest. The transfer definition and clock support the recorded ingress event.",
+    "reason": "This entry identifies no bundle members. The unpacking receipt supplies separate evidence for V31."
+  },
+  {
+    "case": "level-036",
+    "step": 4,
+    "match": "yes",
+    "source": "Support relay journal",
+    "primary": "Warehouse console log",
+    "evidence": "The relay journal separately lists exchange C36 between the support relay and warehouse console at 08:48.",
+    "validation": "The collection signature verifies. The event type and synchronized timestamps establish a connection for those endpoints and C36.",
+    "reason": "The connection record alone does not establish the permitted scope of the status check."
+  },
+  {
+    "case": "level-046",
+    "step": 4,
+    "match": "yes",
+    "source": "Access broker receipt",
+    "primary": "Identity ledger A46",
+    "evidence": "The broker receipt independently records Editor46 signing in at 09:08 and receiving S46, matching the event in A46.",
+    "validation": "The signed broker receipt verifies against its issuer. The event definition identifies a newly issued session and excludes renewal.",
+    "reason": "Account identity alone cannot bind O46 to S46. The separate transaction evidence identifies S47."
+  },
+  {
+    "case": "level-048",
+    "step": 2,
+    "match": "yes",
+    "source": "Workstation48 receiving device record",
+    "primary": "Gateway record X48",
+    "evidence": "Workstation48 independently lists exchange X48 from Relay48 at 08:57.",
+    "validation": "The verified device signature, clock and event definition identify an incoming exchange consistent with the gateway record.",
+    "reason": "Identical lengths fit two replies. The received revision remains uncertain."
+  },
+  {
+    "case": "level-051",
+    "step": 2,
+    "match": "yes",
+    "source": "Screen51 playback record",
+    "primary": "Network accounting entry N51",
+    "evidence": "Screen51 records receipt of stream N51 from Lab51, matching the network accounting entry for the 09:10 stream.",
+    "validation": "The separately signed record passes its clock check. Its playback entry identifies review reel V51 and is consistent with the source stream.",
+    "reason": "The local observation does not quote a second exact timestamp. The agreement comes from N51, the endpoints and the stated clock check. Permit coverage requires a separate record."
+  },
+  {
+    "case": "level-065",
+    "step": 3,
+    "match": "yes",
+    "source": "Exchange gateway receipt",
+    "primary": "Workstation transfer journal",
+    "evidence": "The separate gateway receipt identifies X25 between Finch Desk and Outside Exchange at 08:46.",
+    "validation": "The receipt has a valid source signature and synchronized clock. The connection fields identify the unique exchange and both endpoints.",
+    "reason": "The gateway receipt concerns the connection. The storage receipt and catalog support the separate A22 version claim."
+  },
+  {
+    "case": "level-075",
+    "step": 4,
+    "match": "yes",
+    "source": "Identity broker receipt",
+    "primary": "Directory audit",
+    "evidence": "The independent broker receipt matches the unique Studio Lead sign-in transaction opening S75 at 08:36.",
+    "validation": "The signed broker receipt identifies the same account and session. Its event definition confirms successful authentication.",
+    "reason": "The sign-in alone does not tie S75 to the invitation or establish which person controlled the account."
+  },
+  {
+    "case": "level-087",
+    "step": 2,
+    "match": "yes",
+    "source": "Print server admission receipt PS87",
+    "primary": "Print desk identity record ID87",
+    "evidence": "The print server separately recorded P7 opening S87 at 09:21, matching ID87.",
+    "validation": "PS87 verifies against the signed archive and identifies a new interactive sign-in.",
+    "reason": "The two records establish the account and session. They leave the human controller and any connection to earlier denials unresolved."
+  },
+  {
+    "case": "level-093",
+    "step": 2,
+    "match": "yes",
+    "source": "W3 inbound journal",
+    "primary": "Studio gateway record GW93",
+    "evidence": "The receiving workstation W3 independently lists T93 from the package store at 09:33.",
+    "validation": "The signed inbound journal seal verifies. Its event definition identifies an established connection to the same store.",
+    "reason": "The filename fits several revisions. The receiver manifest is needed to distinguish which revision arrived."
+  }
+]

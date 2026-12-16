@@ -1,0 +1,292 @@
+[
+ {
+  "seq": 1,
+  "command": [
+   "ask",
+   "Q4",
+   "B",
+   "0",
+   "Does the storage request journal record Q-771 as a content request for basin-4/folio around 2026-11-13 10:31:24 UTC, binding its caller and requested range?"
+  ],
+  "response": "51564f8186c83f1db5fed5f192c1012099f05859e0940008584af78f262a7ee0",
+  "previous": "674ead970daa87ac9a13e4ccb35dce929a6a49213ebc09b4ec3c4d194f7d7118",
+  "hash": "915293f4c060cb99d2e1708823f61daf179e364d78a6b0f8e2aef321ec0e9378"
+ },
+ {
+  "seq": 2,
+  "command": [
+   "record",
+   "y",
+   "B",
+   "-",
+   "Journal Q-771, 2026-11-13 10:31:24 UTC selection: P14 under M39 requested basin-4/folio bytes 0–4095 inclusive (4096 bytes). Only outbound response maps to E62 entry 971."
+  ],
+  "response": "074371f6f7e5646981c892060bafa9b6d60c68d38bacdf9a22e80ef92efbee78",
+  "previous": "915293f4c060cb99d2e1708823f61daf179e364d78a6b0f8e2aef321ec0e9378",
+  "hash": "465780842175c26e7ed2aec8d0e472aa3154bd7503ff34168d130bd608bcd819"
+ },
+ {
+  "seq": 3,
+  "command": [
+   "ask",
+   "stage",
+   "C",
+   "1",
+   "Did Q-771 reach storage selection of basin-4/folio revision V8 at 2026-11-13 10:31:24 UTC?"
+  ],
+  "response": "e8a12ca26c8fd5ad0eb98522278a3892d5e1f0079cd9e9630b5091dc461b0a28",
+  "previous": "465780842175c26e7ed2aec8d0e472aa3154bd7503ff34168d130bd608bcd819",
+  "hash": "5448afa059c83baf744f98b0fa71538ab9a7783cc4b196c6f3ff0371e4c779c8"
+ },
+ {
+  "seq": 4,
+  "command": [
+   "record",
+   "y",
+   "C",
+   "-",
+   "Certified Q-771 selection receipt binds basin-4/folio to V8 at 2026-11-13 10:31:24 UTC. Lookup ends before delivery."
+  ],
+  "response": "165b6476fe8458ab1360e5cf0a372736d31b3f5571aff7dba46f56cdb7003e98",
+  "previous": "5448afa059c83baf744f98b0fa71538ab9a7783cc4b196c6f3ff0371e4c779c8",
+  "hash": "4ca85f322a36a54cbe81f76b849b5ec7de5e9cbf720829a5f6556184b5d8ac1f"
+ },
+ {
+  "seq": 5,
+  "command": [
+   "ask",
+   "effective",
+   "D",
+   "2",
+   "Was content-read permission effective for P14 under M39 on Q-771’s selected basin-4/folio V8 at 2026-11-13 10:31:24 UTC?"
+  ],
+  "response": "4df752c85806aea13e80c08c0433041f9956536cdea95a32f02851dcf17990b1",
+  "previous": "4ca85f322a36a54cbe81f76b849b5ec7de5e9cbf720829a5f6556184b5d8ac1f",
+  "hash": "65d83743a49bbf73b52e7448d04e8ac347ab2ab9c34e342da33d77cf5a89b522"
+ },
+ {
+  "seq": 6,
+  "command": [
+   "record",
+   "n",
+   "B,C,D",
+   "1,2",
+   "At 2026-11-13 10:31:24 UTC Q-771’s P14/M39 selected basin-4/folio V8. D denies all content reads of V8 for the entire UTC date, without exceptions. K12 inheritance applies only to V7 among these revisions."
+  ],
+  "response": "db9ee5e0b42993d61aff37ee01ecb5f27debaed0130cf93b54cac4325781d722",
+  "previous": "65d83743a49bbf73b52e7448d04e8ac347ab2ab9c34e342da33d77cf5a89b522",
+  "hash": "c9150be9e55d685c16dba05d47d742064fe20a42fdeff788143ba0a7be516c7d"
+ },
+ {
+  "seq": 7,
+  "command": [
+   "ask",
+   "effective",
+   "G",
+   "3",
+   "Did Q-771’s caller P14 under M39 hold a content-read entitlement on parent collection basin-4 under K12 at 2026-11-13 10:31:24 UTC?"
+  ],
+  "response": "adfe7325dda8f56eb0c6f5f6df3768632a5dc72d5e9e91d126796b34a5145ea8",
+  "previous": "c9150be9e55d685c16dba05d47d742064fe20a42fdeff788143ba0a7be516c7d",
+  "hash": "04aabd1075ed7d8206de952243d2e535e5fd3d87664a0801356bc8fd13d5d05d"
+ },
+ {
+  "seq": 8,
+  "command": [
+   "record",
+   "u",
+   "B,D,G",
+   "1",
+   "K12 grants basin-4 reads exclusively to active G9 members at selection throughout 2026-11-13 UTC. P14’s G9 status under M39 at 10:31:24 UTC is unresolved.",
+   "M39 membership decision for P14 in G9 at selection or its complete active member list."
+  ],
+  "response": "7e968c67d723d2125639be0c2cca6b619fc7e949f9410691b855f7613d8d6d33",
+  "previous": "04aabd1075ed7d8206de952243d2e535e5fd3d87664a0801356bc8fd13d5d05d",
+  "hash": "18f61b5a4c4a1aae0cadea0c176ad178dc0cf4ed5e932262ca5de571dc34df35"
+ },
+ {
+  "seq": 9,
+  "command": [
+   "ask",
+   "member",
+   "H",
+   "4",
+   "Does membership snapshot M39 show principal P14 as an active member of G9 at Q-771 selection on 2026-11-13 10:31:24 UTC?"
+  ],
+  "response": "c7f0224e73b4f93d636f2a217e0be2848a09056976b3e9a2f9bf0b65ec815ab0",
+  "previous": "18f61b5a4c4a1aae0cadea0c176ad178dc0cf4ed5e932262ca5de571dc34df35",
+  "hash": "1e4fd6d880a048ddb40e13bdfd616f0fba9025e2340678fb5dd7dd53fc7f2de8"
+ },
+ {
+  "seq": 10,
+  "command": [
+   "record",
+   "y",
+   "B,H",
+   "1",
+   "Q-771 used M39 at 2026-11-13 10:31:24 UTC. M39 affirmatively lists P14 as active in G9. Expiry on 2026-11-12 concerns G6."
+  ],
+  "response": "020df71c1a14ec9acb57861c9ff2314f716bb03d70f4b16963e41f92b1cd2a8d",
+  "previous": "1e4fd6d880a048ddb40e13bdfd616f0fba9025e2340678fb5dd7dd53fc7f2de8",
+  "hash": "fb6bea2b9a2aa796339897682e52a99582cac046536a879f87649673ad58f3c6"
+ },
+ {
+  "seq": 11,
+  "command": [
+   "ask",
+   "effective",
+   "E",
+   "r4",
+   "Did Q-771’s caller P14 under M39 hold a content-read entitlement on parent collection basin-4 under K12 at 2026-11-13 10:31:24 UTC?"
+  ],
+  "response": "4a14466e1ae4e896339135aef8a831e065e72f29fb08e97ed027cf043df56573",
+  "previous": "fb6bea2b9a2aa796339897682e52a99582cac046536a879f87649673ad58f3c6",
+  "hash": "cadf1f6b0ac6307e934827e44d343b5144d0a73201b777aedffd999c9e8dc099"
+ },
+ {
+  "seq": 12,
+  "command": [
+   "record",
+   "y",
+   "B,D,G,H,E",
+   "1,5",
+   "At Q-771 selection, 2026-11-13 10:31:24 UTC, P14 was active in G9 per M39, satisfying K12’s sole basin-4 content grant. E at 10:32 UTC shows only a new-revision default. Parent entitlement is separate from V8 denial."
+  ],
+  "response": "0647b7ce400efcf7bbc7b82026d5542c8d882f9f1179541f7e5f6460b16b14dd",
+  "previous": "cadf1f6b0ac6307e934827e44d343b5144d0a73201b777aedffd999c9e8dc099",
+  "hash": "cbe913e7271b5c643cb746cb868c5aa95834625962acd72c864398b510381630"
+ },
+ {
+  "seq": 13,
+  "command": [
+   "ask",
+   "stage",
+   "F",
+   "1",
+   "Did any object-content byte of basin-4/folio cross storage’s outbound boundary on Q-771’s sole response E62/971 for the 2026-11-13 10:31:24 UTC request, excluding overhead?"
+  ],
+  "response": "0562740e59cbaaf8a3ed4ca94fec4ac339f015def62f5e64bc59be1e2831a5b8",
+  "previous": "cbe913e7271b5c643cb746cb868c5aa95834625962acd72c864398b510381630",
+  "hash": "4458f3e04b6437ace889d11949d958ec503653be6291010fc7089f6a7ea560bf"
+ },
+ {
+  "seq": 14,
+  "command": [
+   "record",
+   "u",
+   "B,F",
+   "1",
+   "Q-771’s sole E62/971 response for 2026-11-13 10:31:24 UTC closed at 3072 total bytes including framing, headers, variable padding and uncompressed body. Split counter failed. Both zero and positive content fit.",
+   "A recovered body-only counter or complete outbound trace distinguishing object bytes from overhead for E62/971."
+  ],
+  "response": "5dc13c5549531fa49b33e58e699e2fb0253cacc292ed3dfb69f69a43ceb9de24",
+  "previous": "4458f3e04b6437ace889d11949d958ec503653be6291010fc7089f6a7ea560bf",
+  "hash": "ec28a2597dd7e941143dda634379321f9ccc82f1c608ef1d23fdad8d42a072eb"
+ },
+ {
+  "seq": 15,
+  "command": [
+   "ask",
+   "stage",
+   "-",
+   "1",
+   "Did storage finish emitting the entire requested basin-4/folio range 0–4095 inclusive across its outbound boundary on Q-771’s sole E62/971 response for 2026-11-13 10:31:24 UTC?"
+  ],
+  "response": "8266b175762642af8d78b14a4ad8d63d5a5156811e9cb9519c4293eec9a37a9b",
+  "previous": "ec28a2597dd7e941143dda634379321f9ccc82f1c608ef1d23fdad8d42a072eb",
+  "hash": "4bb7950fd7c9e25a0000a538ed64c729b40a34309b980265d2f9be1e69a0f5ca"
+ },
+ {
+  "seq": 16,
+  "command": [
+   "record",
+   "n",
+   "B,F",
+   "1",
+   "Q-771 at 2026-11-13 10:31:24 UTC requested 4096 bytes (0–4095 inclusive). Sole closed E62/971 response carried 3072 bytes including overhead, bounding uncompressed content at 3072 at most, at least 1024 short."
+  ],
+  "response": "d9c707c685e565eadde0a906c90029cdd465102519d9b5bf39e4dd8c67851fc9",
+  "previous": "4bb7950fd7c9e25a0000a538ed64c729b40a34309b980265d2f9be1e69a0f5ca",
+  "hash": "dcfc20dcba257b324722c58726a568e1f1eb707901cd3c71c517ad2920279421"
+ },
+ {
+  "seq": 17,
+  "command": [
+   "checkpoint",
+   "y:2",
+   "n:3",
+   "y:6",
+   "u:7",
+   "n:8"
+  ],
+  "response": "9b81d3e7309c048b28cb8fcc38a0ea83c1b4b52f64d16bb6d1ae4c3b1c98c231",
+  "previous": "dcfc20dcba257b324722c58726a568e1f1eb707901cd3c71c517ad2920279421",
+  "hash": "24275c1d7c8b2b5f6d1df0ceb63451a32c6a103aa4be405a835081415c997971"
+ },
+ {
+  "seq": 18,
+  "command": [
+   "ask",
+   "stage",
+   "J",
+   "r2",
+   "Did Q-771 reach storage selection of basin-4/folio revision V8 at 2026-11-13 10:31:24 UTC?"
+  ],
+  "response": "8ff2be01183ac0a8ba82b32427864f683a8e7ac6204cef678a88edb9f0bf9f1e",
+  "previous": "24275c1d7c8b2b5f6d1df0ceb63451a32c6a103aa4be405a835081415c997971",
+  "hash": "0a01d8d694fa85bc6f485ac7441b6d2d21a8193edb33cdc0b3e03c245290c864"
+ },
+ {
+  "seq": 19,
+  "command": [
+   "record",
+   "n",
+   "B,C,U,J",
+   "1",
+   "For basin-4/folio Q-771 at 2026-11-13 10:31:24 UTC, U withdrew C’s copied tip field at 14:06 UTC. Sole certified L55 slot 882 completed V7 selection and pinned it until release without substitution, excluding V8."
+  ],
+  "response": "89e7fa0ad0772baebb0486f61263dd3fc4653e3ab1a3fb19da31b0246423f8ea",
+  "previous": "0a01d8d694fa85bc6f485ac7441b6d2d21a8193edb33cdc0b3e03c245290c864",
+  "hash": "70b761d48cf1f5cda05369b1c191a287221e95e99f8e72737ecebceb2f6593d9"
+ },
+ {
+  "seq": 20,
+  "command": [
+   "ask",
+   "effective",
+   "-",
+   "r3",
+   "Was content-read permission effective for P14 under M39 on Q-771’s selected basin-4/folio revision at 2026-11-13 10:31:24 UTC, using the corrected selection?"
+  ],
+  "response": "f2bbac49966ee5f65a22729c4959ed99b80762da7ba8cce86897de47be9d0e9a",
+  "previous": "70b761d48cf1f5cda05369b1c191a287221e95e99f8e72737ecebceb2f6593d9",
+  "hash": "cb7eb90fed4e8eed909dc3a1f59b785ccea9423199af2c9f1a2f71778afc7fa7"
+ },
+ {
+  "seq": 21,
+  "command": [
+   "record",
+   "y",
+   "B,D,G,H,U,J",
+   "1,6,9",
+   "Q-771 selected V7 per U and L55/882 at 2026-11-13 10:31:24 UTC. D makes V7 inherit exactly basin-4’s K12 reads with no exceptions. P14 held the parent grant through active G9 membership in M39. V8 denial is inapplicable."
+  ],
+  "response": "65de10b2e73d030585df0e0f91d4d3fa3607d109981143cd889309fa4cdd5b81",
+  "previous": "cb7eb90fed4e8eed909dc3a1f59b785ccea9423199af2c9f1a2f71778afc7fa7",
+  "hash": "c84dd86ca86995d74f1108de45d551730b8e2aeabdc454af008a527889da8674"
+ },
+ {
+  "seq": 22,
+  "command": [
+   "final",
+   "n:9",
+   "y:10",
+   "y:6",
+   "u:7",
+   "n:8"
+  ],
+  "response": "4d98e02703036db7f4fdd2a446419ffdff68a4d74860d6a1306e75c9e06df037",
+  "previous": "c84dd86ca86995d74f1108de45d551730b8e2aeabdc454af008a527889da8674",
+  "hash": "263c8fd8ce8444f9785dc18c1fb54935cbc06739d93fd6737b73f6e6db9419b6"
+ }
+]

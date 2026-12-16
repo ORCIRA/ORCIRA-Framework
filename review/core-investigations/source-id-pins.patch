@@ -1,0 +1,57 @@
+diff --git a/drafts/core/event-profiles/catalog.json b/drafts/core/event-profiles/catalog.json
+--- a/drafts/core/event-profiles/catalog.json
++++ b/drafts/core/event-profiles/catalog.json
+@@ -708,9 +708,9 @@
+     "tests/legacy/test_event_profiles.py": "5174083c5f409da8f7616710e680eea0287929205d67f7f36ab2e6dbd63e4801",
+     "tests/legacy/test_semantic_profiles.py": "a3b16205cfec051c779b2f56ba0a3aaa977ad1422395ca77ce5b9254bfd8d6b9",
+     "tests/legacy/test_semantic_base.py": "842b3a4c79f13fe875b0712eff93308816e5ca5b092d03461c1c57c58f98565a",
+-    "tests/legacy/test_semantic_routing.py": "a766ae936311b0466913d2ebb540a53e5380139658fe2078a7ce543221c34580",
++    "tests/legacy/test_semantic_routing.py": "2127fc57135cda374e628a7d721020b4f7353942a517a71f9bcf31b290e8bebb",
+     "scripts/restored_evidence.py": "3389bdb86e90fa13f27a997e5ce8f885dde735bddaa9109f423033270d24629b",
+-    "scripts/semantic_graph_review.py": "89f26ed10c33547eb4bfbfce100e9296371f73bf82f3446ef809439c013ea8ad",
++    "scripts/semantic_graph_review.py": "6854523e1d9fdb96480392e1126ad984d8f9cec3ffe3f4ee13dfbcea500f5ca8",
+     "standards/graph-assurance-policy.md": "1ba4053a944fd197dafba67437ce78554da91aaf716e49a8587427ba54bf2807"
+   }
+ }
+diff --git a/drafts/core/event-profiles/validation.json b/drafts/core/event-profiles/validation.json
+--- a/drafts/core/event-profiles/validation.json
++++ b/drafts/core/event-profiles/validation.json
+@@ -9,7 +9,7 @@
+   "scenarioCount": 144,
+   "passed": 144,
+   "artifactPins": {
+-    "catalog.json": "b19d845e0158f85155fef9e736c206775905537fc3246d784ff30067045f3582",
++    "catalog.json": "1166c8423df3f6759847d788e8aebb0e888622532da2ebcff09fb267cd5f75b1",
+     "definitions.json": "a21f88a7f52145bbc642685cb232321b621df6359cdd08e3693098038a7c8196",
+     "scenarios.json": "7a7ccb4a33fba6b9f96062505a2c355938085f91be04395e68810fc4cd11cfd8"
+   },
+diff --git a/dataset/current.json b/dataset/current.json
+--- a/dataset/current.json
++++ b/dataset/current.json
+@@ -1,7 +1,7 @@
+ {
+   "format": "tensor-current-dataset",
+   "manifestVersion": 1,
+-  "id": "urn:tensor:dataset:sha256:93244cb628ffd5d8a900352b51b55b774a272eed4c52af2d53677ebfe6f30c2f",
++  "id": "urn:tensor:dataset:sha256:b538f59bbd7ee14003735912ef1ee41a27e1ff59c24e72513e030b52d84f08db",
+   "graphVersion": "0.20261016a",
+   "graphSchemaVersion": "0.20260206e",
+   "bindingVersion": "0.1.0-draft.1",
+@@ -106,7 +106,7 @@
+       "source": "drafts/core/event-profiles/catalog.json",
+       "publicPath": "/graphs/working/event-profiles/catalog.json",
+       "bytes": 32197,
+-      "sha256": "b19d845e0158f85155fef9e736c206775905537fc3246d784ff30067045f3582"
++      "sha256": "1166c8423df3f6759847d788e8aebb0e888622532da2ebcff09fb267cd5f75b1"
+     },
+     {
+       "source": "drafts/core/event-profiles/definitions.json",
+@@ -124,7 +124,7 @@
+       "source": "drafts/core/event-profiles/validation.json",
+       "publicPath": "/graphs/working/event-profiles/validation.json",
+       "bytes": 280547,
+-      "sha256": "9981449833dfc16d7180318ee49f273510e4d0c367a5093e7526d1a65a60e3c3"
++      "sha256": "69bbb14e3d9a6d4784082bbc4e25cf0eee993b78672b17d67999e2b6b7c6405c"
+     },
+     {
+       "source": "drafts/core/reviews/2026-10-16-contextual-routing/review.json",

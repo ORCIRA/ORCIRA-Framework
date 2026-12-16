@@ -1,0 +1,92 @@
+[
+  {
+    "id": "W1",
+    "exhibits": [
+      "E1 08:59 UTC | Printer audit P7. One event per completed job. Event numbers restart at each boot. Relays preserve printer, boot and event number.",
+      "E2 09:02:11 | Relay A, receipt 061. P7 boot B1 event 17, 8 pages, document H3, account team9.",
+      "E3 09:02:14 | Relay B, receipt 095. P7 boot B1 event 17, 8 pages, document H3, account team9.",
+      "E4 09:08:03 | Relay B, receipt 096. P7 boot B2 event 17, 8 pages, document H3, account team9.",
+      "E5 09:09:00 | Archive index I4. Receipts 061, 095 and 096 are the entire sample. No operator or job submission records retained."
+    ],
+    "tests": [
+      "The three sampled receipts represent exactly two completed jobs.",
+      "Receipts 095 and 096 are copies of the same source event.",
+      "A single submission caused both completions.",
+      "Both relays recorded the completion represented by receipt 061.",
+      "The sample establishes that three distinct jobs completed."
+    ]
+  },
+  {
+    "id": "W2",
+    "exhibits": [
+      "E1 10:00 UTC | Reconciliation log R8. Each receipt covers one distinct delivery. A correction replaces only the specified field of an earlier receipt as of the correction's posting time.",
+      "E2 10:05 | Receipt D1. Batch K, destination East, 20 records delivered.",
+      "E3 10:06 | Receipt D2. Batch K, destination East, 12 records delivered.",
+      "E4 10:07 | Receipt D3. Batch L, destination East, 7 records delivered.",
+      "E5 10:11 | Correction C5 to D2. Replace batch with L.",
+      "E6 10:15 | Correction C6 to D3. Replace destination with West.",
+      "E7 10:18 | R8 close. D1 through D3 and C5 through C6 are the complete ledger. No record-level identifiers."
+    ],
+    "tests": [
+      "The two deliveries finally assigned to L contained at least one common record.",
+      "At 10:09 the ledger attributed 32 records to K at East.",
+      "At 10:13 the ledger attributed only 12 records to L at East.",
+      "At close, East accounted for 39 delivered records across both batches.",
+      "At close, L accounted for 19 delivered records across both destinations."
+    ]
+  },
+  {
+    "id": "W3",
+    "exhibits": [
+      "E1 11:00 UTC | Registry T4. Every successful opening of door G is recorded by controller G1. The central feed receives copies. G1 does not record unsuccessful attempts.",
+      "E2 11:05 | Feed monitor M8. Central intake for G1 unavailable from 11:05 through 11:14. Copies queued locally.",
+      "E3 11:16 | Central receipt Z2. G1 sequence 771, source time 11:08, door G opened, badge J6.",
+      "E4 11:17 | Controller export X5. Complete for 11:05 through 11:14, only sequence 771 at 11:08. Data for 11:15 onward unavailable.",
+      "E5 11:18 | Badge directory B4. J6 assigned to Nia. No bearer verification."
+    ],
+    "tests": [
+      "Door G opened at least once from 11:10 through 11:14.",
+      "Nia personally presented J6 at 11:08.",
+      "At least one door opening occurred during the central intake outage.",
+      "Someone attempted to open G at 11:12.",
+      "The 11:16 receipt documents an opening that occurred at 11:16."
+    ]
+  },
+  {
+    "id": "W4",
+    "exhibits": [
+      "E1 12:00 UTC | Service map S2. Each read has one trace ID. Receipt at the client completes a read. A retry has a new trace ID and retains the operation ID.",
+      "E2 12:02:00 | Incident I6. Storage pool North unavailable until 12:06:00. Pool South healthy.",
+      "E3 12:02:11 | Trace T1, operation A, client C4. Read failed before pool selection. Terminal cause was a malformed date.",
+      "E4 12:03:00 | Trace T2, operation B, client C4. Read failed because North was unavailable.",
+      "E5 12:03:04 | Trace T3, operation B, client C4. Retry from South. Client confirmed receipt of all bytes.",
+      "E6 12:04:09 | Trace T4, operation D, client C8. South sent all bytes. Client receipt log missing for C8."
+    ],
+    "tests": [
+      "C8 completed the read on T4.",
+      "North's outage caused both T1 and T2 to fail.",
+      "Operation B completed while North was still unavailable.",
+      "Every client with a failed read during I6 eventually completed that same operation.",
+      "C4 experienced a read failure caused by the outage and a successful read during the same outage."
+    ]
+  },
+  {
+    "id": "W5",
+    "exhibits": [
+      "E1 13:00 UTC | Catalog H9. Object ID is immutable. A rename preserves ID and revisions. A copy starts a separate history at revision 1.",
+      "E2 13:01 | Snapshot S1. Object O4, name Birch, revision 6, content hash H5.",
+      "E3 13:03 | Action A2. Principal P7 copied O4 revision 6 to new object O8 named Elm, revision 1, hash H5.",
+      "E4 13:04 | Action A3. Principal P7 renamed O4 to Ash.",
+      "E5 13:05 | Action A4. Principal P2 renamed O8 to Birch.",
+      "E6 13:06 | Action A5. Session U9 wrote Birch, object O8, revision 2, hash H6.",
+      "E7 13:07 | Session audit S6. U9 ran as shared principal P7 from 13:02 to 13:07. Authorized operators were Ari and Dev. No individual operator recorded."
+    ],
+    "tests": [
+      "A5 wrote a new revision of the object named Birch in S1.",
+      "The content at O8 revision 1 came from the object renamed Ash.",
+      "The same person performed A2 and A5.",
+      "A5 ran under the principal that performed A2.",
+      "The principal that renamed O8 to Birch also wrote its revision 2."
+    ]
+  }
+]

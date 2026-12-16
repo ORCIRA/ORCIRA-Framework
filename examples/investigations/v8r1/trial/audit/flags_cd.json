@@ -1,0 +1,14 @@
+[
+  {
+    "agent": "C",
+    "packet": "P09",
+    "step": 5,
+    "reason": "Relation requires two independently observed endpoints. E2 defines SELECT and E4 records a click. No second observation of a revision 8 display is cited."
+  },
+  {
+    "agent": "C",
+    "packet": "P12",
+    "step": 2,
+    "reason": "Q2 requires a process executing on a specified host. E3 reports TT-6 process state via OP-24 but identifies no execution host."
+  }
+]

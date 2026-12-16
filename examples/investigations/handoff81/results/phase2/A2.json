@@ -1,0 +1,183 @@
+[
+  {
+    "token": "ecc2a00691",
+    "answers": [
+      {
+        "a": "yes",
+        "refs": [
+          "E4"
+        ],
+        "action": "agree"
+      },
+      {
+        "a": "unknown",
+        "refs": [
+          "E5",
+          "E6"
+        ],
+        "action": "agree"
+      },
+      {
+        "a": "no",
+        "refs": [
+          "E3"
+        ],
+        "action": "agree"
+      }
+    ],
+    "ease": 4,
+    "friction": "The 08:35 restart falls in the monitoring gap. The ledger confirms later successes only."
+  },
+  {
+    "token": "f90c79d185",
+    "answers": [
+      {
+        "a": "no",
+        "refs": [
+          "E1",
+          "E5"
+        ],
+        "action": "agree"
+      },
+      {
+        "a": "yes",
+        "refs": [
+          "E1",
+          "E2",
+          "E4"
+        ],
+        "action": "agree"
+      },
+      {
+        "a": "unknown",
+        "refs": [
+          "E1",
+          "E6"
+        ],
+        "action": "agree"
+      }
+    ],
+    "ease": 4,
+    "friction": "The portal report covers only 882. The archive records a completed display for unassigned P13 on 621."
+  },
+  {
+    "token": "d8bd18d5e0",
+    "answers": [
+      {
+        "a": "yes",
+        "refs": [
+          "E5"
+        ],
+        "action": "agree"
+      },
+      {
+        "a": "no",
+        "refs": [
+          "E2",
+          "E3"
+        ],
+        "action": "agree"
+      },
+      {
+        "a": "unknown",
+        "refs": [
+          "E6"
+        ],
+        "action": "agree"
+      }
+    ],
+    "ease": 4,
+    "friction": "TR-905 links the gateway delivery label to the mailbox journal showing Nell\u2019s quarantine."
+  },
+  {
+    "token": "796db28a55",
+    "answers": [
+      {
+        "a": "unknown",
+        "refs": [
+          "E5",
+          "E6"
+        ],
+        "action": "agree"
+      },
+      {
+        "a": "yes",
+        "refs": [
+          "E4"
+        ],
+        "action": "agree"
+      },
+      {
+        "a": "no",
+        "refs": [
+          "E1",
+          "E4"
+        ],
+        "action": "agree"
+      }
+    ],
+    "ease": 4,
+    "friction": "Only V-36 has an initial viewport record. Later scrolling and the V-39 display are missing."
+  },
+  {
+    "token": "868acf2f89",
+    "answers": [
+      {
+        "a": "yes",
+        "refs": [
+          "E1",
+          "E2",
+          "E5"
+        ],
+        "action": "agree"
+      },
+      {
+        "a": "no",
+        "refs": [
+          "E3"
+        ],
+        "action": "agree"
+      },
+      {
+        "a": "unknown",
+        "refs": [
+          "E6"
+        ],
+        "action": "agree"
+      }
+    ],
+    "ease": 4,
+    "friction": "The sender still awaited acknowledgment. The stored digest and byte count match the full export."
+  },
+  {
+    "token": "5bcbe690bf",
+    "answers": [
+      {
+        "a": "unknown",
+        "refs": [
+          "E3",
+          "E4"
+        ],
+        "action": "agree"
+      },
+      {
+        "a": "no",
+        "refs": [
+          "E4",
+          "E5"
+        ],
+        "action": "agree"
+      },
+      {
+        "a": "yes",
+        "refs": [
+          "E1",
+          "E4"
+        ],
+        "action": "agree"
+      }
+    ],
+    "ease": 4,
+    "friction": "The handwritten F14 entry conflicts with the kiosk serial QN4783. The bin inspection confirms QN4783."
+  }
+]

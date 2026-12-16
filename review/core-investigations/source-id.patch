@@ -1,0 +1,41 @@
+diff --git a/scripts/semantic_graph_review.py b/scripts/semantic_graph_review.py
+--- a/scripts/semantic_graph_review.py
++++ b/scripts/semantic_graph_review.py
+@@ -260,6 +260,8 @@
+             or source_profile['domain'] != original['domain'] or original.get('profileVersion') != profile_version):
+         return []
+     source_card = criteria['nodes'][source]
++    if source_profile is None and original.get('questionId') != source:
++        return []
+     if source_profile and (original.get('questionId') != definition_id(original['eventProfile'], source)
+             or (source_card.get('role') == 'restored' and source_card.get('stage') != 'terminal'
+                 and source_card.get('sourceFacet') not in source_profile['facets'])):
+diff --git a/tests/legacy/test_semantic_routing.py b/tests/legacy/test_semantic_routing.py
+--- a/tests/legacy/test_semantic_routing.py
++++ b/tests/legacy/test_semantic_routing.py
+@@ -358,6 +358,25 @@
+             with self.subTest(domain=domain, source=source, profile=profile):
+                 self.assertTrue(self.eligible(source, 'yes', target, context))
+
++    def test_unprofiled_source_requires_its_exact_question_identity(self):
++        for domain, row in DOMAINS.items():
++            for source, answer, target, context in (
++                self.same_context(domain, 'independent-validation'),
++                self.same_context(domain, 'independent-search'),
++                self.same_context(domain, 'bounded-handoff'),
++                self.cross_context(domain),
++            ):
++                with self.subTest(domain=domain, source=source, target=target):
++                    route = f'{source}-{answer}-{target}'
++                    self.assertIn(route, eligible_leads(self.graph, source, answer, context))
++                    for wrong_id in (None, row['primary'], question(source, row['profile'])):
++                        changed = deepcopy(context)
++                        if wrong_id is None:
++                            del changed['_source']['questionId']
++                        else:
++                            changed['_source']['questionId'] = wrong_id
++                        self.assertEqual([], eligible_leads(self.graph, source, answer, changed), wrong_id)
++
+     def test_qualified_source_question_identity_and_profile_version_are_exact(self):
+         for domain in DOMAINS:
+             for fault in ('base-question', 'wrong-qualified-question', 'profile-version'):

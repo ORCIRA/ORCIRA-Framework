@@ -1,0 +1,341 @@
+[
+  {
+    "id": "K01",
+    "facts": [
+      {
+        "claim": "The connector created ticket SD-286 from message M-414.",
+        "outcome": "yes",
+        "exhibits": [
+          "E2",
+          "E3"
+        ],
+        "rationale": "The ticket import metadata identifies the original notifier message by ID."
+      },
+      {
+        "claim": "L4's counter increased by four impressions between the two polls.",
+        "outcome": "yes",
+        "exhibits": [
+          "E5"
+        ],
+        "rationale": "The readings increased from 51,330 to 51,334. The counter covers all sources."
+      },
+      {
+        "claim": "Exactly one two-page stock-count.pdf job from K17 completed on L4 during the 08:14 UTC minute.",
+        "outcome": "unknown",
+        "exhibits": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5"
+        ],
+        "rationale": "J-7721 is confirmed. The journal has a gap, the notice lacks a job ID, the ticket repeats that notice and the dashboard omits provenance. The extra impressions could come from another source."
+      }
+    ]
+  },
+  {
+    "id": "K02",
+    "facts": [
+      {
+        "claim": "B-82 had workspace visibility from C-912 until C-933.",
+        "outcome": "yes",
+        "exhibits": [
+          "E1",
+          "E2",
+          "E5"
+        ],
+        "rationale": "Revision 74 replaced team visibility at 13:04:16Z. Revision 75 restored it at 13:12:49Z, confirmed by the API read."
+      },
+      {
+        "claim": "A user outside TM-7 received the B-82 thumbnail under revision 74.",
+        "outcome": "yes",
+        "exhibits": [
+          "E1",
+          "E2",
+          "E3",
+          "E4"
+        ],
+        "rationale": "ED-2 returned the thumbnail to U-404 at 13:08:31Z. Membership history places U-404 only in TM-4."
+      },
+      {
+        "claim": "Someone outside TM-7 retrieved the full board contents during revision 74.",
+        "outcome": "unknown",
+        "exhibits": [
+          "E3",
+          "E4",
+          "E5"
+        ],
+        "rationale": "R-600 covers a thumbnail only. The request export omits two of the tenant's three edge nodes."
+      }
+    ]
+  },
+  {
+    "id": "K03",
+    "facts": [
+      {
+        "claim": "PREVIEW-6 rendered MSG-903 part 2 on laptop LT-51.",
+        "outcome": "no",
+        "exhibits": [
+          "E2",
+          "E3",
+          "E5"
+        ],
+        "rationale": "The three-page render ran on PREVIEW-6, a provider worker distinct from LT-51. The laptop recorded its own PageView launch."
+      },
+      {
+        "claim": "Automatic sync cached the delivered October-room-map.pdf on LT-51 as A-76.",
+        "outcome": "yes",
+        "exhibits": [
+          "E1",
+          "E3",
+          "E4"
+        ],
+        "rationale": "The sync record maps the message part to A-76. Local bytes match the delivered size and SHA-256."
+      },
+      {
+        "claim": "PageView PID 4610 on LT-51 opened October-room-map.pdf.",
+        "outcome": "unknown",
+        "exhibits": [
+          "E3",
+          "E4",
+          "E5"
+        ],
+        "rationale": "The file was cached before launch, but the process log omits document identifiers, arguments and open events."
+      }
+    ]
+  },
+  {
+    "id": "K04",
+    "facts": [
+      {
+        "claim": "INV-61 produced complete package lists for all five G-44 terminals.",
+        "outcome": "no",
+        "exhibits": [
+          "E1",
+          "E2",
+          "E3",
+          "E4"
+        ],
+        "rationale": "Three terminals supplied complete lists. AT-14 reported an index error and AT-15 never acknowledged. The scheduler closes after 300 seconds regardless of replies."
+      },
+      {
+        "claim": "AT-12 reported label-studio-lite 3.4 during INV-61.",
+        "outcome": "yes",
+        "exhibits": [
+          "E3"
+        ],
+        "rationale": "AT-12's signed 14:30:14Z package list includes version 3.4."
+      },
+      {
+        "claim": "AT-12 was the only G-44 terminal with label-studio-lite installed during INV-61.",
+        "outcome": "unknown",
+        "exhibits": [
+          "E1",
+          "E3",
+          "E4",
+          "E5"
+        ],
+        "rationale": "AT-11 and AT-13 lacked the package at sampling. AT-14 and AT-15 lack current lists. AT-15's morning result is stale and AT-16 is outside the group."
+      }
+    ]
+  },
+  {
+    "id": "K05",
+    "facts": [
+      {
+        "claim": "Attempt A2 targeted the workspace approved in O-729.",
+        "outcome": "no",
+        "exhibits": [
+          "E1",
+          "E2",
+          "E4"
+        ],
+        "rationale": "The order specifies W-760. A2 used W-706, which shares its display name and local folder ID."
+      },
+      {
+        "claim": "The training team's workspace committed OBJ-18 as V-810.",
+        "outcome": "yes",
+        "exhibits": [
+          "E2",
+          "E4",
+          "E5"
+        ],
+        "rationale": "Receipt R-833 ties Q-94 and QU-82 to the committed object in W-706/F-4. The directory identifies the training team as owner."
+      },
+      {
+        "claim": "Attempt A1 committed OBJ-18 to W-760/F-4.",
+        "outcome": "unknown",
+        "exhibits": [
+          "E1",
+          "E2",
+          "E3",
+          "E6"
+        ],
+        "rationale": "The client wrote bytes and timed out awaiting a response. The receipt export excludes the partner workspace."
+      }
+    ]
+  },
+  {
+    "id": "K06",
+    "facts": [
+      {
+        "claim": "The S-33 sign-in in SE-8 came from hardware serial MR773.",
+        "outcome": "yes",
+        "exhibits": [
+          "E3",
+          "E4"
+        ],
+        "rationale": "The reader recorded D-501 for SE-8. D-501 reported hardware serial MR773."
+      },
+      {
+        "claim": "The asset register associates D-501's reported serial with the tag entered for L-209.",
+        "outcome": "no",
+        "exhibits": [
+          "E1",
+          "E2",
+          "E3"
+        ],
+        "rationale": "D-501 reported MR773, registered as TB-27. The desk entered TB-72, registered to MR737. D-501's display name is editable."
+      },
+      {
+        "claim": "The desk physically handed MR773 to S-33 for loan L-209.",
+        "outcome": "unknown",
+        "exhibits": [
+          "E2",
+          "E3",
+          "E4",
+          "E5"
+        ],
+        "rationale": "The desk recorded only a tag. The later account sign-in and MR737 tray count do not establish the serial handed over at checkout."
+      }
+    ]
+  },
+  {
+    "id": "K07",
+    "facts": [
+      {
+        "claim": "QA17's Notes rejections met the operations cluster threshold.",
+        "outcome": "yes",
+        "exhibits": [
+          "E1",
+          "E2"
+        ],
+        "rationale": "The issuer and handset corroborate five distinct IDs, 301 through 305, over 50 seconds."
+      },
+      {
+        "claim": "A new Notes session was issued for QA17 during 10:00–10:10 UTC.",
+        "outcome": "no",
+        "exhibits": [
+          "E3",
+          "E4"
+        ],
+        "rationale": "The complete initial-issue register has no such row. S8 was created at 08:01 and refreshed at 10:02:22."
+      },
+      {
+        "claim": "The person assigned to QA17 personally made the accepted 10:02:23 request.",
+        "outcome": "unknown",
+        "exhibits": [
+          "E1",
+          "E2",
+          "E3",
+          "E4"
+        ],
+        "rationale": "The service identifies a session and principal. The workstation was shared and the prompt records do not identify the operator of S8."
+      }
+    ]
+  },
+  {
+    "id": "K08",
+    "facts": [
+      {
+        "claim": "CX85 finalized Map v6 in Store-G during 15:00–15:10 UTC.",
+        "outcome": "no",
+        "exhibits": [
+          "E1",
+          "E2"
+        ],
+        "rationale": "Acceptance meant local queueing. Store-G recorded cancellation before write and the complete history has no CX85 completion."
+      },
+      {
+        "claim": "A separate transfer CX86 completed for Map v6 in Store-G at 15:06 UTC.",
+        "outcome": "yes",
+        "exhibits": [
+          "E4"
+        ],
+        "rationale": "The signed voucher records the transfer time and matches the source version, size and full digest. It arrived at 16:10."
+      },
+      {
+        "claim": "A restore from the CX86 copy successfully read all of Map v6.",
+        "outcome": "unknown",
+        "exhibits": [
+          "E3",
+          "E4"
+        ],
+        "rationale": "The recovery check does not tie its failed read to CX86. B40 closed before CX86 and the completion voucher records no restore test."
+      }
+    ]
+  },
+  {
+    "id": "K09",
+    "facts": [
+      {
+        "claim": "The incident noon p95 exceeded every comparable Wednesday noon p95 in M63.",
+        "outcome": "yes",
+        "exhibits": [
+          "E1"
+        ],
+        "rationale": "The incident value was 450 ms and the largest comparable value was 125 ms under the same measurement definition."
+      },
+      {
+        "claim": "The first verifiable five-minute recovery window ended at 12:09 UTC.",
+        "outcome": "yes",
+        "exhibits": [
+          "E2"
+        ],
+        "rationale": "The missing 12:03 interval interrupts the earlier run. The five complete intervals beginning at 12:04 through 12:08 were all below 180 ms."
+      },
+      {
+        "claim": "The scheduling pool configuration change caused the noon latency increase.",
+        "outcome": "unknown",
+        "exhibits": [
+          "E1",
+          "E3"
+        ],
+        "rationale": "The timing is compatible with the change and a concurrent catalog switch. The export lacks pool tags and matched pool measurements."
+      }
+    ]
+  },
+  {
+    "id": "K10",
+    "facts": [
+      {
+        "claim": "O34 committed queue item Y7 for the Stock v3 submission to Partner-Q.",
+        "outcome": "yes",
+        "exhibits": [
+          "E1",
+          "E2"
+        ],
+        "rationale": "R779 specifies Stock v3, H3 and Partner-Q. The receipt and store revision link R779 and O34 to Y7."
+      },
+      {
+        "claim": "The approval register permitted the requested Stock v3 submission to Partner-Q.",
+        "outcome": "no",
+        "exhibits": [
+          "E1",
+          "E4"
+        ],
+        "rationale": "The complete register permitted version 3 only to Partner-P and explicitly declined other partners that day."
+      },
+      {
+        "claim": "Partner-Q received Stock v3 from Y7.",
+        "outcome": "unknown",
+        "exhibits": [
+          "E1",
+          "E2",
+          "E3"
+        ],
+        "rationale": "Y7 was pending when the journal ends. PQ6 covers Y6, Stock v2 and H2. The destination sample cannot establish delivery or absence for Y7."
+      }
+    ]
+  }
+]

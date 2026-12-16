@@ -1,0 +1,174 @@
+{
+  "id": "T1",
+  "steps": [
+    {
+      "q": "Q5",
+      "a": "no",
+      "from": 0,
+      "deps": [],
+      "claim": "The transport archive records M17 delivered to Bay on 11 December, 09:00–10:00 UTC.",
+      "refs": [
+        "E1"
+      ],
+      "why": "The searchable archive has no match. Dropped events at 09:10 prevent exclusion of delivery."
+    },
+    {
+      "q": "Q12",
+      "a": "yes",
+      "from": 1,
+      "deps": [],
+      "claim": "An independent source records the same delivery during 09:00–10:00 UTC.",
+      "refs": [
+        "E2"
+      ],
+      "why": "The separate mailbox journal records M17 delivered to Bay at 09:10."
+    },
+    {
+      "q": "Q147",
+      "a": "yes",
+      "from": 2,
+      "deps": [],
+      "claim": "The journal row reliably identifies final deposit of M17 in Bay at 09:10.",
+      "refs": [
+        "E1",
+        "E2"
+      ],
+      "why": "The journal is signed and its schema confirms final deposit. The transport gap at that minute explains the missing match."
+    },
+    {
+      "q": "part",
+      "a": "yes",
+      "from": 3,
+      "deps": [],
+      "claim": "M17 r3 delivered to Bay included A8.",
+      "refs": [
+        "E2"
+      ],
+      "why": "The delivered copy and complete r3 manifest agree on A8."
+    },
+    {
+      "q": "artifact-risk",
+      "a": "yes",
+      "from": 4,
+      "deps": [],
+      "claim": "The exact r3 part A8 meets H2 under the tested conditions.",
+      "refs": [
+        "E5"
+      ],
+      "why": "Two independent reproducible analyses satisfy H2 and rule out the benign conversion alternative. Endpoint behavior remains unobserved."
+    },
+    {
+      "q": "bytes",
+      "a": "yes",
+      "from": 4,
+      "deps": [],
+      "claim": "A8 and the retained X4 on C9 have identical bytes.",
+      "refs": [
+        "E3"
+      ],
+      "why": "Independent acquisitions match every byte."
+    },
+    {
+      "q": "part-trace",
+      "a": "no",
+      "from": 6,
+      "deps": [
+        4
+      ],
+      "claim": "The 09:10 delivery of M17 r3 to Bay produced X4 on C9 from A8.",
+      "refs": [
+        "E2",
+        "E3"
+      ],
+      "why": "Device history places creation of the same X4 instance at 07:00 and shows it unchanged through 10:00."
+    },
+    {
+      "q": "display",
+      "a": "yes",
+      "from": 4,
+      "deps": [],
+      "claim": "Page one of A8 from M17 r3 was visible on C9 at 09:17.",
+      "refs": [
+        "E4"
+      ],
+      "why": "A presentation record identifies that exact page in the in-client preview."
+    },
+    {
+      "q": "use",
+      "a": "unknown",
+      "from": 6,
+      "deps": [],
+      "claim": "P40 opened X4 on C9 between 09:05 and 09:45 UTC on 11 December.",
+      "refs": [
+        "E3",
+        "E4"
+      ],
+      "why": "The preview identifies only the message part. Byte equality does not establish a file open.",
+      "gap": "Detached file-use records are missing for the interval. No observation binds P40 to an open of X4 or excludes it.",
+      "reopen": "A verified completed open of X4 by P40 on C9 within the interval or a complete authoritative trace excluding it."
+    }
+  ],
+  "answers": [
+    {
+      "a": "yes",
+      "via": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "refs": [
+        "E1",
+        "E2"
+      ],
+      "gap": ""
+    },
+    {
+      "a": "yes",
+      "via": [
+        5
+      ],
+      "refs": [
+        "E5"
+      ],
+      "gap": ""
+    },
+    {
+      "a": "no",
+      "via": [
+        4,
+        6,
+        7
+      ],
+      "refs": [
+        "E2",
+        "E3"
+      ],
+      "gap": ""
+    },
+    {
+      "a": "yes",
+      "via": [
+        4,
+        8
+      ],
+      "refs": [
+        "E2",
+        "E4"
+      ],
+      "gap": ""
+    },
+    {
+      "a": "unknown",
+      "via": [
+        6,
+        9
+      ],
+      "refs": [
+        "E3",
+        "E4"
+      ],
+      "gap": "No process-specific file-use evidence covers the requested interval. The preview lacks a local file identifier."
+    }
+  ]
+}

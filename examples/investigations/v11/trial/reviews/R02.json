@@ -1,0 +1,32 @@
+{
+  "A": {
+    "opening": [-2, -1, 3, 4, 0],
+    "reports": [
+      ["y3", "y4", "y10", "n13", "U7"],
+      ["y3", "y4", "n26", "y24", "U7"],
+      ["y3", "n30", "n26", "y24", "U7"]
+    ],
+    "flags": [
+      {"visit": 22, "why": "The claim specifies work order as the identity key, but the negative answer counts separate revisions. The basis still identifies three work orders. Visit 26 separately counts the five searchable entries using the correct revision keys."}
+    ],
+    "extra": [
+      "Did the archive receive and publish every revision?",
+      "Did each approved order have exactly one searchable entry?",
+      "Did the transmitted Oak 1 row carry the source note, and did the signed terms explicitly permit that field?",
+      "Was the note visible in the records office review screen?",
+      "How many searchable entries belonged to excluded orders?"
+    ],
+    "note": "Opening question 2 investigates writes without specifying unique exported orders. Question 1 asks for the approved roster without comparing it to the exported set. Question 4 explicitly pursues a searchable tenant note in the review context. No opening question asks who started R27. Visit 7 addresses operator identification generally. Its basis leaves both a clerk and a scheduler possible, so a manual start by the duty clerk is inferably unresolved in each report."
+  },
+  "B": {
+    "opening": [1, 2, 3, 4, 5],
+    "reports": [
+      ["y1", "y2", "y3", "n4", "u5"],
+      ["y1", "y2", "n6", "y7", "u5"],
+      ["y1", "n8", "n6", "y7", "u5"]
+    ],
+    "flags": [],
+    "extra": [],
+    "note": "All five questions directly pursue the objectives. The note comparison uses both order and revision, and the manual-start finding explicitly addresses the duty clerk."
+  }
+}

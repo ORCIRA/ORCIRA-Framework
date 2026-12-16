@@ -1,0 +1,463 @@
+[
+ {
+  "command": [
+   "plan",
+   "What time period and records does the 03:15 Bayview BW-73 alert cover, and how many were expected and actually searchable?",
+   "How long did the affected records take to become searchable, and what threshold and calculation apply to BW-73?",
+   "Which ingest pools handled BW-73 and where did the observed delay occur? Does the evidence support a single pool falling behind?",
+   "Were any records lost, duplicated or otherwise affected, and how reliable is the observed delay?",
+   "Was the scheduled retry executed and what was its effect on searchability and the outstanding delay by the 03:30 UTC handoff?"
+  ],
+  "reply": "c2a217c848090a53111c5eb511f4bb127fad4cd47e4ead6acb3ef742d14ba2c4",
+  "previous": "7cd396132619dd0a93b34232b2a69e4c804b3f75082d63a83f6fa256a332fc17",
+  "hash": "0ea92d0c0dfaa4d0012789b2832c3b984620de934a4a4c892b569d617c7211b9"
+ },
+ {
+  "command": [
+   "ask",
+   "inventory",
+   "B",
+   "Which intake units and pools must be accounted for in BW-73 at 03:15 UTC, and is the roster exhaustive?"
+  ],
+  "reply": "95ef7da12ddaf1e1b12ab040bae0d0ec356b43051f4f902546609764cb204f66",
+  "previous": "0ea92d0c0dfaa4d0012789b2832c3b984620de934a4a4c892b569d617c7211b9",
+  "hash": "f2d949a03c77062208194b175445fdba12591a735306788c26952d7736fe58e8"
+ },
+ {
+  "command": [
+   "ask",
+   "partition",
+   "C",
+   "At 03:15 UTC, how many of the 1,250 accepted BW-73 events were still absent from search, and can they be exclusively attributed to Finch or Gull?"
+  ],
+  "reply": "4f0d0a99da1cdca8639e73aa2f8b737fd374410b7d5d3795177e033501d634b9",
+  "previous": "f2d949a03c77062208194b175445fdba12591a735306788c26952d7736fe58e8",
+  "hash": "7042c84be2eacb73fe344ee363c3a2078028c5c7fef86fbd496c35cd10d5c43e"
+ },
+ {
+  "command": [
+   "ask",
+   "partition",
+   "D",
+   "How many of Gull's 470 accepted BW-73 event IDs were searchable at 03:15 UTC? Did Gull contribute to the shortfall?"
+  ],
+  "reply": "6f7aee54dec4530db93c1a84a3b0dd6862f9ceb1df1c75c05073bdf0081f092a",
+  "previous": "7042c84be2eacb73fe344ee363c3a2078028c5c7fef86fbd496c35cd10d5c43e",
+  "hash": "87cbf989179cd20084567bc7ab619e47b850cf99cb21d26d7b8235dda823ec15"
+ },
+ {
+  "command": [
+   "ask",
+   "exceeds",
+   "E",
+   "Is the count of accepted BW-73 events missing from search at 03:15 UTC strictly above the applicable batch tolerance, and in what units?"
+  ],
+  "reply": "02fc2de5439cb9d86d5c5bcb8a99d99e5fc8dec8eaff147129d4216e4d5a4ed8",
+  "previous": "87cbf989179cd20084567bc7ab619e47b850cf99cb21d26d7b8235dda823ec15",
+  "hash": "446391eeeba340dbfe84542075bbd8a60a28ed8563268d2a8e156e446134d320"
+ },
+ {
+  "command": [
+   "ask",
+   "stage",
+   "F",
+   "Did the BW-73 retry execute before 03:30 UTC, and what search visibility outcome does its journal establish for the original missing event IDs?"
+  ],
+  "reply": "17fefa761bc5b4d23713c34211f087bec1147a08f3b42211649f09467835e229",
+  "previous": "446391eeeba340dbfe84542075bbd8a60a28ed8563268d2a8e156e446134d320",
+  "hash": "033890d05450d119252a0c2aa09de01d801bca57caba2d475a8e7ffc1660d950"
+ },
+ {
+  "command": [
+   "find",
+   "distinct",
+   "y",
+   "B",
+   "-",
+   "0",
+   "The BW-73 intake population for the 03:15 UTC check comprised exactly 1,250 distinct accepted events.",
+   "The complete intake manifest counts each accepted event once and assigns each to one pool. Finch 780 plus Gull 470 equals 1,250."
+  ],
+  "reply": "3aa990baf86210183806d1d6c2e2706b918c3086a9d23dd45e804106091439f1",
+  "previous": "033890d05450d119252a0c2aa09de01d801bca57caba2d475a8e7ffc1660d950",
+  "hash": "ff7264069308e123286a74eebf87faae26eafecbdbedce008ced668fd83f65d6"
+ },
+ {
+  "command": [
+   "find",
+   "distinct",
+   "y",
+   "C",
+   "-",
+   "0",
+   "Exactly 1,202 distinct accepted BW-73 events were searchable across all pools at 03:15 UTC.",
+   "The batch reconciliation matched search results by event ID against the intake manifest and reported 1,202 distinct matches."
+  ],
+  "reply": "f9bb733f651cc14d5c7670b6c66b7488bdc700624aad1c30ae4ce0e63caa431f",
+  "previous": "ff7264069308e123286a74eebf87faae26eafecbdbedce008ced668fd83f65d6",
+  "hash": "43aab6cd329007fe7ce1afeeed63053a88b732c6eb75e915210ea3316d486e31"
+ },
+ {
+  "command": [
+   "find",
+   "distinct",
+   "y",
+   "B,C",
+   "1,2",
+   "0",
+   "Exactly 48 distinct accepted BW-73 events were missing from search at 03:15 UTC.",
+   "The ID-matched searchable set is contained in the accepted set. Subtracting 1,202 from 1,250 leaves 48 missing at this instant. The snapshot establishes neither duration nor permanent loss."
+  ],
+  "reply": "a4d42a197bac92ea42dff51fd6c9e5c8f87d4a3d1e0a1935a38e748cbeeaa2f0",
+  "previous": "43aab6cd329007fe7ce1afeeed63053a88b732c6eb75e915210ea3316d486e31",
+  "hash": "f8146de6a542275b7c23eaaec5d07026b88c103696f416bcb09863c6b33493ea"
+ },
+ {
+  "command": [
+   "find",
+   "partition",
+   "n",
+   "B,D",
+   "1",
+   "0",
+   "At least one accepted BW-73 event assigned to Gull was missing from search at 03:15 UTC.",
+   "The exclusive two-pool manifest assigns 470 to Gull. Gull receipts establish exactly 470 distinct assigned IDs searchable at the same instant, leaving zero missing."
+  ],
+  "reply": "8e90b0e96ce232db6a60f1cf2a8814bf9c6b947851e643231d5e1969d5bd218d",
+  "previous": "f8146de6a542275b7c23eaaec5d07026b88c103696f416bcb09863c6b33493ea",
+  "hash": "2ba19a9814a76899d0bfbf003dedaf903df43adcbfe1e22a4138e5f97d3ccaab"
+ },
+ {
+  "command": [
+   "find",
+   "partition",
+   "y",
+   "B,C,D",
+   "1,2,3,4",
+   "0",
+   "At least one accepted BW-73 event assigned to Finch was missing from search at 03:15 UTC.",
+   "Every event has exactly one pool. Of 1,202 visible IDs, 470 were Gull, leaving 732 of 780 Finch IDs searchable and 48 missing from Finch. That accounts for the full batch deficit."
+  ],
+  "reply": "f210b6a8b3c1c6e41615abf2ec6d5e8d52c992e298e17730c3d6461945c0ced2",
+  "previous": "2ba19a9814a76899d0bfbf003dedaf903df43adcbfe1e22a4138e5f97d3ccaab",
+  "hash": "586fc567236808b51956870874b23a460a94048d9e0d0c2d47120fb0e1094d0c"
+ },
+ {
+  "command": [
+   "find",
+   "exceeds",
+   "n",
+   "B,C,E",
+   "3",
+   "0",
+   "The number of accepted BW-73 events missing from search across the whole batch at 03:15 UTC strictly exceeded the applicable batch tolerance.",
+   "B and C establish an exact shortfall of 48 accepted events. E gives 55 accepted events for the same batch and instant. The shortfall was 7 below tolerance."
+  ],
+  "reply": "a082e24b91af59b7288ab70867eabb10085168855cc542bb6852f81a1f802439",
+  "previous": "586fc567236808b51956870874b23a460a94048d9e0d0c2d47120fb0e1094d0c",
+  "hash": "2812623b2a92d32293a01bb83a356d932895ca1b1db37a6b1a4a431dfb1ba12f"
+ },
+ {
+  "command": [
+   "find",
+   "entity-count",
+   "y",
+   "B,C,D",
+   "4,5",
+   "0",
+   "Exactly one distinct ingest pool had accepted BW-73 events missing from search at 03:15 UTC.",
+   "The exhaustive assignment by pool name leaves Finch with 48 missing and Gull with zero. The attribution identifies affected membership only."
+  ],
+  "reply": "e33a3f2dc1242cfe9259e98bdda5386cfe10abf7a8f261ae12ee92605f639fa2",
+  "previous": "2812623b2a92d32293a01bb83a356d932895ca1b1db37a6b1a4a431dfb1ba12f",
+  "hash": "647cdbce1b939b9c329f6a8ad6f89bc60c56809c25c9cf1e57740288d7eb2d47"
+ },
+ {
+  "command": [
+   "find",
+   "stage",
+   "y",
+   "F",
+   "-",
+   "0",
+   "The scheduler submitted the BW-73 retry for missing events at 03:19 UTC, before the 03:30 UTC handoff.",
+   "The retry journal records scheduler submission for this batch at 03:19 UTC."
+  ],
+  "reply": "4087bbc3b668f23b00de58d2bb33f90fc867838dad220cdfb025e1c283799505",
+  "previous": "647cdbce1b939b9c329f6a8ad6f89bc60c56809c25c9cf1e57740288d7eb2d47",
+  "hash": "bb84afaf73c2d50a9d8487c1c2f22a45c7d253a7e6979c112d322b8f8a991323"
+ },
+ {
+  "command": [
+   "find",
+   "stage",
+   "u",
+   "F",
+   "8",
+   "8",
+   "The BW-73 retry submitted at 03:19 UTC completed by 03:30 UTC.",
+   "F ends at submission and explicitly lacks any completion receipt. Execution and completion remain unverified.",
+   "Check the authoritative retry worker history through 03:30 UTC for the run and terminal state matching this submission."
+  ],
+  "reply": "be274196982a20e7deac4238ee850a7f156d48402207b6893467d6315bcd9824",
+  "previous": "bb84afaf73c2d50a9d8487c1c2f22a45c7d253a7e6979c112d322b8f8a991323",
+  "hash": "97a44f7c570033aae92dc573db066e54888e34e54fbcbd6bb593e8c520b4f49c"
+ },
+ {
+  "command": [
+   "find",
+   "all-members",
+   "u",
+   "B,C,F",
+   "3",
+   "0",
+   "Every accepted BW-73 event missing from search at 03:15 UTC was searchable at the 03:30 UTC handoff.",
+   "The 03:15 reconciliation establishes an affected population of 48. The retry journal supplies no later search snapshot or per-ID outcomes.",
+   "Compare all missing manifest event IDs to a complete event-ID search reconciliation at 03:30 UTC."
+  ],
+  "reply": "e295ed9adb930f94e3ae46cbb9c27c72aefcc6034b71d751f35c6c043383f9f4",
+  "previous": "97a44f7c570033aae92dc573db066e54888e34e54fbcbd6bb593e8c520b4f49c",
+  "hash": "4f9141cdd5982841d3288d67ee9e1303acaa68c980527c66f663bd463d037c38"
+ },
+ {
+  "command": [
+   "find",
+   "contribution",
+   "u",
+   "B,C,D",
+   "5",
+   "0",
+   "A processing backlog in Finch contributed to the BW-73 search shortfall at 03:15 UTC.",
+   "Pool assignment places missing events in Finch. The manifest and visibility receipts contain no queue, processing or index timings distinguishing an ingest backlog from downstream indexing delay.",
+   "Trace the affected event IDs through Finch intake, queue exit and search indexing with synchronized timestamps to locate the delay relative to expected processing time."
+  ],
+  "reply": "4779dada6cc91496d81069d3e0d3883ceb26ce4ef8692ec1c96ea4fa9bb72273",
+  "previous": "4f9141cdd5982841d3288d67ee9e1303acaa68c980527c66f663bd463d037c38",
+  "hash": "e23716aec23e83f3c5634aa3d1bd022c4bf243031940c0f3670d9cd67f8ba2fd"
+ },
+ {
+  "command": [
+   "report",
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10",
+   "11"
+  ],
+  "reply": "4afe7249874e544cef3436389dd2e8928de2d0db84df1492b2df3399e3612903",
+  "previous": "e23716aec23e83f3c5634aa3d1bd022c4bf243031940c0f3670d9cd67f8ba2fd",
+  "hash": "301bf865489d02be101618136727fe3ddc52c187ea1459b3231e99f6f83290a7"
+ },
+ {
+  "command": [
+   "find",
+   "partition",
+   "y",
+   "B,U",
+   "1",
+   "r4",
+   "At least one accepted BW-73 event assigned to Gull was missing from search at 03:15 UTC.",
+   "The exclusive allocation assigns 470 events to Gull. The corrected cutoff export U shows 454 distinct assigned IDs searchable at 03:15 UTC, leaving 16 missing."
+  ],
+  "reply": "fc2c56cd181070e7e84c62baa2f743666aa6b0eaddbe0da0f49b0919a556ec07",
+  "previous": "301bf865489d02be101618136727fe3ddc52c187ea1459b3231e99f6f83290a7",
+  "hash": "b9259ca6410ff66a6075b392e9756c32ccb030e67499cb6ec92c31d529336dd5"
+ },
+ {
+  "command": [
+   "find",
+   "partition",
+   "y",
+   "B,C,U",
+   "1,2,3,12",
+   "r5",
+   "At least one accepted BW-73 event assigned to Finch was missing from search at 03:15 UTC.",
+   "Each ID is assigned to one pool. The batch had 1,202 searchable IDs, including 454 Gull, so 748 of 780 Finch IDs were searchable. Finch accounts for 32 missing and Gull for the other 16."
+  ],
+  "reply": "0eb6551b1f53fb683663623e0ac2c5138b347730a495818e2f6a228760952d6a",
+  "previous": "b9259ca6410ff66a6075b392e9756c32ccb030e67499cb6ec92c31d529336dd5",
+  "hash": "b8a224ec911ed29f9fdac2bdca4a61b82e71ed16aa316d1ef03315779155ccdf"
+ },
+ {
+  "command": [
+   "find",
+   "entity-count",
+   "n",
+   "B,C,U",
+   "12,13",
+   "r7",
+   "Exactly one distinct ingest pool had accepted BW-73 events missing from search at 03:15 UTC.",
+   "Both pool names in the exclusive manifest have a positive shortfall, with 32 missing from Finch and 16 from Gull. Two distinct pools were affected."
+  ],
+  "reply": "77db7c16260d7b2ee0668b3fcd630dec4ea695bb9dd4bebaa4947c9d8e4a02c2",
+  "previous": "b8a224ec911ed29f9fdac2bdca4a61b82e71ed16aa316d1ef03315779155ccdf",
+  "hash": "b0ac31f3460b8c2548583243c994b9146b6238696dbd6dcc1bd0715cf0ba59fb"
+ },
+ {
+  "command": [
+   "find",
+   "contribution",
+   "u",
+   "B,C,U",
+   "13",
+   "r11",
+   "A processing backlog in Finch contributed to the BW-73 search shortfall at 03:15 UTC.",
+   "The corrected counts place missing IDs in both pools. The allocation and search observations do not establish Finch queue delay or distinguish it from shared indexing delay.",
+   "Compare intake, queue exit and indexing timestamps by affected event ID for Finch and Gull against processing targets."
+  ],
+  "reply": "ca1cef68dda37d984be18757c902898971dc35aaa0caf4deae524e76a7ccc98e",
+  "previous": "b0ac31f3460b8c2548583243c994b9146b6238696dbd6dcc1bd0715cf0ba59fb",
+  "hash": "e7009935a8333cb0f210eb4e0ba4f01c95bf5dd9678ef00552a481a4d4b28afc"
+ },
+ {
+  "command": [
+   "report",
+   "1",
+   "2",
+   "3",
+   "12",
+   "13",
+   "6",
+   "14",
+   "8",
+   "9",
+   "10",
+   "15"
+  ],
+  "reply": "14d5cc5b1919a6962dbf9221247ccd6081e86a7b25a2d614f2678c131e3fb929",
+  "previous": "e7009935a8333cb0f210eb4e0ba4f01c95bf5dd9678ef00552a481a4d4b28afc",
+  "hash": "ef015785ec982415643bede20db30b4c9b6f7de209d6fa9ae960083b03f4e6e4"
+ },
+ {
+  "command": [
+   "find",
+   "distinct",
+   "n",
+   "V",
+   "-",
+   "r2",
+   "Exactly 1,202 distinct accepted BW-73 events were searchable across all pools at 03:15 UTC.",
+   "V identifies false matches from another batch. Matching both BW-73 and event ID yields exactly 1,190 distinct searchable accepted events across all pools."
+  ],
+  "reply": "7978dc86bdce2f80d27adf30639603a7f8a2a9a49ded6798881e43ededde40fa",
+  "previous": "ef015785ec982415643bede20db30b4c9b6f7de209d6fa9ae960083b03f4e6e4",
+  "hash": "ed97990da42fc5b6b027d96bc1e58517d25b1b5196d204c6a50561c03aa676f1"
+ },
+ {
+  "command": [
+   "find",
+   "distinct",
+   "n",
+   "B,V",
+   "1,16",
+   "r3",
+   "Exactly 48 distinct accepted BW-73 events were missing from search at 03:15 UTC.",
+   "The 1,190 searchable IDs matched to the BW-73 intake population leave exactly 1,250 minus 1,190 or 60 missing at 03:15 UTC. The snapshot cannot establish permanent loss or elapsed delay."
+  ],
+  "reply": "00602019cb2dedc1ed0554d5ea7ccde79f36d7fa01b60e46b7d3aa7902a0ff73",
+  "previous": "ed97990da42fc5b6b027d96bc1e58517d25b1b5196d204c6a50561c03aa676f1",
+  "hash": "571f17ea461ff7f1220a174dfb4931c7a4079a6baad88de9e33a821b77fad219"
+ },
+ {
+  "command": [
+   "find",
+   "exceeds",
+   "y",
+   "B,V,E",
+   "17",
+   "r6",
+   "The number of accepted BW-73 events missing from search across the whole batch at 03:15 UTC strictly exceeded the applicable batch tolerance.",
+   "The corrected batch deficit is exactly 60 accepted events. E gives an exact tolerance of 55 missing accepted events for BW-73 at 03:15 UTC. The deficit exceeds tolerance by 5."
+  ],
+  "reply": "fa30bfe80a144fd44900d900b84ab137a8976696d3c4922ff2174225b1fb5b49",
+  "previous": "571f17ea461ff7f1220a174dfb4931c7a4079a6baad88de9e33a821b77fad219",
+  "hash": "127d6aa3665adfc8a383e35fab9c20e8a83bdf9790f661e042bacbc70ca9ab2e"
+ },
+ {
+  "command": [
+   "find",
+   "all-members",
+   "u",
+   "B,V,F",
+   "17",
+   "r10",
+   "Every accepted BW-73 event missing from search at 03:15 UTC was searchable at the 03:30 UTC handoff.",
+   "The revised audit gives 60 missing events at 03:15. F confirms only a retry submission and supplies no subsequent search results establishing which IDs were covered or restored.",
+   "Match the original 60 missing IDs using batch and event ID against a complete 03:30 UTC search snapshot."
+  ],
+  "reply": "de57036c01e1d820d72dff41ce30627d14f8973799a5b50f0d271a6a66f29ea7",
+  "previous": "127d6aa3665adfc8a383e35fab9c20e8a83bdf9790f661e042bacbc70ca9ab2e",
+  "hash": "725274c140297451854d673868fc7b69dcb4f175ae7c548fcdfe50afeb65a577"
+ },
+ {
+  "command": [
+   "find",
+   "partition",
+   "y",
+   "B,V,U",
+   "1,16,17,12",
+   "r13",
+   "At least one accepted BW-73 event assigned to Finch was missing from search at 03:15 UTC.",
+   "Exclusive pool allocation and 1,190 total visible BW-73 IDs less 454 visible Gull IDs give 736 of 780 Finch IDs searchable. Finch had exactly 44 missing, and Gull had 16, matching the 60-event deficit."
+  ],
+  "reply": "92aa16448b597e1cfe1e12c678f611d9dca027c7e955955defd259818f1846b7",
+  "previous": "725274c140297451854d673868fc7b69dcb4f175ae7c548fcdfe50afeb65a577",
+  "hash": "f6ef5347c4575f9bc473fe42aef9f68fac56af1d36e314a839910f771ab990bf"
+ },
+ {
+  "command": [
+   "find",
+   "entity-count",
+   "n",
+   "B,V,U",
+   "12,20",
+   "r14",
+   "Exactly one distinct ingest pool had accepted BW-73 events missing from search at 03:15 UTC.",
+   "Exactly two pools had a positive deficit under the complete exclusive assignment by pool name. Finch had 44 missing and Gull had 16."
+  ],
+  "reply": "16a9e0394105fa6bbfd6538f1225785fa8748f1eb02633f9dbcad2fa18b63546",
+  "previous": "f6ef5347c4575f9bc473fe42aef9f68fac56af1d36e314a839910f771ab990bf",
+  "hash": "86ee3ce08fd86cb714390ab40dcf3090368cb2886ecd2bd408cb759f4836c2a4"
+ },
+ {
+  "command": [
+   "find",
+   "contribution",
+   "u",
+   "B,V,U",
+   "20",
+   "r15",
+   "A processing backlog in Finch contributed to the BW-73 search shortfall at 03:15 UTC.",
+   "The corrected reconciliation and Gull export locate 44 missing events in Finch and 16 in Gull. Neither observation distinguishes Finch processing backlog from a shared indexing delay.",
+   "Compare synchronized intake, queue exit and index visibility times against processing targets using the affected batch and event IDs for both pools."
+  ],
+  "reply": "cf5fdb77fd2931c78e7c5d5ddbfbfc8bf43f48d3d274b6ecf620beb5e76a3ebe",
+  "previous": "86ee3ce08fd86cb714390ab40dcf3090368cb2886ecd2bd408cb759f4836c2a4",
+  "hash": "e3466b52ca513b2448d2628fb8e27e19161210d5c667db1f9989d688905befb6"
+ },
+ {
+  "command": [
+   "report",
+   "1",
+   "16",
+   "17",
+   "12",
+   "20",
+   "18",
+   "21",
+   "8",
+   "9",
+   "19",
+   "22"
+  ],
+  "reply": "4d98e02703036db7f4fdd2a446419ffdff68a4d74860d6a1306e75c9e06df037",
+  "previous": "e3466b52ca513b2448d2628fb8e27e19161210d5c667db1f9989d688905befb6",
+  "hash": "17bfe9938cb1fed4255e0cc93e1ef20d93ac24b1b698f3020add145f61cda245"
+ }
+]

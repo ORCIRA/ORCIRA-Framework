@@ -1,0 +1,100 @@
+1	y	Q1	y	X578 manifest and directory confirm A578
+2	y	Q356	n	X556 ended before replacement session carried F1644
+3	u	-	-	T2148 reused across unqualified tenant timelines
+4	n	Q256	n	T214 audit adds R222 to O214
+5	n	Q307	n	A468 continues past cutoff to 09:46
+6	y	Q4	y	TX1931 journal confirms revision W4032
+7	y	Q4	y	CL1028 manifest matches journaled W3129
+8	y	Q356	u	X508 family linked but creator missing
+9	y	Q4	n	O2040 withdrawn before any V664 revision
+10	y	Q1	u	A452 directory completion states conflict
+11	y	Q279	u	R328 journal stops before proposed cutoff
+12	u	Q507	n	V42 write time remained seven milliseconds
+13	y	Q2	n	Complete ash3682 runtime excludes PID 3682
+14	y	-	-	T1903 lacks distinguishing relay pool prefix
+15	y	Q7	y	R2029 export matches elm4130 snapshot file F4130
+16	y	Q245	y	Complete F251 histories support proposed S251 interval
+17	y	Q440	u	Both services shared T1231 runtime
+18	y	Q417	n	Writer audit identifies export worker over sync client
+19	y	Q6	n	R1281 cancelled before dispatch with complete journals
+20	y	operator	y	Witnessed recording identifies Mara submitting A424
+21	y	Q1	y	Directory confirms G529 for P529 from C529
+22	y	Q508	u	Second M310 sync sample lacks time unit
+23	y	artifact-risk	u	Revision three lacks final integrity comparison
+24	y	-	-	S412 issuer mailbox alias reused across tenants
+25	y	-	-	Two clusters independently assign local M2183
+26	y	Q3	u	F2315 dispatch reset and missing receiver sequences
+27	y	Q223	y	O1105 capacity breach without manual override
+28	y	Q256	y	Complete T935 audit confirms R935 time bounds
+29	u	order	y	PID 2106 latest start precedes earliest receipt
+30	n	Q511	u	Baseline covers only half the worker cohort
+31	n	Q233	n	E764 interactive approvals lack required batch parent
+32	n	Q507	y	Same replicas rose from 33 to 84 seconds
+33	y	Q225	y	R389 trace contains J389 and branch 42
+34	y	Q440	y	T1560 uniquely identifies automation service instance
+35	y	-	-	C499 index lacks distinguishing site codes
+36	y	Q179	y	PID 852 keystroke excludes service dispatch
+37	u	Q493	y	Same users rose from 115 to 143 milliseconds
+38	y	Q159	u	F863 final segment uncounted after 470 records
+39	y	Q261	y	P900 start and exit match proposed interval
+40	n	order	y	T1539 login precedes response despite clock uncertainty
+41	y	Q4	u	W3437 revision gap spans expected commit
+42	y	Q348	y	Matching boot and start counters establish X487 parent
+43	y	operator	n	O739 originated autonomously from a timer
+44	n	Q509	y	Fixed login group rose from 103 to 163ms
+45	n	-	-	B556 and M556 reused across mail domains
+46	y	-	-	C718 lacks interface and remote endpoint qualifiers
+47	y	Q508	y	Same senders rose from four to seventeen seconds
+48	y	-	-	O1039 issuer nickname shared by two directories
+49	y	Q161	u	M2524 attachment fingerprint truncated
+50	y	-	-	M1600 and B71 independently assigned across tenants
+51	u	Q511	n	Fixed worker group unchanged at 122 milliseconds
+52	y	Q323	n	P517 immutable key differs from M1501
+53	n	Q499	n	Same service restarts remained at 63 seconds
+54	y	-	-	O1589 receipts omit distinguishing region
+55	y	Q432	y	T2120 launch uniquely identifies job scheduler
+56	n	Q268	y	Full P578 journal confirms B578 interval
+57	y	mail-rule	u	F788 creator entry incomplete despite S788 request
+58	y	Q492	y	Same directory replicas rose from 29 to 78s
+59	u	Q508	y	Same outbound messages rose from 120 to 147ms
+60	u	order	y	PID 1462 latest start precedes earliest handoff
+61	y	Q159	y	F1094 carries envelope, deferral and retry marker
+62	y	Q3	n	Continuous packet records exclude N4480 traffic
+63	y	Q356	y	Independent manifest and digest bind X538 to F1578
+64	y	Q348	y	Dispatch and boot bind X598 to PID 1798
+65	y	-	-	Storage pools reuse unqualified catalog references
+66	y	-	-	T1238 reused without installation identifiers
+67	y	Q7	y	D63 journal and snapshot confirm F1292 locally
+68	n	order	n	T1098 admission precedes issuance despite clock uncertainty
+69	y	Q245	n	F168 history extends beyond 09:16 to 09:19
+70	u	Q507	u	Second O231 startup sample lacks time unit
+71	u	Q256	n	O933 audit extends past cutoff to 09:31
+72	y	Q508	y	Same queued messages rose from 118 to 179s
+73	n	Q245	n	F330 history extends beyond 09:44 to 09:47
+74	y	Q7	n	Inventory and uninterrupted elm4067 journal exclude F4067
+75	u	-	-	B856 and M856 reused across mail domains
+76	y	Q2	y	Scheduler confirms PID 4053 on boot B4053
+77	y	Q258	u	Missing worker partition obscures R942 completion
+78	y	Q7	u	D18 journal stopped before F2007 allocation
+79	n	Q507	n	Commit latency unchanged at 184 milliseconds
+80	y	Q508	y	Fixed routed messages rose from 108 to 146s
+81	y	Q440	u	O1973 runtime shared by both proposed sources
+82	u	-	-	Regional Sales alias cannot identify B45
+83	y	-	-	F1776 and D12 reused across catalog partitions
+84	y	Q3	y	P438 socket and interface confirm bidirectional C438
+85	y	Q6	y	T2316 dispatch matches completed Archive request R4417
+86	u	-	-	Two deployments independently number App707 requests
+87	n	Q253	y	Complete A694 ledger confirms U694 and excludes U702
+88	u	Q489	y	Fixed connections rose from 82 to 142ms
+89	y	Q262	u	Unidentified C350 client may duplicate edge350
+90	u	Q506	y	Same administrative sessions rose from 125 to 136ms
+91	u	Q492	n	Same grants maintained 165 seconds approval latency
+92	y	Q429	y	Unique instance identifies resumed session over notifier
+93	n	Q268	y	P843 journal confirms B843 and excludes adjacent event
+94	u	Q473	u	Baseline covers only half the recipient cohort
+95	n	Q452	y	Fixed ledger queries rose from 133 to 181ms
+96	u	Q304	n	Directory fetched A624 decision from broker instead
+97	y	-	-	B488 and M488 reused across mail domains
+98	u	-	-	Cloned systems reuse F453 without namespace
+99	u	Q512	u	Baseline covers only half the outbound cohort
+100	y	-	-	Map63 deployments independently assign local request numbers

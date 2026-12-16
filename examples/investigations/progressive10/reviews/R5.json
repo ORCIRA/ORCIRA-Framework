@@ -1,0 +1,18 @@
+{
+  "before": [
+    {"a":"y","via":[2],"grade":"direct","note":"The certified Q-771 lookup receipt identified V8 as selected."},
+    {"a":"n","via":[1,2,3],"grade":"direct","note":"At selection V8 denied reads to everyone, including P14, without exception."},
+    {"a":"y","via":[1,5,6],"grade":"direct","note":"M39 showed P14 active in G9 at selection, satisfying K12's basin-4 grant."},
+    {"a":"u","via":[1,7],"grade":"direct","note":"The split counter failed. E62/971's total permits both an empty body and partial content."},
+    {"a":"n","via":[1,8],"grade":"direct","note":"The sole response totaled 3,072 bytes including overhead. The uncompressed range required 4,096 bytes."}
+  ],
+  "after": [
+    {"a":"n","via":[1,9],"grade":"direct","note":"U withdrew the receipt's revision field. The sole allocation L55/882 selected V7 and held it through release."},
+    {"a":"y","via":[1,5,6,9,10],"grade":"direct","note":"The selected V7 inherited basin-4's K12 grant to P14 through active G9 membership in M39."},
+    {"a":"y","via":[1,5,6],"grade":"direct","note":"P14's active G9 membership at selection established the parent grant independently of revision selection."},
+    {"a":"u","via":[1,7],"grade":"direct","note":"The selection correction leaves the failed body counter unresolved. Both zero and positive content fit E62/971."},
+    {"a":"n","via":[1,8],"grade":"direct","note":"The sole response's 3,072-byte total still excludes the complete 4,096-byte uncompressed range."}
+  ],
+  "invalidSteps": [],
+  "issues": []
+}

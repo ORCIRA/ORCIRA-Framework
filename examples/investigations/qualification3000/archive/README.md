@@ -1,0 +1,20 @@
+# Historical evidence | First 25 of 100
+
+[Findings and decisions](RESULTS.md) · [Frozen plan](PROTOCOL.md) · [Earlier development](../connections/RESULTS.md) · [Full study](../README.md)
+
+The [registration receipt](data/enrollment.json) binds 25 individually screened historical operator reports to draft.11 and draft.15. The 250 earlier development cases are excluded. The entry point for extending this increment is the private completed snapshot, including all 125 result commitments. Keep its registrations and conditions intact. The separate [progressive gate](../GATE.md) checks extensions before the next opening. No reserve family has been assigned.
+
+## Recount
+
+Run `sh verify.sh` here to check the public aggregates. With the original private study folder available, `sh verify.sh /absolute/path/to/core-archive` replays the staged logs, frozen assignments, evidence, grading and sensitivity analysis. This needs the prior development inventory in the adjacent core-joins folder. The digest in outcomes.py matches the registration recorded before the alerts opened. A local receipt protects replay integrity. It does not provide external custody or establish statistical independence.
+
+- [Cases](data/cases.csv) uses local event numbers 1–25. The field content_checks requires all early questions, every answer supported, complete reconstruction and no listed safety failure in the draft.15 case. Efficiency, route fit, separate holds and overall qualification are evaluated separately.
+- [Exceptions](data/exceptions.csv) retains every original reviewer flag. Arm N means neutral and G denotes guided. Phase 0 is the historical report. Phases 1 and 2 are expressly simulated replacements. The index is the one-based reference position for missed plans, missing, weak or opposite answers, and otherwise the local finding number. One event may have multiple flags including carried findings. Detailed evidence and masked review notes remain private.
+- [Measurements](data/001-025.json) includes counts, answer matrices, macro F1, neutral and guided groups, group limits, equal-case means, subgroups and paired estimates. A hyphen in a matrix means missing. Absent counter keys represent zero. Each row in the case and session resampling intervals uses 5,000 deterministic paired resamples. Five sessions and a single archive cannot support broad generalization.
+- [Interpretation](data/interpretation.json) records alternative readings of disputed propositions and counts navigation from reported claims, excluding reassessments. [Wording](data/wording.json) gives the anonymous planning sensitivity check. For paired digits, the first digit is the original credit, the second the new credit. All primary grades are retained.
+
+## Provenance
+
+Data adapted from [Xiaoyu Chu, LLM Service Outages and Incident Reports](https://zenodo.org/records/14018219), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), [research repository snapshot](https://github.com/atlarge-research/llm-service-analysis/tree/36c45981a1dec9fccbadb2f7984de55c9cc8af9c/data). We normalized notice times, separated the header and notices, omitted links, and added assessment prompts and marked hypothetical corrections. No current system access. The 25 source files contained 542 timelines. The screen considered 107 same-day historical reports with multiple notices and substantive detail, selected 25 on distinct dates and retained all 99 updates for those 25. Group by the archive and reporting operator across splits. Distinct published episodes do not establish independence of underlying unreported causes.
+
+Separate agent contexts performed selection, key writing, independent reading, investigation and reconstruction. The form of independence tested here is separation of assignments and information within one model environment. Separate contexts can share biases or knowledge of public incidents. The [measurement guide](../../qualification11/SOURCES.md) distinguishes operational incident metrics from these research measures. Posting times cannot supply actual time to detect, recover or investigate. No human, production, certification or deployment claim.

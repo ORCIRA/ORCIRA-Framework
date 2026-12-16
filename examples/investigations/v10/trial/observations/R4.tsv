@@ -1,0 +1,118 @@
+1	y	actor-test	u	Delegation allowed and layout recording missing
+2	n	-	-	R7 readings belong to another tenant
+3	u	-	-	Test pool excludes H47 and shared traffic
+4	u	coverage	u	R8 lacks configuration history and retrieval audit
+5	u	relation	y	Independent logs match worker A7 batch 92
+6	u	threshold	u	Two confirmations verified with mobile gap
+7	u	Q13	y	W2 independently logs R71 handler completion
+8	n	Q14	y	V9 confirms HD28 on N7 disk
+9	n	payload	y	T68 received 1719 payload bytes
+10	u	approval	n	A86 covers thumbnail access only
+11	n	relation	u	D17 lacks report revision
+12	u	inventory	u	D6 sample predates snapshot
+13	y	Q253	n	Excluded U3 rename falls within D69 window
+14	u	Q8	n	Complete S4 search found only theme edit
+15	y	use	n	P91 attempt returned no file bytes
+16	n	received	y	D17 verifies empty E5 revision 1 deposit
+17	n	-	-	Scheduled workbook W82 has different digest
+18	y	received	u	Two revisions share length and digest unavailable
+19	u	payload	n	Closed T73 reports only framing bytes
+20	y	effective	y	J22 grants A3 metadata access at 09:35
+21	u	coverage	u	W75 storage versus presentation masking unresolved
+22	u	relation	u	R80 copied dispatch mark and original missing
+23	u	-	-	Certificate covers separate decommissioned instance
+24	y	display	u	D4 preloaded with subsequent frames missing
+25	n	received	n	D72 refused T9 before deposit
+26	u	-	-	L55x belongs to different publisher and tenant
+27	u	-	-	Worksheet identifies distinct disk in another tenant
+28	n	Q492	y	Comparable U18 synchronizations increased from four to six
+29	y	service-effect	y	East mean load increased across matched views
+30	y	-	-	Tenant and operation identifiers differ
+31	y	service-effect	n	Four late West deliveries per 500 throughout
+32	y	received	u	TR71 count lacks digest and final receipt
+33	u	coverage	u	D21 retrieval and archival checks untested
+34	u	received	n	M82 rejected T62 before deposit
+35	u	-	-	Z88 never appeared in local inventories
+36	n	-	-	Certified key identifies another customer and service
+37	y	Q279	n	Excluded R91 falls inside D78 window
+38	y	part-trace	u	Matching digests lack per-part extraction records
+39	u	Q304	n	H90 exclusively connects A50 to S63
+40	y	use	y	FJ1 confirms P63 fully read HF62
+41	n	effective	u	Historical W2 compliance and dataset restrictions missing
+42	u	-	-	Test worker outside serving cluster
+43	u	Q9	y	V1 observed H26 instance P63 executing
+44	y	service-effect	n	298 of 300 North views succeeded twice
+45	y	grant-used	u	G65 eligible but selection field unreadable
+46	y	service-effect	u	Later Render14 completion times missing
+47	y	relation	u	F29 lacks distinguishing Cedar run number
+48	y	artifact-risk	u	Filename alert lacks verified HD44 run
+49	y	threshold	u	Two annotated sheets verified with client gap
+50	y	inventory	y	B92 delivery and B93 rejection cover EX2
+51	u	submitted	n	Complete I75 journal excludes acceptance
+52	n	inventory	n	G5 duplicates B5 and omits B8
+53	n	relation	n	Verified K92 belongs to another parcel
+54	n	Q581	u	Logical length cannot establish later allocation
+55	n	mail-rule	n	F31 created solely under S76
+56	u	reconciled	y	D55 confirms acceptance after preliminary summary closed
+57	n	-	-	Queue readings from isolated development cluster
+58	n	-	-	R14 belongs exclusively to U43 sign-in A44
+59	u	-	-	Test resources belong to different Harbor tenant
+60	u	coverage	y	Lake8 verifies continuous capture retention and retrieval
+61	u	Q245	y	C2 inside and C3 earlier with C7 undated
+62	u	received	n	D62 discarded truncated T54 archive
+63	u	distinct	u	Only J31 confirmed before unreadable segment
+64	n	Q283	u	Missing clock offset leaves F13 exclusion unresolved
+65	n	Q9	u	S9 candidate lacks instance identifier
+66	n	-	-	H7 belongs exclusively to another organization
+67	u	relation	u	C9 lacks V7 commit position
+68	u	comparison	u	Baseline original query count missing
+69	y	display	n	P7 hidden in every V62 frame
+70	u	lineage	u	C16 lacks source channel or inspection reference
+71	u	payload	y	M21 received 621 payload octets for T26
+72	y	threshold	n	Only three distinct pages despite duplicate signoff
+73	u	Q581	y	Peak allocation fell from 640 to 576 KiB
+74	y	Q261	y	P41 started during B2 and P42 during B3
+75	y	-	-	Prior week and different endpoint pair
+76	u	delivery	u	P2 intake summary combines all versions
+77	n	approval	y	Elm E12 covers U52 simulation change at 09:20
+78	n	member	y	A32 confirms S2 synchronization despite roster timeout
+79	y	-	-	N89 identifies OP77 in separate tenant
+80	n	behavior	n	Desk31 confirms only scratch cleanup by C17
+81	y	Q283	n	H45 confirms excluded E6 belonged to Blue
+82	n	relation	u	O9 copied digest instead of verifying it
+83	y	controller	n	S82 under scheduled process control alone
+84	y	Q268	y	Verified P95 time 10:23 supports exclusion
+85	n	-	-	Segregated laboratory excludes Box3 and J6
+86	u	threshold	y	Mira annotated three distinct revision 6 sections
+87	n	coverage	n	C54 excluded H54 completions during ten minutes
+88	u	-	-	Certificate covers unrelated provider and tenant
+89	y	actor-test	n	Exclusive timer start rules out Rin
+90	u	relation	u	J8 lacks template package and build
+91	n	-	-	Training depot excludes Depot4 and B3
+92	u	grant-used	y	Portal decision confirms G29 authorized V15
+93	n	distinct	y	Complete register shows one ID plus replay
+94	y	-	-	Production sheet identifies separate Studio7 action
+95	y	order	y	Corrected C26 upper bound precedes R63
+96	y	Q245	u	Uncalibrated NB8 timestamp straddles window end
+97	u	Q268	u	P25 exclusion lacks clock offset
+98	u	coverage	n	Cedar5 omitted south lane events for thirty minutes
+99	u	use	n	Kernel trace confirms O13 read denied
+100	u	effective	n	Object restriction denied S8 access at 09:23
+101	u	relation	u	P17 omitted Maple version UUID
+102	n	-	-	South panel excludes North and Meter7
+103	u	Q506	u	Meter restart lost later packet denominator
+104	u	coverage	u	Mailbox move lacks capture or retrieval evidence
+105	n	relation	n	K83 policy revisions 16 and 17 differ
+106	y	Q3	u	G11 segment unreadable at planned transfer time
+107	n	-	-	Retired namesake has disjoint object identifiers
+108	n	coverage	u	Worker enrollment history missing
+109	y	-	-	BX4 alias identifies another organization
+110	n	Q268	n	Corrected P8 time contradicts early exclusion
+111	y	-	-	Isolated partner fleet excludes H65
+112	y	effective	u	Historical inherited policy and device evaluation missing
+113	y	relation	n	P53 sole parent and P52 sibling
+114	n	coverage	y	JR8 reconciles every BX6 sequence and ID lookup
+115	y	display	u	Render buffer lacks W8 presentation frames
+116	n	-	-	Manifest covers another tenant and object
+117	y	-	-	Training tenant and message digest differ
+118	n	Q305	n	Receipts reverse proposed T22 direction

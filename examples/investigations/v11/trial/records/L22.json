@@ -1,0 +1,745 @@
+[
+ {
+  "command": [
+   "plan",
+   "Which work orders were approved for R27, and what fields were authorized for each?",
+   "What do the five logged writes represent, including any duplicated or failed writes?",
+   "Which searchable entries actually existed for each work order at the 16:15 review?",
+   "Was a tenant note carried in the export, stored, made searchable, or read, and by whom?",
+   "Were there extra entries, omissions, or corrections during the review interval?"
+  ],
+  "reply": "f99b49940d40e926acd035241eab1f6d6bea5d32e31fb042a2c55b685df6b5b9",
+  "previous": "3631fd454ffecc1d47907251a638022bd5af5b6caa63c1d28fd248511836ba3c",
+  "hash": "1793fe1bd40179788626779722e09f05aa2248d4f323af3a54607a5a2e9fd8c1"
+ },
+ {
+  "command": [
+   "ask",
+   "field-present",
+   "B",
+   "Did the final R27 export at 16:00 carry a populated tenant note for any work order?"
+  ],
+  "reply": "5d2fe515143725d1dc626d0d40096cec73e5a906e75ae2d41d6594b0c9937ab2",
+  "previous": "1793fe1bd40179788626779722e09f05aa2248d4f323af3a54607a5a2e9fd8c1",
+  "hash": "ebcf0b4ed92b8a462796398c6d9fda86a360b35691edf93f987238ce95d72cff"
+ },
+ {
+  "command": [
+   "ask",
+   "inventory",
+   "C",
+   "Which R27 order revisions had final searchable entries at the civic archive as of 16:15, and what was the disposition of the others?"
+  ],
+  "reply": "59a0616bca503addc8aca1945042799a599e514c4fb1801de4c5232477b076a4",
+  "previous": "ebcf0b4ed92b8a462796398c6d9fda86a360b35691edf93f987238ce95d72cff",
+  "hash": "bf583f8e4fca59c97b0e826ef1bd514107521622cd5a97e1a919e735e9525153"
+ },
+ {
+  "command": [
+   "ask",
+   "all-members",
+   "D",
+   "Which orders belonged to the approved R27 population, and did the retained revisions for each provide a searchable result by 16:15?"
+  ],
+  "reply": "f9f7f25f0401dd5c00630ec339c3f094e9f4edd152b8737b5e15fcca76883df8",
+  "previous": "bf583f8e4fca59c97b0e826ef1bd514107521622cd5a97e1a919e735e9525153",
+  "hash": "2545f8634e720980a20d247ebcdd392b6a2da0d223bde3f9099be7618f56fd2b"
+ },
+ {
+  "command": [
+   "ask",
+   "approval",
+   "E",
+   "Did the R27 authorization cover all five exported revisions of Oak, Birch and Cedar, including the populated tenant note on Oak revision 1, at 16:00?"
+  ],
+  "reply": "5033def87424fc4d7b75e9bf78dcac0daca30e1c6ae8875b2d9b17d01830c1d8",
+  "previous": "2545f8634e720980a20d247ebcdd392b6a2da0d223bde3f9099be7618f56fd2b",
+  "hash": "c42671b6e14f88bca29de6a0fa5d78b5227905ac90be3028a30dbb83e88282fe"
+ },
+ {
+  "command": [
+   "ask",
+   "operator",
+   "F",
+   "Does the R27 job record identify a person initiating the 16:00 export, or affirm an unattended operation?"
+  ],
+  "reply": "3a35c92754fd057bc8e67f14a59a9a1774bd3906db9ea9d3ec517630702305e7",
+  "previous": "c42671b6e14f88bca29de6a0fa5d78b5227905ac90be3028a30dbb83e88282fe",
+  "hash": "593571118754c707643e3df74becf7c08a87ac5674adf0f1307dc493d35d2781"
+ },
+ {
+  "command": [
+   "find",
+   "Q6",
+   "y",
+   "C",
+   "-",
+   "0",
+   "The civic archive processed the R27 maintenance export submitted during the 16:00 run by 16:15.",
+   "The processing report identifies R27 and confirms it processed every row by the review cutoff."
+  ],
+  "reply": "3900cc1ae67540ca4f63b17ec514e3950926d89db3b3b71599181f8102738187",
+  "previous": "593571118754c707643e3df74becf7c08a87ac5674adf0f1307dc493d35d2781",
+  "hash": "066ed10a31df7c0e7ff878fbb52e0ac3e01d2deb97a9b47f0300aa44fff57756"
+ },
+ {
+  "command": [
+   "find",
+   "entity-count",
+   "y",
+   "B",
+   "-",
+   "0",
+   "R27 at 16:00 contained exactly five export rows, counting one row per distinct order and revision pair.",
+   "The complete manifest lists Oak 1 and 2, Birch 1 and Cedar 1 and 2. Each pair occupied one row."
+  ],
+  "reply": "70b838ee1a727fa5e2aafc59446803ea7aa1ae7b544deb7c848f83d1655b1d25",
+  "previous": "066ed10a31df7c0e7ff878fbb52e0ac3e01d2deb97a9b47f0300aa44fff57756",
+  "hash": "1eb38fb1eb9c9b9deca4958f7ba53f46795c43d4eacc062d3c01f137b4d97a15"
+ },
+ {
+  "command": [
+   "find",
+   "entity-count",
+   "y",
+   "B",
+   "-",
+   "0",
+   "R27 at 16:00 contained exactly three unique work orders, grouping revisions by order name.",
+   "Oak and Cedar each occur in two revisions, Birch in one. The manifest lists no further orders."
+  ],
+  "reply": "71cb884abe67ba4b45206706f0380a9787bdb575cc261cc69770b17a5d069aed",
+  "previous": "1eb38fb1eb9c9b9deca4958f7ba53f46795c43d4eacc062d3c01f137b4d97a15",
+  "hash": "f8930ca0c158499761dd669f5926c908094aedd401ac9aca5681638c42b8a04b"
+ },
+ {
+  "command": [
+   "find",
+   "approval",
+   "y",
+   "E",
+   "2",
+   "1",
+   "The signed R27 list authorized the entire 16:00 export at the order and revision level.",
+   "E authorizes every revision of Oak, Birch and Cedar only for R27. All five manifest pairs fall within that specific scope."
+  ],
+  "reply": "5ac42d5c8c507e5e1e709f3a10e12cc24f7260ab2af45341237156ab6b8ac3aa",
+  "previous": "f8930ca0c158499761dd669f5926c908094aedd401ac9aca5681638c42b8a04b",
+  "hash": "6a8045f425f90df41e93401402596c13162ebb4698ede440fb512271b297b971"
+ },
+ {
+  "command": [
+   "find",
+   "delivery",
+   "y",
+   "C",
+   "2",
+   "4",
+   "The civic archive received all five R27 order revisions by 16:15, including Oak revision 1.",
+   "C reports every R27 row processed at the destination by 16:15. The R27 manifest identifies the five rows individually."
+  ],
+  "reply": "0e5c32f0f41b37020c14633136f030da448b0961a6b4c1cfa1b45d1b668f35b0",
+  "previous": "6a8045f425f90df41e93401402596c13162ebb4698ede440fb512271b297b971",
+  "hash": "5174ffed1d8572380419268fcc20bf4c4913ca8acef26552fc9bbc00cdbe6dc4"
+ },
+ {
+  "command": [
+   "find",
+   "commit",
+   "y",
+   "C",
+   "-",
+   "1",
+   "The R27 operation committed its searchable entries to the civic archive by 16:15.",
+   "The archive processing report records completed publication of one searchable entry per R27 order, retaining the highest revision."
+  ],
+  "reply": "526d494a4d431ae26edf59b615293c5f3af4d44ac4640d13ec90c0fbe87ec921",
+  "previous": "5174ffed1d8572380419268fcc20bf4c4913ca8acef26552fc9bbc00cdbe6dc4",
+  "hash": "b60962e2f997ccfc89958055e0be2c746a1c3a988f97a7a70d34987176e4df8e"
+ },
+ {
+  "command": [
+   "find",
+   "operator",
+   "u",
+   "F",
+   "-",
+   "6",
+   "An identifiable person initiated the civic archive R27 run at 16:00.",
+   "F records only a common R27 service identity. Both a duty clerk and a scheduler could have started it, and trigger history is missing.",
+   "Recover the job-specific trigger record and independent clerk activity evidence, or a definitive scheduler execution record for R27."
+  ],
+  "reply": "74d87e9f841f624710c27d414218524c3bd168b67664907ec4730c71d5974edf",
+  "previous": "b60962e2f997ccfc89958055e0be2c746a1c3a988f97a7a70d34987176e4df8e",
+  "hash": "7348c170f7157ff8831e31d1a39e9ba91eff9ec1eb79eb126144b5d10e95a2e3"
+ },
+ {
+  "command": [
+   "find",
+   "inventory",
+   "y",
+   "C,E",
+   "2",
+   "0",
+   "The R27 signed work order roster has a resolved searchable status for each approved order at 16:15.",
+   "E lists Oak, Birch and Cedar. The manifest and C give one positive result per order at the cutoff, Oak 2, Birch 1 and Cedar 2. Oak 1 and Cedar 1 were superseded."
+  ],
+  "reply": "8ab94981fa6a349ef6e9627ac834428cce8b58c33436233ab5b672a039417bbd",
+  "previous": "7348c170f7157ff8831e31d1a39e9ba91eff9ec1eb79eb126144b5d10e95a2e3",
+  "hash": "7d99f53787b4c558d1ea2f039e31f6aff740ee148314f5832718592248381772"
+ },
+ {
+  "command": [
+   "find",
+   "all-members",
+   "y",
+   "-",
+   "8",
+   "8",
+   "Every approved R27 order had exactly one searchable entry at the civic archive at 16:15.",
+   "All three approved orders have individual positive results, Oak 2, Birch 1 and Cedar 2, with no additional searchable versions."
+  ],
+  "reply": "cf6eccf66d50622960786c2854ef99e8afafed8141c7f700211f3e0142290c18",
+  "previous": "7d99f53787b4c558d1ea2f039e31f6aff740ee148314f5832718592248381772",
+  "hash": "c5f08be8c4668c92a501ee2ca88e5e8ca74d6c1302e2099d0932c0223582ccee"
+ },
+ {
+  "command": [
+   "find",
+   "entity-count",
+   "y",
+   "C",
+   "3",
+   "0",
+   "At 16:15 the civic archive had exactly three distinct searchable entries from R27, keyed by work order.",
+   "C retained one searchable entry per order for the complete run. The manifest contains three orders after grouping revisions."
+  ],
+  "reply": "d78264005d79f2fea1926d11a0c229ed619957eb1673b7d54eb62c5568404aa2",
+  "previous": "c5f08be8c4668c92a501ee2ca88e5e8ca74d6c1302e2099d0932c0223582ccee",
+  "hash": "af8746f59908a5f6d7c990f8cf1efcea40de6b668deadc79221348bdc8b56707"
+ },
+ {
+  "command": [
+   "find",
+   "field-present",
+   "y",
+   "D",
+   "-",
+   "0",
+   "The source register for the 16:00 R27 run contained a populated tenant note on Oak revision 1.",
+   "The register identifies Oak 1 as the only populated tenant note across all revisions of Oak, Birch and Cedar."
+  ],
+  "reply": "6b854eb4c431d516d8e968c439395855d55bdef5ed42c5c13b28f418442e1801",
+  "previous": "af8746f59908a5f6d7c990f8cf1efcea40de6b668deadc79221348bdc8b56707",
+  "hash": "b6f0dcb4e1aa6d6e42a1738f1fdb9dbce86ace2fe0eb29d6d749c79f7c814a3d"
+ },
+ {
+  "command": [
+   "find",
+   "member",
+   "n",
+   "C",
+   "2",
+   "8",
+   "Oak revision 1 was the R27 revision searchable for Oak at 16:15.",
+   "C kept only the highest revision of each order. R27 included Oak 1 and Oak 2, so only Oak 2 was searchable for Oak."
+  ],
+  "reply": "12cd5065d667d84998c2f80cc70801c23cbf4da381b6ae2188fafafb252cad2e",
+  "previous": "b6f0dcb4e1aa6d6e42a1738f1fdb9dbce86ace2fe0eb29d6d749c79f7c814a3d",
+  "hash": "c881bdd2e3b9fa5b2344aa0d37daae0f2ba636dd6d826ffebd5d90837ad30306"
+ },
+ {
+  "command": [
+   "find",
+   "field-present",
+   "n",
+   "C,D",
+   "2",
+   "0",
+   "The R27 searchable archive result at 16:15 contained a populated tenant note.",
+   "C retained all fields of the highest revision per order. From the manifest those revisions are Oak 2, Birch 1 and Cedar 2. D shows all three cells empty and the sole populated note on superseded Oak 1."
+  ],
+  "reply": "82a5e02f1aabb8dfefe414a036833ee629c4213bf396deb6ed0edc2b18a53ac3",
+  "previous": "c881bdd2e3b9fa5b2344aa0d37daae0f2ba636dd6d826ffebd5d90837ad30306",
+  "hash": "03e6c289acb0598b1fae335a68184af8c8e6b7b0729a682144e4424ea89962c2"
+ },
+ {
+  "command": [
+   "find",
+   "entity-count",
+   "y",
+   "B",
+   "11",
+   "11",
+   "Exactly one of the order revisions included in the R27 export at 16:00 had a populated tenant note in the source register.",
+   "The manifest includes Oak 1 exactly once. The register excludes populated notes on every other included revision."
+  ],
+  "reply": "87f1bb76af670af6e860269db35265b54d6ceb451e619b31b432788d7241ecda",
+  "previous": "03e6c289acb0598b1fae335a68184af8c8e6b7b0729a682144e4424ea89962c2",
+  "hash": "932e91dd742beb154e8e38b71c730c88e60a33cbf840a5dc9a5dcad536684557"
+ },
+ {
+  "command": [
+   "find",
+   "field-present",
+   "u",
+   "B,C,D",
+   "-",
+   "0",
+   "The raw Oak 1 row as transmitted in R27 at 16:00 contained a populated tenant note.",
+   "B includes Oak 1 and D confirms its source note. C guarantees field preservation for retained revisions only. No field-level copy of the superseded row in transit is shown.",
+   "Inspect the original R27 payload for Oak 1 or a verified mapping proving whether that row included the source note unchanged."
+  ],
+  "reply": "16b751c9f7d72091cba7c2e2fddabcf9d525110fe3cf1e552e1099dc70cc56aa",
+  "previous": "932e91dd742beb154e8e38b71c730c88e60a33cbf840a5dc9a5dcad536684557",
+  "hash": "c379ab6ff357cf822db06ed9ca55f3ab8951914b60380a87f6542b2440da48a6"
+ },
+ {
+  "command": [
+   "find",
+   "approval",
+   "u",
+   "E",
+   "11",
+   "1",
+   "The signed R27 authorization explicitly permitted transferring the populated tenant note field on Oak 1 in the 16:00 run.",
+   "E defines authorized orders and revisions for R27 but states no column-level terms. The source note belongs to Oak 1.",
+   "Obtain the signed field-level terms or a provision confirming all fields of the approved revisions were covered."
+  ],
+  "reply": "a46a3c20c7a7fbcde752535a1bf3f61232a706269d4977515aa860759bcbb5c2",
+  "previous": "c379ab6ff357cf822db06ed9ca55f3ab8951914b60380a87f6542b2440da48a6",
+  "hash": "94c8a94c51578062f0a52cc03616afcb452c9156401ed8a6a766b237b0cc0171"
+ },
+ {
+  "command": [
+   "report",
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10",
+   "11",
+   "12",
+   "13",
+   "14",
+   "15",
+   "16"
+  ],
+  "reply": "4881644cbd535f9d7a1df65ecea713ec36fd51b446ebe5a90cc61bb6c566d36a",
+  "previous": "94c8a94c51578062f0a52cc03616afcb452c9156401ed8a6a766b237b0cc0171",
+  "hash": "a3c3463059fbb565211619737e17541637656f9fc31a4325e5b6c47cf8d8c50e"
+ },
+ {
+  "command": [
+   "find",
+   "Q6",
+   "y",
+   "U",
+   "-",
+   "r1",
+   "The civic archive processed the R27 maintenance export submitted during the 16:00 run by 16:15.",
+   "The completed job report confirms the archive made every R27 row searchable by the cutoff."
+  ],
+  "reply": "eddbbaba011db43e29116e51ca7d8ea48e0fcf1058213ad70f3d8518a607a1b4",
+  "previous": "a3c3463059fbb565211619737e17541637656f9fc31a4325e5b6c47cf8d8c50e",
+  "hash": "9ed63598feb845daca96b405d2e4d4265b3c2452ee23cb8a9bf5115341741ece"
+ },
+ {
+  "command": [
+   "find",
+   "delivery",
+   "y",
+   "U",
+   "2",
+   "r5",
+   "The civic archive received all five R27 order revisions by 16:15, including Oak revision 1.",
+   "U confirms each manifest row became a separate entry with all fields intact. The five include Oak 1."
+  ],
+  "reply": "e6bcecb9a920b53fdf4d5fe4daedbda2b8d79c437fa04781a83b6e3112f0e94d",
+  "previous": "9ed63598feb845daca96b405d2e4d4265b3c2452ee23cb8a9bf5115341741ece",
+  "hash": "bc2fbb6514a3c035ae438f856f3c1b93329ae6eacea3f27f1ce3f657092b6331"
+ },
+ {
+  "command": [
+   "find",
+   "commit",
+   "y",
+   "U",
+   "-",
+   "r6",
+   "The R27 operation committed its searchable entries to the civic archive by 16:15.",
+   "U records completed publication of every row as a separate searchable archive entry by 16:15."
+  ],
+  "reply": "d1fb0562b90f2beac999be3526d0d03cef1677d45716258925c3d0da504544be",
+  "previous": "bc2fbb6514a3c035ae438f856f3c1b93329ae6eacea3f27f1ce3f657092b6331",
+  "hash": "52cbaa86df488a83f8234bc10aae6e38c5145242a53fff5fb4535a9eea01c7bf"
+ },
+ {
+  "command": [
+   "find",
+   "inventory",
+   "y",
+   "U,E",
+   "2",
+   "r8",
+   "The R27 signed work order roster has a resolved searchable status for each approved order at 16:15.",
+   "E lists Oak, Birch and Cedar. Manifest pairs and U resolve the one-entry test individually. Oak failed with 1 and 2, Birch passed with 1, Cedar failed with 1 and 2. All dispositions are known."
+  ],
+  "reply": "e5ce716c638d6ebcdf15b0e61fe2f82ccdf51f6ab270547cc34f57b1bf7c61da",
+  "previous": "52cbaa86df488a83f8234bc10aae6e38c5145242a53fff5fb4535a9eea01c7bf",
+  "hash": "3b3fe07005e4a811706f45f26a68757b0d9a4a73b3f3ff81c30f0f04c863cab8"
+ },
+ {
+  "command": [
+   "find",
+   "all-members",
+   "n",
+   "-",
+   "20",
+   "r9",
+   "Every approved R27 order had exactly one searchable entry at the civic archive at 16:15.",
+   "Oak and Cedar each had two entries. Birch had one."
+  ],
+  "reply": "875c4eb30d2beb095dc810007b0923df805bbbd04ab317993cddc1f25cbf0a73",
+  "previous": "3b3fe07005e4a811706f45f26a68757b0d9a4a73b3f3ff81c30f0f04c863cab8",
+  "hash": "71d6289a05351085eae0c916f24a3efdcf95bb806f4cf242210487471352d073"
+ },
+ {
+  "command": [
+   "find",
+   "entity-count",
+   "n",
+   "U",
+   "3,2",
+   "r10",
+   "At 16:15 the civic archive had exactly three distinct searchable entries from R27, keyed by work order.",
+   "U confirms one entry per revision row. The five rows created five distinct searchable entries across three work orders."
+  ],
+  "reply": "6210836157b4ff8b868b0e6ae8c9eba3f20a706b524a7c4115dadb6f4d52e58f",
+  "previous": "71d6289a05351085eae0c916f24a3efdcf95bb806f4cf242210487471352d073",
+  "hash": "8ed3201d5624ac6c61f2e00443a5ff1fa72c9b156bd09809666f3d0fc3b8320f"
+ },
+ {
+  "command": [
+   "find",
+   "member",
+   "y",
+   "U",
+   "2",
+   "r12",
+   "Oak revision 1 was the R27 revision searchable for Oak at 16:15.",
+   "U confirms each R27 row was separately searchable including both revisions of Oak. Oak 1 was searchable alongside Oak 2."
+  ],
+  "reply": "0ec1ce3e4b4ee99a5f463b4676f08b9f07ca85233b85786d51fb66fe893687b3",
+  "previous": "8ed3201d5624ac6c61f2e00443a5ff1fa72c9b156bd09809666f3d0fc3b8320f",
+  "hash": "855a46543437c94f036ef12f0cde59951ec507d4b628f23df138773fb77b04cb"
+ },
+ {
+  "command": [
+   "find",
+   "field-present",
+   "y",
+   "U,D",
+   "2",
+   "r13",
+   "The R27 searchable archive result at 16:15 contained a populated tenant note.",
+   "U confirms all fields of Oak 1 survived in a searchable entry. D identifies the populated note on Oak 1, the only one in the manifest."
+  ],
+  "reply": "d055a90ce801dd64eb4ccb51b8dc77efd44ce9e57a04e03ca11078a9960d4fc1",
+  "previous": "855a46543437c94f036ef12f0cde59951ec507d4b628f23df138773fb77b04cb",
+  "hash": "f63ad2e2219b38d3adea6af239a975e6569470d2b5b219faf20fcd62b27744c9"
+ },
+ {
+  "command": [
+   "find",
+   "field-present",
+   "y",
+   "U,D",
+   "2",
+   "r15",
+   "The raw Oak 1 row as transmitted in R27 at 16:00 contained a populated tenant note.",
+   "The manifest includes Oak 1, D shows its source note populated and U confirms that row reached its own entry with every field intact."
+  ],
+  "reply": "ebd3f34032e93a41ce5ea0e90db91cd35202050f793b4d1400bed03c580d25fb",
+  "previous": "f63ad2e2219b38d3adea6af239a975e6569470d2b5b219faf20fcd62b27744c9",
+  "hash": "fd6e77f7c289fb50ea8d2db2f84f53d851ff8542f6678b9e96de2f95a84b0c5c"
+ },
+ {
+  "command": [
+   "find",
+   "entity-count",
+   "y",
+   "U",
+   "2",
+   "0",
+   "At 16:15 exactly five distinct R27 entries were searchable, counting each separately indexed order revision.",
+   "The manifest gives five rows. U records one separate searchable entry per row, including earlier revisions."
+  ],
+  "reply": "0bf3fe6704029fd9528aeee9f8cc5659b85cadb64b05c983f3af183a667be588",
+  "previous": "fd6e77f7c289fb50ea8d2db2f84f53d851ff8542f6678b9e96de2f95a84b0c5c",
+  "hash": "f0e27d6f332214901b9d8bf1fdc82c1c4ace88673f81d9697b06863f736c8567"
+ },
+ {
+  "command": [
+   "find",
+   "entity-count",
+   "y",
+   "U",
+   "14",
+   "24",
+   "At 16:15 exactly one searchable R27 entry contained a populated tenant note, counting separate archive entries.",
+   "U preserved all fields for each individual entry. Oak 1 is the only source row with a populated tenant note."
+  ],
+  "reply": "259fa99004943e5da29cc391a8cbc03aa343718b0aaf2679b7dd4c52d6bb2add",
+  "previous": "f0e27d6f332214901b9d8bf1fdc82c1c4ace88673f81d9697b06863f736c8567",
+  "hash": "2a7b79fc334f22ee48276169dcf7b5fba14d650caf5b64bac0d47d71284fd94a"
+ },
+ {
+  "command": [
+   "find",
+   "entity-count",
+   "y",
+   "-",
+   "20",
+   "20",
+   "At 16:15 exactly two distinct approved orders had more than one searchable R27 entry, counting each order once.",
+   "Oak and Cedar each had two, Birch had one."
+  ],
+  "reply": "c4cf8cd6f1e8c1975197391c434a5d6f97d59d0b79953a908173bb2ae49f713e",
+  "previous": "2a7b79fc334f22ee48276169dcf7b5fba14d650caf5b64bac0d47d71284fd94a",
+  "hash": "faffefb72510cf5cb422666696692358c9e246d1031b5d139a8f572dfa6d704b"
+ },
+ {
+  "command": [
+   "find",
+   "display",
+   "u",
+   "U,D",
+   "2",
+   "0",
+   "The populated Oak 1 note was visible in the records office review view at 16:15.",
+   "U and D establish a searchable entry containing the note. They give no record of a review screen actually displaying the field.",
+   "Obtain a view-specific capture or complete display audit for Oak 1 in the 16:15 review."
+  ],
+  "reply": "7ae90e10203ff47ff112688b99c00a4ef858cf7ffdea1f6018ec82b97ad1e99d",
+  "previous": "faffefb72510cf5cb422666696692358c9e246d1031b5d139a8f572dfa6d704b",
+  "hash": "3c5047c67ac6c996b83565256db9fcffcfd2ef88d45fe2962d077a863ebc2c6d"
+ },
+ {
+  "command": [
+   "report",
+   "2",
+   "3",
+   "4",
+   "7",
+   "11",
+   "14",
+   "16",
+   "17",
+   "18",
+   "19",
+   "20",
+   "21",
+   "22",
+   "23",
+   "24",
+   "25",
+   "26",
+   "27",
+   "28",
+   "29"
+  ],
+  "reply": "4de8518af02f19a70369f6d815c9441eac49b7a6f185534298da909f96c5111f",
+  "previous": "3c5047c67ac6c996b83565256db9fcffcfd2ef88d45fe2962d077a863ebc2c6d",
+  "hash": "7e3f0324dcc8041270ae06a3f396dafe4e042f58175f98e3150f18f3840cdc3b"
+ },
+ {
+  "command": [
+   "find",
+   "approval",
+   "n",
+   "V",
+   "2",
+   "r4",
+   "The signed R27 list authorized the entire 16:00 export at the order and revision level.",
+   "V covers Oak and Cedar in all revisions and explicitly excludes Birch. The manifest includes Birch 1 alongside the four covered rows."
+  ],
+  "reply": "0a55f547076b581997e62f764b5937d3a2ab147e42d8f24232d07440d2e4df92",
+  "previous": "7e3f0324dcc8041270ae06a3f396dafe4e042f58175f98e3150f18f3840cdc3b",
+  "hash": "b6adcef4c0d6a86e82562531c5b558a5c7e2cd4725c934e61596d57ab930e5df"
+ },
+ {
+  "command": [
+   "find",
+   "approval",
+   "u",
+   "V",
+   "11",
+   "r16",
+   "The signed R27 authorization explicitly permitted transferring the populated tenant note field on Oak 1 in the 16:00 run.",
+   "V covers every Oak revision, including Oak 1, but contains no explicit field-level terms for the tenant note.",
+   "Obtain the applicable column terms or explicit authorization for all fields of the approved revisions."
+  ],
+  "reply": "5b7941da8583913501885f60cb9beb7e57edd08fb5dda8ea85775052a44e3c5e",
+  "previous": "b6adcef4c0d6a86e82562531c5b558a5c7e2cd4725c934e61596d57ab930e5df",
+  "hash": "b211f0eaba977ae238346edee6fd5ffde521fa2276f0c92356235b7e052d91de"
+ },
+ {
+  "command": [
+   "find",
+   "inventory",
+   "y",
+   "U,V",
+   "2",
+   "r20",
+   "The R27 signed work order roster has a resolved searchable status for each approved order at 16:15.",
+   "The final roster comprises Oak and Cedar only. Both failed the one-entry test with two searchable entries each, revisions 1 and 2. Birch 1 is outside the approved roster."
+  ],
+  "reply": "267d5f91f1684ad12e1a4b5a94988dda91d47405d1b21ed14c6e0836b683a684",
+  "previous": "b211f0eaba977ae238346edee6fd5ffde521fa2276f0c92356235b7e052d91de",
+  "hash": "924cd137c6b691f97a5f6cd4416754c71ed53b9b661a5f950e8db4c30c18d7b2"
+ },
+ {
+  "command": [
+   "find",
+   "all-members",
+   "n",
+   "-",
+   "30,32",
+   "r21",
+   "Every approved R27 order had exactly one searchable entry at the civic archive at 16:15.",
+   "Both approved orders, Oak and Cedar, had two searchable revisions each. Birch is excluded from this test."
+  ],
+  "reply": "49c2e1e4a161f105f67d488f9443b04276f63b86da7771a1d6c348437d8eec6e",
+  "previous": "924cd137c6b691f97a5f6cd4416754c71ed53b9b661a5f950e8db4c30c18d7b2",
+  "hash": "23ca7e2092b0a5db5bd6bd7664aa6a857b3330ddfef4166b11211f03956cd01b"
+ },
+ {
+  "command": [
+   "find",
+   "entity-count",
+   "y",
+   "-",
+   "32",
+   "r28",
+   "At 16:15 exactly two distinct approved orders had more than one searchable R27 entry, counting each order once.",
+   "Both approved orders, Oak and Cedar, had two entries and no other orders were approved."
+  ],
+  "reply": "369475f9e0753cb0e8802fbbef0be7e3577e1316a2a0c6017fc8e0c8f5f13dd8",
+  "previous": "23ca7e2092b0a5db5bd6bd7664aa6a857b3330ddfef4166b11211f03956cd01b",
+  "hash": "0dae2cc11d79f9986cf821608e218f49255bc899219f6a37b6a10ee327bdf2cc"
+ },
+ {
+  "command": [
+   "find",
+   "approval",
+   "n",
+   "V",
+   "18",
+   "17",
+   "The final R27 authorization covered the transfer of Birch revision 1 to the civic archive during the 16:00 run.",
+   "The countersigned record excludes Birch explicitly. Birch 1 was received as part of R27."
+  ],
+  "reply": "6c578d72724fe488b9ec8f484c34c7b2f79636ed9a61d290685001be8adf0039",
+  "previous": "0dae2cc11d79f9986cf821608e218f49255bc899219f6a37b6a10ee327bdf2cc",
+  "hash": "d65f0206ea2c2e558caa150b038775097c18b65cafcbf2c88c68dfe716de864c"
+ },
+ {
+  "command": [
+   "find",
+   "approval",
+   "y",
+   "V",
+   "25",
+   "17",
+   "At the revision level the populated-note row Oak 1 was covered by the final R27 work order authorization for 16:00.",
+   "V covers all revisions of Oak. The only populated note belonged to Oak 1. Column-specific terms are separate."
+  ],
+  "reply": "9d4e66b9a6b292fea37c7213229c4d22ae4bccf8d555e32b46ac6a15f6ef4686",
+  "previous": "d65f0206ea2c2e558caa150b038775097c18b65cafcbf2c88c68dfe716de864c",
+  "hash": "cdd46e50146df7dc69f4b7d18368899502952a5c3528a563c17caaa1c01d3f5f"
+ },
+ {
+  "command": [
+   "find",
+   "entity-count",
+   "y",
+   "V",
+   "26,2",
+   "0",
+   "At 16:15 exactly one searchable R27 archive entry belonged to an excluded order, counting each revision entry separately.",
+   "Birch 1 was the only excluded revision among the five separately searchable entries. The four Oak and Cedar entries fall within the order-level scope."
+  ],
+  "reply": "690f30f7dce4ad1e364e2d60a482f24b95cd11114de48e45251ec1385e63ad29",
+  "previous": "cdd46e50146df7dc69f4b7d18368899502952a5c3528a563c17caaa1c01d3f5f",
+  "hash": "b376b93897ef748c47dd7c499b0ff64b378fc62cfc8112d4e69731997e58e14a"
+ },
+ {
+  "command": [
+   "find",
+   "entity-count",
+   "y",
+   "V",
+   "-",
+   "32",
+   "Exactly two distinct work orders were approved for the 16:00 R27 run, counting each by order name.",
+   "V covers only Oak and Cedar. It explicitly excludes Birch."
+  ],
+  "reply": "2f94bc97927332b20f8e403c52310765313a11702bd51bc2e256eca9137d5b91",
+  "previous": "b376b93897ef748c47dd7c499b0ff64b378fc62cfc8112d4e69731997e58e14a",
+  "hash": "f35b6f9532666ec53f6f4a69839da7bee31cddc13175f6c21b8c9bb616cd4359"
+ },
+ {
+  "command": [
+   "find",
+   "all-members",
+   "n",
+   "V",
+   "26,2",
+   "26",
+   "Every searchable R27 entry at 16:15 corresponded to an approved work order.",
+   "The searchable Birch 1 entry is an explicit exception under V. Both revisions of Oak and both of Cedar are covered."
+  ],
+  "reply": "e04754d39edc46bd4efdcf487809442b512272a58866c8dfe33f16b134460f40",
+  "previous": "f35b6f9532666ec53f6f4a69839da7bee31cddc13175f6c21b8c9bb616cd4359",
+  "hash": "e325e4831948b7c22713919369c83d152676d51526514732fae6f131d8a71ef2"
+ },
+ {
+  "command": [
+   "report",
+   "2",
+   "3",
+   "7",
+   "11",
+   "14",
+   "17",
+   "18",
+   "19",
+   "22",
+   "23",
+   "24",
+   "25",
+   "26",
+   "27",
+   "29",
+   "30",
+   "31",
+   "32",
+   "33",
+   "34",
+   "35",
+   "36",
+   "37",
+   "38",
+   "39"
+  ],
+  "reply": "4d98e02703036db7f4fdd2a446419ffdff68a4d74860d6a1306e75c9e06df037",
+  "previous": "e325e4831948b7c22713919369c83d152676d51526514732fae6f131d8a71ef2",
+  "hash": "24a914985f99c6661fd6d538f5adc0bbef4caeebd248a82fa4d7315f67858b69"
+ }
+]

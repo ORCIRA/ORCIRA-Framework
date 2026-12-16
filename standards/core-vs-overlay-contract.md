@@ -1,14 +1,22 @@
-# Core vs Overlay Contract (TENSOR)
+# ORCIRA Core and optional layers
 
 ## Purpose
 
-TENSOR Core exists to guide investigations with a vendor-neutral, technical, evidence-first graph.
+ORCIRA Core exists to guide investigations with a vendor-neutral, technical, evidence-first graph.
 Overlays exist to implement environment-specific execution and business/product process on top of Core
 without redefining Core meaning.
 
-This contract is the line between:
-- **Core**: shared technical language + guard rails + deterministic routing primitives
-- **Overlays**: tool bindings, automation, and organizational process
+Core owns the complete investigation. A lead may open in parallel with another. A recorded selection, an available route and the order in which a viewer shows the work have different meanings.
+
+**Business owns the organization's response.** It can attach rules to a question opening, an answer, a revision or elapsed time. One event may propose multiple tasks in parallel, such as contacting a lead, preparing a draft and convening a team. A local severity label does not change a finding. Every action needs a separate authority check before execution.
+
+**Vendor owns tool mappings.** It can identify sources, normalize evidence or map a proposed task to an integration. An analyst can use a Business playbook manually. Tools can support Core without a Business playbook. Neither layer can supply a required link between Core questions.
+
+**The investigation record preserves what happened.** A matching rule, approval, attempt, reported completion and independent evidence of effect are distinct. Review affected decisions after corrections. Preserve the original record. Ticket lifecycles, delivery and assignment remain with the operator.
+
+The [shared investigation draft](../examples/investigations/v3/README.md) binds all five records to the same Core question and transition identities. Select each optional playbook explicitly. A graph digest identifies the graph and cannot choose a policy or transfer a finding between cases.
+
+See the [draft response profile and replay](../examples/investigations/v2/README.md). It is a separate optional file. The graph extension rules below apply when embedding overlays into a graph. Core record validation alone cannot check response semantics.
 
 ## Core (Allowed / Required)
 

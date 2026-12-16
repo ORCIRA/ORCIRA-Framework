@@ -1,0 +1,45 @@
+{
+  "ico": {
+    "source": "https://ico.org.uk/action-weve-taken/complaints-and-concerns-data-sets/data-security-incident-trends/",
+    "csv": "https://ico.org.uk/media2/iivgw0b0/data-security-incidents-trends-download-q1-2019-to-q3-2026.csv",
+    "sha256": "451f1bde9c92b649e11293b0ca175be38a02c05d817025334a67b8f1084cd884",
+    "period": [
+      "2019Q1",
+      "2026Q3"
+    ],
+    "rows": 237713,
+    "blankReferenceRows": 0,
+    "repeatedRowsBeyondFirst": 0,
+    "distinctReferences": 89591,
+    "referencesOnMultipleRows": 51937,
+    "inconsistentReferencesExcluded": 0,
+    "reports": 89591,
+    "cyberReports": 22167,
+    "cyberReferencesOnMultipleRows": 14147,
+    "cyberLabels": {
+      "Phishing": 9433,
+      "Ransomware": 5013,
+      "Other cyber incident": 4171,
+      "Unauthorised access": 1973,
+      "Malware": 1025,
+      "Brute Force": 509,
+      "Denial of service": 43
+    },
+    "cyberTimeToReportMissing": 0,
+    "cyberNumberAffectedMissing": 5851,
+    "caveat": "Each BI Reference counts once. The ICO assigns a primary type. Time and impact are ranges. Missing includes Unknown."
+  },
+  "cnil": {
+    "source": "https://www.data.gouv.fr/datasets/notifications-a-la-cnil-de-violations-de-donnees-a-caractere-personnel",
+    "csv": "https://www.data.gouv.fr/api/1/datasets/r/4c176588-a444-4dc7-b6bf-60390ae7e5be",
+    "sha256": "3e2be362ef577766ce09bdf0c405c5de5f8379661fa602f5b1471f16e34cb7a4",
+    "period": [
+      "2018-05",
+      "2026-06"
+    ],
+    "notificationsAllCauses": 49386,
+    "identicalRowsBeyondFirstRetained": 14751,
+    "uniqueNotificationIdAvailable": false,
+    "caveat": "Two processor incidents generated 11,635 notifications according to the file note. Its quarter labels are inconsistent. Identical de-identified rows need not be duplicates. Underlying event count is unknown."
+  }
+}

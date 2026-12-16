@@ -1,0 +1,55 @@
+{
+  "digest": "88274fdfb435a62cbb81db7efc8d7e597b52d10f09082f36ff4bdf15d5d46060",
+  "pairs": 141246,
+  "groupPairs": 276,
+  "shared": 2,
+  "overlapping": 2,
+  "counts": {
+    "repeat": {
+      "tested": 532,
+      "passed": 532
+    },
+    "repeat reversed": {
+      "tested": 532,
+      "passed": 532
+    },
+    "one source withdrawn": {
+      "tested": 532,
+      "passed": 532
+    },
+    "both withdrawn": {
+      "tested": 532,
+      "passed": 532
+    },
+    "reopened": {
+      "tested": 532,
+      "passed": 532
+    },
+    "nonadjacent": {
+      "tested": 140374,
+      "passed": 140374
+    },
+    "nonadjacent reversed": {
+      "tested": 140374,
+      "passed": 140374
+    },
+    "adjacent": {
+      "tested": 872,
+      "passed": 872
+    },
+    "adjacent reversed": {
+      "tested": 872,
+      "passed": 872
+    },
+    "groups": {
+      "tested": 276,
+      "passed": 276
+    },
+    "groups reversed": {
+      "tested": 276,
+      "passed": 276
+    }
+  },
+  "misses": [],
+  "total": 285704
+}

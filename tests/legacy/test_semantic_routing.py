@@ -358,6 +358,25 @@ class SemanticRoutingChallenge(unittest.TestCase):
             with self.subTest(domain=domain, source=source, profile=profile):
                 self.assertTrue(self.eligible(source, 'yes', target, context))
 
+    def test_unprofiled_source_requires_its_exact_question_identity(self):
+        for domain, row in DOMAINS.items():
+            for source, answer, target, context in (
+                self.same_context(domain, 'independent-validation'),
+                self.same_context(domain, 'independent-search'),
+                self.same_context(domain, 'bounded-handoff'),
+                self.cross_context(domain),
+            ):
+                with self.subTest(domain=domain, source=source, target=target):
+                    route = f'{source}-{answer}-{target}'
+                    self.assertIn(route, eligible_leads(self.graph, source, answer, context))
+                    for wrong_id in (None, row['primary'], question(source, row['profile'])):
+                        changed = deepcopy(context)
+                        if wrong_id is None:
+                            del changed['_source']['questionId']
+                        else:
+                            changed['_source']['questionId'] = wrong_id
+                        self.assertEqual([], eligible_leads(self.graph, source, answer, changed), wrong_id)
+
     def test_qualified_source_question_identity_and_profile_version_are_exact(self):
         for domain in DOMAINS:
             for fault in ('base-question', 'wrong-qualified-question', 'profile-version'):

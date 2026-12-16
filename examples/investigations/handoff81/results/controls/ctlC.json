@@ -1,0 +1,56 @@
+[
+  {
+    "token": "08df56b200",
+    "supported": true,
+    "refs": [
+      "E1",
+      "E4"
+    ],
+    "note": "Step 5 matches the issue sheet linking F14 to QN4738 and the completed 32-sheet export to that serial during 14:12–14:19 UTC."
+  },
+  {
+    "token": "2de4845ed0",
+    "supported": true,
+    "refs": [
+      "E2"
+    ],
+    "note": "Step 1 marks P15 unassigned. Only P11 and P12 held AP-17 assignments from 09:00 through 12:00 UTC."
+  },
+  {
+    "token": "895c85483c",
+    "supported": false,
+    "refs": [
+      "E2",
+      "E4",
+      "E5"
+    ],
+    "note": "Steps 8 and 9 confirm receipt. The signed P311 receipt shows B76 stored by 09:13 UTC with all 86,410 bytes and the exact C84 digest despite the pending sender status."
+  },
+  {
+    "token": "a064bb351c",
+    "supported": false,
+    "refs": [
+      "E2",
+      "E3"
+    ],
+    "note": "Step 2 shows Nell’s copy remained in Q-118 at 15:00 UTC. The gateway label confirms only acceptance by the next service."
+  },
+  {
+    "token": "c2130aefca",
+    "supported": false,
+    "refs": [
+      "E4"
+    ],
+    "note": "Step 4 and BW-731-B confirm three distinct carriers. Each receipt at 08:12, 08:18 and 08:26 UTC matches one North Quay queue decline."
+  },
+  {
+    "token": "fa0218313c",
+    "supported": true,
+    "refs": [
+      "E1",
+      "E3",
+      "E4"
+    ],
+    "note": "Step 4 correctly limits CR-218 approval to R-901. Job J-407 cited CR-218 but selected and published R-902."
+  }
+]

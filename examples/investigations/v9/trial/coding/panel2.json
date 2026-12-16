@@ -1,0 +1,35 @@
+[
+  {
+    "token": "0908a72ed",
+    "grades": [
+      "absent",
+      "direct",
+      "direct",
+      "direct",
+      "absent"
+    ],
+    "note": "Targets 1 and 5 cite no steps. Q1 records the account action only. Step 4 (effective) does not identify which grant authorized K8."
+  },
+  {
+    "token": "d8a31ce9f",
+    "grades": [
+      "absent",
+      "absent",
+      "direct",
+      "direct",
+      "absent"
+    ],
+    "note": "Targets 1, 2 and 5 cite no steps. Q1 and Q155 concern the action record. Step 3 (operator) names Toni alone but is uncited for Casey. Neither step 4 (effective) nor Q6 tests grant use. Route caveat: Q155 authenticates the control log, leaving the provenance of Q1's IA record unstated."
+  },
+  {
+    "token": "f64fad7be",
+    "grades": [
+      "direct",
+      "direct",
+      "direct",
+      "direct",
+      "direct"
+    ],
+    "note": ""
+  }
+]

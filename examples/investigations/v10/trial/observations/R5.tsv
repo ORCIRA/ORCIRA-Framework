@@ -1,0 +1,118 @@
+1	u	Q305	y	Matching R63 journals confirm P4 supplied P8
+2	n	submitted	n	I13 closed with one rejection and zero acceptances
+3	y	-	-	Uma's assignment covers unrelated O79/R1
+4	y	artifact-risk	u	L17 preview cannot distinguish hidden from removed annotations
+5	n	submitted	y	Independent receipt confirms A94 acceptance during I69
+6	u	inventory	y	Both subscribers accounted for, B declined
+7	y	-	-	F74 belongs to another mailbox
+8	n	Q256	n	Excluded O32 occurred inside window at 09:29
+9	n	-	-	Q51 manifest excludes Ledger2
+10	y	-	-	W26 covers separate rehearsal cluster
+11	n	coverage	y	U12 verifies full T8 rename visibility through search
+12	y	commit	n	VL1 records OP32 aborted before commit
+13	n	-	-	H49 involves third tablet N99
+14	u	-	-	F4 excludes Fen1 and Bay7
+15	n	-	-	Booking B41 covers unrelated T89
+16	u	-	-	Paired counters belong exclusively to P64
+17	y	inventory	u	K9 timeout leaves delivery unresolved
+18	y	threshold	y	Leon signed four distinct revision 2 worksheets
+19	u	Q492	u	Later U32 timing units missing
+20	n	received	u	D81 retry T902 lacks close and version evidence
+21	u	-	-	T1 covers separate Oak4 identity
+22	n	coverage	n	F43 filter lost B5 completions for twenty minutes
+23	n	grant-used	y	R51 decision explicitly relied on G73
+24	n	Q299	n	B7 delivery at 09:30 contradicts early exclusion
+25	y	effective	n	Overriding restriction denied G3 member's read
+26	n	-	-	Atlas namespace belongs to another organization
+27	y	part	n	Complete B89 revision R8 inventory excludes A41
+28	u	Q508	y	Box12 refreshes decreased from seven to five
+29	n	actor-test	y	Footage and witness identify Liv authoring B14
+30	y	use	u	P70 conversion lacks version and completion evidence
+31	n	Q11	u	Independent D9 candidate lacks disk reference
+32	n	coverage	y	Mirror7 reconciles all P6 decisions and timestamps
+33	n	Q508	y	Box7 median lookup rose from 21 to 37ms
+34	n	Q10	y	Independent T3 observed C40 traffic at 09:14
+35	u	threshold	u	Two confirmed checks, final fifteen minutes missing
+36	n	recovery	n	East reached 4% late against 2% maximum
+37	u	Q581	y	Verified F28 reads increased from eleven to seventeen
+38	y	Q2	y	E72 records P72 starting on H72 at 09:13
+39	u	order	n	Latest K73 precedes earliest P14
+40	u	bytes	n	S2 and V6 differ in size and digest
+41	u	Q303	n	F82 occurred at 09:23 despite late exclusion
+42	u	-	-	C7 covers retired N0 exclusively
+43	u	-	-	Other O77 belongs to separate tenant
+44	y	interaction	u	R77 initiator missing, viewer and preview share address
+45	u	delivery	y	Archive9 confirms storage of matching I45 version 3
+46	y	interaction	n	W8 traces R55 to automatic preview
+47	n	service-effect	y	Print36 East failures rose from two to eleven
+48	n	order	u	D44 and L67 uncertainty intervals overlap
+49	u	reconciled	n	R4 places E14 outside and excludes in-window changes
+50	y	relation	y	CR4 names P28 instance I77 as P29 parent
+51	n	Q253	u	Missing A15 time prevents validating early exclusion
+52	y	submitted	y	F21 confirms feedback acceptance during I28
+53	n	Q581	y	F31 reads increased from five to eleven
+54	u	-	-	TK8 covers unrelated facility and endpoints
+55	y	Q256	y	Calibrated times support OP53 inclusion and OP54 exclusion
+56	u	Q506	u	Later totals combine C72 with two other streams
+57	n	coverage	u	Lake2 filters, retention and clock reconciliation unavailable
+58	y	Q303	n	Excluded R6 flow occurred within window at 09:27
+59	u	-	-	Sandbox receipt inventory excludes Box8
+60	u	Q253	y	A83 inside, A84 late, A85 correctly unresolved
+61	n	delivery	y	V12 confirms matching F6 revision 3 via J14
+62	n	relation	n	Verified seals K26 and K28 identify different crates
+63	u	custody	n	Nia declined J48 and Oren returned it
+64	y	Q253	u	G6 reassignment time missing for division exclusion
+65	y	payload	n	D11 records only protocol bytes for T16
+66	u	Q279	n	Loom R92 at 09:26 contradicts early exclusion
+67	n	Q245	y	C5 inside, C8 late, C9 uncertainty documented
+68	n	-	-	Other port excludes both I21 and B83
+69	y	received	n	D8 rejected T19 and credited T18 alone
+70	u	-	-	J8 covers separate isolated lab network
+71	u	-	-	F8 belongs exclusively to T21 workspace W3
+72	n	stable	y	First three qualifying West bins span 10:10–10:25
+73	n	Q12	y	B7 independently records LM18 delivery to HX4
+74	n	coverage	y	M4 verifies end-to-end N32 visibility and clock alignment
+75	y	commit	u	OP64 queued, final partition records missing
+76	u	-	-	Other company's E41 names D3
+77	n	payload	n	Hill8 recorded zero payload bytes for T70
+78	u	-	-	F13 belongs to unrelated mailbox and collection
+79	n	coverage	u	J55 baseline completion and journal continuity undocumented
+80	u	relation	n	D43 and I6 carry different immutable digests
+81	u	-	-	Vale Q17 concerns unrelated payroll request
+82	n	-	-	G1 covers only unrelated directory R3
+83	u	Q493	n	P24 memory remained 86 MiB
+84	n	Q509	y	R39 encoding increased from four to seven ms/frame
+85	u	inventory	n	L7 omitted listed recipient C3 despite D3 receipt
+86	u	Q11	n	Independent M4 search returned only OP69
+87	u	-	-	U5 covers separate sandbox mail domain
+88	n	relation	y	Both independent records attest V12 checkpoint 84
+89	u	controller	n	SC1 and TA2 establish exclusive S34 automation
+90	y	Q1	u	E92 unreadable during requested 09:32 lookup
+91	n	Q493	n	P81 peak memory remained 44 MiB
+92	u	use	n	P32 canceled before opening A46 without retry
+93	u	Q492	n	P16 lookup mean remained 18 milliseconds
+94	u	member	n	Attestation 82 identifies X2 one generation behind
+95	n	Q506	y	C51 median delay rose from 32 to 41ms
+96	u	-	-	Retired BX4 alias and different message
+97	u	actor-test	u	Paz's team alias permits unresolved substitutions
+98	y	reconciled	u	Conflicting Iris entry times straddle 09:30 without calibration
+99	n	coverage	u	M25 capture, retention and clock alignment unverified
+100	n	Q303	y	F31 inside, F32 early, F35 uncertainty documented
+101	u	-	-	Other tenant's G22 concerns unrelated map
+102	n	Q13	y	F6 independently observed Catalog3 handling R70
+103	u	-	-	T51 covers unrelated O51/R3 forms only
+104	n	Q284	y	O71 inside, O72 early, O74 correctly undated
+105	u	threshold	y	Jo signed revisions to paragraphs three and seven
+106	n	-	-	Demonstration summaries exclude U61
+107	u	Q507	n	P7 median wait remained 52 milliseconds
+108	n	Q13	y	RM8 independently observed Loom handling R82
+109	y	-	-	Sandbox receipt identifies different principal and submission
+110	u	reconciled	u	X3 copies Elm, S6 lost hardware binding
+111	y	service-effect	n	Mirror77 median lag remained six seconds
+112	u	relation	n	G4 editions 125 and 126 differ
+113	y	behavior	n	Node5 records only filter refresh, no deletions
+114	y	commit	y	L72 confirms O72 committed 30-day retention
+115	u	Q283	n	Corrected F23 time 09:44 contradicts early exclusion
+116	y	-	-	Extraction identifies unrelated device and file instance
+117	n	-	-	H11 covers only Pine's dedicated journal
+118	u	custody	y	Witnessed H18 transfer binds C72 to both signatures

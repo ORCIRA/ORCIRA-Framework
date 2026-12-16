@@ -1,0 +1,112 @@
+{
+  "W1": [
+    [
+      "direct",
+      "E1–E5 resolve the complete sample to P7/B1/17 and P7/B2/17, one completion each."
+    ],
+    [
+      "direct",
+      "E1, E3 and E4 distinguish 095 and 096 by boot despite the reused event number."
+    ],
+    [
+      "direct",
+      "E3 and E4 identify separate completions, and E5 leaves their originating submissions unlinked."
+    ],
+    [
+      "direct",
+      "E1–E3 show both relays preserved P7/B1/17 on receipts 061 and 095."
+    ],
+    [
+      "direct",
+      "Steps 2, 4 and 5 group 061 with 095 and leave 096 as the only other event in I4."
+    ]
+  ],
+  "W2": [
+    [
+      "direct",
+      "C5 and C6 place D2 and D3 in L at close, and E7 confirms the lack of comparable record IDs."
+    ],
+    [
+      "direct",
+      "At 10:09, D1 and D2 still belonged to K at East and totaled 20 + 12 = 32."
+    ],
+    [
+      "direct",
+      "After C5 and before C6, D2 and D3 put 19 records in L at East."
+    ],
+    [
+      "direct",
+      "C6 moved D3 to West, leaving 32 records from D1 and D2 at East."
+    ],
+    [
+      "direct",
+      "At close D2 and D3 contributed 12 and 7 records to L across the two destinations."
+    ]
+  ],
+  "W3": [
+    [
+      "direct",
+      "E1 and E4 establish complete local opening coverage and put the sole opening before 11:10."
+    ],
+    [
+      "direct",
+      "E3 identifies J6 and E5 names its assignee while leaving the bearer unverified."
+    ],
+    [
+      "direct",
+      "E2–E4 place sequence 771 at 11:08 during the outage and count its delayed copy once."
+    ],
+    [
+      "direct",
+      "E1 excludes failed attempts from the log, so E4 cannot resolve an attempt at 11:12."
+    ],
+    [
+      "direct",
+      "E3 and E4 date the specific opening to 11:08 even though the copy arrived at 11:16."
+    ]
+  ],
+  "W4": [
+    [
+      "direct",
+      "E1 requires client receipt, which the server send and missing C8 log in E6 leave unresolved."
+    ],
+    [
+      "direct",
+      "E3 identifies a malformed date before pool selection as a counterexample to the claim about both traces."
+    ],
+    [
+      "direct",
+      "E1, E2, E4 and E5 link C4/B to the confirmed T3 receipt before 12:06."
+    ],
+    [
+      "direct",
+      "C4/B succeeded, but the failure list is incomplete and C4/A has no known final outcome."
+    ],
+    [
+      "direct",
+      "E2, E4 and E5 put C4 in both the North failure and confirmed success groups during I6."
+    ]
+  ],
+  "W5": [
+    [
+      "direct",
+      "E1–E6 distinguish the original Birch O4 from the later Birch O8 written by A5."
+    ],
+    [
+      "direct",
+      "E3 explicitly names O4 revision 6 as the copy source and E4 maps the same O4 to Ash."
+    ],
+    [
+      "direct",
+      "E3, E6 and E7 resolve both actions to shared P7 while leaving the individual operators unknown."
+    ],
+    [
+      "direct",
+      "E7 places U9 under P7 at the time of A5, matching the principal recorded in E3."
+    ],
+    [
+      "direct",
+      "E5 records P2 for the rename, while E6 and E7 resolve the revision 2 write to P7."
+    ]
+  ]
+}

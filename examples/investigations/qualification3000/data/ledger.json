@@ -1,0 +1,61 @@
+{
+  "applications": [],
+  "attempts": [],
+  "development": [
+    {
+      "provider": [
+        "232b7f08bd15838b1149b9e9cd38bc087a27f6783671a24951ab54e5632dc031"
+      ],
+      "family": [],
+      "organization": [],
+      "template": [],
+      "event": "392ee12fa4e07b1934ae9b803304113671dae7c0301476d0148ac65c3b19f97e",
+      "exhibit_set": "d390cb3614b0db81edf01d42ef2663eb77fcefd7e5fae6b81c36e7c380de8ec3",
+      "label": "GUIDE-v2"
+    },
+    {
+      "provider": [
+        "33d1babaa46044321881aee674d78edad826ccdb699d450a7585a22d44ab32cf"
+      ],
+      "family": [],
+      "organization": [],
+      "template": [],
+      "event": "3ca0cb5c497bb970048b2c08aacefdaf79b10e31c8dc0eb8df8be809701d0195",
+      "exhibit_set": "1b95210d3b1004f24b918c9dacba9fa340852ab8528a1601f02c905f71090c21",
+      "label": "draft11-pilot"
+    },
+    {
+      "provider": [
+        "13cf660ff95dca27222c0b710ef511d68c61954f49ee9b2af1637af1af1d9406"
+      ],
+      "family": [],
+      "organization": [],
+      "template": [],
+      "event": "7026e12f67360d41e574e581f816fb8ca9048c759992c20317a944d798460eda",
+      "exhibit_set": "d8f5184217b53784de554b9614bf3c4cc9747c568e7edfd33739f33f3286eb31",
+      "label": "VERIS-2c5d47"
+    },
+    {
+      "provider": [
+        "382bf81f3599295bf4746e4a260d8a02ca84623391ede7f23eb8ed50ce64ee2d"
+      ],
+      "family": [],
+      "organization": [],
+      "template": [],
+      "event": "65d0d4003d288fe5619c500fb608f6f61733c687d7eaf2f573a4fe60e990065a",
+      "exhibit_set": "3042f67fe75f72d2a143a60126f80c2b0174907fa97ab1dc7b244047767dbe72",
+      "label": "ExCyTIn-public"
+    },
+    {
+      "provider": [
+        "a6631b4c945be01ad19d75339085c87e2369b844ed05bcbc55c1781da6ffc104"
+      ],
+      "family": [],
+      "organization": [],
+      "template": [],
+      "event": "99b1ed8adb9baa9477b7fe53d5f6d76c60ee1de081edf42b550cafc3c6ca6ce5",
+      "exhibit_set": "6db21d985df79d248df07775d0254f127915a1bcaab21d837d983a002e2ae456",
+      "label": "NIST-file-layouts"
+    }
+  ]
+}

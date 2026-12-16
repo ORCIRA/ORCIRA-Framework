@@ -1,0 +1,77 @@
+{
+  "both": 3,
+  "by_reason": {
+    "disagree": 3,
+    "earlier link": 12,
+    "later link": 2,
+    "outside": 30,
+    "uncertain": 3
+  },
+  "distinct_endpoints": 22,
+  "exact_by_key": {
+    "alert": 0,
+    "mechanism": 0,
+    "observations": 0,
+    "org": 1,
+    "packet": 0,
+    "sources": 0,
+    "structure": 3,
+    "updates": 0
+  },
+  "flagged": {
+    "edges": 72,
+    "groups": 41,
+    "largest": 6,
+    "multiple_opening": 0,
+    "opening": 24,
+    "provisional": 0,
+    "shared_groups": 0,
+    "shared_opening": 0,
+    "shared_provisional": 0,
+    "with_inactive": 24
+  },
+  "link_only": 11,
+  "links": 22,
+  "members_with_alternates": 9,
+  "original_related": {
+    "edges": 11,
+    "groups": 9,
+    "largest": 3,
+    "multiple_opening": 0,
+    "opening": 9,
+    "provisional": 0,
+    "shared_groups": 0,
+    "shared_opening": 0,
+    "shared_provisional": 0,
+    "with_inactive": 9
+  },
+  "prior": "4fa5ad247cd9933c49ec9a23ccb057fb7a7ea36118b6dd660c44adf074465069",
+  "prior_waves": [
+    29,
+    33,
+    62,
+    101,
+    53,
+    107,
+    75
+  ],
+  "sensitivity": {
+    "edges": 516,
+    "groups": 116,
+    "largest": 61,
+    "multiple_opening": 3,
+    "opening": 34,
+    "provisional": 0,
+    "shared_groups": 0,
+    "shared_opening": 0,
+    "shared_provisional": 0,
+    "with_inactive": 34
+  },
+  "subject_only": 31,
+  "touched": {
+    "excluded": 19,
+    "reopened": 3
+  },
+  "trace": "5e50906a36142a07204c5d378e28f94070d3d18e11a6ec5a629f8347b7cd5e86",
+  "watched": 45
+}

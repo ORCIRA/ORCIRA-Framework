@@ -1,0 +1,594 @@
+{
+  "id": "urn:tensor:example:workload-cloud-egress:core:core-definition",
+  "version": "2.0.0",
+  "publicationStatus": "draft",
+  "title": "Workload identity, cloud read, and network egress",
+  "contractRef": {
+    "proposal": "0.1.0",
+    "bindingVersion": "0.1.0-draft.1",
+    "status": "candidate; unratified"
+  },
+  "questions": [
+    {
+      "id": "urn:tensor:example:workload-cloud-egress:core:public:question-1",
+      "prompt": "Was the workload token issued for the reporting workload?",
+      "proposition": "Was the workload token issued for the reporting workload? Apply only to the resolved subject and interval; a different context requires a separate question instance.",
+      "parameters": {
+        "subject": {
+          "type": "URI",
+          "required": true,
+          "bindsTo": "subject:subject"
+        },
+        "window": {
+          "type": "timeContext",
+          "required": true,
+          "bindsTo": "timeContext"
+        }
+      },
+      "applicabilityCriteria": "Requires a resolved subject, time interval and evidence scope.",
+      "assessmentCriteria": {
+        "yes": "Validated issuer and workload discriminators bind the workload token to the reporting workload in the interval.",
+        "no": "Validated discriminators contradict this particular workload/token binding.",
+        "unknown": "A label alone, missing issuer provenance, or unresolved workload binding prevents an answer."
+      },
+      "evidenceRequirements": [
+        "Retained source provenance and interpretation basis; exact subject and interval; falsifiable discriminators and alternatives.",
+        "Negative findings require authoritative observation or register coverage. Unknowns and separate policy, intent, execution, and delivery propositions remain explicit."
+      ],
+      "metadata": {
+        "title": "Observe the workload binding",
+        "displayId": "S1",
+        "domain": "Identity",
+        "layerId": "public",
+        "layerVersion": "0.20261016a",
+        "source": {
+          "relationship": "related",
+          "scope": "The case binds token issuance to the workload.",
+          "references": [
+            {
+              "nodeId": "Q1",
+              "predicate": "Does the examined evidence contain a record of the bound principal performing the bound identity action within the bound time interval?",
+              "boundSubjectFields": [
+                "principalId",
+                "identityAction"
+              ],
+              "rule": "primary-match"
+            }
+          ]
+        },
+        "archetype": "detect"
+      }
+    },
+    {
+      "id": "urn:tensor:example:workload-cloud-egress:core:public:question-2",
+      "prompt": "Was the restricted report object read using the workload token?",
+      "proposition": "Was the restricted report object read using the workload token? Apply only to the resolved subject and interval; a different context requires a separate question instance.",
+      "parameters": {
+        "subject": {
+          "type": "URI",
+          "required": true,
+          "bindsTo": "subject:subject"
+        },
+        "window": {
+          "type": "timeContext",
+          "required": true,
+          "bindsTo": "timeContext"
+        }
+      },
+      "applicabilityCriteria": "Requires a resolved subject, time interval and evidence scope.",
+      "assessmentCriteria": {
+        "yes": "A validated completed-read event binds the restricted report object and the workload token in the interval.",
+        "no": "Complete authoritative read coverage contradicts that specific object/token read.",
+        "unknown": "An attempted call, incomplete logging, or unresolved token mapping is insufficient."
+      },
+      "evidenceRequirements": [
+        "Retained source provenance and interpretation basis; exact subject and interval; falsifiable discriminators and alternatives.",
+        "Negative findings require authoritative observation or register coverage. Unknowns and separate policy, intent, execution, and delivery propositions remain explicit."
+      ],
+      "metadata": {
+        "title": "Observe the object read",
+        "displayId": "S2",
+        "domain": "Cloud",
+        "layerId": "public",
+        "layerVersion": "0.20261016a",
+        "source": {
+          "relationship": "related",
+          "scope": "This case also checks who or what made the data access.",
+          "references": [
+            {
+              "nodeId": "Q4",
+              "profileId": "cloud-data-access",
+              "profileVersion": "0.1.0-draft.2",
+              "definitionId": "urn:tensor:event-profile:cloud-data-access:0.1.0-draft.2:Q4",
+              "predicate": "Does the examined evidence contain a record of the named data-plane access operation on a cloud resource matching every declared subject and the bound interval?",
+              "boundSubjectFields": [
+                "tenantId",
+                "resourceId",
+                "operationId"
+              ],
+              "rule": "primary-match"
+            }
+          ]
+        },
+        "archetype": "correlate"
+      }
+    },
+    {
+      "id": "urn:tensor:example:workload-cloud-egress:core:public:question-3",
+      "prompt": "Did the reporting workload runtime originate the outbound connection?",
+      "proposition": "Did the reporting workload runtime originate the outbound connection? Apply only to the resolved subject and interval; a different context requires a separate question instance.",
+      "parameters": {
+        "subject": {
+          "type": "URI",
+          "required": true,
+          "bindsTo": "subject:subject"
+        },
+        "window": {
+          "type": "timeContext",
+          "required": true,
+          "bindsTo": "timeContext"
+        }
+      },
+      "applicabilityCriteria": "Requires a resolved subject, time interval and evidence scope.",
+      "assessmentCriteria": {
+        "yes": "Independent runtime and gateway discriminators establish the named process-to-flow relationship.",
+        "no": "Chronology, socket identity, or NAT mapping contradicts this named relationship.",
+        "unknown": "Shared IP addresses or copied trace identifiers without independent discrimination are insufficient."
+      },
+      "evidenceRequirements": [
+        "Retained source provenance and interpretation basis; exact subject and interval; falsifiable discriminators and alternatives.",
+        "Negative findings require authoritative observation or register coverage. Unknowns and separate policy, intent, execution, and delivery propositions remain explicit."
+      ],
+      "metadata": {
+        "title": "Test the network relationship",
+        "displayId": "S3",
+        "domain": "Network",
+        "layerId": "public",
+        "layerVersion": "0.20261016a",
+        "source": {
+          "relationship": "related",
+          "scope": "Origin attribution requires additional evidence beyond the communication record.",
+          "references": [
+            {
+              "nodeId": "Q3",
+              "predicate": "Does the examined evidence contain a record of the bound communication between the bound endpoints within the bound time interval?",
+              "boundSubjectFields": [
+                "sourceEndpoint",
+                "destinationEndpoint",
+                "communicationId"
+              ],
+              "rule": "primary-match"
+            }
+          ]
+        },
+        "archetype": "correlate"
+      }
+    },
+    {
+      "id": "urn:tensor:example:workload-cloud-egress:core:public:question-4",
+      "prompt": "Does the ticket name this workload, restricted report and time?",
+      "proposition": "Does the ticket name this workload, restricted report and time? Apply only to the resolved subject and interval; a different context requires a separate question instance.",
+      "parameters": {
+        "subject": {
+          "type": "URI",
+          "required": true,
+          "bindsTo": "subject:subject"
+        },
+        "window": {
+          "type": "timeContext",
+          "required": true,
+          "bindsTo": "timeContext"
+        }
+      },
+      "applicabilityCriteria": "Requires a resolved subject, time interval and evidence scope.",
+      "assessmentCriteria": {
+        "yes": "All three identifiers match the ticket.",
+        "no": "The ticket identifies a different object.",
+        "unknown": "The ticket or object identifiers are unavailable."
+      },
+      "evidenceRequirements": [
+        "Retained source provenance and interpretation basis; exact subject and interval; falsifiable discriminators and alternatives.",
+        "Negative findings require authoritative observation or register coverage. Unknowns and separate policy, intent, execution, and delivery propositions remain explicit."
+      ],
+      "metadata": {
+        "title": "Compare the object with the ticket",
+        "displayId": "S4",
+        "domain": "Cloud",
+        "layerId": "public",
+        "layerVersion": "0.20261016a",
+        "source": {
+          "relationship": "local",
+          "scope": "This example defines its own evidence test for this question.",
+          "references": []
+        },
+        "archetype": "correlate"
+      }
+    },
+    {
+      "id": "urn:tensor:example:workload-cloud-egress:core:public:question-5",
+      "prompt": "Is delivery of the restricted report object’s content through the outbound connection established?",
+      "proposition": "Is delivery of the restricted report object’s content through the outbound connection established? Apply only to the resolved subject and interval; a different context requires a separate question instance.",
+      "parameters": {
+        "subject": {
+          "type": "URI",
+          "required": true,
+          "bindsTo": "subject:subject"
+        },
+        "window": {
+          "type": "timeContext",
+          "required": true,
+          "bindsTo": "timeContext"
+        }
+      },
+      "applicabilityCriteria": "Requires a resolved subject, time interval and evidence scope.",
+      "assessmentCriteria": {
+        "yes": "Content discriminators and independently originating destination evidence link the restricted report object delivery to the outbound connection.",
+        "no": "Complete content and delivery coverage contradicts this exact transfer proposition.",
+        "unknown": "A cloud read plus a temporally nearby flow does not establish content delivery."
+      },
+      "evidenceRequirements": [
+        "Retained source provenance and interpretation basis; exact subject and interval; falsifiable discriminators and alternatives.",
+        "Negative findings require authoritative observation or register coverage. Unknowns and separate policy, intent, execution, and delivery propositions remain explicit."
+      ],
+      "metadata": {
+        "title": "Keep content transfer unknown",
+        "displayId": "S5",
+        "domain": "Network",
+        "layerId": "public",
+        "layerVersion": "0.20261016a",
+        "source": {
+          "relationship": "local",
+          "scope": "Successful delivery requires its own receipt or equivalent evidence.",
+          "references": []
+        },
+        "archetype": "correlate"
+      }
+    },
+    {
+      "id": "urn:tensor:example:workload-cloud-egress:core:public:question-6",
+      "prompt": "Does the response plan identify the reporting workload and the proposed action?",
+      "proposition": "Does the response plan identify the reporting workload and the proposed action? Apply only to the resolved subject and interval; a different context requires a separate question instance.",
+      "parameters": {
+        "subject": {
+          "type": "URI",
+          "required": true,
+          "bindsTo": "subject:subject"
+        },
+        "window": {
+          "type": "timeContext",
+          "required": true,
+          "bindsTo": "timeContext"
+        }
+      },
+      "applicabilityCriteria": "Requires a resolved subject, time interval and evidence scope.",
+      "assessmentCriteria": {
+        "yes": "The record names the affected subject and a specific proposed action.",
+        "no": "The complete plan omits the subject or proposed action.",
+        "unknown": "The plan is missing or its scope is unclear."
+      },
+      "evidenceRequirements": [
+        "Retained source provenance and interpretation basis; exact subject and interval; falsifiable discriminators and alternatives.",
+        "Negative findings require authoritative observation or register coverage. Unknowns and separate policy, intent, execution, and delivery propositions remain explicit."
+      ],
+      "metadata": {
+        "title": "Check the response plan",
+        "displayId": "S6",
+        "domain": "Cloud",
+        "layerId": "public",
+        "layerVersion": "0.20261016a",
+        "source": {
+          "relationship": "local",
+          "scope": "This example defines its own evidence test for this question.",
+          "references": []
+        },
+        "archetype": "correlate"
+      }
+    },
+    {
+      "id": "urn:tensor:example:workload-cloud-egress:core:public:question-7",
+      "prompt": "Does the handoff keep identity, object-read, flow, ticket, and delivery findings distinct?",
+      "proposition": "Does the handoff keep identity, object-read, flow, ticket, and delivery findings distinct? Apply only to the resolved subject and interval; a different context requires a separate question instance.",
+      "parameters": {
+        "subject": {
+          "type": "URI",
+          "required": true,
+          "bindsTo": "subject:subject"
+        },
+        "window": {
+          "type": "timeContext",
+          "required": true,
+          "bindsTo": "timeContext"
+        }
+      },
+      "applicabilityCriteria": "Requires a resolved subject, time interval and evidence scope.",
+      "assessmentCriteria": {
+        "yes": "The required independent findings, evidence references, and limits are all retained.",
+        "no": "A named finding or material uncertainty is demonstrably omitted.",
+        "unknown": "Record availability is insufficient to assess the handoff content."
+      },
+      "evidenceRequirements": [
+        "Retained source provenance and interpretation basis; exact subject and interval; falsifiable discriminators and alternatives.",
+        "Negative findings require authoritative observation or register coverage. Unknowns and separate policy, intent, execution, and delivery propositions remain explicit."
+      ],
+      "metadata": {
+        "title": "Retain the cross-domain handoff",
+        "displayId": "S7",
+        "domain": "Network",
+        "layerId": "public",
+        "layerVersion": "0.20261016a",
+        "source": {
+          "relationship": "local",
+          "scope": "This case defines its own handoff requirements.",
+          "references": []
+        },
+        "archetype": "terminal"
+      }
+    }
+  ],
+  "transitions": [
+    {
+      "id": "urn:tensor:example:workload-cloud-egress:core:route-1-2-yes",
+      "sourceQuestionId": "urn:tensor:example:workload-cloud-egress:core:public:question-1",
+      "targetQuestionId": "urn:tensor:example:workload-cloud-egress:core:public:question-2",
+      "guardOutcome": "yes",
+      "metadata": {
+        "meaning": "The yes source assessment permits opening this separate question: Was the restricted report object read using the workload token? Bind its own subject and evidence; no target answer, causal relationship or response permission is inherited.",
+        "selection": "A human or agent explicitly selects one or several eligible routes. An eligible option is not a recorded selection."
+      }
+    },
+    {
+      "id": "urn:tensor:example:workload-cloud-egress:core:route-1-3-yes",
+      "sourceQuestionId": "urn:tensor:example:workload-cloud-egress:core:public:question-1",
+      "targetQuestionId": "urn:tensor:example:workload-cloud-egress:core:public:question-3",
+      "guardOutcome": "yes",
+      "metadata": {
+        "meaning": "The yes source assessment permits opening this separate question: Did the reporting workload runtime originate the outbound connection? Bind its own subject and evidence; no target answer, causal relationship or response permission is inherited.",
+        "selection": "A human or agent explicitly selects one or several eligible routes. An eligible option is not a recorded selection."
+      }
+    },
+    {
+      "id": "urn:tensor:example:workload-cloud-egress:core:route-1-7-no",
+      "sourceQuestionId": "urn:tensor:example:workload-cloud-egress:core:public:question-1",
+      "targetQuestionId": "urn:tensor:example:workload-cloud-egress:core:public:question-7",
+      "guardOutcome": "no",
+      "metadata": {
+        "meaning": "The no source assessment permits opening this separate question: Does the handoff keep identity, object-read, flow, ticket, and delivery findings distinct? Bind its own subject and evidence; no target answer, causal relationship or response permission is inherited.",
+        "selection": "A human or agent explicitly selects one or several eligible routes. An eligible option is not a recorded selection."
+      }
+    },
+    {
+      "id": "urn:tensor:example:workload-cloud-egress:core:route-1-2-unknown",
+      "sourceQuestionId": "urn:tensor:example:workload-cloud-egress:core:public:question-1",
+      "targetQuestionId": "urn:tensor:example:workload-cloud-egress:core:public:question-2",
+      "guardOutcome": "unknown",
+      "metadata": {
+        "meaning": "The unknown source assessment permits opening this separate question: Was the restricted report object read using the workload token? Bind its own subject and evidence; no target answer, causal relationship or response permission is inherited.",
+        "selection": "A human or agent explicitly selects one or several eligible routes. An eligible option is not a recorded selection."
+      }
+    },
+    {
+      "id": "urn:tensor:example:workload-cloud-egress:core:route-1-7-unknown",
+      "sourceQuestionId": "urn:tensor:example:workload-cloud-egress:core:public:question-1",
+      "targetQuestionId": "urn:tensor:example:workload-cloud-egress:core:public:question-7",
+      "guardOutcome": "unknown",
+      "metadata": {
+        "meaning": "The unknown source assessment permits opening this separate question: Does the handoff keep identity, object-read, flow, ticket, and delivery findings distinct? Bind its own subject and evidence; no target answer, causal relationship or response permission is inherited.",
+        "selection": "A human or agent explicitly selects one or several eligible routes. An eligible option is not a recorded selection."
+      }
+    },
+    {
+      "id": "urn:tensor:example:workload-cloud-egress:core:route-2-4-yes",
+      "sourceQuestionId": "urn:tensor:example:workload-cloud-egress:core:public:question-2",
+      "targetQuestionId": "urn:tensor:example:workload-cloud-egress:core:public:question-4",
+      "guardOutcome": "yes",
+      "metadata": {
+        "meaning": "The yes source assessment permits opening this separate question: Does the ticket name this workload, restricted report and time? Bind its own subject and evidence; no target answer, causal relationship or response permission is inherited.",
+        "selection": "A human or agent explicitly selects one or several eligible routes. An eligible option is not a recorded selection."
+      }
+    },
+    {
+      "id": "urn:tensor:example:workload-cloud-egress:core:route-2-7-no",
+      "sourceQuestionId": "urn:tensor:example:workload-cloud-egress:core:public:question-2",
+      "targetQuestionId": "urn:tensor:example:workload-cloud-egress:core:public:question-7",
+      "guardOutcome": "no",
+      "metadata": {
+        "meaning": "The no source assessment permits opening this separate question: Does the handoff keep identity, object-read, flow, ticket, and delivery findings distinct? Bind its own subject and evidence; no target answer, causal relationship or response permission is inherited.",
+        "selection": "A human or agent explicitly selects one or several eligible routes. An eligible option is not a recorded selection."
+      }
+    },
+    {
+      "id": "urn:tensor:example:workload-cloud-egress:core:route-2-4-unknown",
+      "sourceQuestionId": "urn:tensor:example:workload-cloud-egress:core:public:question-2",
+      "targetQuestionId": "urn:tensor:example:workload-cloud-egress:core:public:question-4",
+      "guardOutcome": "unknown",
+      "metadata": {
+        "meaning": "The unknown source assessment permits opening this separate question: Does the ticket name this workload, restricted report and time? Bind its own subject and evidence; no target answer, causal relationship or response permission is inherited.",
+        "selection": "A human or agent explicitly selects one or several eligible routes. An eligible option is not a recorded selection."
+      }
+    },
+    {
+      "id": "urn:tensor:example:workload-cloud-egress:core:route-2-7-unknown",
+      "sourceQuestionId": "urn:tensor:example:workload-cloud-egress:core:public:question-2",
+      "targetQuestionId": "urn:tensor:example:workload-cloud-egress:core:public:question-7",
+      "guardOutcome": "unknown",
+      "metadata": {
+        "meaning": "The unknown source assessment permits opening this separate question: Does the handoff keep identity, object-read, flow, ticket, and delivery findings distinct? Bind its own subject and evidence; no target answer, causal relationship or response permission is inherited.",
+        "selection": "A human or agent explicitly selects one or several eligible routes. An eligible option is not a recorded selection."
+      }
+    },
+    {
+      "id": "urn:tensor:example:workload-cloud-egress:core:route-3-5-yes",
+      "sourceQuestionId": "urn:tensor:example:workload-cloud-egress:core:public:question-3",
+      "targetQuestionId": "urn:tensor:example:workload-cloud-egress:core:public:question-5",
+      "guardOutcome": "yes",
+      "metadata": {
+        "meaning": "The yes source assessment permits opening this separate question: Is delivery of the restricted report object’s content through the outbound connection established? Bind its own subject and evidence; no target answer, causal relationship or response permission is inherited.",
+        "selection": "A human or agent explicitly selects one or several eligible routes. An eligible option is not a recorded selection."
+      }
+    },
+    {
+      "id": "urn:tensor:example:workload-cloud-egress:core:route-3-5-no",
+      "sourceQuestionId": "urn:tensor:example:workload-cloud-egress:core:public:question-3",
+      "targetQuestionId": "urn:tensor:example:workload-cloud-egress:core:public:question-5",
+      "guardOutcome": "no",
+      "metadata": {
+        "meaning": "The no source assessment permits opening this separate question: Is delivery of the restricted report object’s content through the outbound connection established? Bind its own subject and evidence; no target answer, causal relationship or response permission is inherited.",
+        "selection": "A human or agent explicitly selects one or several eligible routes. An eligible option is not a recorded selection."
+      }
+    },
+    {
+      "id": "urn:tensor:example:workload-cloud-egress:core:route-3-5-unknown",
+      "sourceQuestionId": "urn:tensor:example:workload-cloud-egress:core:public:question-3",
+      "targetQuestionId": "urn:tensor:example:workload-cloud-egress:core:public:question-5",
+      "guardOutcome": "unknown",
+      "metadata": {
+        "meaning": "The unknown source assessment permits opening this separate question: Is delivery of the restricted report object’s content through the outbound connection established? Bind its own subject and evidence; no target answer, causal relationship or response permission is inherited.",
+        "selection": "A human or agent explicitly selects one or several eligible routes. An eligible option is not a recorded selection."
+      }
+    },
+    {
+      "id": "urn:tensor:example:workload-cloud-egress:core:route-4-5-yes",
+      "sourceQuestionId": "urn:tensor:example:workload-cloud-egress:core:public:question-4",
+      "targetQuestionId": "urn:tensor:example:workload-cloud-egress:core:public:question-5",
+      "guardOutcome": "yes",
+      "metadata": {
+        "meaning": "The yes source assessment permits opening this separate question: Is delivery of the restricted report object’s content through the outbound connection established? Bind its own subject and evidence; no target answer, causal relationship or response permission is inherited.",
+        "selection": "A human or agent explicitly selects one or several eligible routes. An eligible option is not a recorded selection."
+      }
+    },
+    {
+      "id": "urn:tensor:example:workload-cloud-egress:core:route-4-5-no",
+      "sourceQuestionId": "urn:tensor:example:workload-cloud-egress:core:public:question-4",
+      "targetQuestionId": "urn:tensor:example:workload-cloud-egress:core:public:question-5",
+      "guardOutcome": "no",
+      "metadata": {
+        "meaning": "The no source assessment permits opening this separate question: Is delivery of the restricted report object’s content through the outbound connection established? Bind its own subject and evidence; no target answer, causal relationship or response permission is inherited.",
+        "selection": "A human or agent explicitly selects one or several eligible routes. An eligible option is not a recorded selection."
+      }
+    },
+    {
+      "id": "urn:tensor:example:workload-cloud-egress:core:route-4-6-no",
+      "sourceQuestionId": "urn:tensor:example:workload-cloud-egress:core:public:question-4",
+      "targetQuestionId": "urn:tensor:example:workload-cloud-egress:core:public:question-6",
+      "guardOutcome": "no",
+      "metadata": {
+        "meaning": "The no source assessment permits opening this separate question: Does the response plan identify the reporting workload and the proposed action? Bind its own subject and evidence; no target answer, causal relationship or response permission is inherited.",
+        "selection": "A human or agent explicitly selects one or several eligible routes. An eligible option is not a recorded selection."
+      }
+    },
+    {
+      "id": "urn:tensor:example:workload-cloud-egress:core:route-4-5-unknown",
+      "sourceQuestionId": "urn:tensor:example:workload-cloud-egress:core:public:question-4",
+      "targetQuestionId": "urn:tensor:example:workload-cloud-egress:core:public:question-5",
+      "guardOutcome": "unknown",
+      "metadata": {
+        "meaning": "The unknown source assessment permits opening this separate question: Is delivery of the restricted report object’s content through the outbound connection established? Bind its own subject and evidence; no target answer, causal relationship or response permission is inherited.",
+        "selection": "A human or agent explicitly selects one or several eligible routes. An eligible option is not a recorded selection."
+      }
+    },
+    {
+      "id": "urn:tensor:example:workload-cloud-egress:core:route-4-7-unknown",
+      "sourceQuestionId": "urn:tensor:example:workload-cloud-egress:core:public:question-4",
+      "targetQuestionId": "urn:tensor:example:workload-cloud-egress:core:public:question-7",
+      "guardOutcome": "unknown",
+      "metadata": {
+        "meaning": "The unknown source assessment permits opening this separate question: Does the handoff keep identity, object-read, flow, ticket, and delivery findings distinct? Bind its own subject and evidence; no target answer, causal relationship or response permission is inherited.",
+        "selection": "A human or agent explicitly selects one or several eligible routes. An eligible option is not a recorded selection."
+      }
+    },
+    {
+      "id": "urn:tensor:example:workload-cloud-egress:core:route-5-7-yes",
+      "sourceQuestionId": "urn:tensor:example:workload-cloud-egress:core:public:question-5",
+      "targetQuestionId": "urn:tensor:example:workload-cloud-egress:core:public:question-7",
+      "guardOutcome": "yes",
+      "metadata": {
+        "meaning": "The yes source assessment permits opening this separate question: Does the handoff keep identity, object-read, flow, ticket, and delivery findings distinct? Bind its own subject and evidence; no target answer, causal relationship or response permission is inherited.",
+        "selection": "A human or agent explicitly selects one or several eligible routes. An eligible option is not a recorded selection."
+      }
+    },
+    {
+      "id": "urn:tensor:example:workload-cloud-egress:core:route-5-7-no",
+      "sourceQuestionId": "urn:tensor:example:workload-cloud-egress:core:public:question-5",
+      "targetQuestionId": "urn:tensor:example:workload-cloud-egress:core:public:question-7",
+      "guardOutcome": "no",
+      "metadata": {
+        "meaning": "The no source assessment permits opening this separate question: Does the handoff keep identity, object-read, flow, ticket, and delivery findings distinct? Bind its own subject and evidence; no target answer, causal relationship or response permission is inherited.",
+        "selection": "A human or agent explicitly selects one or several eligible routes. An eligible option is not a recorded selection."
+      }
+    },
+    {
+      "id": "urn:tensor:example:workload-cloud-egress:core:route-5-7-unknown",
+      "sourceQuestionId": "urn:tensor:example:workload-cloud-egress:core:public:question-5",
+      "targetQuestionId": "urn:tensor:example:workload-cloud-egress:core:public:question-7",
+      "guardOutcome": "unknown",
+      "metadata": {
+        "meaning": "The unknown source assessment permits opening this separate question: Does the handoff keep identity, object-read, flow, ticket, and delivery findings distinct? Bind its own subject and evidence; no target answer, causal relationship or response permission is inherited.",
+        "selection": "A human or agent explicitly selects one or several eligible routes. An eligible option is not a recorded selection."
+      }
+    },
+    {
+      "id": "urn:tensor:example:workload-cloud-egress:core:route-6-7-yes",
+      "sourceQuestionId": "urn:tensor:example:workload-cloud-egress:core:public:question-6",
+      "targetQuestionId": "urn:tensor:example:workload-cloud-egress:core:public:question-7",
+      "guardOutcome": "yes",
+      "metadata": {
+        "meaning": "The yes source assessment permits opening this separate question: Does the handoff keep identity, object-read, flow, ticket, and delivery findings distinct? Bind its own subject and evidence; no target answer, causal relationship or response permission is inherited.",
+        "selection": "A human or agent explicitly selects one or several eligible routes. An eligible option is not a recorded selection."
+      }
+    },
+    {
+      "id": "urn:tensor:example:workload-cloud-egress:core:route-6-7-no",
+      "sourceQuestionId": "urn:tensor:example:workload-cloud-egress:core:public:question-6",
+      "targetQuestionId": "urn:tensor:example:workload-cloud-egress:core:public:question-7",
+      "guardOutcome": "no",
+      "metadata": {
+        "meaning": "The no source assessment permits opening this separate question: Does the handoff keep identity, object-read, flow, ticket, and delivery findings distinct? Bind its own subject and evidence; no target answer, causal relationship or response permission is inherited.",
+        "selection": "A human or agent explicitly selects one or several eligible routes. An eligible option is not a recorded selection."
+      }
+    },
+    {
+      "id": "urn:tensor:example:workload-cloud-egress:core:route-6-7-unknown",
+      "sourceQuestionId": "urn:tensor:example:workload-cloud-egress:core:public:question-6",
+      "targetQuestionId": "urn:tensor:example:workload-cloud-egress:core:public:question-7",
+      "guardOutcome": "unknown",
+      "metadata": {
+        "meaning": "The unknown source assessment permits opening this separate question: Does the handoff keep identity, object-read, flow, ticket, and delivery findings distinct? Bind its own subject and evidence; no target answer, causal relationship or response permission is inherited.",
+        "selection": "A human or agent explicitly selects one or several eligible routes. An eligible option is not a recorded selection."
+      }
+    }
+  ],
+  "entryQuestionIds": [
+    "urn:tensor:example:workload-cloud-egress:core:public:question-1"
+  ],
+  "dependencies": [],
+  "metadata": {
+    "illustrative": true,
+    "sources": {
+      "graph": {
+        "path": "drafts/core/tensor.core.graph.json",
+        "sha256": "72a4e8a80ae9b20538b80a282f96882b65595ff6887b7161cfc64fca3ba5dc55",
+        "version": "0.20261016a"
+      },
+      "criteria": {
+        "path": "drafts/core/entry-evidence-criteria.json",
+        "sha256": "98df19d3f63ac91979376ffb9421058f2cb0ded7b43312f86057efe8febb7b3d"
+      },
+      "profiles": {
+        "path": "drafts/core/event-profiles/definitions.json",
+        "sha256": "a21f88a7f52145bbc642685cb232321b621df6359cdd08e3693098038a7c8196",
+        "version": "0.1.0-draft.2"
+      }
+    },
+    "layers": [
+      {
+        "id": "public",
+        "sourceId": "urn:tensor:graph:working",
+        "label": "Public investigation graph",
+        "owner": "TENSOR Standards Consortium",
+        "version": "0.20261016a",
+        "sha256": "72a4e8a80ae9b20538b80a282f96882b65595ff6887b7161cfc64fca3ba5dc55"
+      }
+    ],
+    "composition": "All investigative questions and transitions are contained here. Optional annotations neither supply nor select routes."
+  }
+}

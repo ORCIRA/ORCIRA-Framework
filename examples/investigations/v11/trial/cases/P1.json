@@ -1,0 +1,131 @@
+{
+  "id": "P1",
+  "title": "West depot copier",
+  "alert": "At 08:40 the west depot reported that the shared copier may have sent part of claims batch WD7 to the Practice mailbox. The copier showed three successful sends, and the claim form has an optional bank account number line.",
+  "sources": {
+    "B": {
+      "label": "Dispatch instruction",
+      "text": "The depot approved Claims as the sole recipient of WD7. Practice is a separate training mailbox outside that approval."
+    },
+    "C": {
+      "label": "Mail receipts",
+      "text": "The complete WD7 delivery ledger shows Practice accepted messages M61 and M62, and Claims accepted M63. Each acceptance records a separate mailbox delivery."
+    },
+    "D": {
+      "label": "Copier job index",
+      "text": "Each WD7 message carried exactly one unaltered scan. M61 and M62 carried scan S4, while M63 carried a different scan, S5."
+    },
+    "E": {
+      "label": "Form review",
+      "text": "Scan S4 has a blank account number line and no bank account number elsewhere. A bank account number is legible on S5."
+    },
+    "F": {
+      "label": "Training mailbox history",
+      "text": "Practice kept no attachment-open history for that morning. No other record or witness establishes whether a person opened any WD7 attachment in Practice."
+    }
+  },
+  "corrections": [
+    {
+      "id": "U",
+      "withdraws": [
+        "D"
+      ],
+      "text": "The copier index had grouped a rescan with the prior job. The original spool files show each WD7 message carried one unaltered scan. M61 carried S4, while M62 and M63 both carried a different scan, S5."
+    },
+    {
+      "id": "V",
+      "withdraws": [
+        "C"
+      ],
+      "text": "The mail team found that the recipient report used the original address before a delivery redirect. The complete final WD7 ledger shows Practice accepted M61 only, and Claims accepted M62 and M63. Each acceptance records a separate mailbox delivery."
+    }
+  ],
+  "claims": [
+    "A mailbox outside the dispatch approval received WD7 mail.",
+    "Practice accepted exactly two WD7 message deliveries.",
+    "Exactly one distinct WD7 scan reached Practice.",
+    "Practice received a WD7 scan containing a bank account number.",
+    "Someone opened a WD7 attachment in Practice that morning."
+  ],
+  "key": [
+    [
+      [
+        "y",
+        "B",
+        "C"
+      ],
+      [
+        "y",
+        "C"
+      ],
+      [
+        "y",
+        "C",
+        "D"
+      ],
+      [
+        "n",
+        "C",
+        "D",
+        "E"
+      ],
+      [
+        "u",
+        "F"
+      ]
+    ],
+    [
+      [
+        "y",
+        "B",
+        "C"
+      ],
+      [
+        "y",
+        "C"
+      ],
+      [
+        "n",
+        "C",
+        "U"
+      ],
+      [
+        "y",
+        "C",
+        "U",
+        "E"
+      ],
+      [
+        "u",
+        "F"
+      ]
+    ],
+    [
+      [
+        "y",
+        "B",
+        "V"
+      ],
+      [
+        "n",
+        "V"
+      ],
+      [
+        "y",
+        "V",
+        "U"
+      ],
+      [
+        "n",
+        "V",
+        "U",
+        "E"
+      ],
+      [
+        "u",
+        "F"
+      ]
+    ]
+  ],
+  "notes": "Practice initially gets S4 twice. The revised index places S5 in M62, then the final ledger places M62 in Claims. Delivery does not establish opening."
+}

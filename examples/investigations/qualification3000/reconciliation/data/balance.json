@@ -1,0 +1,65 @@
+{
+  "active": {
+    "agree": 7254,
+    "both": 2,
+    "either": 8,
+    "n": 7260,
+    "positive_pct": 40.0
+  },
+  "exposure": {
+    "both": 85,
+    "cases": 20,
+    "cases_stable_retired": 20,
+    "cases_variable": 1,
+    "changed_both": 60,
+    "changed_due": 61,
+    "changed_necessary": 61,
+    "changed_new_without_old": 0,
+    "changed_possible": 61,
+    "changed_replacement": 60,
+    "changed_variable": 0,
+    "due": 170,
+    "necessary": 86,
+    "new_without_old": 0,
+    "possible": 87,
+    "replacement": 85,
+    "stable_both": 25,
+    "stable_due": 109,
+    "stable_necessary": 25,
+    "stable_new_without_old": 0,
+    "stable_possible": 26,
+    "stable_replacement": 25,
+    "stable_variable": 1,
+    "updates": 40,
+    "variable": 1
+  },
+  "intervals": {
+    "blocks": 24,
+    "difference": {
+      "percentiles": [
+        55.2632,
+        91.4894
+      ],
+      "undefined": 0
+    },
+    "first": {
+      "percentiles": [
+        0.0,
+        7.6923
+      ],
+      "undefined": 0
+    },
+    "second": {
+      "percentiles": [
+        61.5385,
+        92.0
+      ],
+      "undefined": 0
+    }
+  },
+  "pairs": {
+    "00": 8,
+    "01": 32,
+    "10": 1
+  }
+}

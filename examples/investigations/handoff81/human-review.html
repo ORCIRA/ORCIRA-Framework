@@ -1,0 +1,423 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; form-action 'none'; base-uri 'none'; connect-src 'none'">
+<title>ORCIRA · Handoff review</title>
+<style>
+:root{--navy:#102c40;--teal:#006b60;--ink:#152e40;--dim:#526774;--line:#ccdbe1;--mist:#eef5f8;--mint:#e1f5ee;--mono:ui-monospace,SFMono-Regular,Consolas,monospace}
+*{box-sizing:border-box;min-width:0} [hidden]{display:none!important}
+body{margin:0;background:var(--mist);color:var(--ink);font:16px/1.46 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+.wrap{width:min(94%,1340px);margin:auto}
+.row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.split{justify-content:space-between}
+h1,h2,h3,p,fieldset,ul{margin:0}h1,h2,h3{line-height:1.2;letter-spacing:-.025em;color:var(--navy)}
+h1{font-size:clamp(28px,3.3vw,44px);color:white;margin-bottom:4px}h2{font-size:clamp(22px,2vw,28px)}h3{font-size:19px;margin:15px 0 8px}
+header{background:var(--navy);color:white}.brand{font-size:clamp(18px,2vw,26px);font-weight:730;letter-spacing:.15em;border-bottom:1px solid #7896a5;padding:12px 0}
+.brand svg,.brand b{color:#83ead3}.brand b,.code{font:650 15px var(--mono);letter-spacing:.025em}
+.hero{padding:18px 0 23px}.hero p{color:#cfe2eb;font-size:16px}
+svg{width:1.35em;height:1.35em;fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.8}
+button,select,input,textarea,summary{font:inherit;color:inherit}
+button,select,input,textarea{max-width:100%;background:white;border:1px solid #99aab6;border-radius:7px;padding:8px 11px;min-height:44px}
+select,textarea{width:100%;margin-top:6px}textarea{display:block;resize:vertical}
+button,select,summary,label:has(input){cursor:pointer}
+button{display:inline-flex;align-items:center;justify-content:center;gap:9px;font-weight:650;padding:9px 15px;min-height:44px;color:var(--navy)}
+button:hover,summary:hover{background:var(--mint);color:var(--teal)}
+button:disabled{opacity:.55;cursor:default;color:var(--dim)}
+.primary{color:white;background:var(--teal);border-color:var(--teal);padding-inline:22px}.primary:hover{color:white;background:#005448}
+:focus-visible{outline:3px solid #2489ca;outline-offset:3px}
+#status{padding:20px 0 14px}
+#stage{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+#stage span{padding:7px 13px;font-weight:600;font-size:15px;color:var(--dim)}
+#stage [aria-current=step]{background:var(--navy);color:white;border-radius:24px}
+#jump{display:flex;flex-wrap:wrap;gap:12px;align-items:stretch;padding:0 0 14px;background:var(--mist);z-index:3}
+#jump button{padding:8px 14px}
+#jump [aria-pressed=true]{color:var(--teal);background:var(--mint);border-color:var(--teal)}
+#goAnswers{margin-left:auto}
+.board{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start;gap:20px}
+article{background:white;border:1px solid var(--line);border-top:5px solid #2476dd;border-radius:10px;padding:clamp(16px,1.7vw,24px)}
+#source{position:sticky;top:82px;max-height:calc(100vh - 100px);max-height:calc(100dvh - 100px);overflow:auto;scrollbar-gutter:stable}
+#questions,#welcome,#end{border-top-color:#008879}
+#welcome,#end{width:min(100%,760px);margin:clamp(22px,5vw,65px) auto}
+#welcome p,#end p{margin:14px 0}
+#welcome ol{padding-left:23px;margin:18px 0}
+#welcome li{padding:5px 0 5px 5px}
+.fine,small{font-size:15px;color:var(--dim)}
+#jump{position:sticky;top:0;padding-top:10px}
+#questions,.entry,#source,fieldset,#phaseHead{scroll-margin-top:82px}
+#source .entry{scroll-margin:5px}
+fieldset{border:none;border-bottom:1px solid var(--line);padding:0 0 20px;margin:19px 0}
+legend{width:100%;font-weight:660;font-size:17px;line-height:1.42;padding:0}
+summary{font-weight:640;padding:12px 0;cursor:pointer}
+details{border-top:1px solid var(--line);margin-top:10px}details+details{margin-top:0}
+details p{margin:0 0 10px}
+.code{color:var(--teal)}.count{color:var(--dim);font-size:14px}
+.entry{margin:8px 0;padding:12px 0;border-bottom:1px solid var(--line)}
+.entry:focus{outline:2px solid var(--teal);outline-offset:3px;background:#edf9f5}
+.entry p{margin:6px 0}.entry h3{margin-top:5px;font-size:17px}
+.marker{border-radius:5px;padding:3px 7px;font-size:14px;font-weight:670;color:var(--teal);background:var(--mint)}
+.marker.unknown{color:#814707;background:#fff1d7}.marker.no{color:#324d6a;background:#e2ecf8}
+.inset{border-left:3px solid var(--teal);padding:9px 13px;background:#f1f7f8;margin:10px 0}
+.rail{display:flex;align-items:center;gap:7px;flex-wrap:wrap;font-size:14px;color:var(--dim);margin-top:8px}
+.ref{display:inline-flex;align-items:center;justify-content:center;min-height:36px;padding:4px 9px;border:1px solid #c4d9df;border-radius:6px;background:#f4f9fa;color:var(--teal);font:640 14px var(--mono)}
+span.ref{background:var(--mist);border-color:transparent;color:var(--dim)}
+button.ref:hover{background:var(--mint)}
+.pick{margin-top:8px;display:flex;align-items:baseline;gap:7px;flex-wrap:wrap}
+.pick label,.ack{display:flex;align-items:center;gap:7px;min-height:44px;padding:8px 10px;border:1px solid var(--line);border-radius:7px}
+.pick label:has(:checked){background:var(--mint);border-color:var(--teal);color:var(--teal)}
+input:is([type=checkbox],[type=radio]){accent-color:var(--teal);width:18px;height:18px;padding:0;min-height:0;margin:0;flex:none}
+.ack{align-items:flex-start;margin:18px 0;background:var(--mist);padding:14px}.ack input{margin-top:3px}
+.label{display:block;font-weight:610;margin-top:12px}
+.label select,.label textarea{font-weight:400}
+#instructions{margin-top:8px}.rule{border-top:1px solid var(--line);margin-top:16px;padding-top:14px}
+#notice:not(:empty){color:#744100;background:#fff0d5;border-radius:8px;padding:12px;margin-bottom:14px}
+#exporter{margin:22px 0 42px;border-top:1px solid var(--line);padding-top:16px}
+#pauseSheet{margin:45px auto;text-align:center;max-width:640px}#pauseSheet p{margin:12px}
+@media(max-width:820px){
+ .board{grid-template-columns:1fr;gap:14px}
+ #source{position:static;max-height:46vh;max-height:46dvh}
+ #jump{gap:5px;padding:6px 0}
+ #jump button{font-size:14px;flex:1;padding:5px 8px}
+ #status{padding:14px 0 6px;gap:8px}
+ #stage span{padding:5px 8px;font-size:14px}#stage{gap:2px}
+ .hero{padding:12px 0 15px}.hero p{font-size:14px}
+ .brand b{font-size:13px}
+ .row{gap:8px}
+ .fine,small{font-size:14px}
+ .pick label{flex:1 1 42%;justify-content:center}
+ .pick.exhibitRefs label{flex:0 1 auto}
+ #exporter{margin-bottom:18px}
+}
+@media(max-width:430px){
+ .wrap{width:94%}.hero{padding-bottom:14px}
+ #jump button{font-size:13px;padding-inline:4px}
+ #goAnswers{margin:0}
+ #pause{font-size:14px;min-height:42px;padding:7px 12px}
+ #questions,.entry,#source,fieldset,#phaseHead{scroll-margin-top:116px}
+ #questions .primary,#exporter button,#welcome button,#end button{width:100%}
+}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap">
+  <div class="row split brand">
+   <span class="row"><svg aria-hidden="true" viewBox="0 0 26 26"><path d="M11 8 6 17M15 8l5 9"/><circle cx="13" cy="5" r="4"/><circle cx="5" cy="21" r="4"/><circle cx="21" cy="21" r="4"/></svg>ORCIRA</span>
+   <b>DRAFT 8.1</b>
+  </div>
+  <div class="hero row split">
+   <div><h1>Handoff review</h1><p id="subtitle"></p></div>
+   <span id="reader"></span>
+  </div>
+ </div>
+</header>
+<main class="wrap">
+ <article id="welcome">
+  <h2>Can you pick up the investigation?</h2>
+  <ol>
+   <li><b>Reconstruct.</b> Read the saved investigation. Report the analyst’s conclusions, cite where you found them and identify what would reopen a lead.</li>
+   <li><b>Verify.</b> Lock your first answers, then examine the original exhibits. Decide what you can confirm, correct or add.</li>
+  </ol>
+  <p>Your review records active seconds, exhibit opens and jumps to findings or steps. Timing starts when you begin. Use Pause for breaks. Switching tabs also stops the timer.</p>
+  <p class="fine">Work independently. Keep this tab open until you download your results. The file stays on this device. Use only your reader code and omit personal details.</p>
+  <button id="start" class="primary">Begin review</button>
+ </article>
+ <article id="pauseSheet" hidden><h2>Review paused</h2><p>The timer is stopped.</p><button id="resume" class="primary">Resume review</button></article>
+ <section id="session" hidden>
+  <div id="status" class="row split">
+   <div id="stage"><span id="one">1 · Reconstruct</span><span id="two">2 · Verify</span></div>
+   <button id="pause">Pause</button>
+  </div>
+  <nav id="jump" aria-label="Review sections">
+   <button id="goFindings" data-view="findings">Findings</button>
+   <button id="goSteps" data-view="steps">Steps</button>
+   <button id="goExhibits" data-view="exhibits" hidden>Exhibits</button>
+   <button id="goAnswers">Answers</button>
+  </nav>
+  <div class="board">
+   <article id="source" aria-label="Case material" tabindex="-1"></article>
+   <article id="questions">
+    <h2 tabindex="-1" id="phaseHead"></h2>
+    <p class="fine" id="instructions"></p>
+    <form id="answerForm" autocomplete="off"></form>
+   </article>
+  </div>
+ </section>
+ <article id="end" hidden>
+  <h2 id="endHead" tabindex="-1"></h2><p id="endNote"></p>
+  <button id="next" class="primary">Start next case</button>
+ </article>
+ <div id="exporter" class="row split" hidden>
+   <p class="fine" id="saved" role="status"></p><button id="download">Download results</button>
+ </div>
+ <noscript>Open this local page in a browser with JavaScript enabled.</noscript>
+</main>
+<script type="application/json" id="bundle">/*DATA*/</script>
+<script>
+(()=>{
+'use strict';
+const $=id=>document.getElementById(id);
+const bundle=JSON.parse($('bundle').textContent);
+$('bundle').remove();
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const title=str=>str.slice(0,1).toUpperCase()+str.slice(1);
+const tasks=bundle.tasks;
+const results=[];
+let index=0,phase=0,paused=false,panel='',metrics,started=null,elapsed=0,changed=false;
+const current=()=>tasks[index];
+const form=$('answerForm');
+const target=$('source');
+$('reader').textContent='Reader '+bundle.label;
+$('subtitle').textContent=tasks.length+' '+(tasks.length===1?'case':'cases')+' · Two stages per case · Offline';
+function clock(){
+ const now=performance.now();
+ if(started!==null)elapsed+=now-started;
+ started=phase&&!paused&&!document.hidden?now:null;
+}
+document.addEventListener('visibilitychange',clock);
+window.addEventListener('beforeunload',e=>{if(changed){e.preventDefault();e.returnValue=''}});
+function tickStart(n){
+ phase=n;
+ started=null;
+ elapsed=0;
+ metrics={exhibitOpens:0,stepJumps:0,findingJumps:0};
+ clock();
+}
+function tickEnd(){
+ clock();
+ started=null;
+ return {activeSeconds:Math.round(elapsed/10)/100,...metrics};
+}
+function pause(on){
+ if(!phase)return;
+ paused=on;clock();
+ $('session').hidden=on;
+ $('pauseSheet').hidden=!on;
+ $('exporter').hidden=on||!results.length;
+ $(on?'resume':'pause').focus();
+}
+$('pause').onclick=()=>pause(true);
+$('resume').onclick=()=>pause(false);
+const select=(id,label,options,required=true)=>'<label class="label" for="'+id+'">'+esc(label)+
+ '<select id="'+id+'" '+(required?'required':'')+'><option value="">'+(required?'Choose one':'Optional')+'</option>'+
+ options.map(([v,n])=>'<option value="'+esc(v)+'">'+esc(n)+'</option>').join('')+'</select></label>';
+function rail(label,ids,prefix=''){
+ if(!ids?.length)return '';
+ return '<div class="rail">'+esc(label)+ids.map(i=>{
+  const key=prefix+i;
+  return !prefix&&phase===1?'<span class="ref">'+esc(key)+'</span>':
+   '<button class="ref" type="button" data-jump="'+esc(key)+'">'+esc(key)+'</button>';
+ }).join('')+'</div>';
+}
+const result=a=>'<span class="marker '+esc(a)+'">'+esc(title(a))+'</span>';
+function findings(){
+ const r=current().record;
+ const labels={scope:'Scope and time',coverage:'Group coverage',events:'Distinct events',attribution:'Who acted',evidence:'Evidence and gaps'};
+ const handoff=r.handoff?'<details id="checklist"><summary>Handoff checklist</summary>'+Object.entries(labels).map(([k,label])=>rail(label,r.handoff[k],'F')||'<p class="fine">'+esc(label)+' · '+(Array.isArray(r.handoff[k])?'Marked inapplicable':'Unrecorded')+'</p>').join('')+'</details>':'';
+ return '<div class="row split"><h2>Findings</h2><span class="count">'+r.findings.length+' findings · '+r.steps.length+' steps</span></div>'+
+ '<p class="fine">F marks a finding. Follow S links to the steps behind it.'+(phase===1?' E labels identify exhibits for the next stage.':'')+'</p>'+
+ handoff+r.findings.map((f,i)=>'<section class="entry" id="F'+(i+1)+'" tabindex="-1"><div class="row"><b class="code">F'+(i+1)+'</b>'+result(f.a)+'</div><p>'+esc(f.claim)+'</p>'+
+ (f.via?.length?rail('Steps',f.via,'S'):'<p class="fine">No step linked</p>')+rail('Exhibits',f.refs)+'</section>').join('');
+}
+function steps(){
+ const t=current(),r=t.record;
+ return '<h2>Investigation steps</h2><p class="fine">Each step records what the analyst tested and why.</p>'+
+ r.steps.map((s,i)=>{
+  const linked=r.findings.flatMap((f,j)=>f.via?.includes(i+1)?[j+1]:[]);
+  const rows=(s.rows||[]).map(row=>'<div class="inset"><b>'+esc(row.member)+'</b> · '+esc(title(row.a))+'<p class="fine">'+esc(row.time)+'</p><p>'+esc(row.basis)+'</p>'+rail('Exhibits',row.refs)+'</div>').join('');
+  const notes=(r.stuck||[]).filter(b=>b.at===i+1).map(b=>'<p><b>Obstacle</b> · '+esc(b.wanted)+' · '+esc(b.why)+'</p>').join('');
+  return '<section class="entry" id="S'+(i+1)+'" tabindex="-1"><div class="row"><b class="code">S'+(i+1)+' · '+esc(s.q)+'</b>'+result(s.a)+'</div>'+
+   '<h3>'+esc(t.prompts?.[s.q]||'')+'</h3><p>'+esc(s.claim)+'</p><p class="fine">'+esc(s.why)+'</p>'+
+   (s.gap?'<p><b>Missing</b> · '+esc(s.gap)+'</p>':'')+(s.reopen?'<p><b>Reopen with</b> · '+esc(s.reopen)+'</p>':'')+notes+rows+
+   (s.from?rail('Parent',[s.from],'S'):'<span class="fine">Entry</span>')+rail('Also uses',s.deps,'S')+rail('Exhibits',s.refs)+rail('Findings',linked,'F')+'</section>';
+ }).join('');
+}
+function exhibits(){
+ return '<h2>Original exhibits</h2><p class="fine">Open an exhibit to inspect the source text.</p>'+
+ current().exhibits.map((e,i)=>'<details class="entry" id="ex'+i+'"><summary data-open="'+esc(e.id)+'"><b class="code">'+esc(e.id)+'</b> · Read exhibit</summary><p></p></details>').join('');
+}
+function show(which,id){
+ if(!phase||paused||which==='exhibits'&&phase!==2)return;
+ if(panel!==which){
+  panel=which;
+  target.innerHTML=({findings,steps,exhibits})[which]();
+  target.scrollTop=0;
+  for(const b of document.querySelectorAll('[data-view]'))b.setAttribute('aria-pressed',b.dataset.view===which);
+ }
+ if(!id){
+  target.scrollTop=0;target.focus({preventScroll:true});target.scrollIntoView({block:'nearest'});return;
+ }
+ let item;
+ if(which==='exhibits'){
+  const i=current().exhibits.findIndex(e=>e.id===id);
+  if(i<0)return;
+  const box=$('ex'+i);
+  if(!box.open)openExhibit(box,i);
+  item=box.querySelector('summary');
+ }else{
+  item=$(id);
+  if(!item||!target.contains(item))return;
+  metrics[which==='steps'?'stepJumps':'findingJumps']++;
+ }
+ target.scrollTop+=item.getBoundingClientRect().top-target.getBoundingClientRect().top-16;
+ item.focus({preventScroll:true});target.scrollIntoView({block:'nearest'});
+}
+function openExhibit(box,i){
+ if(phase!==2)return;
+ box.querySelector('p').textContent=current().exhibits[i].text;
+ box.open=true;
+ metrics.exhibitOpens++;
+}
+target.addEventListener('click',e=>{
+ const link=e.target.closest('[data-jump]');
+ if(link){
+  const k=link.dataset.jump;
+  show(k.startsWith('S')?'steps':k.startsWith('F')?'findings':'exhibits',k);
+  return;
+ }
+ const op=e.target.closest('[data-open]');
+ if(op&&phase===2){
+  e.preventDefault();
+  const box=op.closest('details');
+  if(box.open)box.open=false;
+  else openExhibit(box,current().exhibits.findIndex(ex=>ex.id===op.dataset.open));
+ }
+});
+$('jump').onclick=e=>{if(e.target.dataset.view)show(e.target.dataset.view)};
+$('goAnswers').onclick=()=>{$('phaseHead').focus({preventScroll:true});$('questions').scrollIntoView({block:'start'})};
+function drawForm(){
+ const t=current(),r=t.record,first=phase===1;
+ const prior=results[index]?.reconstruction;
+ const places=[...r.findings.map((_,i)=>['F'+(i+1),'F'+(i+1)+' · Finding']),...r.steps.map((_,i)=>['S'+(i+1),'S'+(i+1)+' · Step']),['-','— Unstated']];
+ const codes=first?['yes','no','unknown','unstated']:['yes','no','unknown'];
+ $('phaseHead').textContent=first?'Reconstruct the handoff':'Verify the claims';
+ $('instructions').textContent=first?
+ 'Answer each claim as the analyst reported it. Unknown means the record leaves it open. Unstated means the record gives no answer. Cite one finding or step for each stated answer.':
+ 'Now judge each claim from the exhibits. Agree if your first answer holds. Correct it if the evidence changes your answer. Add a finding for an unstated claim.';
+ form.innerHTML=t.questions.map((claim,i)=>{
+  const n=i+1;
+  const answer=prior?.answers[i];
+  const choices='<div class="pick">'+codes.map(code=>'<label><input type="radio" required name="a'+n+'" value="'+code+'">'+title(code)+'</label>').join('')+'</div>';
+  const proof=first?select('loc'+n,'Best citation',places):
+   '<fieldset><legend>Supporting exhibits</legend><div class="pick exhibitRefs">'+t.exhibits.map(ex=>
+    '<label><input type="checkbox" name="r'+n+'" value="'+esc(ex.id)+'">'+esc(ex.id)+'</label>').join('')+'</div></fieldset>'+
+    select('action'+n,'Your assessment',[['agree','Agree with the first answer'],['correct','Correct the first answer'],['add','Add a finding']]);
+  return '<fieldset class="claim" id="claim'+n+'"><legend><span class="code">'+n+' · </span>'+esc(claim)+'</legend>'+
+   (first?'':'<p class="inset">Locked answer · <b>'+esc(title(answer.a))+'</b>'+(answer.loc==='-'?'':' · '+esc(answer.loc))+'</p>')+choices+proof+'</fieldset>';
+ }).join('')+
+ (first?'<h3>What remains open?</h3>'+select('unresolved','Main unresolved step',[['0','None identified'],...r.steps.map((s,i)=>[i+1,'S'+(i+1)+' · '+s.q])])+
+  '<label class="label" id="reopenLabel" hidden>What evidence would reopen this lead?<textarea rows="2" maxlength="500" id="reopen" disabled></textarea></label>':'')+
+ select('ease',first?'How easy was it to reconstruct the case?':'How easy was it to verify the case?',[[1,'1 · Very difficult'],[2,'2 · Difficult'],[3,'3 · Moderate'],[4,'4 · Easy'],[5,'5 · Very easy']])+
+ select('confidence','Confidence in these answers',[[1,'1 · Very low'],[2,'2 · Low'],[3,'3 · Moderate'],[4,'4 · High'],[5,'5 · Very high']],false)+
+ '<label class="label">Notes <small>· Optional</small><textarea id="notes" maxlength="900" rows="2" placeholder="What made this difficult? Omit personal details."></textarea></label>'+
+ (first?'<label class="ack"><input type="checkbox" id="attest" required>My answers are ready to lock. I understand I cannot edit them after opening the exhibits.</label>':
+ '<p class="rule fine">Finishing this review locks both stages for this case.</p>')+
+ '<p id="notice" role="alert" tabindex="-1"></p><button class="primary" id="'+(first?'lock':'verify')+'">'+(first?'Lock answers and see exhibits':'Finish case')+'</button>';
+}
+form.onchange=e=>{
+ if(phase!==1)return;
+ const item=e.target;
+ if(item.id==='unresolved'){
+  const show=!!Number(item.value);
+  $('reopenLabel').hidden=!show;
+  $('reopen').disabled=!show;
+  $('reopen').required=show;
+ }else if(item.name.startsWith('a')&&item.type==='radio'){
+  const loc=$('loc'+item.name.slice(1));
+  const absent=item.value==='unstated';
+  loc.disabled=absent;
+  if(absent)loc.value='-';
+  else if(loc.value==='-')loc.value='';
+ }
+};
+function startPhase(n){
+ tickStart(n);panel='';
+ changed=true;
+ $('welcome').hidden=true;
+ $('end').hidden=true;
+ $('session').hidden=false;
+ $('goExhibits').hidden=n===1;
+ for(const i of [1,2])$(i===1?'one':'two').setAttribute('aria-current',n===i?'step':'false');
+ $('subtitle').textContent='Case '+(index+1)+' of '+tasks.length+' · '+current().caseId;
+ drawForm();
+ show(n===1?'findings':'exhibits');
+ $('phaseHead').focus({preventScroll:true});
+ window.scrollTo(0,0);
+}
+function syncExport(){
+ $('exporter').hidden=!results.length;
+ const done=results.filter(r=>r.verification).length;
+ $('saved').textContent=done+' of '+tasks.length+' cases finished. Download includes locked stages only.';
+ $('download').classList.toggle('primary',done===tasks.length);
+}
+function warn(msg,field){
+ $('notice').textContent=msg;
+ field.focus({preventScroll:true});
+ field.scrollIntoView({block:'center'});
+ field.setCustomValidity(msg);
+ field.reportValidity();
+ field.setCustomValidity('');
+}
+form.onsubmit=e=>{
+ e.preventDefault();
+ if(!phase||paused)return;
+ const t=current(),first=phase===1;
+ if(first&&results[index]||!first&&results[index]?.verification)return;
+ const inputs=new FormData(form),answers=[];
+ for(let i=0;i<t.questions.length;i++){
+  const n=i+1,a=inputs.get('a'+n);
+  if(first){
+   const loc=$('loc'+n).value;
+   if(a!=='unstated'&&loc==='-')return warn('Select a finding or step for claim '+n+'.',$('loc'+n));
+   answers.push({a,loc});
+  }else{
+   const refs=inputs.getAll('r'+n),action=$('action'+n).value;
+   if(!refs.length)return warn('Cite at least one exhibit for claim '+n+'.',form.querySelector('[name=r'+n+']'));
+   answers.push({a,refs,action});
+  }
+ }
+ const outcome={answers,ease:Number($('ease').value),confidence:Number($('confidence').value)||null,notes:$('notes').value.trim()};
+ if(first){
+  outcome.unresolvedStep=Number($('unresolved').value)||null;
+  outcome.reopen=outcome.unresolvedStep?$('reopen').value.trim():'';
+  if(outcome.unresolvedStep&&!outcome.reopen)return warn('State what evidence would let you return to this step.',$('reopen'));
+  results.push({token:t.token,caseId:t.caseId,reconstruction:Object.freeze({...outcome,...tickEnd()})});
+  syncExport();
+  startPhase(2);
+ }else{
+  results[index].verification=Object.freeze({...outcome,...tickEnd()});
+  phase=0;
+  index++;
+  changed=true;
+  $('session').hidden=true;
+  target.replaceChildren();form.replaceChildren();
+  $('end').hidden=false;
+  const done=index===tasks.length;
+  $('endHead').textContent=done?'Review complete':'Case '+index+' complete';
+  $('endNote').textContent=done?'Both stages are locked. Download your results now. The file stays on your device.':'Both stages are locked. You can download a checkpoint or begin the next case. Timing is paused.';
+  $('next').hidden=done;
+  syncExport();
+  $('endHead').focus({preventScroll:true});
+  window.scrollTo(0,0);
+ }
+};
+$('start').onclick=()=>{if(!phase&&!results.length)startPhase(1)};
+$('next').onclick=()=>{if(!phase&&index>0&&index<tasks.length)startPhase(1)};
+$('download').onclick=()=>{
+ if(!results.length)return;
+ const complete=index===tasks.length;
+ const payload={protocol:'orcira-handoff-review-1',label:bundle.label,version:bundle.version,complete,results};
+ const file=new Blob([JSON.stringify(payload,null,2)+'\n'],{type:'application/json'});
+ const a=document.createElement('a');
+ a.href=URL.createObjectURL(file);
+ a.download='ORCIRA-review-'+String(bundle.label).replace(/[^a-z0-9_-]/gi,'_')+(complete?'':'-partial')+'.json';
+ document.body.append(a);a.click();a.remove();
+ setTimeout(()=>URL.revokeObjectURL(a.href),30000);
+ $('saved').textContent='Download requested. Confirm the file was saved before closing this tab.';
+ if(!phase)changed=false;
+};
+})();
+</script>
+</body>
+</html>

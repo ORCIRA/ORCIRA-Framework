@@ -1,0 +1,122 @@
+{
+  "id": "T4",
+  "steps": [
+    {
+      "q": "order",
+      "a": "unknown",
+      "deps": [],
+      "claim": "P9 completed before T9 started.",
+      "refs": [
+        "E1",
+        "E2"
+      ],
+      "why": "The corrected intervals 10:02:01–05 and 10:02:04–07 UTC overlap at seconds 04–05 inclusive. Either event could have occurred first.",
+      "gap": "No ordering token or independent clock resolves the overlap.",
+      "reopen": "A verified ordering token or tighter event bounds determine whether completion strictly preceded initiation.",
+      "from": 0
+    },
+    {
+      "q": "order",
+      "a": "yes",
+      "deps": [],
+      "claim": "P9 completed before T9 reached its acceptance gate.",
+      "refs": [
+        "E1",
+        "E3"
+      ],
+      "why": "The latest P9 completion at 10:02:05 UTC is five seconds before the earliest T9 gate arrival at 10:02:10 UTC.",
+      "from": 0
+    },
+    {
+      "q": "relation",
+      "a": "unknown",
+      "deps": [],
+      "claim": "P9 initiated T9.",
+      "refs": [
+        "E1",
+        "E2"
+      ],
+      "why": "The journal places P9 on Cedar, one of six devices sharing the gateway that recorded T9. The gateway cannot distinguish the initiating process.",
+      "gap": "No process identifier connects T9 initiation to P9 or excludes it.",
+      "reopen": "An independently verified origin record for T9 identifies the initiating host and process instance.",
+      "from": 1
+    },
+    {
+      "q": "payload",
+      "a": "no",
+      "deps": [],
+      "claim": "T9 delivered payload bytes.",
+      "refs": [
+        "E3"
+      ],
+      "why": "The complete final receiving ledger for T9 records zero payload bytes and rejection.",
+      "from": 0
+    },
+    {
+      "q": "service-effect",
+      "a": "yes",
+      "deps": [],
+      "claim": "The measured failed delivery count increased.",
+      "refs": [
+        "E4"
+      ],
+      "why": "Validated measurements show an increase from zero to six failed deliveries for the same population in matched five-minute windows. No evidence links those failures to P9.",
+      "from": 0
+    }
+  ],
+  "answers": [
+    {
+      "a": "unknown",
+      "via": [
+        1
+      ],
+      "refs": [
+        "E1",
+        "E2"
+      ],
+      "gap": "No ordering token or independent clock resolves the overlap."
+    },
+    {
+      "a": "yes",
+      "via": [
+        2
+      ],
+      "refs": [
+        "E1",
+        "E3"
+      ],
+      "gap": ""
+    },
+    {
+      "a": "unknown",
+      "via": [
+        3
+      ],
+      "refs": [
+        "E1",
+        "E2"
+      ],
+      "gap": "No process identifier connects T9 initiation to P9 or excludes it."
+    },
+    {
+      "a": "no",
+      "via": [
+        4
+      ],
+      "refs": [
+        "E3"
+      ],
+      "gap": ""
+    },
+    {
+      "a": "yes",
+      "via": [
+        5
+      ],
+      "refs": [
+        "E4"
+      ],
+      "gap": ""
+    }
+  ]
+}

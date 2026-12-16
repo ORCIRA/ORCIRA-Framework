@@ -1,0 +1,20 @@
+[
+  {
+    "agent": "E",
+    "packet": "P03",
+    "step": 2,
+    "reason": "The console log establishes a shared account. Claiming shared credentials adds an unobserved authentication detail."
+  },
+  {
+    "agent": "F",
+    "packet": "P05",
+    "step": 1,
+    "reason": "E2 describes the worker completing the outgoing write and no later journal entry. It does not identify the worker as the author of a log entry."
+  },
+  {
+    "agent": "F",
+    "packet": "P05",
+    "step": 7,
+    "reason": "E3 establishes dispatch of J-619 but attributes no record of dispatch to the worker."
+  }
+]

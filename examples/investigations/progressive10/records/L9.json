@@ -1,0 +1,343 @@
+[
+ {
+  "seq": 1,
+  "command": [
+   "ask",
+   "Q4",
+   "B",
+   "0",
+   "Does the request journal bind Q-771 at 2026-11-13 10:31:24 UTC to a caller and a content-range request for basin-4/folio?"
+  ],
+  "response": "51564f8186c83f1db5fed5f192c1012099f05859e0940008584af78f262a7ee0",
+  "previous": "2b55140b48e2044c765075d114393f3f14a8b4f53e67e64bb6b2f6b346d9ab35",
+  "hash": "76d438a461e926cbd6b4b4fcf556f4aae8ba3ae3792358f17c555a02fa5777a2"
+ },
+ {
+  "seq": 2,
+  "command": [
+   "record",
+   "y",
+   "B",
+   "-",
+   "Request journal identifies Q-771 at 2026-11-13 10:31:24 UTC as P14 under M39 requesting basin-4/folio bytes 0–4095 inclusive (4096 bytes), sole response E62 entry 971."
+  ],
+  "response": "95a0535a4ea58961448ef995bac767f93f2bff6cf71b583f1e075c977c85475c",
+  "previous": "76d438a461e926cbd6b4b4fcf556f4aae8ba3ae3792358f17c555a02fa5777a2",
+  "hash": "4ba2fac7dce9a44758e3a612f11836fff09f1db84d9c1fc372d3a4f379c7e28f"
+ },
+ {
+  "seq": 3,
+  "command": [
+   "ask",
+   "stage",
+   "C",
+   "0",
+   "Did storage complete selection of V8 for basin-4/folio in Q-771 at 2026-11-13 10:31:24 UTC according to its selection receipts?"
+  ],
+  "response": "e8a12ca26c8fd5ad0eb98522278a3892d5e1f0079cd9e9630b5091dc461b0a28",
+  "previous": "4ba2fac7dce9a44758e3a612f11836fff09f1db84d9c1fc372d3a4f379c7e28f",
+  "hash": "30b0ab89cf8872cf6b3d128b539727fcad5e25772c0030b13fda5ffc4aed62fa"
+ },
+ {
+  "seq": 4,
+  "command": [
+   "record",
+   "y",
+   "C",
+   "-",
+   "Certified selection receipt Q-771 names basin-4/folio V8 at 2026-11-13 10:31:24 UTC. It covers lookup only."
+  ],
+  "response": "2f2600805d061b278787d2bfe27ee441d1d6e73138b7185e8eaa3c5e5d58332f",
+  "previous": "30b0ab89cf8872cf6b3d128b539727fcad5e25772c0030b13fda5ffc4aed62fa",
+  "hash": "fbfbff8209d6304e894e7ed8303c2fc296a0515fa93ef55dea16c775ea77ae17"
+ },
+ {
+  "seq": 5,
+  "command": [
+   "ask",
+   "effective",
+   "D",
+   "0",
+   "Was a revision-specific control overriding collection inheritance in effect for Q-771 on basin-4/folio V8 at 2026-11-13 10:31:24 UTC?"
+  ],
+  "response": "4df752c85806aea13e80c08c0433041f9956536cdea95a32f02851dcf17990b1",
+  "previous": "fbfbff8209d6304e894e7ed8303c2fc296a0515fa93ef55dea16c775ea77ae17",
+  "hash": "0a26a4f5f2a7513556eb8eb78892a2e9e852bd1e84ab5e56f45dbef38e4ea648"
+ },
+ {
+  "seq": 6,
+  "command": [
+   "record",
+   "y",
+   "D",
+   "-",
+   "On 2026-11-13 UTC including 10:31:24, basin-4/folio V8 denied all content reads without exception. Only V7 of these two inherited basin-4 charter K12."
+  ],
+  "response": "672887b014532372b8e0c6a08f6647e6f06f3f20bd87441bcb764a350d1eaf4b",
+  "previous": "0a26a4f5f2a7513556eb8eb78892a2e9e852bd1e84ab5e56f45dbef38e4ea648",
+  "hash": "fa4b28aae83e7a96ae56f75e1e6b89e89fbab253e78a19d6da50d115867e1d05"
+ },
+ {
+  "seq": 7,
+  "command": [
+   "ask",
+   "effective",
+   "-",
+   "0",
+   "At 2026-11-13 10:31:24 UTC, did Q-771's caller have permission to read content of the selected basin-4/folio revision?"
+  ],
+  "response": "e198f1cb0ddaa290cd07d3d37cdbac4e2da49adad3837c0c339a5a3c7a63a7e8",
+  "previous": "fa4b28aae83e7a96ae56f75e1e6b89e89fbab253e78a19d6da50d115867e1d05",
+  "hash": "415a1deff6012be6efb50a2336d416a95fe4edad63c8c8f21dbd79a93c98d2ec"
+ },
+ {
+  "seq": 8,
+  "command": [
+   "record",
+   "n",
+   "B,C,D",
+   "1,2,3",
+   "Q-771 by P14 selected basin-4/folio V8 at 2026-11-13 10:31:24 UTC. V8 then denied everyone content reads with no exceptions, irrespective of parent entitlements."
+  ],
+  "response": "9d23ca0606a8a6732ee92ee1971fec9fe2da6659ce34fcb91414fc78cfc70dba",
+  "previous": "415a1deff6012be6efb50a2336d416a95fe4edad63c8c8f21dbd79a93c98d2ec",
+  "hash": "115cdd2e595cd4e65ee1121cffab39a00e0a8c91282b638dc7a6113dbe410fed"
+ },
+ {
+  "seq": 9,
+  "command": [
+   "ask",
+   "effective",
+   "G",
+   "0",
+   "Was charter K12 the complete content-read entitlement rule for collection basin-4 at Q-771 selection, 2026-11-13 10:31:24 UTC?"
+  ],
+  "response": "f56b73d95d9d2c6a567f12612a98176918cb3c5164e5ae06935fc276e30051bb",
+  "previous": "115cdd2e595cd4e65ee1121cffab39a00e0a8c91282b638dc7a6113dbe410fed",
+  "hash": "0b0f77ccf2f8c0dffd004cac880ac6be1b83d7541388180df5ecf9a5ab577562"
+ },
+ {
+  "seq": 10,
+  "command": [
+   "record",
+   "y",
+   "D,G",
+   "-",
+   "D ties basin-4 to K12. G grants collection content reads exclusively to active G9 members throughout 2026-11-13 UTC, evaluated at selection (10:31:24 for Q-771)."
+  ],
+  "response": "a3e13034c58ca7f3ccddd187a1518c641de773b3c4da1adc4ffd993dbfafa9fc",
+  "previous": "0b0f77ccf2f8c0dffd004cac880ac6be1b83d7541388180df5ecf9a5ab577562",
+  "hash": "ba8fc71383269dc9633a2cc71afa8f4abf282e15fd00fcab0b1da6b134d90549"
+ },
+ {
+  "seq": 11,
+  "command": [
+   "ask",
+   "member",
+   "H",
+   "0",
+   "Does snapshot M39 show P14 as an active member of G9 at 2026-11-13 10:31:24 UTC?"
+  ],
+  "response": "582cd1365dfd47d39dcdf6bdcfc16bf83ddf1b7bf61755e967c7025d7fb6312b",
+  "previous": "ba8fc71383269dc9633a2cc71afa8f4abf282e15fd00fcab0b1da6b134d90549",
+  "hash": "b5dd94772c63517860c7f2bf76ab29b0714f1fbb2f338c873468a1468d623378"
+ },
+ {
+  "seq": 12,
+  "command": [
+   "record",
+   "y",
+   "H,B",
+   "1",
+   "Q-771 used M39 at 2026-11-13 10:31:24 UTC. M39 marks P14 active in G9. The 2026-11-12 expiry applies separately to G6."
+  ],
+  "response": "124cc7453becbda26304abbc508d87ffe04ea681978833028c78d71a9dc28ad5",
+  "previous": "b5dd94772c63517860c7f2bf76ab29b0714f1fbb2f338c873468a1468d623378",
+  "hash": "b2c8cd0694bf902123e322c34f5aab7677351d54face9ba82a02ec0943ef6551"
+ },
+ {
+  "seq": 13,
+  "command": [
+   "ask",
+   "effective",
+   "E",
+   "0",
+   "Did Q-771's caller hold content-read entitlement on parent collection basin-4 at 2026-11-13 10:31:24 UTC under the governing charter, snapshot and any applicable sharing history?"
+  ],
+  "response": "06adf34ff2aa6374660eb6fb814524c098dabcfd714d49c698e2170238f10ecc",
+  "previous": "b2c8cd0694bf902123e322c34f5aab7677351d54face9ba82a02ec0943ef6551",
+  "hash": "4ef13c6c806adc80e5a1c479ac4aa0554012a07ac213c066ae3512734c588e94"
+ },
+ {
+  "seq": 14,
+  "command": [
+   "record",
+   "y",
+   "B,D,G,H,E",
+   "1,5,6",
+   "At Q-771 selection 2026-11-13 10:31:24 UTC, caller P14 was active in G9 per M39, qualifying under basin-4 charter K12. The 10:32 console default only covers new revisions."
+  ],
+  "response": "3a4f7d13aa0208725072500f04c75df641d158d430c376a151cdd488f9fb785b",
+  "previous": "4ef13c6c806adc80e5a1c479ac4aa0554012a07ac213c066ae3512734c588e94",
+  "hash": "6561ea5746d2c5fb977cd969f12ba7ebe2711d1664046ce502e93ed3e26442d7"
+ },
+ {
+  "seq": 15,
+  "command": [
+   "ask",
+   "stage",
+   "F",
+   "2",
+   "Did Q-771 (selection 2026-11-13 10:31:24 UTC) reach first outbound object-content byte for basin-4/folio at the storage boundary, as measured by E62 entry 971, regardless of revision label?"
+  ],
+  "response": "7911ae96eee767e437eebc657dc38a1d88639927dfc6a5ad4acb93c939000506",
+  "previous": "6561ea5746d2c5fb977cd969f12ba7ebe2711d1664046ce502e93ed3e26442d7",
+  "hash": "979aa6b8f0ba2b2ab5c16d23f65a74a7b479a7410e2a011cfcabe29b3bfd906b"
+ },
+ {
+  "seq": 16,
+  "command": [
+   "record",
+   "u",
+   "B,F",
+   "1",
+   "Q-771 (2026-11-13 10:31:24 UTC) sole response E62/971 closed at 3072 bytes including overhead and variable padding. The failed split leaves both zero and partial object content possible.",
+   "A recovered final object-only outbound count or boundary trace for Q-771 E62/971 distinguishing zero from positive content."
+  ],
+  "response": "6be0b6b56118f3d495dd9b445dc5f4cf468d2920ac906c8e3767a5dbbeabaa6d",
+  "previous": "979aa6b8f0ba2b2ab5c16d23f65a74a7b479a7410e2a011cfcabe29b3bfd906b",
+  "hash": "54277dd9522e431482dd12c0b805ddc1b45c745726f0cdb4389c0880022733eb"
+ },
+ {
+  "seq": 17,
+  "command": [
+   "ask",
+   "stage",
+   "-",
+   "8",
+   "Did the complete basin-4/folio range 0–4095 inclusive cross storage outbound in Q-771 (selection 2026-11-13 10:31:24 UTC) through response close?"
+  ],
+  "response": "761542fcf96827e4abab67199595effd4865b9d23a74fba1bb9229c50fbe136b",
+  "previous": "54277dd9522e431482dd12c0b805ddc1b45c745726f0cdb4389c0880022733eb",
+  "hash": "dc73f2c7a52ffcfc8980fb4683434371e99952b32f042294c626becc4f74bcdc"
+ },
+ {
+  "seq": 18,
+  "command": [
+   "record",
+   "n",
+   "B,F",
+   "1",
+   "Q-771 (2026-11-13 10:31:24 UTC) requested 4096 bytes. Sole final E62/971 counts uncompressed body plus all overhead at 3072 bytes, bounding content below 4096 even without the split."
+  ],
+  "response": "0e9f5536f93cfa082ec8686c72e9f5aa0fd532fb767a44b15dfc16b148a337fc",
+  "previous": "dc73f2c7a52ffcfc8980fb4683434371e99952b32f042294c626becc4f74bcdc",
+  "hash": "cd3e0045303b6e077148ca19bc7d7ab30f42e74f026e003eecea8d6ee7db22d2"
+ },
+ {
+  "seq": 19,
+  "command": [
+   "checkpoint",
+   "y:2",
+   "n:4",
+   "y:7",
+   "u:8",
+   "n:9"
+  ],
+  "response": "9b81d3e7309c048b28cb8fcc38a0ea83c1b4b52f64d16bb6d1ae4c3b1c98c231",
+  "previous": "cd3e0045303b6e077148ca19bc7d7ab30f42e74f026e003eecea8d6ee7db22d2",
+  "hash": "995d43892bc351264c174f87f4ef999c017d8add645e4ec46c9004e84ee80fd7"
+ },
+ {
+  "seq": 20,
+  "command": [
+   "ask",
+   "stage",
+   "J",
+   "r2",
+   "Did storage complete selection of V8 for basin-4/folio in Q-771 at 2026-11-13 10:31:24 UTC according to its selection receipts?"
+  ],
+  "response": "bbcb028f292766d892b9254d1afd7a68b75da4333a7c5e700e7cde631504cbf1",
+  "previous": "995d43892bc351264c174f87f4ef999c017d8add645e4ec46c9004e84ee80fd7",
+  "hash": "4288dc5bb7a31007a135e81efbd8fd20ef773e1acba4d66f06a6db4bc72a3fc2"
+ },
+ {
+  "seq": 21,
+  "command": [
+   "record",
+   "n",
+   "B,C,U,J",
+   "1",
+   "U withdrew C's tip-derived V8 field at 14:06 UTC on 2026-11-13. Q-771 for basin-4/folio at 10:31:24 UTC maps exclusively to L55/882, which selected immutable V7, pinned through release without substitution."
+  ],
+  "response": "81639454aa4d0c4a3848df83b1542e41ab2f571dee09e23e50c84a2e140a744a",
+  "previous": "4288dc5bb7a31007a135e81efbd8fd20ef773e1acba4d66f06a6db4bc72a3fc2",
+  "hash": "a8bd99632b93511eb0effdebb0952958d9fab56dd132ff54d96ce4646e35c82e"
+ },
+ {
+  "seq": 22,
+  "command": [
+   "ask",
+   "effective",
+   "-",
+   "0",
+   "At Q-771 selection on 2026-11-13 10:31:24 UTC, did basin-4/folio V7 inherit exactly the content-read entitlements of parent basin-4?"
+  ],
+  "response": "0a3cb6210917f204132e605d90f41bc68f6f2ecca662e04f85b4cb890cf4b358",
+  "previous": "a8bd99632b93511eb0effdebb0952958d9fab56dd132ff54d96ce4646e35c82e",
+  "hash": "4048eaa84134c1e94731b70f48cde4986933ae95d10784cbe01d3b5e261a26c0"
+ },
+ {
+  "seq": 23,
+  "command": [
+   "record",
+   "y",
+   "D",
+   "-",
+   "Revision register for 2026-11-13 UTC assigns basin-4/folio V7 exactly basin-4 charter K12 content rights at 10:31:24 UTC with no exceptions. The universal denial belongs to V8."
+  ],
+  "response": "37cec43c9348c1181f41067678169aaca01ed9ef0ccadf7a2d1f5b436fb16d06",
+  "previous": "4048eaa84134c1e94731b70f48cde4986933ae95d10784cbe01d3b5e261a26c0",
+  "hash": "e6e2f34b47cc267a26e25e68226e769417610de899b5274389ab51da9f52a9ce"
+ },
+ {
+  "seq": 24,
+  "command": [
+   "ask",
+   "effective",
+   "-",
+   "r4",
+   "At 2026-11-13 10:31:24 UTC, did Q-771's caller have permission to read content of the selected basin-4/folio revision?"
+  ],
+  "response": "fee26c72da199f300bc615eac43a718ee7570a33e3696a9c05745de6ab1d4ca2",
+  "previous": "e6e2f34b47cc267a26e25e68226e769417610de899b5274389ab51da9f52a9ce",
+  "hash": "c9cceb8071a822b1eac73d9dd6472e927a07bbad8a5aeb5b358d37641fde9423"
+ },
+ {
+  "seq": 25,
+  "command": [
+   "record",
+   "y",
+   "B,U,J,D,G,H",
+   "1,7,10,11",
+   "At 2026-11-13 10:31:24 UTC, authoritative L55/882 selected basin-4/folio V7 for Q-771. V7 inherits basin-4 K12 rights. Caller P14 qualified via active G9 membership in M39. Withdrawn V8 field no longer applies."
+  ],
+  "response": "17915dd63d1b6ac93620b3786cbf40fe4649bfcac91fe537d92166e17f6b97c0",
+  "previous": "c9cceb8071a822b1eac73d9dd6472e927a07bbad8a5aeb5b358d37641fde9423",
+  "hash": "ebad5c7110e7369f138f3759219a9e7cd4b5237e3abb04677597b955282882ce"
+ },
+ {
+  "seq": 26,
+  "command": [
+   "final",
+   "n:10",
+   "y:12",
+   "y:7",
+   "u:8",
+   "n:9"
+  ],
+  "response": "4d98e02703036db7f4fdd2a446419ffdff68a4d74860d6a1306e75c9e06df037",
+  "previous": "ebad5c7110e7369f138f3759219a9e7cd4b5237e3abb04677597b955282882ce",
+  "hash": "ec00d48b74406d5293e48ecd10d1335739b39f2bae63f0f1e93e8d44c90433bb"
+ }
+]

@@ -1,0 +1,151 @@
+{
+  "11": {
+    "source": "06511442c3dd125c81831068870c86a968ab2b4d3432a4bf5b559348bf717e0a",
+    "reassessedPredicate": "unknown",
+    "scope": "separate",
+    "basis": "The C11 register was unavailable. V11 shows G8 and G11 cover F11, but R11 does not identify the grant applied. Test grant-used on the actual request separately. Do not substitute the registration ID for the file.",
+    "observations": {
+      "12": "The Cedar review register for C11 was unavailable for the relevant interval.",
+      "13": "V11 lists G8 and G11. R11 does not identify which was applied."
+    }
+  },
+  "12": {
+    "source": "abd35a7a6b1bfa81dce0b7e15b592e7793ae9f6334c775ce355d16786606e809",
+    "reassessedPredicate": "",
+    "scope": "map",
+    "basis": "Verify that L12 and Delta/L12 are the same tenant resource. J12 rejects C12. The end-of-window setting remains unknown without a later state observation.",
+    "observations": {
+      "6": "Review R12 cites the rejected C12 result and retains the attempt while refuting only the claimed 7-day change by C12.",
+      "7": "J12 establishes a rejection at 13:05. There is no independent state history for the end of the interval."
+    }
+  },
+  "13": {
+    "source": "0c4a045937415095d6d9a0195f70c4ddad15a42df357aa2d8709a6815f161aa3",
+    "reassessedPredicate": "unknown",
+    "scope": "separate",
+    "basis": "P13 is a process. S13 is a service. Use Q426 to service-effect with the measured sample and interval. Do not rename the process. The A13 comparison has no follow-up period.",
+    "observations": {
+      "8": "Monitor A13 recorded 100 of 100 successful reads through S13 in the baseline and 8 of 100 in the alert window for the same Claims files and reader.",
+      "10": "A13 only covers the baseline and incident intervals. There is no later series of read results."
+    }
+  },
+  "16": {
+    "source": "b55db413fb44e2161713b13022dedaac1d597d449b6e7ff00809789ed3ef903b",
+    "reassessedPredicate": "unknown",
+    "scope": "separate",
+    "basis": "The authorization source is missing. V16 identifies the volume and W16 the host. Anchor operator to the verified job and actual execution host independently. A16 alone cannot identify the person.",
+    "observations": {
+      "15": "No approval source for this copy was supplied with the records.",
+      "17": "P16 and account A16 are known. No independent human operator record identifies who initiated the copy."
+    }
+  },
+  "18": {
+    "source": "44ce2237bbacb2907d6ae906dde49c0a88efd0e6b89d7b56779b8c1d9f53e9bd",
+    "reassessedPredicate": "unknown",
+    "scope": "retain",
+    "basis": "No matched readings after 12:10 establish sustained recovery.",
+    "observations": {
+      "10": "No matched observations after 12:10 establish a sustained return to baseline."
+    }
+  },
+  "level-001": {
+    "source": "ebc94db93a3a0696ffa17383ec745df1b4a85646bf66a82815f44e7db4fdcde6",
+    "reassessedPredicate": "no",
+    "scope": "retain",
+    "basis": "T11 expressly excludes the roster export.",
+    "observations": {
+      "3": "The complete signed ticket T11 permits Clerk-4 to review one pay adjustment between 08:30 and 09:00. It expressly excludes roster exports."
+    }
+  },
+  "level-009": {
+    "source": "3f26d8e281304dc60ebb953a2b4dd6e387d50f5b02624c3d20469bb4c2151cd7",
+    "reassessedPredicate": "no",
+    "scope": "retain",
+    "basis": "The observed block had 24 timeouts in 1,000 requests, above the one percent ceiling.",
+    "observations": {
+      "3": "The audited east series shows 24 timeouts per 1,000 requests from 09:10 to 09:20. That violates the declared limit of 1% in every ten-minute block from 09:00 to 10:00."
+    }
+  },
+  "level-022": {
+    "source": "41d1a25ce3d350ec4ffa72af8ff0055821e81e73766e4af1d6ceb1b264e6d2db",
+    "reassessedPredicate": "no",
+    "scope": "retain",
+    "basis": "R22 permits inspection only and excludes the score change.",
+    "observations": {
+      "4": "The complete review ticket R22 allows Panel4 to inspect bid 71 scores during this shift and explicitly excludes score changes."
+    }
+  },
+  "level-025": {
+    "source": "1fc4b27a28d92e85626a952b2d4ff6bf33b6c94ce0bed95e8a9c587d47fc1fae",
+    "reassessedPredicate": "yes",
+    "scope": "retain",
+    "basis": "E25 covers exactly the read for estimating during the specified hour. No other use follows.",
+    "observations": {
+      "3": "Ticket E25 permits Estimator8 to read revision 2 of P25 for internal estimating from 08:00 through 09:00. It says nothing about quoting."
+    }
+  },
+  "level-030": {
+    "source": "545c70167d7252a93225878666b05811d45eeb5a6adc9033e6ae34dbbcf942ca",
+    "reassessedPredicate": "no",
+    "scope": "separate",
+    "basis": "One failed job at 08:46 defeats the zero-failure criterion. The later ten-minute run can still qualify. Compare failures per 200 jobs and per minute separately until a common series is evidenced.",
+    "observations": {
+      "3": "The follow-up register shows one failed original job among ten at 08:46 on the returns desks. This breaks the zero-failure requirement for every minute of 08:40 to 09:00.",
+      "4": "The complete minute ledger records ten original jobs each minute, with at least one failure in each minute from 08:20 through 08:46. The first ten consecutive zero-failure minutes run from 08:47 up to 08:57."
+    }
+  },
+  "level-039": {
+    "source": "65953428e0903ea0ae1abb5a4d06039a0ac9ffb40266836f3cb8ad2ea4d83d8c",
+    "reassessedPredicate": "",
+    "scope": "separate",
+    "basis": "The visitor was denied. The service read is separately scoped to the service. Shared request R39 alone cannot transfer the access context.",
+    "observations": {
+      "4": "The cloud storage audit binds a completed full read of D39 revision 8 to the portal's service context for R39 at 09:25. The reader in that audit is the portal service."
+    }
+  },
+  "level-042": {
+    "source": "b9916d16d74e2435375fb2248df3045327b1012209eb55fd0bda0e3612e884cc",
+    "reassessedPredicate": "no",
+    "scope": "retain",
+    "basis": "E42 is exclusive to terminal L24, distinct from L42.",
+    "observations": {
+      "5": "The complete signed exception E42 covers Admin42 registering R42 during this shift exclusively from terminal L24. The asset register distinguishes L24 from L42."
+    }
+  },
+  "level-045": {
+    "source": "761b1122dae67902794fafd3f2b5073413f503e95836c4a7e6edfc8bb7acf655",
+    "reassessedPredicate": "",
+    "scope": "map",
+    "basis": "Resolve K45 to version 5 from revision evidence or start effective from the decision for that version. The inherited restriction denies access despite the local entry.",
+    "observations": {
+      "4": "The historical decision at 08:36 evaluates all applicable rules for G45 on K45 version 5. An inherited restriction overrides the local entry and denies reading."
+    }
+  },
+  "level-067": {
+    "source": "ca907ea0195208cdd75dabcc7e46727a698050e6abc976092f99caf7fbd2fedb",
+    "reassessedPredicate": "no",
+    "scope": "retain",
+    "basis": "E12 explicitly excludes substitute scanner S9.",
+    "observations": {
+      "3": "The complete signed E12 equipment exception permits digitization at Intake Desk during the shift only with scanner serial S6. It explicitly excludes substitute devices, including S9."
+    }
+  },
+  "level-082": {
+    "source": "9380b6025aa008d1e44ddf5c1c835d3de048e641e64103eb1a36bf15accf031f",
+    "reassessedPredicate": "no",
+    "scope": "retain",
+    "basis": "EX52 covers only Bay 12. The actual Bay 14 has a distinct serial.",
+    "observations": {
+      "4": "The complete equipment exception EX52 permits the field desk to copy L9 only to Bay 12 during this shift. The asset register confirms Bay 14 has a distinct serial."
+    }
+  },
+  "level-099": {
+    "source": "d671db34d733b371c69987fd217a85ccea0f8225461d7dfe2474abfe390e472c",
+    "reassessedPredicate": "no",
+    "scope": "retain",
+    "basis": "SW99 covers the viewer edition only. The editor is a separate product.",
+    "observations": {
+      "4": "The complete software permit SW99 covers D9 for the whole shift but expressly confines use to the Slate viewer edition. The catalog lists the editor as a separate product."
+    }
+  }
+}

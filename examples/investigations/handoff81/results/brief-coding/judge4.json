@@ -1,0 +1,29 @@
+[
+  {
+    "token": "63e56c0cc8",
+    "answers": [
+      "unstated",
+      "no",
+      "yes"
+    ],
+    "note": "The account and attendance identify no operator. The summary never addresses Wren personally initiating the export."
+  },
+  {
+    "token": "6d579d9bdf",
+    "answers": [
+      "unstated",
+      "no",
+      "yes"
+    ],
+    "note": "The operator is unknown in general. The summary links Wren to the handoff and kiosk number only."
+  },
+  {
+    "token": "e1319bb3ea",
+    "answers": [
+      "unstated",
+      "no",
+      "yes"
+    ],
+    "note": "The summary links Wren’s attendance to the deposit and leaves the operator unidentified without addressing Wren as operator. The 32 shoreline sheets are identifiable by count, source and destination."
+  }
+]

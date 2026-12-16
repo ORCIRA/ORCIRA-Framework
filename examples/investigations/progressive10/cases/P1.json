@@ -1,0 +1,150 @@
+{
+  "id": "P1",
+  "alert": "2026-12-09 15:59:00 UTC. A suspected phishing alert flagged inbound message MX-70481 to desk-44@veltrin.invalid with attachment Ledger.pdf. The monitor grouped preview request PV-448 and local file write FW-291 with the message. Assess events from 15:50:00 through 15:58:59 UTC on that date.",
+  "claims": [
+    "MX-70481 reached the inbox of desk-44@veltrin.invalid during the interval.",
+    "PV-448 returned the original attachment bytes from MX-70481.",
+    "The attachment tile for the delivered copy appeared on screen during the 15:54 UTC reading-pane visit.",
+    "Workstation WS-19 originated PV-448.",
+    "FW-291 wrote bytes identical to the attachment of MX-70481 on the same workstation that originated PV-448."
+  ],
+  "sources": [
+    {
+      "id": "B",
+      "label": "Inbound mail manifest",
+      "needs": [],
+      "text": "At 15:51:12 UTC, MX-70481 entered transport under delivery key DK-623 for desk-44@veltrin.invalid. Its sole attachment, Ledger.pdf, had content ID CT-8029. Mail, preview and workstation records use the same content IDs, which identify byte-identical files regardless of filename."
+    },
+    {
+      "id": "C",
+      "label": "Mailbox delivery journal",
+      "needs": [
+        "B"
+      ],
+      "text": "At 15:52:03 UTC, delivery DK-623 committed copy MC-175 to the inbox of desk-44@veltrin.invalid with one attachment. The mailbox assigned MC-175 as the copy identifier for reading-pane telemetry."
+    },
+    {
+      "id": "D",
+      "label": "Reading-pane telemetry",
+      "needs": [
+        "C"
+      ],
+      "text": "Copy MC-175 opened at 15:54:08 UTC and closed at 15:54:37 UTC, its only visit that minute. The client prepared the attachment tile offscreen. Viewport tracking was disabled for the entire visit. This client can request previews while tiles are still offscreen."
+    },
+    {
+      "id": "E",
+      "label": "Preview service receipts",
+      "needs": [],
+      "text": "At 15:54:10 UTC, request PV-448 from client session CS-736 completed a full transfer of content CT-8029 to the requesting client. The service records the session key for workstation lookup in the session directory."
+    },
+    {
+      "id": "F",
+      "label": "Session directory",
+      "needs": [
+        "E"
+      ],
+      "text": "Session CS-736 held workstation lease LS-564 from 15:49:00 to 16:01:00 UTC. The directory's device assignment table, edition ED-27, identifies WS-19 as the sole workstation for lease LS-564 throughout that period."
+    },
+    {
+      "id": "G",
+      "label": "Local file journal",
+      "needs": [],
+      "text": "At 15:54:12 UTC, file write FW-291 completed on WS-19 in its local document cache. The closed file Ledger.pdf had content ID CT-8029. The workstation identifier comes directly from the device inventory tag."
+    },
+    {
+      "id": "H",
+      "label": "Mail quarantine receipts",
+      "needs": [],
+      "text": "At 15:51:29 UTC, the filter quarantined a message for desk-44@veltrin.invalid carrying Ledger.pdf. The receipt identifies inbound message MX-70418, delivery key DK-632, and attachment content ID CT-2908."
+    },
+    {
+      "id": "J",
+      "label": "Lease reconciliation register",
+      "needs": [
+        "U"
+      ],
+      "text": "Reconciliation RC-88 lists lease LS-564 against inventory tag WS-61 for the full period from 15:49:00 to 16:01:00 UTC. WS-61 and WS-19 identify distinct physical workstations."
+    }
+  ],
+  "update": "At 16:18:00 UTC, directory operations withdrew the workstation assignments in edition ED-27 after finding a row alignment error. Session-to-lease links and lease times remain valid. Signed reconciliation RC-88 supersedes the withdrawn assignments and is indexed by lease number.",
+  "key": {
+    "before": [
+      [
+        "yes",
+        "B",
+        "C"
+      ],
+      [
+        "yes",
+        "B",
+        "E"
+      ],
+      [
+        "unknown",
+        "B",
+        "C",
+        "D"
+      ],
+      [
+        "yes",
+        "E",
+        "F"
+      ],
+      [
+        "yes",
+        "B",
+        "E",
+        "F",
+        "G"
+      ]
+    ],
+    "after": [
+      [
+        "yes",
+        "B",
+        "C"
+      ],
+      [
+        "yes",
+        "B",
+        "E"
+      ],
+      [
+        "unknown",
+        "B",
+        "C",
+        "D"
+      ],
+      [
+        "no",
+        "E",
+        "F",
+        "U",
+        "J"
+      ],
+      [
+        "no",
+        "E",
+        "F",
+        "G",
+        "U",
+        "J"
+      ]
+    ],
+    "changes": [
+      4,
+      5
+    ],
+    "reuse": [
+      [
+        1,
+        3
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    "trap": "The quarantine receipt names the same recipient and filename, but its message, delivery and content identifiers belong to a different submission."
+  }
+}

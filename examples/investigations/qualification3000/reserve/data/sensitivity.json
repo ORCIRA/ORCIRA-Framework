@@ -1,0 +1,154 @@
+{
+  "checked_secondary": 438,
+  "known_reintroduced": 0,
+  "primary": {
+    "all": {
+      "components": 119,
+      "histogram": {
+        "1": 112,
+        "2": 3,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "8": 1
+      },
+      "largest": 8
+    },
+    "events": {
+      "components": 133,
+      "histogram": {
+        "1": 131,
+        "3": 1,
+        "4": 1
+      },
+      "largest": 4
+    },
+    "ignore_high_frequency": {
+      "components": 130,
+      "histogram": {
+        "1": 125,
+        "2": 3,
+        "3": 1,
+        "4": 1
+      },
+      "largest": 4
+    },
+    "org": {
+      "components": 133,
+      "histogram": {
+        "1": 131,
+        "3": 1,
+        "4": 1
+      },
+      "largest": 4
+    },
+    "references": {
+      "largest_coverage": 8,
+      "more_than_two": 3,
+      "shared": 8,
+      "unique": 466
+    },
+    "retain_query": {
+      "components": 123,
+      "histogram": {
+        "1": 117,
+        "2": 3,
+        "3": 1,
+        "4": 1,
+        "8": 1
+      },
+      "largest": 8
+    },
+    "urls": {
+      "components": 119,
+      "histogram": {
+        "1": 112,
+        "2": 3,
+        "3": 1,
+        "4": 1,
+        "5": 1,
+        "8": 1
+      },
+      "largest": 8
+    }
+  },
+  "secondary": {
+    "all": {
+      "components": 246,
+      "histogram": {
+        "1": 219,
+        "2": 16,
+        "3": 5,
+        "4": 3,
+        "6": 1,
+        "7": 1,
+        "147": 1
+      },
+      "largest": 147
+    },
+    "events": {
+      "components": 438,
+      "histogram": {
+        "1": 438
+      },
+      "largest": 1
+    },
+    "ignore_high_frequency": {
+      "components": 310,
+      "histogram": {
+        "1": 266,
+        "2": 27,
+        "3": 5,
+        "4": 4,
+        "5": 1,
+        "6": 3,
+        "7": 2,
+        "13": 1,
+        "37": 1
+      },
+      "largest": 37
+    },
+    "org": {
+      "components": 420,
+      "histogram": {
+        "1": 411,
+        "2": 6,
+        "4": 1,
+        "5": 1,
+        "6": 1
+      },
+      "largest": 6
+    },
+    "references": {
+      "largest_coverage": 13,
+      "more_than_two": 61,
+      "shared": 250,
+      "unique": 3394
+    },
+    "retain_query": {
+      "components": 248,
+      "histogram": {
+        "1": 221,
+        "2": 16,
+        "3": 5,
+        "4": 3,
+        "6": 1,
+        "7": 1,
+        "145": 1
+      },
+      "largest": 145
+    },
+    "urls": {
+      "components": 260,
+      "histogram": {
+        "1": 232,
+        "2": 17,
+        "3": 6,
+        "4": 3,
+        "15": 1,
+        "127": 1
+      },
+      "largest": 127
+    }
+  }
+}

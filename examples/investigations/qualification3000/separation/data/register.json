@@ -1,0 +1,65 @@
+{
+  "attempts": 0,
+  "disposition": {
+    "excluded": 612,
+    "opening": 100,
+    "pending": 67,
+    "reopen": 7,
+    "standing": 19
+  },
+  "fields": {
+    "alert": {
+      "active_occurrences": 0,
+      "distinct": 805,
+      "multiple_active": 0,
+      "repeated": 0
+    },
+    "mechanism": {
+      "active_occurrences": 0,
+      "distinct": 805,
+      "multiple_active": 0,
+      "repeated": 0
+    },
+    "observations": {
+      "active_occurrences": 0,
+      "distinct": 6093,
+      "multiple_active": 0,
+      "repeated": 0
+    },
+    "org": {
+      "active_occurrences": 1,
+      "distinct": 804,
+      "multiple_active": 0,
+      "repeated": 1
+    },
+    "packet": {
+      "active_occurrences": 0,
+      "distinct": 805,
+      "multiple_active": 0,
+      "repeated": 0
+    },
+    "sources": {
+      "active_occurrences": 0,
+      "distinct": 805,
+      "multiple_active": 0,
+      "repeated": 0
+    },
+    "structure": {
+      "active_occurrences": 1,
+      "distinct": 804,
+      "multiple_active": 0,
+      "repeated": 1
+    },
+    "updates": {
+      "active_occurrences": 0,
+      "distinct": 805,
+      "multiple_active": 0,
+      "repeated": 0
+    }
+  },
+  "full": 805,
+  "inventory_digest": "4d83c5f2ca887513c1695f7743b5f58fb38d41694ce3aba1b8350ee0a359add9",
+  "legacy_extra_observations": 795,
+  "partial": 187,
+  "renamed_rejected": 805
+}

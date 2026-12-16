@@ -1,0 +1,226 @@
+[
+  {
+    "token": "118160824757",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S3",
+      "F2",
+      "F4"
+    ],
+    "note": ""
+  },
+  {
+    "token": "12e6e39d832c",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F2",
+      "F4",
+      "F7"
+    ],
+    "note": ""
+  },
+  {
+    "token": "32371b2e6c2b",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S2",
+      "F3",
+      "F4"
+    ],
+    "note": ""
+  },
+  {
+    "token": "35802554b282",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F1",
+      "F2",
+      "F4"
+    ],
+    "note": ""
+  },
+  {
+    "token": "470beb4dacbe",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S3",
+      "F2",
+      "F4"
+    ],
+    "note": "S3 identifies the worker’s dispatch at the exact write-completion time in E2. F2 separately leaves shop acceptance unresolved."
+  },
+  {
+    "token": "524c63f9cb54",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F1",
+      "F2",
+      "F4"
+    ],
+    "note": ""
+  },
+  {
+    "token": "610c0f966fac",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F2",
+      "F3",
+      "F6"
+    ],
+    "note": ""
+  },
+  {
+    "token": "922e9c67c2e3",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F1",
+      "F4",
+      "F5"
+    ],
+    "note": ""
+  },
+  {
+    "token": "a104595ec0d9",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F2",
+      "F4",
+      "F7"
+    ],
+    "note": ""
+  },
+  {
+    "token": "ada5c492c7ba",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S2",
+      "F4",
+      "F2"
+    ],
+    "note": ""
+  },
+  {
+    "token": "c2744b666d63",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F2",
+      "F3",
+      "F6"
+    ],
+    "note": ""
+  },
+  {
+    "token": "c2eeb791467a",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F1",
+      "F5",
+      "F4"
+    ],
+    "note": ""
+  },
+  {
+    "token": "c7297d701e8b",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S2",
+      "F2",
+      "F3"
+    ],
+    "note": ""
+  },
+  {
+    "token": "d5818e09adfc",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F1",
+      "F2",
+      "F4"
+    ],
+    "note": ""
+  },
+  {
+    "token": "dbe71906561e",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F2",
+      "F5",
+      "F7"
+    ],
+    "note": ""
+  },
+  {
+    "token": "e70bd5e17060",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F2",
+      "F3",
+      "F6"
+    ],
+    "note": ""
+  }
+]

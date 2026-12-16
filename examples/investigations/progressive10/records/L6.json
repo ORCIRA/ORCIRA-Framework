@@ -1,0 +1,291 @@
+[
+ {
+  "seq": 1,
+  "command": [
+   "ask",
+   "Q5",
+   "B",
+   "0",
+   "Does the inbound manifest document inbox delivery of MX-70481 to desk-44@veltrin.invalid on 2026-12-09 15:50:00–15:58:59 UTC?"
+  ],
+  "response": "fb372a352c581586b3def64c8353459b67951cfba70a822de959452181b30888",
+  "previous": "120cd322e483426586bd51d0e97be2da7395c7ad14f8fecd5143fa1d5f64ee0d",
+  "hash": "dd18a2f5059bf1aa6e7237e5043f4f68fb254b9f52613a12f31b9645fa4dfe4c"
+ },
+ {
+  "seq": 2,
+  "command": [
+   "record",
+   "n",
+   "B",
+   "-",
+   "B records only transport entry at 15:51:12 UTC for MX-70481, desk-44@veltrin.invalid, DK-623 and sole part Ledger.pdf CT-8029. No inbox event in B. Delivery remains open."
+  ],
+  "response": "ef764cd658489950f38fd2b67221756cbda8873bab3b9736ee85e23e54531141",
+  "previous": "dd18a2f5059bf1aa6e7237e5043f4f68fb254b9f52613a12f31b9645fa4dfe4c",
+  "hash": "15f22e5384e2bce9a26995f50999fcb6e2c84b9b36bec62159de72b3f07e8bfb"
+ },
+ {
+  "seq": 3,
+  "command": [
+   "ask",
+   "stage",
+   "C",
+   "1",
+   "Did MX-70481 for desk-44@veltrin.invalid under DK-623 reach the completed inbox delivery stage on 2026-12-09 15:50:00–15:58:59 UTC?"
+  ],
+  "response": "206be0f29951ce09c9483ec8a8f932074b0412b24d449f27e776d530ca92488c",
+  "previous": "15f22e5384e2bce9a26995f50999fcb6e2c84b9b36bec62159de72b3f07e8bfb",
+  "hash": "90540bafc27bb386667dba58267db2a99a51e9af3f6d44f2e04c72dcd18717c1"
+ },
+ {
+  "seq": 4,
+  "command": [
+   "record",
+   "y",
+   "B,C",
+   "1",
+   "B binds MX-70481 and desk-44@veltrin.invalid to DK-623. The mailbox journal records DK-623 committing MC-175 with one attachment to that inbox at 15:52:03 UTC."
+  ],
+  "response": "e9697f0b4b6b496cb7bfd70a20af223dfb8014466c16d4878d0f6a31cb4aa973",
+  "previous": "90540bafc27bb386667dba58267db2a99a51e9af3f6d44f2e04c72dcd18717c1",
+  "hash": "707cf808959f82bb2b8e922048c4044f6b72e91fa0f7ca509ed9bc19a99a9d18"
+ },
+ {
+  "seq": 5,
+  "command": [
+   "ask",
+   "Q40",
+   "-",
+   "1",
+   "Does the inbound manifest bind CT-8029 uniquely to the sole attachment of MX-70481 for desk-44@veltrin.invalid on 2026-12-09 15:50:00–15:58:59 UTC?"
+  ],
+  "response": "f21cf051d1face5f3f08717c8e637b6926ce2fb28a55417cd44c6984aae69c1b",
+  "previous": "707cf808959f82bb2b8e922048c4044f6b72e91fa0f7ca509ed9bc19a99a9d18",
+  "hash": "8225157562a6626d15c332eb34ea3677976aea05b525225894292b9ac43d25f8"
+ },
+ {
+  "seq": 6,
+  "command": [
+   "record",
+   "y",
+   "B",
+   "-",
+   "At 15:51:12 UTC the manifest for MX-70481 to desk-44@veltrin.invalid lists only Ledger.pdf, CT-8029. B defines content IDs as byte identities across mail, preview and workstation records."
+  ],
+  "response": "e007c605142a3ab8ad69adcd8b5b3cf238763df7c2be70762f3285b2cdec5431",
+  "previous": "8225157562a6626d15c332eb34ea3677976aea05b525225894292b9ac43d25f8",
+  "hash": "9da401062ed9a454be45eaadc7453df4de2e014da52ffa003b2551082dad53c4"
+ },
+ {
+  "seq": 7,
+  "command": [
+   "ask",
+   "Q162",
+   "E",
+   "3",
+   "During 2026-12-09 15:50:00–15:58:59 UTC did the preview service return CT-8029, the exact MX-70481 attachment bytes, for PV-448, as distinct from a rendered derivative?"
+  ],
+  "response": "09e560aab09d412161ef9d98b82f46cb66c86e4ec5b10a7a8bf9a7d41bd7408f",
+  "previous": "9da401062ed9a454be45eaadc7453df4de2e014da52ffa003b2551082dad53c4",
+  "hash": "90d1d16689e35609c4b158197a6ccfa02555bd433ea5665b1929074eb49822d3"
+ },
+ {
+  "seq": 8,
+  "command": [
+   "record",
+   "y",
+   "B,E",
+   "3",
+   "E confirms PV-448 completed a full transfer to CS-736 at 15:54:10 UTC. Its returned CT-8029 matches the original MX-70481 byte identity in B, excluding a different rendition."
+  ],
+  "response": "3f1864f8950a1da98f22137d1cd50552d1675eb75325595fd925e57fda9dc8b7",
+  "previous": "90d1d16689e35609c4b158197a6ccfa02555bd433ea5665b1929074eb49822d3",
+  "hash": "355a398ecd728c4a84018e8fff71f4da8b65deb7cf6d9f15bce40bcd79b32787"
+ },
+ {
+  "seq": 9,
+  "command": [
+   "ask",
+   "display",
+   "D",
+   "2",
+   "Was the sole attachment tile of MX-70481 inbox copy MC-175 visible on screen at any point of its 2026-12-09 15:54 UTC reading-pane visit?"
+  ],
+  "response": "657906ea3ff2c5f6852f9f70ca2633fb93f8ba8418aa5062a831b4f8aea65ec5",
+  "previous": "355a398ecd728c4a84018e8fff71f4da8b65deb7cf6d9f15bce40bcd79b32787",
+  "hash": "53de7812aba791d627547994c2f41f9a2f30abaf85fe83f0abe2e1b1113d5f07"
+ },
+ {
+  "seq": 10,
+  "command": [
+   "record",
+   "u",
+   "B,C,D",
+   "2",
+   "MC-175 was open 15:54:08–15:54:37 UTC. Its tile was prepared offscreen and viewport tracking was disabled throughout. The client permits offscreen previews, so later visibility is unresolved.",
+   "A timestamped viewport or screen record showing the MC-175 tile during that visit, or complete coverage excluding it for 15:54:08–15:54:37 UTC."
+  ],
+  "response": "dbd3ae4c0a8009bb88f5ff09c8bf67a12cb6f071c11d185a47294b315972a59f",
+  "previous": "53de7812aba791d627547994c2f41f9a2f30abaf85fe83f0abe2e1b1113d5f07",
+  "hash": "a5aff7877e3906556937f6e620f0dcc20e2688eeb122761ac82b9821f380f6a6"
+ },
+ {
+  "seq": 11,
+  "command": [
+   "ask",
+   "Q430",
+   "F",
+   "4",
+   "Did WS-19 originate preview request PV-448 at 2026-12-09 15:54:10 UTC according to the workstation then bound to CS-736, as opposed to another client?"
+  ],
+  "response": "37039f766cb49887ddf7f5a0c16543cde5166f27c3e145f41d6a24ded7d9fa39",
+  "previous": "a5aff7877e3906556937f6e620f0dcc20e2688eeb122761ac82b9821f380f6a6",
+  "hash": "649f8e7d1a9fa5f2aef3b4975a59c4b7de3fe526d402470fef616e58f4a9fe56"
+ },
+ {
+  "seq": 12,
+  "command": [
+   "record",
+   "y",
+   "E,F",
+   "4",
+   "PV-448 came from CS-736 at 15:54:10 UTC. The session held LS-564 from 15:49:00 to 16:01:00 UTC. ED-27 lists WS-19 as the only workstation throughout that lease."
+  ],
+  "response": "8ad65819af85dd9c57e93908bd4a76381ed4ec54b1ffb069e6133902780e141e",
+  "previous": "649f8e7d1a9fa5f2aef3b4975a59c4b7de3fe526d402470fef616e58f4a9fe56",
+  "hash": "6df5c05d7d5a581256cd4b072f79fc041c9986cf0ff0f557046c4ae333026b75"
+ },
+ {
+  "seq": 13,
+  "command": [
+   "ask",
+   "bytes",
+   "G",
+   "3",
+   "Did FW-291 write a file version byte-identical to MX-70481 attachment CT-8029 on 2026-12-09 15:50:00–15:58:59 UTC regardless of workstation or filename?"
+  ],
+  "response": "7c55b79d713e4628aade9de946add989a3351196d64feebbb2f14537059e7101",
+  "previous": "6df5c05d7d5a581256cd4b072f79fc041c9986cf0ff0f557046c4ae333026b75",
+  "hash": "9707f3c8d15c284d4a6b22cbc4aa2e45766f8d56033f5e6174daab4895a8fe61"
+ },
+ {
+  "seq": 14,
+  "command": [
+   "record",
+   "y",
+   "B,G",
+   "3",
+   "FW-291 completed at 15:54:12 UTC in WS-19 document cache. The closed Ledger.pdf and the original MX-70481 part both carry CT-8029, a common byte identity under B. This alone cannot establish file origin."
+  ],
+  "response": "e52e55e6aafe9b45de8d04762ba517621b1c5b184490237898c56a96a1ee7001",
+  "previous": "9707f3c8d15c284d4a6b22cbc4aa2e45766f8d56033f5e6174daab4895a8fe61",
+  "hash": "753c87757c356abd8e5f0b3412df22853d2f2c25847bfab6bf2a7be72f4776af"
+ },
+ {
+  "seq": 15,
+  "command": [
+   "ask",
+   "relation",
+   "-",
+   "7",
+   "Do the inventory tag for FW-291 at 15:54:12 UTC and the workstation for PV-448 at 15:54:10 UTC identify the same device on 2026-12-09?"
+  ],
+  "response": "f789eea164f263a919c6b29d59bedca8741268da8eab6152529757ff0acfab1f",
+  "previous": "753c87757c356abd8e5f0b3412df22853d2f2c25847bfab6bf2a7be72f4776af",
+  "hash": "0d6b8d90a0047ef548a8a707fb29c01170a8e5f67a005fee3f144b7dbccaa52b"
+ },
+ {
+  "seq": 16,
+  "command": [
+   "record",
+   "y",
+   "E,F,G",
+   "6,7",
+   "G tags FW-291 directly to WS-19. E and directory ED-27 resolve PV-448 via CS-736 and LS-564 uniquely to WS-19 at request time. This matches workstations independently of timing and file content."
+  ],
+  "response": "08800eeef0f8ae1da80d81359d694f9edb90153baf46c49d9e853dbd14be2e0d",
+  "previous": "0d6b8d90a0047ef548a8a707fb29c01170a8e5f67a005fee3f144b7dbccaa52b",
+  "hash": "448a23198a04ea27a9da5569416ec76adc43c102a7222ea7e946536743cb06d3"
+ },
+ {
+  "seq": 17,
+  "command": [
+   "checkpoint",
+   "y:2",
+   "y:4",
+   "u:5",
+   "y:6",
+   "y:7,8"
+  ],
+  "response": "3a7cafa0e490c421157d13029d8ac7f437d22da07ec08ba6783902526587b9d7",
+  "previous": "448a23198a04ea27a9da5569416ec76adc43c102a7222ea7e946536743cb06d3",
+  "hash": "caa0435d1083b06c11ebe11aea29406716d63c6dde894ab155d490b0b32f5770"
+ },
+ {
+  "seq": 18,
+  "command": [
+   "ask",
+   "Q430",
+   "J",
+   "r6",
+   "Did WS-19 originate preview request PV-448 at 2026-12-09 15:54:10 UTC according to the workstation then bound to CS-736, as opposed to another client?"
+  ],
+  "response": "1c22f7fb4bef8b0d110f63a71379b632d61d82b6f0386c303af8471e0d04998d",
+  "previous": "caa0435d1083b06c11ebe11aea29406716d63c6dde894ab155d490b0b32f5770",
+  "hash": "0809f0fa1ea0e480c41e15a7dbc7731cfe8bf053820853012f7b15d607b107eb"
+ },
+ {
+  "seq": 19,
+  "command": [
+   "record",
+   "n",
+   "E,F,U,J",
+   "4",
+   "U withdrew ED-27 at 16:18 UTC but retained CS-736 lease LS-564. Signed RC-88 maps that lease from 15:49:00 to 16:01:00 UTC to WS-61, distinct from WS-19, covering PV-448 at 15:54:10 UTC."
+  ],
+  "response": "7a77fb5854bb7ca0366a94926fabddd2be44c05ec1a82aa3286b72fde4348c37",
+  "previous": "0809f0fa1ea0e480c41e15a7dbc7731cfe8bf053820853012f7b15d607b107eb",
+  "hash": "ff9d1fa0249fc3f5ceed1c18febd2e29bea987dec4fe2cb52d5a2371d7788e70"
+ },
+ {
+  "seq": 20,
+  "command": [
+   "ask",
+   "relation",
+   "-",
+   "r8",
+   "Do the inventory tag for FW-291 at 15:54:12 UTC and the workstation for PV-448 at 15:54:10 UTC identify the same device on 2026-12-09?"
+  ],
+  "response": "2065c79bce9bdfbce0df8ad55f8a6a35204fcdcf9b6e331eeb79000d215ca00a",
+  "previous": "ff9d1fa0249fc3f5ceed1c18febd2e29bea987dec4fe2cb52d5a2371d7788e70",
+  "hash": "cbee7ef89517463d637d35a7d48e026dd55c833f7697cf0cc27f99cee0588190"
+ },
+ {
+  "seq": 21,
+  "command": [
+   "record",
+   "n",
+   "E,F,G,U,J",
+   "7,9",
+   "FW-291 at 15:54:12 UTC retains its direct WS-19 inventory tag. RC-88 supersedes ED-27 and resolves PV-448 at 15:54:10 UTC via CS-736 and LS-564 to distinct WS-61. Equal CT-8029 bytes do not establish a shared device."
+  ],
+  "response": "f0093bec49d6c75ef76a6137fe07f0de4e7cf09113709f3c6958a956f458edbc",
+  "previous": "cbee7ef89517463d637d35a7d48e026dd55c833f7697cf0cc27f99cee0588190",
+  "hash": "2bd828593535b39614752172dbb69efef6c0df4ade9351d074ef640b7c32c076"
+ },
+ {
+  "seq": 22,
+  "command": [
+   "final",
+   "y:2",
+   "y:4",
+   "u:5",
+   "n:9",
+   "n:7,10"
+  ],
+  "response": "4d98e02703036db7f4fdd2a446419ffdff68a4d74860d6a1306e75c9e06df037",
+  "previous": "2bd828593535b39614752172dbb69efef6c0df4ade9351d074ef640b7c32c076",
+  "hash": "22c435b83eba586834352260fbcf8c52b77253c7c19651c04c0181f227c4bc85"
+ }
+]

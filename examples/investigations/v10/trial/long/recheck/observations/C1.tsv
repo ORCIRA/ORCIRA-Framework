@@ -1,0 +1,55 @@
+1	y	Q5	u	N3584 delivery receipts missing during handoff
+2	y	Q440	u	Shared identity lacks O1896 caller discriminator
+3	u	Q581	u	Only one of four clients retained timings
+4	n	-	-	Regional O272 reuse leaves workspace population unbound
+5	n	order	n	Update follows compliance by at least nine seconds
+6	y	history	n	P508 payroll access remained disabled throughout
+7	y	Q2	n	Reserved PID 4284 never started during B4
+8	y	Q6	y	Map63 handler returned R2271 completion receipt
+9	y	-	-	T2162 extracts lack issuing tenant partition
+10	u	Q508	n	B45 deposit delay stayed at fourteen seconds
+11	u	order	n	Gateway change necessarily preceded network sign-in
+12	n	Q233	u	E2392 history omits preceding connection status
+13	u	order	y	Lease precedes registration by at least three seconds
+14	y	Q308	n	Second P742 receipt at 09:41 exceeds scope
+15	u	Q279	u	R707 lacks closing span supporting 09:32 cutoff
+16	y	use	u	P79 indexing scheduled but execution page missing
+17	y	Q253	n	Second A510 receipt at 09:26 exceeds cutoff
+18	y	Q4	y	CH1707 journal confirms P3808 revision W3808
+19	y	order	n	Compliance change necessarily preceded O2176
+20	y	Q412	n	Maintenance agent inactive and shell launched PID 2407
+21	y	order	n	Object access necessarily preceded flow opening
+22	u	Q279	y	Routing confirms App696 alone handled R696
+23	y	Q190	y	S427 refresh click confirmed and timer excluded
+24	y	Q4	u	V14 audit breaks before O71 completion
+25	y	Q3	y	N3689 flow journal records exchanged bytes
+26	y	Q426	n	Scheduler idle and settings application launched PID 1812
+27	u	Q488	y	Eight prefixes show median rising from 9s to 24s
+28	u	Q493	y	Monthly queue startup fell from 2.6s to 1.2s
+29	y	Q1	n	Complete directory places S1385 sign-in before 09:00
+30	u	Q299	y	Envelope ledger isolates one M580 delivery at 09:39
+31	y	Q7	y	desk4186 snapshot shows F4186 at 09:20
+32	y	Q5	n	M25 rejected and B41 ledger excludes deposit
+33	n	Q508	n	Document link delivery stayed at eight seconds
+34	y	Q245	y	Complete V88 journal confirms F764 from 09:11 through 09:15
+35	u	Q256	n	O718 receipt includes additional resource R726
+36	y	Q449	n	One sign-in plus two duplicate receipts
+37	y	Q2	u	P82 journal lacks coverage during socket reservation
+38	y	Q288	u	Second caller could still be U521
+39	y	Q354	u	Separation spans 0.8–3.2 seconds across two-second tolerance
+40	n	Q506	n	Median invoice delivery remained six seconds
+41	n	Q256	u	Incomplete resource list cannot establish R523 exclusivity
+42	y	Q506	u	Later F250 export omitted duration units
+43	y	Q5	n	B81 terminal refusal and no successful delivery
+44	u	Q245	n	F845 generation already present at 09:12
+45	y	Q5	y	Mailbox store confirms N4459 delivery at 09:27
+46	n	Q507	n	Eight workers retained three-second median launch time
+47	u	Q508	y	Queue mean rose from 22s to 68s
+48	y	-	-	R1392 origin extracts lack issuing application instance
+49	y	Q4	n	Complete D4172 history excludes proposed W4172 write
+50	y	Q3	u	Both C37 endpoint journals missing during resize
+51	u	Q268	u	P442 exit missing for proposed 09:17 cutoff
+52	y	-	-	Repeated tenant alias leaves O2436 manifest unbound
+53	y	Q4	y	O1974 commit advanced V646 to revision 78
+54	u	Q508	u	Later interval reports peak instead of median
+55	n	Q279	y	Dispatch trace confirms only App788 handled R788

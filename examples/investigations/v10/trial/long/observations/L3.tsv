@@ -1,0 +1,101 @@
+1	n	Q508	u	Baseline omits half of M254 cohort
+2	y	-	-	Branches independently numbered F319
+3	y	Q253	u	A455 journal gap spans 09:31
+4	y	Q7	u	F3388 destination mount omitted
+5	y	Q3	n	K78 rejected transmission and S484 captured nothing
+6	y	Q190	u	R1061 original invocation key missing
+7	y	Q2	y	B658 CPU accounting and exit record
+8	n	-	-	Regional operation numbers collide for O272
+9	n	Q486	n	Fixed login cohort unchanged at 191 ms
+10	y	coverage	u	Collector heartbeats absent and retention uncertain
+11	u	order	n	Separation spans 3–7 seconds with B earlier
+12	n	Q258	y	Four reconciled instances support proposed bounds
+13	u	Q241	y	Separate receipts confirm additional recipient hub908
+14	n	Q299	n	09:24 matching entry exceeds 09:21 cutoff
+15	y	Q364	y	Unique resize transaction and start time agree
+16	y	Q417	y	Writer audit uniquely identifies sync client
+17	y	Q184	u	Build catalog lacks comparison digest
+18	u	-	-	Mailbox and message numbers collide across domains
+19	y	Q2	n	Runtime records exclude reserved PID 4095
+20	u	Q253	n	A911 continues three minutes beyond cutoff
+21	y	operator	u	Two console operators and incomplete witness record
+22	y	Q221	n	Manual console was sole parent
+23	n	-	-	Two collectors assigned F185 locally
+24	n	Q268	u	Process journal gap spans 09:30
+25	y	Q425	y	Unique issuer instance identifies directory broker
+26	y	-	-	C2246 segment prefixes missing despite reuse
+27	y	Q3	y	Independent C725 counter records 82 megabytes
+28	u	Q508	y	Fixed cohort transit rises from 109 to 141s
+29	u	Q279	u	R420 journal ends before proposed cutoff
+30	u	-	-	M309 aggregates original and forwarded copies
+31	y	Q2	n	Full runtime excludes PID 3101 start
+32	y	Q411	y	Unique receipt instance identifies transport service
+33	y	Q5	n	Complete east3752 register lacks N3752
+34	y	order	n	Federation response precedes login despite clock uncertainty
+35	y	Q457	y	Notification median rises from 107 to 122s
+36	y	-	-	F229 independently assigned by two collectors
+37	n	Q507	y	Same console users increased from 56 to 75ms
+38	y	Q6	n	Upstream cancellation preceded any Ledger53 handling
+39	y	Q415	u	Both generators used the same runtime
+40	y	Q233	n	User submission was sole trigger
+41	y	Q440	u	Launch alias shared with import service
+42	y	-	-	Reused C2246 lacks installation identifier
+43	u	Q506	u	Only partial F186 follow-up samples survive
+44	y	Q233	y	E2403 linked to timer excluding manual login
+45	n	Q245	y	Complete volume histories confirm S854 bounds
+46	y	Q3	y	Border ledger confirms N3990 exchange
+47	y	Q2	u	P536 host sampling ended before flow
+48	y	commit	n	Complete journal confirms rollback without commit
+49	y	Q268	n	Process journal continues past 09:42 cutoff
+50	y	Q452	u	Baseline excludes half of ledger cohort
+51	n	-	-	Sites reuse both endpoints and C661
+52	u	Q301	n	A387 matching entry exceeds 09:24 boundary
+53	y	inventory	u	One result missing and roster checksum absent
+54	y	Q417	y	Unique writer instance identifies sync client
+55	y	Q7	y	S21 records exact F375 digest locally
+56	n	-	-	PID 224 pooled across two hosts
+57	u	Q268	n	09:34 process entry exceeds proposed cutoff
+58	u	Q279	u	R398 journal stops before 09:16
+59	y	Q506	y	Matched invoice median rises from 26 to 31s
+60	u	-	-	M255 combines original and forwarded copies
+61	y	Q304	u	Shared transaction lacks endpoint direction
+62	n	order	y	First event precedes second by at least 9s
+63	n	order	n	Invocation receipt conclusively precedes process start
+64	y	-	-	Two labs reuse D52 and package numbers
+65	u	Q289	u	Second writer lacks identifier and may duplicate
+66	y	-	-	Host and boot identifiers reused across pools
+67	u	Q492	u	Second sign-in sample lacks time units
+68	y	Q425	n	Issuer identifies local service and excludes broker
+69	n	-	-	Separate namespaces independently allocate T1875
+70	y	Q5	u	Mailbox archive lacks referenced deposit sequence
+71	y	Q3	n	Continuous interface records lack C466 exchange
+72	n	Q488	n	Same announcements averaged 64s both periods
+73	n	Q493	u	Baseline includes only half of report cohort
+74	y	Q478	y	Fixed call median rises from 43 to 104ms
+75	n	Q299	n	09:43 delivery entry exceeds 09:40 boundary
+76	y	-	-	Two domains share mailbox and message identifiers
+77	n	-	-	Copies retain M293 without unique mailbox binding
+78	n	Q506	u	Baseline covers half the shared document cohort
+79	y	order	y	First event latest precedes second earliest
+80	y	Q5	y	Digest links M844 to confirmed B21 deposit
+81	y	Q4	u	Pending O2249 final status unreadable
+82	y	Q356	n	X619 observed another controller's routing decision
+83	y	Q7	n	Opening snapshot and continuous journal exclude F2128
+84	u	Q493	y	Same connections increased from 41 to 67ms
+85	u	Q506	y	Fixed cohort median rose from 164 to 211ms
+86	y	Q4	u	O494 completion records unreadable
+87	y	Q2	n	Supervisor cancelled PID 2304 before launch
+88	y	Q1	n	Complete directory journal lacks acct1511 authentication
+89	y	Q219	y	Independent readback matches digest and size
+90	n	Q508	u	Second transit interval has only partial samples
+91	u	-	-	Merged tenant aliases reuse resource and operation numbers
+92	y	Q487	u	Baseline omits half of reader cohort
+93	u	Q256	y	Independent records bound R205 and exclude R213
+94	y	Q7	n	Opening inventory and continuous journal exclude F4270
+95	y	Q6	u	R3668 trace stops before handler acceptance
+96	u	Q299	u	B558 journal ends before proposed boundary
+97	y	Q7	y	09:08 snapshot confirms F3962 on elm3962
+98	y	Q161	n	One deposit with replayed acknowledgment
+99	n	Q233	y	E1193 confirms reassignment and excludes expiry
+100	u	Q307	u	A685 journal gap spans 09:20
+101	y	Q490	u	Second fetch sample lacks time unit

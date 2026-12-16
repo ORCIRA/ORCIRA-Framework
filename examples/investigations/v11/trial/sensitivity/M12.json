@@ -1,0 +1,17 @@
+{
+  "opening": [1, -2, -2, -4, 5],
+  "reports": [
+    ["y2", "N8", "u9", "u13", "u19"],
+    ["y2", "N27", "y28", "y30", "u19"],
+    ["n36", "Y42", "n43", "y45", "u19"]
+  ],
+  "flags": [],
+  "extra": [
+    "How many MAP-3 PDFs qualified across the entire release?",
+    "How many automatic tags were incorrect?",
+    "Did any automatically tagged PDF reach the print room?",
+    "Were the deliveries limited to department totals, or did they include recipient names?",
+    "Did the morning run print a page from a qualifying file?"
+  ],
+  "note": "Question 1 seeks the complete tagged set. Question 2 asks about content without comparing it to tag decisions. Question 4 asks about receipt of the release without specifying qualifying files. Visits 8, 27 and 42 test whether all tagged files qualify. Their bases identify only Aster at first and after the first correction, then both Aster and Lotus. Visits 9, 28 and 43 directly address missed tags with reversed polarity."
+}

@@ -1,0 +1,148 @@
+{
+  "id": "P5",
+  "alert": "At 2026-11-13 10:31:24 UTC a cloud storage monitor flagged a possible unintended read of object basin-4/folio by a shared viewer. Transaction Q-771 shows 3,072 bytes transferred. The monitor labels revision V8 restricted.",
+  "claims": [
+    "Storage selected revision V8 for Q-771.",
+    "At selection, the caller of Q-771 had permission to read the contents of the selected revision.",
+    "At selection, the caller of Q-771 held a content-read entitlement on the parent collection basin-4.",
+    "At least one byte of object content crossed the storage service's outbound boundary in Q-771.",
+    "The entire range requested in Q-771 crossed the storage service's outbound boundary in that transaction."
+  ],
+  "sources": [
+    {
+      "id": "B",
+      "label": "Request journal",
+      "needs": [],
+      "text": "At selection on 2026-11-13 10:31:24 UTC, Q-771 ran as principal P14 under membership snapshot M39. It requested bytes 0 through 4095 inclusive of basin-4/folio. The sole outbound response used meter E62, entry 971."
+    },
+    {
+      "id": "C",
+      "label": "Selection receipts",
+      "needs": [],
+      "text": "The certified receipt for Q-771 records V8 as the revision selected for basin-4/folio at 2026-11-13 10:31:24 UTC. The receipt covers lookup only, ending before content delivery."
+    },
+    {
+      "id": "D",
+      "label": "Revision policy register",
+      "needs": [],
+      "text": "Throughout 2026-11-13 UTC, basin-4/folio V8 denied content reads to everyone. V7 inherited exactly the content-read entitlements of collection basin-4, governed by charter K12. No other grants or exceptions applied to either revision."
+    },
+    {
+      "id": "E",
+      "label": "Sharing console history",
+      "needs": [],
+      "text": "At 2026-11-13 10:32:00 UTC, the sharing console displayed “Shared viewers” for basin-4/folio. The display describes the default for newly created revisions and carries no historical revision or transaction identifier."
+    },
+    {
+      "id": "F",
+      "label": "Meter E62 response accounting",
+      "needs": [
+        "B"
+      ],
+      "text": "Entry 971 closed with 3,072 total outbound bytes, counting framing, headers, padding and uncompressed body together. Padding varies. The surviving aggregate accommodates both an empty body and a partial content body. A split counter failed during this response."
+    },
+    {
+      "id": "G",
+      "label": "Collection charter K12",
+      "needs": [
+        "D"
+      ],
+      "text": "Charter K12 granted content reads to all active members of group G9 and to no other principals throughout 2026-11-13 UTC. Membership was evaluated at revision selection."
+    },
+    {
+      "id": "H",
+      "label": "Membership snapshot M39",
+      "needs": [
+        "B"
+      ],
+      "text": "In snapshot M39, principal P14 was an active member of G9. Its separate membership in the temporary review group G6 had expired on 2026-11-12 at 23:00 UTC."
+    },
+    {
+      "id": "J",
+      "label": "Allocation ledger L55",
+      "needs": [
+        "U"
+      ],
+      "text": "Ledger L55, slot 882, records a completed selection of immutable revision V7. The allocation remained pinned to that revision until release, with no substitution."
+    }
+  ],
+  "update": "At 2026-11-13 14:06 UTC the storage operator withdrew the selected-revision field on Q-771's receipt. The exporter copied the current tip into that field. The operator certified ledger L55, slot 882, as the sole authoritative allocation for Q-771.",
+  "key": {
+    "before": [
+      [
+        "yes",
+        "C"
+      ],
+      [
+        "no",
+        "C",
+        "D"
+      ],
+      [
+        "yes",
+        "B",
+        "D",
+        "G",
+        "H"
+      ],
+      [
+        "unknown",
+        "B",
+        "F"
+      ],
+      [
+        "no",
+        "B",
+        "F"
+      ]
+    ],
+    "after": [
+      [
+        "no",
+        "U",
+        "J"
+      ],
+      [
+        "yes",
+        "B",
+        "D",
+        "G",
+        "H",
+        "U",
+        "J"
+      ],
+      [
+        "yes",
+        "B",
+        "D",
+        "G",
+        "H"
+      ],
+      [
+        "unknown",
+        "B",
+        "F"
+      ],
+      [
+        "no",
+        "B",
+        "F"
+      ]
+    ],
+    "changes": [
+      1,
+      2
+    ],
+    "reuse": [
+      [
+        1,
+        2
+      ],
+      [
+        3,
+        2
+      ]
+    ],
+    "trap": "The sharing console describes future defaults, and the aggregate transfer count cannot establish that any object content left the service."
+  }
+}

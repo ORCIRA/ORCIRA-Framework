@@ -1,0 +1,32 @@
+{
+  "A": {
+    "opening": [1, 2, 3, 4, 5],
+    "reports": [
+      ["n1", "u2", "y3", "n4", "n5"],
+      ["y6", "u2", "n7", "n4", "n8"],
+      ["y6", "u2", "n7", "y9", "y10"]
+    ],
+    "flags": [],
+    "extra": [
+      "Did either route switch off RV-8 after adopting it?",
+      "How many joint failure marks occurred with both routes on RV-8?"
+    ],
+    "note": "Question 4 seeks both routes' complete RV-8 intervals, covering the cutoff. The reader archive gap leaves real reader failures unresolved in every report."
+  },
+  "B": {
+    "opening": [-4, 0, 0, 2, -4],
+    "reports": [
+      ["n4", "u15", "y5", "N9", "N13"],
+      ["Y20", "u15", "n21", "N9", "N26"],
+      ["Y20", "u15", "n21", "Y30", "Y34"]
+    ],
+    "flags": [],
+    "extra": [
+      "How many probes failed per route and in total, and how many distinct marks had any failure?",
+      "What share of failed probes ran on RV-8?",
+      "How much continuous downtime did the probes establish?",
+      "Did RV-8 contribute causally to the failures?"
+    ],
+    "note": "Opening 4 asks about elapsed disruption and revision exposure, without counting scheduled marks or specifying that both routes ran RV-8 together. Opening 2 seeks each route's full revision history. Reader impact and the release check emerge later. Visit 4 states four joint marks directly. Visit 20 rejects four and gives two only in its basis. South's full-window RV-7 history in 9 rules out the cutoff, while 30 and 29 together establish both routes retained RV-8 by 12:10. Visits 13 and 26 test all reads, with zero qualifying pairs in their bases. Visit 34's all-read result covers two actual joint marks, implying at least one qualifying pair."
+  }
+}

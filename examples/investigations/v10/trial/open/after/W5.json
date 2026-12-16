@@ -1,0 +1,44 @@
+{
+  "id": "W5",
+  "steps": [
+    {
+      "q": "same-entity", "a": "no", "from": 0, "deps": [],
+      "claim": "A5 wrote a revision of the object called Birch in S1.",
+      "refs": ["E1", "E2", "E3", "E4", "E5", "E6"],
+      "why": "S1 identifies Birch as O4. A2 created O8 with a separate history. After O4 became Ash and O8 became Birch, A5 wrote O8 revision 2."
+    },
+    {
+      "q": "same-entity", "a": "yes", "from": 0, "deps": [],
+      "claim": "The source recorded for A2's copy into O8 revision 1 was the object A3 renamed Ash.",
+      "refs": ["E1", "E3", "E4"],
+      "why": "A2 explicitly identifies O4 revision 6 as the source. A3 renamed that same immutable ID, O4, to Ash."
+    },
+    {
+      "q": "same-entity", "a": "unknown", "from": 0, "deps": [],
+      "claim": "One person performed both A2 and A5.",
+      "refs": ["E3", "E6", "E7"],
+      "why": "A2 names P7 and A5 names U9 under P7. Ari and Dev were both authorized to use P7.",
+      "gap": "Neither action is attributed to an individual.",
+      "reopen": "Independent records identify the individual behind each action at 13:03 and 13:06 UTC."
+    },
+    {
+      "q": "same-entity", "a": "yes", "from": 0, "deps": [],
+      "claim": "A5 ran under the principal that performed A2.",
+      "refs": ["E3", "E6", "E7"],
+      "why": "A2 names P7. A5 used U9 at 13:06 UTC, within U9's audited 13:02 to 13:07 interval under P7."
+    },
+    {
+      "q": "same-entity", "a": "no", "from": 0, "deps": [],
+      "claim": "The principal that renamed O8 to Birch also wrote its revision 2.",
+      "refs": ["E5", "E6", "E7"],
+      "why": "A4 identifies P2. A5 wrote O8 revision 2 through U9 at 13:06 UTC under P7."
+    }
+  ],
+  "answers": [
+    {"a": "no", "via": [1], "refs": ["E1", "E2", "E3", "E4", "E5", "E6"], "gap": ""},
+    {"a": "yes", "via": [2], "refs": ["E1", "E3", "E4"], "gap": ""},
+    {"a": "unknown", "via": [3], "refs": ["E3", "E6", "E7"], "gap": "The shared principal does not identify either operator."},
+    {"a": "yes", "via": [4], "refs": ["E3", "E6", "E7"], "gap": ""},
+    {"a": "no", "via": [5], "refs": ["E5", "E6", "E7"], "gap": ""}
+  ]
+}

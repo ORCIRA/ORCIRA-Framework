@@ -1,0 +1,101 @@
+1	y	order	u	Dispatch and acknowledgment clock bounds overlap
+2	y	-	-	Storage pools reuse the catalog reference
+3	y	Q508	u	Baseline covers half the outbound cohort
+4	n	Q279	y	Complete trace confines R913 to App913
+5	y	-	-	Finance notices lack a directory reference
+6	y	Q1	y	Broker links R1602 to recorded acct1602 authentication
+7	u	-	-	PID 333 lacks its worker pool
+8	y	-	-	Both tenants issue job number J585
+9	u	Q256	y	T216 audit confines O216 to R216
+10	u	Q506	y	Median transfer time rose from 34 to 72s
+11	y	-	-	Directories independently allocate U902 and A902
+12	y	Q7	n	Inventory and continuous journal exclude F3759
+13	y	Q161	n	M1050 origin records manual submission
+14	y	Q7	u	Destination mount and history missing
+15	y	Q2	u	Host journal skips execution after PID allocation
+16	n	Q257	u	One recipient journal lost its delivery sequence
+17	y	Q4	u	Revision ledger missing expected commit interval
+18	y	Q122	y	Both records assign E1864 to folder D616
+19	n	Q245	n	Matching 09:21 entry exceeds 09:18 cutoff
+20	y	service-effect	n	Reports held at 98 per hundred
+21	y	Q148	u	Independent probe lacks schema version for event code
+22	u	Q262	n	Registry confirms edge952 was an edge944 alias
+23	y	Q1	u	Directory journal missing A382 update interval
+24	y	Q5	u	Receipt archive omits east3507 partition
+25	n	Q581	y	Mean flush latency rose 182 to 193 ms
+26	y	Q245	y	Full histories exclude S678 for F670
+27	y	-	-	Reused catalog reference cannot identify storage pool
+28	n	Q299	u	Delivery journal ends before 09:33 cutoff
+29	y	Q492	y	Batch sign-in median increased by 61 ms
+30	u	Q485	n	Invoice response median remained 192 ms
+31	u	order	y	Latest write precedes earliest invocation by three seconds
+32	y	-	-	Two directories allocate both U74 and S442
+33	n	Q253	u	Five-minute journal gap spans 09:34 cutoff
+34	u	Q486	y	Automated login median rose by eight milliseconds
+35	y	Q6	u	Worker accounting missing after enqueue acknowledgment
+36	y	Q4	y	Volume journal confirms O2106 committed against V682
+37	y	-	-	Four collections share the volume review description
+38	u	Q500	u	Baseline covers only half the resumed sessions
+39	u	-	-	Missing site codes leave C591 ambiguous
+40	u	-	-	Handshake figures omit the directory for elm-19
+41	y	-	-	Boot prefixes missing for reused BUILD1644
+42	y	Q501	n	Median workspace sync delay remained 130 seconds
+43	n	-	-	Flow numbers lack branch identifiers
+44	u	-	-	Two tenants independently numbered operations O210
+45	u	Q268	n	Matching 09:44 entry exceeds 09:41 cutoff
+46	y	order	u	Authorization and seal time bounds overlap
+47	n	Q513	y	Median fetch latency increased by thirteen seconds
+48	u	Q256	n	Tenant audit also places O354 on R362
+49	y	-	-	Writer audit omits storage pool prefixes
+50	n	Q498	u	Second handshake sample lacks time units
+51	y	recovery	n	Third sample reached eight against limit five
+52	y	Q256	n	O146 also affected R154 at 09:24
+53	y	-	-	Two deployments independently number App637 requests
+54	y	Q2	y	Processor ledger attributes 715 ticks to PID 2227
+55	y	Q190	u	Receipt index gap prevents matching delivery
+56	y	Q6	n	No worker entry after final gateway refusal
+57	y	-	-	Tenants reuse local audit references
+58	u	Q269	n	Registry identifies edge373 as edge365
+59	u	Q455	n	Listener response time stayed at 97 ms
+60	n	Q256	y	T716 audit confirms R716 and proposed interval
+61	y	-	-	Reused GI2407 lacks boot prefixes
+62	y	Q581	n	Mean file open time remained 14 ms
+63	y	Q436	n	R2211 trace identifies desktop client instead
+64	y	-	-	Report merges two namespaces for SUB1315
+65	y	Q509	u	Only partial authorization samples after 09:30
+66	y	-	-	Two scanner loans name different recipients
+67	n	-	-	Independent clusters reuse the local read reference
+68	u	Q508	n	Median delivery time held at 53 seconds
+69	y	Q425	u	Both identity services used the same runtime
+70	y	Q184	n	F830 is a draft with different digest
+71	y	Q488	u	Baseline covers only half the announcement cohort
+72	y	Q511	y	Mean worker launch latency increased 38 ms
+73	y	Q7	u	Volume inventory omits F4298 destination mount
+74	y	Q6	n	Complete Archive ledger lacks execution of R3192
+75	y	Q5	n	Transport rejected M704 before mailbox deposit
+76	y	order	n	Gateway invocation precedes write despite clock uncertainty
+77	y	Q241	n	Recipient hub314 was an alias of hub306
+78	y	Q234	y	Spool receipt identifies PID 2414 remote submission
+79	n	Q248	u	Unidentified second process entry may duplicate worker374
+80	y	Q6	u	Receipt survives but handler interval is missing
+81	y	Q184	u	F2469 ownership record lacks creator field
+82	n	-	-	Separate namespaces allocate T1217 independently
+83	y	-	-	Additional display copies the same process ledger
+84	y	Q245	u	Five-minute journal gap spans 09:16 cutoff
+85	y	Q348	n	Share idle and every read local
+86	y	Q401	u	Renderer and manual composer shared the runtime
+87	y	Q3	u	Both communication records have gaps at expiry
+88	y	-	-	Publishing directories reuse U75 account alias
+89	y	order	y	Latest process start precedes earliest handoff
+90	u	-	-	Missing region prefixes leave T1105 ambiguous
+91	y	Q7	n	Inventory and uninterrupted journal exclude F3304
+92	n	Q253	y	Complete ledger limits A832 to U832
+93	u	Q582	y	Sibling F850 median latency increased 17 ms
+94	y	-	-	Map94 regions allocate request numbers independently
+95	y	Q394	n	One rule revision with two retry notices
+96	u	order	n	Compute allocation preceded sign-in despite clock uncertainty
+97	n	Q245	u	Journal ends before proposed 09:28 cutoff
+98	u	Q493	n	Median draft save latency remained 112 ms
+99	y	Q345	n	Independent registers assign J956 to another request
+100	y	Q233	u	E1204 expiry timestamp unreadable
+101	y	Q408	u	Parent record cannot distinguish scheduler from interactive launcher

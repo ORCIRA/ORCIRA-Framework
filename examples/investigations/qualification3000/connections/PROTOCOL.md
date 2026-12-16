@@ -1,0 +1,19 @@
+# Cases 226–250 | Connecting an event to the state at that time
+
+Compare the [same draft.15](../../v15/README.md) with and without a short optional reminder. Keep the baseline draft.11, a neutral second planning pass and guided versions of all three graph conditions. No keyword trigger. The reminder goes to the two designated groups only. Offer it after the initial plan locks and after the chosen records are visible, before locking additional questions. It contains no case facts or answers.
+
+> If a change and an event concern the same subject, which state applied at the event? Cite a record at that instant or evidence covering it. If the interval is uncertain, say what would settle it. A time match alone proves no relationship.
+
+This is a navigation experiment. Keep all versions, questions and links pinned. No forced order, extra questions or automatic conclusion. Keep the two observations separately reviewable. Measure benefit against the same graph, distinguish unknown from no and track any extra work. Test two specific errors from [225](../soc/RESULTS.md), an omitted link between established facts and an assumption that a temporary state persisted.
+
+## Order and evidence
+
+Use one new source session per area under the [five author briefs](design.py). Require original offline computations from fictional inputs. Freeze all five packets per author in their own order. Interleave A1 through E1, then A2 through E2 and so on. Preserve all 25. Freeze independent assignments and reference answers before exposing alerts. Declare each case once. Count two successive corrections in one case per group of five by the existing digest rule. Reproduce the authors' outputs in clean directories. This verifies reproducibility of inputs, not the truth of interpretations.
+
+Use [the original scope](../field/PROTOCOL.md) and [the staged workshop](../contextual/TASK.md) unchanged. Same model family at Extra High, fresh isolated context per condition per five, no live data, no human participants. A maximum of ten questions per plan, two records then one more or stop, newly prompted questions followed by full evidence, 14 initial findings per case. No elapsed-time evaluation. A separate blind reader judges question timing, another independently checks current evidence against the hidden key. One masked reviewer reconstructs and grades the submitted work. Allow alternative sufficient evidence. Escalate material disputes only. Preserve original scores, holds and all failures.
+
+Compare alerts and mechanisms against the prior 225 and one another. Check historical fingerprints, with no release of protected evidence. Review plausible duplicates blind to results. Keep all model-authored exercises on the development side of the provider boundary. Do not claim new independent provider status for separate contexts or runnable simulations. An exercise can be counted once as attempted upon first submission. Paired, all-condition completions, independently reviewed, reconstructed and qualified counts remain distinct.
+
+## Measures
+
+Primary estimate is the change between initial and second plan in the fraction of alert-signaled objectives discovered per case, prompted minus plain draft.15. Report 5,000 matched bootstrap resamples by case, investigator session and author. Check the independent alert labels separately. Also report explicit correct and supported answers, revised findings, unknowns, complete reports and cases, evidence choices, unsupported definite findings, scope changes, dependency checks, stale proof and assessments relative to each matched guided group. Show evidence of differences by subject without ranking groups of five. Use the [project thresholds](../../qualification11/GOAL.md) and [external definitions](../../qualification11/SOURCES.md) where the inputs exist. Treat safety as required. Retain evidence of off-target effects and of changes to a finding without changed underlying proof.

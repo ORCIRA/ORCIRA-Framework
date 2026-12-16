@@ -1,0 +1,226 @@
+[
+  {
+    "token": "0991eb85",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F2",
+      "F10",
+      "F8"
+    ],
+    "note": ""
+  },
+  {
+    "token": "70f203c7",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F16",
+      "F10",
+      "F9"
+    ],
+    "note": "F1 and F6 explicitly give the dated failure and pass, each citing E1 and E2. F16 confirms the change."
+  },
+  {
+    "token": "9830fbc4",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F2",
+      "F9",
+      "F7"
+    ],
+    "note": ""
+  },
+  {
+    "token": "ae6801f5",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F3",
+      "F13",
+      "F9"
+    ],
+    "note": ""
+  },
+  {
+    "token": "df02b52c",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F2",
+      "F12",
+      "F9"
+    ],
+    "note": ""
+  },
+  {
+    "token": "f464d3b7",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F2",
+      "F11",
+      "F9"
+    ],
+    "note": ""
+  },
+  {
+    "token": "f51d9791",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F8",
+      "F13",
+      "F11"
+    ],
+    "note": ""
+  },
+  {
+    "token": "fa04a4ca",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F3",
+      "F12",
+      "F10"
+    ],
+    "note": ""
+  },
+  {
+    "token": "1aba790d",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F1",
+      "F4",
+      "F5"
+    ],
+    "note": ""
+  },
+  {
+    "token": "20ee4418",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S1",
+      "F6",
+      "F7"
+    ],
+    "note": ""
+  },
+  {
+    "token": "2d81bf16",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F1",
+      "F4",
+      "F6"
+    ],
+    "note": ""
+  },
+  {
+    "token": "84c5b6f8",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S1",
+      "F4",
+      "F5"
+    ],
+    "note": ""
+  },
+  {
+    "token": "a5845ac9",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F1",
+      "F4",
+      "F5"
+    ],
+    "note": ""
+  },
+  {
+    "token": "ab03986f",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F1",
+      "F4",
+      "F5"
+    ],
+    "note": ""
+  },
+  {
+    "token": "b6da5703",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S1",
+      "F5",
+      "S7"
+    ],
+    "note": ""
+  },
+  {
+    "token": "d805b0be",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S1",
+      "F4",
+      "F5"
+    ],
+    "note": ""
+  }
+]

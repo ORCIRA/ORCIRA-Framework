@@ -1,0 +1,354 @@
+[
+  {
+    "id": "Q381-unknown-Q471",
+    "record": "At 09:40, the audit trail for elm-11 request R174 showed a readiness flag change. The proposed health monitor and the release controller shared a label. The writer certificate was unavailable.",
+    "follow": "Request R174 maps to the readiness checks for elm-11. Across those same six endpoints, median response time was 40 ms during 09:00–09:30 and 88 ms during 09:30–10:00.",
+    "verdict": "y",
+    "gate": "Link readiness checks to the same event and compare response time in consistent units over matched intervals.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q382-yes-Q581",
+    "record": "At 09:46, the audit trail for file F178 on frost-15 showed a revised archive header. A unique producer signature tied it to the suspected packager, ruling out the backup client.",
+    "follow": "On frost-15, the four readers of F178 each logged ten opens per half hour. Their median open latency was 23 ms during both 09:00–09:30 and 09:30–10:00.",
+    "verdict": "n",
+    "gate": "Link archive readers to the same event and compare open latency in consistent units over matched intervals.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q383-no-Q492",
+    "record": "At 09:39, the audit trail for account amber-16 in realm D7 showed a scheduled sign-in. The suspected batch runner failed to match the launch attestation. Only the report worker matched.",
+    "follow": "The scheduled sign-in for D7 account amber-16 belongs to a fixed pool of eight batch accounts. Median sign-in time was 89 ms during 09:00–09:30. The 09:30–10:00 samples lack units.",
+    "verdict": "u",
+    "gate": "Link batch accounts to the same event and compare sign-in time in consistent units over matched intervals.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q384-unknown-Q493",
+    "record": "At 09:46, the audit trail for silver-20 process 183 showed a report process launch. The parent creation record was missing, leaving the proposed scheduler indistinguishable from the desktop shell.",
+    "follow": "Process 183 on silver-20 started jobs in the monthly report queue. For that queue, mean startup time fell from 2.6 s during 09:00–09:30 to 1.2 s during 09:30–10:00.",
+    "verdict": "y",
+    "gate": "Link report jobs to the same event and compare startup time in consistent units over matched intervals.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q385-no-Q506",
+    "record": "At 09:45, the audit trail for flow F185 from oak-22 to edge-13 showed a payload matching the invoice digest. The suspected invoice service failed to match the origin receipt. Only the replica cache matched.",
+    "follow": "The F185 invoice route from oak-22 to edge-13 carried 18 transfers per interval. Median delivery time on that route measured 6 s during 09:00–09:30 and 6 s during 09:30–10:00.",
+    "verdict": "n",
+    "gate": "Link invoice transfers to the same event and compare delivery time in consistent units over matched intervals.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q386-unknown-Q516",
+    "record": "At 09:45, the audit trail for tenant west-26 resource S17 operation O189 showed a capacity update. Both the suspected autoscaler and the provisioning service fit the incomplete caller attestation.",
+    "follow": "Operation O189 targeted pool S17 in tenant west-26. Median completion time for that pool’s updates measured 14 s during 09:00–09:30. The 09:30–10:00 report retained only the maximum.",
+    "verdict": "u",
+    "gate": "Link pool updates to the same event and compare completion time in consistent units over matched intervals.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q387-yes-Q508",
+    "record": "At 09:33, the audit trail for message M193 in harbor-30 showed a new relay hop. The peer certificate identified the proposed campus relay and excluded the regional gateway.",
+    "follow": "Message M193 reached harbor-30 through its inbound relay. Median transit time for that mailbox’s inbound traffic on the same route rose from 4 s during 09:00–09:30 to 11 s during 09:30–10:00.",
+    "verdict": "y",
+    "gate": "Link inbound messages to the same event and compare transit time in consistent units over matched intervals.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q390-yes-Q510",
+    "record": "At 09:35, logs for account oak-39 in realm D30 showed shared document edits. The definition required two human editors. Two human editors remained after excluding sync accounts.",
+    "follow": "Account oak-39 in realm D30 edited workspace 18. For the same 12 editors there, mean save time was 315 ms during 09:00–09:30 and 315 ms during 09:30–10:00.",
+    "verdict": "n",
+    "gate": "Link workspace editors to the same event and compare save time in consistent units over matched intervals.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q392-no-Q512",
+    "record": "At 09:33, logs for flow F206 from frost-43 to edge-34 showed outbound connections. The pattern required two parent processes. Both sockets traced to one parent instance.",
+    "follow": "Flow F206 from frost-43 to edge-34 belongs to the outbound replication streams. Their 09:00–09:30 median setup time was 63 ms. The 09:30–10:00 collector retained stream counts without timings.",
+    "verdict": "u",
+    "gate": "Link outbound streams to the same event and compare setup time in consistent units over matched intervals.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q393-unknown-Q513",
+    "record": "At 09:34, logs for tenant clay-47 resource S38 operation O210 showed object revisions. The definition required two independent originals. One revision lacked its base digest.",
+    "follow": "Tenant clay-47 mapped revision O210 to resource S38. Its five object readers reported a median fetch latency of 127 ms for each interval, 09:00–09:30 and 09:30–10:00.",
+    "verdict": "n",
+    "gate": "Link object readers to the same event and compare fetch latency in consistent units over matched intervals.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q394-no-Q508",
+    "record": "At 09:41, logs for message M212 in amber-49 showed delivery policy edits. The threshold was two distinct rule changes. Both receipts described the same rule version.",
+    "follow": "Delivery records place M212 in amber-49’s policy queue. The queue’s routed messages averaged 12 s in delivery time during 09:00–09:30 and 7 s during 09:30–10:00.",
+    "verdict": "y",
+    "gate": "Link routed messages to the same event and compare delivery time in consistent units over matched intervals.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q395-yes-Q485",
+    "record": "At 09:42, the audit trail for harbor-13 request R217 showed a second invoice lookup. The caller signature identified the proposed billing client and excluded the reconciliation job.",
+    "follow": "The billing endpoint handling R217 on harbor-13 recorded a median response time of 130 ms for invoice lookups during 09:00–09:30. The 09:30–10:00 figures combine lookups with unrelated routes.",
+    "verdict": "u",
+    "gate": "Link invoice requests to the same event and compare response time in consistent units over matched intervals.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q396-no-Q581",
+    "record": "At 09:39, the audit trail for file F218 on reed-14 showed a remote file open. The proposed index server was idle. The share client certificate uniquely matched the replica host.",
+    "follow": "For F218 on reed-14, the same three remote readers logged mean read latency of 28 ms during 09:00–09:30 and 51 ms during 09:30–10:00.",
+    "verdict": "y",
+    "gate": "Link remote readers to the same event and compare read latency in consistent units over matched intervals.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q398-no-Q493",
+    "record": "At 09:37, the audit trail for brook-20 process 224 showed a shared draft creation. The suspected editor failed to match the creator process record. Only the sync service matched.",
+    "follow": "Process 224 on brook-20 created the draft in folder 63. The same five editors there recorded median save latency of 76 ms in both 09:00–09:30 and 09:30–10:00.",
+    "verdict": "n",
+    "gate": "Link document editors to the same event and compare save latency in consistent units over matched intervals.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q399-yes-Q506",
+    "record": "At 09:39, the audit trail for flow F229 from silver-25 to edge-57 showed a scheduled data transfer. A unique socket owner record tied it to the suspected export process, ruling out the archive process.",
+    "follow": "Scheduled transfers on the F229 route from silver-25 to edge-57 averaged 71 ms to connect during 09:00–09:30. The 09:30–10:00 log lacks connection start times.",
+    "verdict": "u",
+    "gate": "Link scheduled transfers to the same event and compare connection time in consistent units over matched intervals.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q400-yes-Q507",
+    "record": "At 09:45, the audit trail for tenant frost-28 resource S60 operation O232 showed a worker initialization. Only the suspected job scheduler matched the parent launch receipt. The deployment controller had a different identifier.",
+    "follow": "Operation O232 initialized a replica in tenant frost-28’s S60 pool. Median startup time for replicas in that pool increased from 12 s during 09:00–09:30 to 21 s during 09:30–10:00.",
+    "verdict": "y",
+    "gate": "Link worker replicas to the same event and compare startup time in consistent units over matched intervals.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q401-no-Q508",
+    "record": "At 09:48, the audit trail for message M233 in dune-29 showed a revised message body. The content revision signature identified the template engine instead of the proposed footer service.",
+    "follow": "Message M233 passed through dune-29’s outbound template queue. Median processing time for that queue’s outbound messages measured 102 ms during 09:00–09:30 and 102 ms during 09:30–10:00.",
+    "verdict": "n",
+    "gate": "Link outbound messages to the same event and compare processing time in consistent units over matched intervals.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q403-unknown-Q581",
+    "record": "At 09:38, logs for file F240 on amber-36 showed file open calls. The threshold was three independent requests. Two requests differed and one lacked a retry key.",
+    "follow": "All four clients opening F240 on amber-36 reported median open time of 32 ms during 09:00–09:30. Only one client retained timing data for 09:30–10:00.",
+    "verdict": "u",
+    "gate": "Link file clients to the same event and compare open time in consistent units over matched intervals.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q404-yes-Q492",
+    "record": "At 09:48, logs for account silver-40 in realm D72 showed role activations. The pattern required two overlapping grants. Independent grants overlapped for six minutes after clock correction.",
+    "follow": "Account silver-40 in D72 used role pool 12. Mean approval latency across that pool’s role activations was 45 s during 09:00–09:30 and 45 s during 09:30–10:00.",
+    "verdict": "n",
+    "gate": "Link role activations to the same event and compare approval latency in consistent units over matched intervals.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q405-no-Q493",
+    "record": "At 09:32, logs for frost-41 process 245 showed user sessions. The definition required two concurrent logins. The first login ended before the second began.",
+    "follow": "The interactive user group served by process 245 on frost-41 remained fixed. Its median login time fell from 3.1 s during 09:00–09:30 to 1.6 s during 09:30–10:00.",
+    "verdict": "y",
+    "gate": "Link interactive users to the same event and compare login time in consistent units over matched intervals.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q406-yes-Q506",
+    "record": "At 09:39, logs for flow F250 from oak-46 to edge-78 showed document transfers. The pattern required two shared workspaces. Two distinct workspaces remained after alias resolution.",
+    "follow": "Flow F250 from oak-46 to edge-78 carried the shared documents. For this route, median document transfer time was 7 s during 09:00–09:30. The 09:30–10:00 export omitted duration units.",
+    "verdict": "u",
+    "gate": "Link shared documents to the same event and compare transfer time in consistent units over matched intervals.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q407-no-Q507",
+    "record": "At 09:46, logs for tenant elm-47 resource S79 operation O251 showed task launches. The threshold was three independent executions. Restarts explained all but one execution.",
+    "follow": "Operation O251 belongs to tenant elm-47’s task pool S79. For its eight workers, median launch time measured 3 s during 09:00–09:30 and 3 s during 09:30–10:00.",
+    "verdict": "n",
+    "gate": "Link task workers to the same event and compare launch time in consistent units over matched intervals.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q408-unknown-Q508",
+    "record": "At 09:47, logs for message M255 in amber-10 showed delivery jobs. The pattern required two independent parent jobs. One job lacked a parent receipt.",
+    "follow": "Message M255 occupied the delivery queue serving amber-10. Mean queue time for messages in that queue rose from 22 s during 09:00–09:30 to 68 s during 09:30–10:00.",
+    "verdict": "y",
+    "gate": "Link queued messages to the same event and compare queue time in consistent units over matched intervals.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q409-unknown-Q509",
+    "record": "At 09:30, the audit trail for pine-13 request R258 showed a federated login callback. Both the suspected staff portal and the partner portal fit the incomplete client attestation.",
+    "follow": "Federated logins through the callback endpoint handling R258 on pine-13 averaged 154 ms during 09:00–09:30. The 09:30–10:00 log retained arrival timestamps but no completion times.",
+    "verdict": "u",
+    "gate": "Link federated logins to the same event and compare callback latency in consistent units over matched intervals.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q410-unknown-Q581",
+    "record": "At 09:31, the audit trail for file F261 on brook-16 showed a sequential file read. The proposed preview generator and the indexer shared a label. The reader process record was unavailable.",
+    "follow": "On brook-16, the same six document readers accessed F261 in both intervals. Their median read latency was 8 ms during 09:00–09:30 and 16 ms during 09:30–10:00.",
+    "verdict": "y",
+    "gate": "Link document readers to the same event and compare read latency in consistent units over matched intervals.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q411-unknown-Q498",
+    "record": "At 09:46, the audit trail for account elm-19 in realm D3 showed a directory connection. The proposed regional proxy and the campus proxy shared a label. The transport certificate was unavailable.",
+    "follow": "Directory lookups for account elm-19 in realm D3 had a mean handshake time of 42 ms during 09:00–09:30 and 42 ms during 09:30–10:00 on the same connection pool.",
+    "verdict": "n",
+    "gate": "Link directory lookups to the same event and compare handshake time in consistent units over matched intervals.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q414-no-Q501",
+    "record": "At 09:39, the audit trail for tenant clay-27 resource S11 operation O272 showed a shared workspace revision. The suspected document editor failed to match the revision signature. Only the sync bridge matched.",
+    "follow": "Revision O272 affected workspace S11 in tenant clay-27. Its 16 members experienced median sync delay of 4 s during 09:00–09:30. The 09:30–10:00 report covers only two members.",
+    "verdict": "u",
+    "gate": "Link workspace members to the same event and compare sync delay in consistent units over matched intervals.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q415-no-Q502",
+    "record": "At 09:39, the audit trail for message M275 in oak-30 showed a message conversion job. The launch attestation identified the render service instead of the proposed preview worker.",
+    "follow": "Message M275 entered oak-30’s conversion queue. Median render time for converted messages in this queue measured 245 ms during 09:00–09:30 and 245 ms during 09:30–10:00.",
+    "verdict": "n",
+    "gate": "Link converted messages to the same event and compare render time in consistent units over matched intervals.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q416-unknown-Q509",
+    "record": "At 09:42, logs for dune-34 request R279 showed service calls. The threshold was two workload identities. One certificate lacked a workload binding.",
+    "follow": "Request R279 on dune-34 used service pool 19. Median authorization time across requests from that same pool rose from 14 ms during 09:00–09:30 to 37 ms during 09:30–10:00.",
+    "verdict": "y",
+    "gate": "Link service requests to the same event and compare authorization time in consistent units over matched intervals.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q419-yes-Q493",
+    "record": "At 09:36, logs for fern-41 process 286 showed transport handshakes. The criterion required three distinct peers. Three peers remained after resolving address aliases.",
+    "follow": "Process 286 on fern-41 handled connections for the same three clients. Median handshake time was 93 ms during 09:00–09:30. The 09:30–10:00 histogram has no duration scale.",
+    "verdict": "u",
+    "gate": "Link client connections to the same event and compare handshake time in consistent units over matched intervals.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q420-no-Q506",
+    "record": "At 09:31, logs for flow F287 from cove-42 to edge-26 showed administrative connections. The pattern required two privileged sessions. Both connections resumed one privileged session.",
+    "follow": "On the F287 route from cove-42 to edge-26, administrative sessions showed median connection time of 180 ms during 09:00–09:30 and 94 ms during 09:30–10:00.",
+    "verdict": "y",
+    "gate": "Link administrative sessions to the same event and compare connection time in consistent units over matched intervals.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q422-no-Q508",
+    "record": "At 09:35, logs for message M293 in reed-48 showed shared links. The criterion required two distinct documents. Both links referred to one document revision.",
+    "follow": "Mailbox reed-48 classified M293 with its document link messages. Mean delivery time for that class remained 8 s in each interval, 09:00–09:30 and 09:30–10:00.",
+    "verdict": "n",
+    "gate": "Link linked messages to the same event and compare delivery time in consistent units over matched intervals.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q423-unknown-Q457",
+    "record": "At 09:31, the audit trail for oak-11 request R297 showed a notification handoff. The queue submission receipt was missing, leaving the proposed dispatch service indistinguishable from the retry worker.",
+    "follow": "Notification queue 15 on oak-11 accepted R297. Its median delivery time during 09:00–09:30 was 9 s. The 09:30–10:00 export reports submission times alone.",
+    "verdict": "u",
+    "gate": "Link notifications to the same event and compare delivery time in consistent units over matched intervals.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q427-yes-Q506",
+    "record": "At 09:33, the audit trail for flow F304 from brook-18 to edge-43 showed a new transport handshake. The peer certificate identified the proposed edge proxy and excluded the origin server.",
+    "follow": "Flow F304 from brook-18 to edge-43 used the outbound relay. For outbound connections between these endpoints through this relay, median handshake time was 56 ms in both 09:00–09:30 and 09:30–10:00.",
+    "verdict": "n",
+    "gate": "Link outbound connections to the same event and compare handshake time in consistent units over matched intervals.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q428-yes-Q507",
+    "record": "At 09:41, the audit trail for tenant oak-21 resource S46 operation O307 showed an elevated configuration update. The role grant record identified the proposed release role and excluded the maintenance role.",
+    "follow": "Operation O307 updated S46 in tenant oak-21. The same resource’s configuration updates averaged 95 ms in commit latency during 09:00–09:30 and 146 ms during 09:30–10:00.",
+    "verdict": "y",
+    "gate": "Link configuration updates to the same event and compare commit latency in consistent units over matched intervals.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q429-unknown-Q508",
+    "record": "At 09:30, the audit trail for message M309 in reed-23 showed a concurrent mailbox connection. Both the suspected desktop reader and the mobile reader fit the incomplete session device receipt.",
+    "follow": "The session carrying M309 belongs to reed-23’s mailbox connection pool. Median sync time there was 21 s during 09:00–09:30. The 09:30–10:00 report shows only peak sync time.",
+    "verdict": "u",
+    "gate": "Link mailbox connections to the same event and compare sync time in consistent units over matched intervals.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q432-no-Q453",
+    "record": "At 09:39, the audit trail for dune-28 process 314 showed a local status request. The suspected monitoring daemon failed to match the caller process record. Only the desktop console matched.",
+    "follow": "Process 314 on dune-28 queried the local status endpoint. Across calls to that endpoint on dune-28, median response time rose from 7 ms during 09:00–09:30 to 13 ms during 09:30–10:00.",
+    "verdict": "y",
+    "gate": "Link status requests to the same event and compare response time in consistent units over matched intervals.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q433-yes-Q454",
+    "record": "At 09:32, the audit trail for flow F319 from cove-33 to edge-58 showed a second routed connection. Only the suspected branch router matched the forwarding receipt. The transit gateway had a different identifier.",
+    "follow": "Flow F319 followed the route from cove-33 to edge-58. Routed connections along this path averaged 28 ms per round trip during 09:00–09:30 and 28 ms during 09:30–10:00.",
+    "verdict": "n",
+    "gate": "Link routed connections to the same event and compare round trip time in consistent units over matched intervals.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q434-yes-Q455",
+    "record": "At 09:40, the audit trail for tenant dune-36 resource S61 operation O322 showed a listener state change. A unique writer signature tied it to the suspected health controller, ruling out the provisioning service.",
+    "follow": "Operation O322 changed listener S61 in tenant dune-36. Its five regular checks averaged 51 ms in response time during 09:00–09:30. The 09:30–10:00 report covers just one check.",
+    "verdict": "u",
+    "gate": "Link listener checks to the same event and compare response time in consistent units over matched intervals.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q435-yes-Q456",
+    "record": "At 09:35, the audit trail for message M325 in silver-39 showed a newly attached statement. Only the suspected report generator matched the attachment signature. The archive service had a different identifier.",
+    "follow": "Message M325 joined silver-39’s statement queue. For statement messages in that queue, median attachment processing time measured 109 ms during 09:00–09:30 and 109 ms during 09:30–10:00.",
+    "verdict": "n",
+    "gate": "Link statement messages to the same event and compare attachment processing time in consistent units over matched intervals.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q442-yes-Q486",
+    "record": "At 09:36, logs for account brook-45 in realm D70 showed sign-in requests. The criterion required two independent parent jobs. Two parent jobs remained after merging retries.",
+    "follow": "Automated logins for account brook-45 in realm D70 recorded median sign-in times of 235 ms during 09:00–09:30 and 148 ms during 09:30–10:00 across the same two job groups.",
+    "verdict": "y",
+    "gate": "Link automated logins to the same event and compare sign-in time in consistent units over matched intervals.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q443-unknown-Q487",
+    "record": "At 09:32, logs for frost-47 process 333 showed local document copies. The threshold was two original versions. One copy lacked its source digest.",
+    "follow": "Process 333 on frost-47 indexed a folder serving four local readers. Their median read latency measured 11 ms during 09:00–09:30. Only the 09:30–10:00 read count survived.",
+    "verdict": "u",
+    "gate": "Link local readers to the same event and compare read latency in consistent units over matched intervals.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q444-unknown-Q488",
+    "record": "At 09:40, logs for flow F336 from elm-50 to edge-75 showed two routing updates. The threshold required two committed changes. The first commit was confirmed, but the second update lacked commit status.",
+    "follow": "Flow F336 from elm-50 to edge-75 carried route announcements for the same eight prefixes. Median propagation delay across those prefixes measured 9 s during 09:00–09:30 and 24 s during 09:30–10:00.",
+    "verdict": "y",
+    "gate": "Link route announcements to the same event and compare propagation delay in consistent units over matched intervals.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q450-unknown-Q474",
+    "record": "At 09:33, logs for amber-21 process 348 showed service starts. The threshold was two workload identities. One launch lacked an identity binding.",
+    "follow": "Process 348 on amber-21 started instances in service pool 27. Median startup time across that pool’s instances was 630 ms during 09:00–09:30 and 630 ms during 09:30–10:00.",
+    "verdict": "n",
+    "gate": "Link service instances to the same event and compare startup time in consistent units over matched intervals.",
+    "judgment": "keep"
+  }
+]

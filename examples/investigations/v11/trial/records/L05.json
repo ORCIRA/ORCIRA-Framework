@@ -1,0 +1,305 @@
+[
+ {
+  "command": [
+   "plan",
+   "What are the accepted BW-73 event counts by pool and in total, and how many were searchable by 03:15 UTC?",
+   "Which pools had a deficit at 03:15 UTC, and how many accepted Finch events were missing?",
+   "How many accepted events were still absent from search at 03:30 UTC?",
+   "What tolerance was measured for BW-73 at 03:15 UTC, and how does it compare with the total search deficit?"
+  ],
+  "reply": "c2a217c848090a53111c5eb511f4bb127fad4cd47e4ead6acb3ef742d14ba2c4",
+  "previous": "fe7173bda2aa675b9942ae4b0ce7bd79cb5afb4cc0311ff4d07dcffab6dae8ef",
+  "hash": "0df688ffdbdad5af2dfb7dbd32f5a19a340bc5242236bdc711f2fb4086c666e1"
+ },
+ {
+  "command": [
+   "ask",
+   "quantity",
+   "B",
+   "Which pools and accepted event counts comprise the complete BW-73 total at the 03:15 UTC cutoff?"
+  ],
+  "reply": "95ef7da12ddaf1e1b12ab040bae0d0ec356b43051f4f902546609764cb204f66",
+  "previous": "0df688ffdbdad5af2dfb7dbd32f5a19a340bc5242236bdc711f2fb4086c666e1",
+  "hash": "fd754a764c5890b3e20f9efb338a18ba0a759cb7a848ff4953241b6bef64c711"
+ },
+ {
+  "command": [
+   "ask",
+   "quantity",
+   "C",
+   "How many of the 1,250 distinct BW-73 events had no search match at 03:15 UTC, and was the reconciliation complete?"
+  ],
+  "reply": "4f0d0a99da1cdca8639e73aa2f8b737fd374410b7d5d3795177e033501d634b9",
+  "previous": "fd754a764c5890b3e20f9efb338a18ba0a759cb7a848ff4953241b6bef64c711",
+  "hash": "ec522b144645f78846f71fcf48ed281fe7e8383927a18cc09c67494ce021c6ea"
+ },
+ {
+  "command": [
+   "ask",
+   "partition",
+   "D",
+   "How many of the 470 accepted Gull events had search matches at 03:15 UTC, and did Gull contribute to the missing BW-73 events?"
+  ],
+  "reply": "6f7aee54dec4530db93c1a84a3b0dd6862f9ceb1df1c75c05073bdf0081f092a",
+  "previous": "ec522b144645f78846f71fcf48ed281fe7e8383927a18cc09c67494ce021c6ea",
+  "hash": "b6ae41d88cc52ce45ce0c3c5054b1cc9b8ba3b45afaf20d78f5febfd69432737"
+ },
+ {
+  "command": [
+   "ask",
+   "exceeds",
+   "E",
+   "What tolerance and uncertainty in missing events apply to the whole BW-73 batch at 03:15 UTC?"
+  ],
+  "reply": "02fc2de5439cb9d86d5c5bcb8a99d99e5fc8dec8eaff147129d4216e4d5a4ed8",
+  "previous": "b6ae41d88cc52ce45ce0c3c5054b1cc9b8ba3b45afaf20d78f5febfd69432737",
+  "hash": "81402cfacde9ab9ff2193d0017157e88016b9adcb37d0357387c4205acb53f35"
+ },
+ {
+  "command": [
+   "ask",
+   "all-members",
+   "F",
+   "For each accepted BW-73 event absent at 03:15 UTC, was search visibility confirmed by 03:30 UTC, and were earlier matches retained?"
+  ],
+  "reply": "17fefa761bc5b4d23713c34211f087bec1147a08f3b42211649f09467835e229",
+  "previous": "81402cfacde9ab9ff2193d0017157e88016b9adcb37d0357387c4205acb53f35",
+  "hash": "750e8fa9fab9d786782801795d018b573db31b827c825735cb27cfec5a6b33b8"
+ },
+ {
+  "command": [
+   "find",
+   "distinct",
+   "y",
+   "B,C",
+   "-",
+   "0",
+   "Exactly 48 accepted BW-73 events were missing from search at 03:15 UTC.",
+   "The exhaustive manifest contains 1,250 distinct accepted events. The 03:15 audit matched 1,202 distinct events by ID across both pools, leaving 1,250 minus 1,202 = 48 unmatched."
+  ],
+  "reply": "3aa990baf86210183806d1d6c2e2706b918c3086a9d23dd45e804106091439f1",
+  "previous": "750e8fa9fab9d786782801795d018b573db31b827c825735cb27cfec5a6b33b8",
+  "hash": "52b971499444826f14c2142481a9911a45091780c80b05495d40c2885f69899b"
+ },
+ {
+  "command": [
+   "find",
+   "partition",
+   "n",
+   "B,D",
+   "-",
+   "0",
+   "Gull contributed at least one accepted BW-73 event missing from search at 03:15 UTC.",
+   "Each accepted ID belongs to exactly one of Finch or Gull. All 470 assigned to Gull were searchable by distinct ID at 03:15, leaving zero missing in Gull."
+  ],
+  "reply": "8b322adde77c2b87d8e52117194c9af2bab33fb555f0cafdf46825ed2e930384",
+  "previous": "52b971499444826f14c2142481a9911a45091780c80b05495d40c2885f69899b",
+  "hash": "d3db6e4ac7dcbaec3449163d6630359365fae42bbc5026213c7978ef74a1f463"
+ },
+ {
+  "command": [
+   "find",
+   "all-members",
+   "y",
+   "B",
+   "1,2",
+   "0",
+   "Finch was the only pool with any BW-73 events missing from search at 03:15 UTC.",
+   "The 48 unmatched event IDs form a nonempty population. The manifest assigns each to exactly one of Finch and Gull. Gull had zero missing, so all 48 belong to Finch."
+  ],
+  "reply": "d2072915bdb5a839c86de7302ed5139229132cb79937451dd30b55952ef63b72",
+  "previous": "d3db6e4ac7dcbaec3449163d6630359365fae42bbc5026213c7978ef74a1f463",
+  "hash": "d3cc577f97de31e11cb751951aa62ab33a8442d454673676ff7cfb305e969f4d"
+ },
+ {
+  "command": [
+   "find",
+   "all-members",
+   "u",
+   "F",
+   "1",
+   "0",
+   "Every accepted BW-73 event was searchable by 03:30 UTC.",
+   "Of 1,250 accepted events, 48 were absent at 03:15. The 03:19 retry entry confirms submission only. There is no subsequent search result or completion receipt for those IDs.",
+   "Obtain an exhaustive 03:30 search reconciliation against all accepted BW-73 IDs or timestamped first-search receipts showing whether each ID became searchable by 03:30 UTC."
+  ],
+  "reply": "a502506980c2303cbb66c358282d4dd1e1f7fbb314ac8598bbfd7859a87cbc72",
+  "previous": "d3cc577f97de31e11cb751951aa62ab33a8442d454673676ff7cfb305e969f4d",
+  "hash": "70dbbe37071c461805023b9060fa835b07c3a6c9d832cf805f4515a584badf6c"
+ },
+ {
+  "command": [
+   "find",
+   "exceeds",
+   "n",
+   "B,C,D",
+   "1,2",
+   "2",
+   "Fewer than 40 accepted Finch events in BW-73 were missing from search at 03:15 UTC.",
+   "For BW-73 at 03:15, C and D matched accepted event IDs to B. Of the 48 missing, Gull accounted for 0, leaving exactly 48 for Finch. The 40-event cutoff is below 48, so 40 > 48 is false."
+  ],
+  "reply": "3a1c3cfc4c4093a0b10ce0f127938aa163bd38def3d81856fc828f9cc6d1bc1e",
+  "previous": "70dbbe37071c461805023b9060fa835b07c3a6c9d832cf805f4515a584badf6c",
+  "hash": "57a5162e5c9d6ed0b585aaad7b2de76041b5da8080e5ad978e61ddd458242512"
+ },
+ {
+  "command": [
+   "find",
+   "exceeds",
+   "n",
+   "E",
+   "1",
+   "0",
+   "The number of events missing from search across BW-73 exceeded the measured tolerance at 03:15 UTC.",
+   "The whole-batch missing count was exactly 48 accepted events at 03:15, below the measured tolerance of 55 accepted events for the same batch and cutoff."
+  ],
+  "reply": "a082e24b91af59b7288ab70867eabb10085168855cc542bb6852f81a1f802439",
+  "previous": "57a5162e5c9d6ed0b585aaad7b2de76041b5da8080e5ad978e61ddd458242512",
+  "hash": "762904d05fafc194b72fe05daddd491deb762f0c085657d8ebd3d2a2e2135698"
+ },
+ {
+  "command": [
+   "report",
+   "1",
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "reply": "deada8bc141912924f1e485b9571bebbb31b9083771bee6241a9152bf894129e",
+  "previous": "762904d05fafc194b72fe05daddd491deb762f0c085657d8ebd3d2a2e2135698",
+  "hash": "aa126042b94dd899c928e6d87973de0d54d92684748012d3611c5e1b8f8356da"
+ },
+ {
+  "command": [
+   "find",
+   "partition",
+   "y",
+   "B,U",
+   "-",
+   "r2",
+   "Gull contributed at least one accepted BW-73 event missing from search at 03:15 UTC.",
+   "Gull had 470 exclusively assigned accepted IDs. The corrected 03:15 count is 454 distinct assigned IDs searchable, leaving 16 missing in Gull."
+  ],
+  "reply": "cb980d456f8a3e79a21bd1633914e4d84a4431435ac4409f1ee37fa1728da607",
+  "previous": "aa126042b94dd899c928e6d87973de0d54d92684748012d3611c5e1b8f8356da",
+  "hash": "e30ab5dd6823b5c0387f981922df5d560a03cd26ae965d337d9a23027a626da7"
+ },
+ {
+  "command": [
+   "find",
+   "all-members",
+   "n",
+   "B,U",
+   "7",
+   "r3",
+   "Finch was the only pool with any BW-73 events missing from search at 03:15 UTC.",
+   "At 03:15, 16 of the 470 accepted Gull events were missing from search. These events are exclusively assigned to Gull, providing confirmed exceptions to Finch-only assignment."
+  ],
+  "reply": "fb1228fcc775bd2ef6bba0ca71c0da15e3f1b04679692acd9b00acb940224d25",
+  "previous": "e30ab5dd6823b5c0387f981922df5d560a03cd26ae965d337d9a23027a626da7",
+  "hash": "f6daa9e0566aefbceae9bfd72be431431a84ac9f1f7e01a1ce093d528a2c55a5"
+ },
+ {
+  "command": [
+   "find",
+   "exceeds",
+   "y",
+   "B,C,U",
+   "1,7",
+   "r5",
+   "Fewer than 40 accepted Finch events in BW-73 were missing from search at 03:15 UTC.",
+   "At 03:15, the two pools were disjoint and exhaustive. Exactly 48 accepted events were missing across BW-73, including 16 in Gull. That leaves 32 in Finch, strictly below 40."
+  ],
+  "reply": "cf6eccf66d50622960786c2854ef99e8afafed8141c7f700211f3e0142290c18",
+  "previous": "f6daa9e0566aefbceae9bfd72be431431a84ac9f1f7e01a1ce093d528a2c55a5",
+  "hash": "5e57c7f360afa91ab2b8df1c150bfc3ccc262f40a37eae8c551917b30dcac04b"
+ },
+ {
+  "command": [
+   "report",
+   "1",
+   "8",
+   "4",
+   "9",
+   "6"
+  ],
+  "reply": "1dd4bf8164900fb5f91d6cbc2ced9b2987aa67fa6685a94d6ff7833ba7294011",
+  "previous": "5e57c7f360afa91ab2b8df1c150bfc3ccc262f40a37eae8c551917b30dcac04b",
+  "hash": "181235132529386040befec14d3a2dce2bc88ba1b3d24b2e19b75a4ee7fa9fbd"
+ },
+ {
+  "command": [
+   "find",
+   "distinct",
+   "n",
+   "B,V",
+   "-",
+   "r1",
+   "Exactly 48 accepted BW-73 events were missing from search at 03:15 UTC.",
+   "The complete BW-73 manifest has 1,250 distinct accepted events. Matching both batch and event ID now gives 1,190 searchable across all pools at 03:15, leaving 60 missing, disproving 48."
+  ],
+  "reply": "49876a586b34e887e94ba67000cf8aa1970cbedafe260395fc839055878c3879",
+  "previous": "181235132529386040befec14d3a2dce2bc88ba1b3d24b2e19b75a4ee7fa9fbd",
+  "hash": "0f9d98ed21424a7a908a950fe16d806ef731181f791c56009df6c1fc2d587994"
+ },
+ {
+  "command": [
+   "find",
+   "all-members",
+   "u",
+   "F",
+   "10",
+   "r4",
+   "Every accepted BW-73 event was searchable by 03:30 UTC.",
+   "60 of the 1,250 accepted BW-73 events were absent at 03:15. The 03:19 retry journal ends at submission. No search result confirms recovery or a remaining exception by 03:30.",
+   "Reconcile all 1,250 accepted IDs to timestamped search visibility through 03:30 UTC, keyed by both batch and event ID."
+  ],
+  "reply": "4779dada6cc91496d81069d3e0d3883ceb26ce4ef8692ec1c96ea4fa9bb72273",
+  "previous": "0f9d98ed21424a7a908a950fe16d806ef731181f791c56009df6c1fc2d587994",
+  "hash": "5004fc7f9052e53dc67ef29d50e849461c57f518274bae56bb17e4fffef1cb58"
+ },
+ {
+  "command": [
+   "find",
+   "exceeds",
+   "n",
+   "B,V,U",
+   "7,10",
+   "r9",
+   "Fewer than 40 accepted Finch events in BW-73 were missing from search at 03:15 UTC.",
+   "Of the 60 missing BW-73 events at 03:15, 16 belong to Gull. The exclusive two-pool manifest leaves 44 missing in Finch. Exactly 44 exceeds the 40-event cutoff."
+  ],
+  "reply": "e50ba9aca1c2270dac652b2daa5664ab57d5e7ec03ee498a31757264ccb1938d",
+  "previous": "5004fc7f9052e53dc67ef29d50e849461c57f518274bae56bb17e4fffef1cb58",
+  "hash": "764ae658ae589dc0f73b90d2ee787e8ec41666bb2f49ee448f1c6b59708072d2"
+ },
+ {
+  "command": [
+   "find",
+   "exceeds",
+   "y",
+   "E",
+   "10",
+   "r6",
+   "The number of events missing from search across BW-73 exceeded the measured tolerance at 03:15 UTC.",
+   "The corrected whole-batch count is exactly 60 accepted events missing at 03:15 UTC. The measured tolerance for BW-73 at that cutoff is 55 missing events, exceeded by 5."
+  ],
+  "reply": "82a5e02f1aabb8dfefe414a036833ee629c4213bf396deb6ed0edc2b18a53ac3",
+  "previous": "764ae658ae589dc0f73b90d2ee787e8ec41666bb2f49ee448f1c6b59708072d2",
+  "hash": "9999f19cbadd6644e57db0c01d0753b8ae09db34ea31bb67d9882e931fe56ec3"
+ },
+ {
+  "command": [
+   "report",
+   "10",
+   "8",
+   "11",
+   "12",
+   "13"
+  ],
+  "reply": "4d98e02703036db7f4fdd2a446419ffdff68a4d74860d6a1306e75c9e06df037",
+  "previous": "9999f19cbadd6644e57db0c01d0753b8ae09db34ea31bb67d9882e931fe56ec3",
+  "hash": "d599ccdb1cb4179982ef710d4259d2653621fda968089934639ff9c8a40cc4d8"
+ }
+]

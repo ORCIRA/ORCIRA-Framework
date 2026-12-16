@@ -1,0 +1,6 @@
+[
+ [["yes","E2"],["yes","E5"],["no","E2","E3"],["yes","E4"],["unknown","E4"]],
+ [["yes","E1"],["no","E2"],["yes","E2"],["yes","E3"],["unknown","E3"]],
+ [["yes","E1"],["yes","E2"],["yes","E3"],["unknown","E3"],["unknown","E3"]],
+ [["unknown","E1","E2"],["yes","E1","E3"],["unknown","E2"],["no","E3"],["yes","E4"]]
+]

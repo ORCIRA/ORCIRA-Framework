@@ -1,6 +1,6 @@
 {
   "status": "observed-author-side-validation",
-  "date": "2026-12-13",
+  "date": "2026-12-16",
   "sourceIdentity": "See manifest.json sourceCommit; this record accompanies the exact archived source.",
   "environment": {
     "node": "24.21.0",
@@ -10,18 +10,61 @@
     {
       "command": "npm run check",
       "status": "pass",
-      "nodeTests": 179,
+      "nodeTests": 202,
       "coreExamples": 2,
       "crossDomainCases": 4,
-      "walkthroughFrames": 36,
-      "datasetInventory": "35 exact artifacts",
+      "walkthroughFrames": 38,
+      "sharedDefinitionQuestions": 620,
+      "sharedDefinitionRoutes": 1814,
+      "datasetInventory": "71 exact artifacts",
       "executionContext": "full-history checkout",
-      "referenceCases": 5
+      "referenceCases": 5,
+      "investigationDraft": {
+        "version": "4.0.0-draft.1",
+        "nodeTests": 23,
+        "pythonTests": 21,
+        "questions": 605,
+        "routes": 1894,
+        "records": 20,
+        "assessments": 312,
+        "followUpChecks": 46,
+        "observedUnknowns": 89,
+        "omittedLeadsRejected": 20,
+        "invalidRoutesRejected": 20
+      },
+      "blindInvestigationReview": {
+        "version": "4.0.0-draft.4",
+        "questions": 607,
+        "routes": 1922,
+        "originalRecords": 20,
+        "originalAssessments": 312,
+        "followUpChecks": 46,
+        "pythonTests": 8,
+        "frozenReaderHistories": 50,
+        "readerVisits": 362,
+        "replayedCyberHistoriesOnFinalDefinition": 18,
+        "authoredAlternatives": 2
+      },
+      "coreQualification": {
+        "version": "4.0.0-draft.5",
+        "sha256": "1aacd8c89992c1caacf57a8fd785014206f138491d965f90867c9a1b3c16acb2",
+        "questions": 607,
+        "transitions": 1922,
+        "structuralNegativeControls": 5810,
+        "branchStopsWithInventory": 91,
+        "originalCases": 20,
+        "level2Cases": 100,
+        "distinctLevel2Routes": 83,
+        "combinedQuestionIds": 122,
+        "combinedTransitionIds": 244,
+        "additionalResumeExamples": 2,
+        "pythonTests": 17
+      }
     },
     {
       "command": "python3 -m unittest discover -s tests/legacy -q",
       "status": "pass",
-      "tests": 231,
+      "tests": 232,
       "executionContext": "full-history checkout",
       "independentTargetChecks": [
         "Q1 to email-mailbox-rule Q5",
@@ -64,13 +107,33 @@
       "command": "python3 scripts/validate_release_contract.py",
       "status": "pass",
       "executionContext": "full-history checkout"
+    },
+    {
+      "command": "npm run check:research",
+      "status": "pass",
+      "executionContext": "Public checks through 225, development comparison and standalone scope example",
+      "skipped": "Question paths require finalized scores through 250."
+    },
+    {
+      "command": "sh examples/investigations/v17/verify.sh",
+      "status": "pass",
+      "executionContext": "Offline draft.17 graph and scope checks",
+      "questions": 533,
+      "connections": 1410,
+      "structuralChecks": 31997,
+      "scopeChecks": 31669
     }
   ],
   "limits": [
+    "Response replay uses synthetic records. No tool dispatch, delivery or authority verification was exercised.",
     "Author-side checks and fictional supplied observations do not establish evidence truth or institutional approval.",
     "Independent implementation exchange, CASE/UCO loss analysis and authorized field validation remain open.",
     "No invitations or formal review window have been initiated.",
-    "The 16 October answer/context repair is author reviewed. Independent external review of these new routes remains pending."
+    "The 16 October answer/context repair is author reviewed. Independent external review of these new routes remains pending.",
+    "The v4 investigation draft is evaluated against authored cases. It is separate from the current v3 Lab examples. Its cases select 204 distinct routes.",
+    "Blind trials replay frozen AI submissions. Same-model readers, synthetic cases and an adapter-generated handoff index cannot establish field performance. In the last two repeated cases, 20 answers matched and 19 links passed the narrower reviewer screen.",
+    "The 100 additional cases use fictional evidence for bounded decisions selected from a public VCDB frequency ranking. Their authored histories and the original twenty stay within the primary region. Cases, structural probes and the two supplementary resumes measure different properties.",
+    "The registered investigation study is paused. The last finalized checkpoint covers 225 cases. The following 25 await review completion and scoring. No graph has qualified. Restricted evidence is excluded from the public archive."
   ],
   "reproduction": {
     "standaloneArchive": "Use the standalone instructions in the review brief to verify the archive and repeat the Node checks.",

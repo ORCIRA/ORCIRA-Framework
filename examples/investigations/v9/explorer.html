@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Investigation graph | ORCIRA Core</title>
+<style>
+:root{--ink:#112e33;--fade:#48616a;--sea:#086758;--mint:#e0f4ed;--line:#d2dfdf;--paper:#f3f7f6;--blue:#235e92;font:16px/1.5 system-ui,sans-serif;color:var(--ink);background:var(--paper)}
+*{box-sizing:border-box}
+body,h1,h2,h3,p,ul,ol{margin:0}
+p+p,p+ul{margin-top:.55rem}
+h1,h2,h3{line-height:1.23;text-wrap:pretty}
+button,input,select{font:inherit;color:inherit;border:1px solid var(--line);background:white;border-radius:.45rem;padding:.45rem .7rem;max-width:100%}
+button,summary,select{cursor:pointer}
+button{font-weight:600}
+button:hover,summary:hover{color:var(--sea);background:var(--mint)}
+button:disabled{cursor:default;color:var(--fade);background:transparent}
+button[aria-pressed=true],button[aria-current=true]{background:var(--sea);color:white;border-color:var(--sea)}
+:focus-visible{outline:3px solid #b85106;outline-offset:3px}
+[tabindex="-1"]:focus{outline:none}
+a{color:var(--sea)}
+code,.mono{font:600 .9em/1.4 ui-monospace,Menlo,Consolas,monospace}
+.wrap{width:min(1330px,94%);margin:auto}
+.row{display:flex;flex-wrap:wrap;gap:.55rem;align-items:center}
+.split{justify-content:space-between}
+header{background:#102e34;color:white;border-bottom:4px solid #64c8ac;padding:1.2rem 0}
+.brand{font-size:.78rem;color:#92e1cc;letter-spacing:.17em;font-weight:800}
+h1{font-weight:630;font-size:clamp(1.45rem,3vw,2rem);letter-spacing:-.035em}
+header .meta{color:#cee3e5}
+.meta,small,.tag{font-size:.84rem;color:var(--fade);font-variant-numeric:tabular-nums}
+.layout{display:grid;grid-template-columns:minmax(265px,24%) minmax(0,1fr);gap:clamp(1rem,3vw,2.8rem);margin-block:1.5rem 3rem;overflow-wrap:anywhere}
+.panel{background:white;border:1px solid var(--line);border-radius:.8rem}
+aside{position:sticky;top:1rem;align-self:start;max-height:calc(100dvh - 2rem);display:flex;flex-direction:column;font-size:.92rem}
+.filters{padding:.95rem;display:grid;gap:.65rem}
+.filters .row>*{flex:1;min-width:0}
+label,h3{font-size:1.01rem;font-weight:700}
+#results{overflow:auto;border-top:1px solid var(--line);overscroll-behavior:contain;padding:.28rem;scrollbar-width:thin;max-height:65vh}
+#results button{width:100%;text-align:left;display:block;border-color:transparent;padding:.75rem;line-height:1.4;font-weight:500}
+#results button+button{border-top:1px solid var(--line)}
+#results small{display:block;margin-top:.15rem}
+#results [aria-current=true] small{color:#ddf5eb}
+#results p{padding:.75rem}
+#quick{font-size:.88rem;gap:.35rem}
+#quick button{padding:.37rem .58rem}
+#quick span{margin-right:.35rem}
+#question{padding:clamp(1rem,2.6vw,1.7rem);margin-block:1rem;border-top:3px solid var(--sea)}
+#question h2{font-size:clamp(1.4rem,2.6vw,1.9rem);letter-spacing:-.023em;font-weight:650;max-width:47ch;margin:.6rem 0 .8rem}
+#question .usage{max-width:80ch;color:var(--fade)}
+.key{font:bold 1rem ui-monospace,Menlo,monospace;color:var(--sea)}
+.tag{background:var(--paper);font-weight:600;padding:.12rem .48rem;border-radius:.35rem}
+.added{color:var(--sea);background:var(--mint)}
+.updated{color:var(--blue);background:#e6f0fc}
+details{margin-top:.95rem;border-top:1px solid var(--line);padding-top:.6rem;font-size:.94rem}
+summary{font-weight:650;color:var(--sea);padding:.34rem 0}
+details ul{padding-left:1.4rem}
+details li+li{margin-top:.38rem}
+details h3{margin:.8rem 0 .38rem}
+#question .meta{margin-top:.9rem}
+.choice{display:flex;gap:.35rem;flex-wrap:wrap}
+.choice button{font-size:.94rem}
+.choice span{font-variant-numeric:tabular-nums;font-size:.86em;margin-left:.3rem;font-weight:450}
+#criterion{font-size:.99rem;padding:1rem 0}
+#routes{list-style:none;padding:0}
+#routes li{position:relative;padding:1.1rem 1.2rem 1.1rem 2.3rem}
+#routes li+li{border-top:1px solid var(--line)}
+#routes li:before{content:"";background:var(--line);width:2px;position:absolute;left:1.07rem;top:0;bottom:0}
+#routes li:first-child:before{top:1.68rem}
+#routes li:last-child:before{bottom:calc(100% - 1.68rem)}
+#routes li:after{content:"";position:absolute;left:.8rem;top:1.55rem;border:2px solid var(--sea);background:white;width:.4rem;height:.4rem;border-radius:50%}
+#routes p{margin:.45rem 0}
+#routes li.selected{background:#fef5e1;border-radius:.7rem}
+.route{max-width:100%;border:0;background:none;text-align:left;color:var(--sea);padding:0;font-size:1.03rem}
+.route:hover{text-decoration:underline;background:none}
+.rule{font-size:.9rem;color:var(--fade);display:flex;gap:.3rem 1rem;flex-wrap:wrap}
+.rule strong{color:var(--ink)}
+.proof{color:#813e08;font-size:.93rem;font-weight:600}
+.stats{font-variant-numeric:tabular-nums}
+#scope{font-size:.9rem;margin-top:.85rem;color:var(--fade)}
+#scope summary{color:var(--ink)}
+.empty{padding:1rem}
+.skip{position:absolute;left:-150vw;background:white;padding:.7rem}
+.skip:focus{left:1rem;top:1rem;z-index:2}
+@media(max-width:810px){
+.layout{grid-template-columns:minmax(0,1fr);gap:1rem;margin-top:1rem}
+aside{position:static;max-height:none}
+#results{max-height:14rem}
+aside:not(:focus-within):not(.open) #results{display:none}
+.filters{grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:.5rem;padding:.75rem}
+.filters .row{grid-column:1/-1}
+.filters label{grid-column:1/-1}
+#query{grid-row:2;grid-column:1}
+.filters #total{grid-row:2;grid-column:2}
+#routes li{padding-right:.85rem;padding-left:1.7rem}
+#routes li:before{left:.81rem}
+#routes li:after{left:.55rem}
+}
+@media(max-width:450px){
+#direction,#answers{width:100%}
+.choice button{flex:1;padding:.55rem .2rem;font-size:.9rem}
+.row{gap:.4rem}
+}
+@media(max-height:530px){aside{position:static;max-height:none}}
+</style>
+<a class="skip" href="#question">Skip to question</a>
+<header>
+<div class="wrap row split">
+<div><div class="brand">ORCIRA &nbsp;/&nbsp; CORE</div><h1>Investigation graph</h1></div>
+<div><strong id="counts"></strong><div class="meta" id="version"></div></div>
+</div>
+</header>
+<div class="wrap layout">
+<aside class="panel" aria-label="Graph index">
+<div class="filters">
+<label for="query">Find a question or link</label>
+<input id="query" type="search" placeholder="ID, text or domain" autocomplete="off" aria-controls="results">
+<div class="row">
+<select id="domain" aria-label="Domain of question or link source"><option value="">All domains</option></select>
+<select id="change" aria-label="Change"><option value="">All changes</option><option value="added">Added</option><option value="updated">Updated</option></select>
+</div>
+<select id="examples" aria-label="Study coverage"><option value="">All study coverage</option><option value="missing">No example yet</option><option value="observed">Used in an example</option></select>
+<div class="row" id="type"><button data-kind="nodes" aria-pressed="true">Questions</button><button data-kind="edges" aria-pressed="false">Links</button></div>
+<small id="total" role="status"></small>
+</div>
+<div id="results" aria-label="Search results" role="region" tabindex="0"></div>
+</aside>
+<main>
+<nav class="row split" aria-label="Question shortcuts">
+<div id="quick" class="row"><span class="meta">Attachment questions</span></div>
+<button id="back" disabled>← Back</button>
+</nav>
+<article id="question" class="panel" tabindex="-1"></article>
+<section aria-label="Links by answer">
+<div class="row split">
+<div class="choice" id="direction" role="group" aria-label="Link direction"></div>
+<div class="choice" id="answers" role="group" aria-label="Answer at source"></div>
+</div>
+<div id="criterion" role="status"></div>
+<ul id="routes" class="panel"></ul>
+</section>
+<details id="scope">
+<summary>What the counts mean</summary>
+<p>Each number counts visits to a question or traversals of a link. The study used 366 compact maps, 2,620 structural projections of earlier examples and four final targeted AI exercises. One exercise may visit a question more than once.</p>
+<p>These counts describe examples. They do not measure accuracy, real-world frequency or independent verification. Zero means the study did not exercise that item in that set.</p>
+<p id="baseline"></p>
+</details>
+</main>
+</div>
+<noscript>Enable JavaScript to browse this offline graph.</noscript>
+<script>
+'use strict';
+const data=__DATA__;
+const {graph:g,nodes,edges}=data;
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const short=id=>id.split(':').pop(), cap=x=>x[0].toUpperCase()+x.slice(1);
+const fmt=n=>n.toLocaleString('en-US'), opts=['yes','no','unknown'];
+const Q=new Map(g.questions.map(q=>[short(q.id),q])), E=new Map(g.transitions.map(e=>[short(e.id),e]));
+const entries=new Set(g.entryQuestionIds), quick=['Q5','part','bytes','artifact-risk','part-trace','use'];
+const from=e=>short(e.sourceQuestionId), to=e=>short(e.targetQuestionId);
+const qualify=q=>!entries.has(q.id)?'Link only':q.metadata.resumePrerequisites?'Resume only':'Fresh entry';
+const label=r=>r?.change?'<span class="tag '+esc(r.change)+'">'+esc(cap(r.change))+'</span>':'';
+const counts=r=>r?'<span class="stats">Maps '+fmt(r.compact)+' · Projections '+fmt(r.legacy)+' · AI exercises '+fmt(r.trial)+'</span>':'';
+const list=keys=>keys.map(k=>'<code>'+esc(k)+'</code>').join(', ');
+const shortcuts=quick.filter(k=>Q.has(k));
+$('counts').textContent=fmt(Q.size)+' questions  ·  '+fmt(E.size)+' links';
+$('version').textContent='Offline study  /  '+g.version;
+$('baseline').textContent='Added and updated refer to changes from Core '+g.metadata.derivedFrom.version+'. The link index filters by source domain.';
+$('quick').insertAdjacentHTML('beforeend',shortcuts.map(id=>'<button data-go="'+id+'">'+id+'</button>').join(''));
+for(const domain of [...new Set(g.questions.map(q=>q.metadata.domain))].sort()) $('domain').add(new Option(domain,domain));
+const idx={nodes:[],edges:[]};
+for(const [id,q] of Q){
+ const m=q.metadata;
+ idx.nodes.push({id,title:m.title,domain:m.domain,rec:nodes[id],text:[q.id,m.title,m.domain,m.archetype,q.prompt,q.proposition,m.usage,qualify(q),...Object.keys(q.parameters),...Object.values(q.assessmentCriteria),...q.evidenceRequirements].join(' ').toLowerCase()});
+}
+for(const [id,e] of E){
+ const a=Q.get(from(e)).metadata,b=Q.get(to(e)).metadata;
+ idx.edges.push({id,title:a.title+' → '+b.title,domain:a.domain,rec:edges[id],text:[e.id,a.title,a.domain,b.title,b.domain,e.guardOutcome,e.metadata.leadBasis,e.metadata.activation,...e.metadata.retainBindings??[],...Object.entries(e.metadata.bindingMap??{}).flat()].join(' ').toLowerCase()});
+}
+let s={id:'Q5',dir:'out',answer:'yes',edge:''},kind='nodes';
+const past=[],aside=document.querySelector('aside');
+function search(){
+ const term=$('query').value.trim().toLowerCase(),words=term.split(/\s+/),domain=$('domain').value,change=$('change').value;
+ const example=$('examples').value;
+ const includes=r=>!example||((example==='observed')===Boolean(r.rec.compact||r.rec.legacy||r.rec.trial));
+ const rs=idx[kind].filter(r=>includes(r)&&(!domain||r.domain===domain)&&(!change||r.rec?.change===change)&&words.every(w=>r.text.includes(w)));
+ const alias=kind==='nodes'?g.metadata.questionAliases:g.metadata.transitionAliases;
+ const canonical=Object.keys(alias).find(a=>a.toLowerCase()===term);
+ if(canonical){
+  const item=idx[kind].find(r=>r.id===alias[canonical]);
+  if(item&&includes(item)&&!rs.includes(item)&&(!domain||item.domain===domain)&&(!change||item.rec?.change===change))rs.unshift(item);
+ }
+ const rank=r=>r.id.toLowerCase()===term?0:r.id.toLowerCase().startsWith(term)?1:2;
+ rs.sort((a,b)=>rank(a)-rank(b));
+ $('total').textContent=fmt(rs.length)+' found'+(canonical?' · '+canonical+' → '+alias[canonical]:'');
+ $('results').innerHTML=rs.map(r=>'<button '+(kind==='nodes'?'data-go':'data-link')+'="'+esc(r.id)+'" aria-current="'+(r.id===(kind==='nodes'?s.id:s.edge))+'"><code>'+esc(r.id)+'</code> '+esc(r.title)+'<small>'+esc(r.domain)+' · '+esc(cap(r.rec?.change||'unscored'))+'</small></button>').join('')||'<p>No matches. Try a shorter term or clear a filter.</p>';
+ $('results').scrollTop=0;
+}
+function mode(k){
+ kind=k;
+ for(const b of $('type').children)b.setAttribute('aria-pressed',b.dataset.kind===kind);
+ search();
+}
+for(const id of ['query','change','domain','examples']) $(id).oninput=()=>{
+ aside.classList.add('open');
+ const term=$('query').value.trim().toLowerCase();
+ if(term&&idx.edges.some(x=>x.id.toLowerCase()===term))mode('edges');
+ else if(term&&idx.nodes.some(x=>x.id.toLowerCase()===term))mode('nodes');
+ else search();
+};
+$('query').onkeydown=e=>{if(e.key==='Enter')$('results').querySelector('button')?.click()};
+function question(q){
+ const m=q.metadata, mode=qualify(q);
+ const proof=[q.applicabilityCriteria,m.entryBasis,...q.evidenceRequirements];
+ if(m.requiredContext)proof.push('Required context fields include '+m.requiredContext.join(', ')+'.');
+ if(m.validatedBasisForDeterminateAnswer)proof.push('A Yes or No requires a validated basis.');
+ if(m.independentOriginsForDeterminateAnswer)proof.push('A Yes or No requires '+m.independentOriginsForDeterminateAnswer+' independent origins.');
+ if(m.requiresCoverageForYes)proof.push('A Yes requires evidence of coverage.');
+ if(m.resultProfile)proof.push('Required result profile is '+m.resultProfile+'.');
+ const entry=m.resumePrerequisites?'To start here, cite '+m.resumePrerequisites.join(' and ')+'. '+g.metadata.entryModes.resume:entries.has(q.id)?'Start with explicit subjects, scope and interval.':'Follow an eligible incoming link. Direct entry is unavailable.';
+ $('question').innerHTML='<div class="row"><span class="key">'+esc(s.id)+'</span><span>'+esc(m.domain)+' · '+esc(m.title)+'</span>'+label(nodes[s.id])+'<span class="tag">'+mode+'</span></div>'+
+ '<h2>'+esc(q.prompt)+'</h2><p class="usage">'+esc(m.usage)+'</p>'+
+ '<details id="proof"><summary>Entry, bindings and required evidence</summary><p>'+esc(entry)+'</p><p><strong>Bindings</strong> '+list(Object.keys(q.parameters))+'</p><ul>'+proof.filter(Boolean).map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul>'+
+ (q.proposition===q.prompt?'':'<h3>Full proposition</h3><p>'+esc(q.proposition)+'</p>')+
+ '<h3>Answer criteria</h3>'+opts.map(a=>'<p><strong>'+cap(a)+'</strong> '+esc(q.assessmentCriteria[a])+'</p>').join('')+'</details>'+
+ '<div class="meta row split"><span>Study visits · '+counts(nodes[s.id])+'</span><a href="#scope">About counts</a></div>';
+}
+function route(e,out){
+ const id=short(e.id),k=out?to(e):from(e),q=Q.get(k),m=e.metadata,rec=edges[id],r=[];
+ const same=m.scopeRule==='same-event',prior=m.requiresIndependentMatch&&short(m.requiresIndependentMatch);
+ if(prior)r.push('Prior Yes on '+prior+' from an independent source for the same event is required.');
+ if(m.digitalAttribution)r.push('Keep the same event, operation, system and interval. Cite the source operation and directly supporting record.');
+ if(m.resourcePath)r.push('Keep the same resource or show direct evidence of the parent and child relationship.');
+ const rule=Q.get(to(e)).metadata.source.references[0]?.rule;
+ if(rule==='primary-validation')r.push('Keep the selected primary record and source.');
+ if(rule==='independent-validation')r.push('Keep the independent matching record and source.');
+ const map=Object.entries(m.bindingMap||{}).map(([a,b])=>esc(a)+' → '+esc(b)).join(', ');
+ return '<li data-edge="'+esc(id)+'" tabindex="-1" class="'+(id===s.edge?'selected':'')+'"><div class="row split"><button class="route" data-go="'+esc(k)+'">'+(out?'':'← ')+'<code>'+esc(k)+'</code> · '+esc(q.metadata.title)+(out?' →':'')+'</button>'+label(rec)+'</div>'+
+ '<p>'+esc(m.leadBasis)+'</p>'+
+ '<div class="rule"><span><strong>'+(same?'Same event':'Documented link')+'</strong></span><span>Keep '+(same?'all subject bindings and interval':m.retainBindings?.length?list(m.retainBindings):'no fixed same-name fields')+'</span>'+
+ (map?'<span><strong>Map</strong> <code>'+map+'</code></span>':'')+'</div>'+
+ (r.length?'<p class="proof">'+esc(r.join(' '))+'</p>':'')+
+ (!out?'<p class="rule"><strong>'+esc(k)+' · '+cap(e.guardOutcome)+'</strong> '+esc(q.assessmentCriteria[e.guardOutcome])+'</p>':'')+
+ '<div class="meta row split"><span>'+esc(id)+'</span>'+counts(rec)+'</div></li>';
+}
+function routes(){
+ const out=s.dir==='out',dirs={out:g.transitions.filter(e=>from(e)===s.id),in:g.transitions.filter(e=>to(e)===s.id)};
+ const options=dirs[s.dir],active=options.filter(e=>e.guardOutcome===s.answer);
+ const make=(k,v,label,n)=>'<button data-'+k+'="'+v+'" aria-pressed="'+(s[k]===v)+'">'+label+'<span>'+fmt(n)+'</span></button>';
+ $('direction').innerHTML=make('dir','out','Outgoing',dirs.out.length)+make('dir','in','Incoming',dirs.in.length);
+ $('answers').innerHTML=opts.map(a=>make('answer',a,cap(a),options.filter(x=>x.guardOutcome===a).length)).join('');
+ $('criterion').innerHTML='<strong>'+cap(s.answer)+(out?' on '+esc(s.id)+'</strong> '+esc(Q.get(s.id).assessmentCriteria[s.answer]):' at the source</strong> Each link below starts with this answer on the earlier question.')+
+ '<p class="meta">'+(active.length?'A link is an optional lead. A documented link requires an observation tying the next subjects, event and interval to evidence. Other branches stay open.':out?'No outgoing link for this answer. Only this lead stops. Other branches stay open.':'No incoming link from this answer.')+'</p>';
+ const rank=e=>{const n=quick.indexOf(out?to(e):from(e));return n<0?100:n};
+ active.sort((a,b)=>rank(a)-rank(b));
+ $('routes').hidden=!active.length;
+ $('routes').innerHTML=active.map(e=>route(e,out)).join('');
+}
+function render(scroll=false){
+ const q=Q.get(s.id);
+ $('back').disabled=!past.length;
+ for(const b of document.querySelectorAll('#quick button,#results button'))b.setAttribute('aria-current',b.dataset.go?b.dataset.go===s.id:b.dataset.link===s.edge);
+ question(q);routes();
+ if(scroll){
+  aside.classList.remove('open');
+  const target=document.querySelector('#routes .selected')||$('question');
+  target.focus({preventScroll:true});
+  if(target===$('question'))target.previousElementSibling.scrollIntoView({block:'start'});
+  else target.scrollIntoView({block:'center'});
+ }
+}
+document.addEventListener('click',ev=>{
+ const b=ev.target.closest('button');if(!b)return;
+ const d=b.dataset;
+ if(d.kind){aside.classList.add('open');mode(d.kind);return}
+ if(d.answer||d.dir){
+  s={...s,...d,edge:''};routes();
+  $('results').querySelector('[data-link][aria-current=true]')?.setAttribute('aria-current','false');
+  $(d.dir?'direction':'answers').querySelector('[aria-pressed=true]').focus({preventScroll:true});return;
+ }
+ if(b.id==='back'&&past.length){
+  const prev=past.pop();s=prev.state;render(true);
+  $('proof').open=prev.proof;
+  if(prev.via){
+   const target=Array.from($('routes').children).find(el=>el.dataset.edge===prev.via);
+   if(target){target.querySelector('button').focus({preventScroll:true});target.scrollIntoView({block:'center'})}
+  }
+  return;
+ }
+ if(d.go||d.link){
+  past.push({state:s,proof:$('proof').open,via:b.closest('[data-edge]')?.dataset.edge});
+  const e=d.link&&E.get(d.link);
+  s={id:e?from(e):d.go,dir:'out',answer:e?e.guardOutcome:'yes',edge:d.link||''};
+  render(true);
+ }
+});
+document.querySelector('a.skip').addEventListener('click',()=>aside.classList.remove('open'));
+$('question').onclick=e=>{if(e.target.closest('a'))$('scope').open=true};
+search();render();
+</script>
+</html>

@@ -1,0 +1,37 @@
+{
+  "source": "https://gotech.umd.edu/sites/default/files/2026-11/Cyber%20Events%20Database%20-%202014-October2026.xlsx",
+  "documentation": "https://gotech.umd.edu/cyber-events-database",
+  "sha256": "1b2a83a0ec88d4421eef5836f32f3c51470adaf037823a58165082f32c18ba04",
+  "event_rows": 18023,
+  "distinct_event_slugs": 18023,
+  "missing_slugs": 0,
+  "descriptions": {
+    "present": 18022,
+    "missing_or_unspecified": 1,
+    "distinct": 16124,
+    "repeated_text_groups": 581,
+    "rows_with_repeated_text": 2479,
+    "duplicate_rows_after_first": 1898
+  },
+  "event_date": {
+    "present": 18023,
+    "blank": 0,
+    "unspecified": 0,
+    "missing_or_unspecified": 0,
+    "earliest": "2014-01-01",
+    "latest": "2026-10-30"
+  },
+  "reported_date": {
+    "present": 3473,
+    "blank": 0,
+    "unspecified": 14550,
+    "missing_or_unspecified": 14550,
+    "earliest": "2022-05-27",
+    "latest": "2026-10-31"
+  },
+  "definitions": {
+    "missing": "Blank or absent cells count as blank. NA, N/A, unknown and none after trimming and case folding count as unspecified.",
+    "duplicates": "Exact, case-sensitive match on available descriptions. Duplicate rows after first count each repeat beyond the first. Repeated wording alone does not establish duplicate events.",
+    "dates": "event_date is the event's recorded or estimated occurrence date. reported_date is the source article publication date. Neither establishes discovery time or a precise evidence timeline."
+  }
+}

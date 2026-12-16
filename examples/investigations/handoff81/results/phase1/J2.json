@@ -1,0 +1,128 @@
+[
+  {
+    "token": "65e55c773d",
+    "answers": [
+      {
+        "a": "yes",
+        "loc": "F9"
+      },
+      {
+        "a": "no",
+        "loc": "F5"
+      },
+      {
+        "a": "unknown",
+        "loc": "F16"
+      }
+    ],
+    "open": 13,
+    "reopen": "Obtain independent B76 row-level activity or recover the complete viewer journal for 09:22–10:00.",
+    "ease": 4,
+    "friction": "F16 gives the minimum number of rows read without naming Venn again."
+  },
+  {
+    "token": "33687d27bf",
+    "answers": [
+      {
+        "a": "unknown",
+        "loc": "S4"
+      },
+      {
+        "a": "no",
+        "loc": "F13"
+      },
+      {
+        "a": "yes",
+        "loc": "F8"
+      }
+    ],
+    "open": 4,
+    "reopen": "Obtain a person-specific operation audit or witness at Table Seven during the export.",
+    "ease": 5,
+    "friction": ""
+  },
+  {
+    "token": "dd71a92db8",
+    "answers": [
+      {
+        "a": "yes",
+        "loc": "F6"
+      },
+      {
+        "a": "unknown",
+        "loc": "S11"
+      },
+      {
+        "a": "no",
+        "loc": "F4"
+      }
+    ],
+    "open": 11,
+    "reopen": "Supply complete timed booking results across 08:31–08:49 with the applicable recovery criterion.",
+    "ease": 4,
+    "friction": "The 08:35 entry describes a restart. The missing booking checks and recovery assessment appear separately."
+  },
+  {
+    "token": "5d9d6c17e4",
+    "answers": [
+      {
+        "a": "no",
+        "loc": "F14"
+      },
+      {
+        "a": "yes",
+        "loc": "F10"
+      },
+      {
+        "a": "unknown",
+        "loc": "F16"
+      }
+    ],
+    "open": 2,
+    "reopen": "Recover a viewer receipt or denial for that session. A negative for the entire window also requires complete P15 histories for both objects.",
+    "ease": 5,
+    "friction": ""
+  },
+  {
+    "token": "3ac1707ee9",
+    "answers": [
+      {
+        "a": "yes",
+        "loc": "F12"
+      },
+      {
+        "a": "no",
+        "loc": "F6"
+      },
+      {
+        "a": "unknown",
+        "loc": "S14"
+      }
+    ],
+    "open": 14,
+    "reopen": "Recover the client and viewer journals covering the fetch and outage, matched to T-63 A-41.",
+    "ease": 4,
+    "friction": "S14 starts five seconds before the journal gap specified in S15."
+  },
+  {
+    "token": "afdd8b90e9",
+    "answers": [
+      {
+        "a": "unknown",
+        "loc": "F19"
+      },
+      {
+        "a": "yes",
+        "loc": "S3"
+      },
+      {
+        "a": "no",
+        "loc": "F7"
+      }
+    ],
+    "open": 12,
+    "reopen": "Corroborated viewer evidence tied to the field and session, or a complete trace ruling out visibility.",
+    "ease": 3,
+    "friction": "F19 combines viewport visibility with human attention. The two initial viewports and later scrolling are addressed separately."
+  }
+]

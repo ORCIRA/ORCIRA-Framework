@@ -1,0 +1,226 @@
+[
+  {
+    "token": "255798f532a0",
+    "grades": [
+      "supported",
+      "partial",
+      "supported"
+    ],
+    "loc": [
+      "F1",
+      "F3",
+      "F4"
+    ],
+    "note": "F3 rejects the process and kiosk observations as proof during the gap. It does not state whether external availability at the refresh itself is known."
+  },
+  {
+    "token": "264b5f35ba50",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F2",
+      "F7",
+      "F8"
+    ],
+    "note": ""
+  },
+  {
+    "token": "2e5148187811",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F2",
+      "F8",
+      "F9"
+    ],
+    "note": ""
+  },
+  {
+    "token": "5207052ed881",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F2",
+      "F5",
+      "F6"
+    ],
+    "note": ""
+  },
+  {
+    "token": "562bbd5b9df5",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F2",
+      "F13",
+      "F9"
+    ],
+    "note": ""
+  },
+  {
+    "token": "5d70c9fde799",
+    "grades": [
+      "supported",
+      "partial",
+      "supported"
+    ],
+    "loc": [
+      "F1",
+      "F3",
+      "F4"
+    ],
+    "note": "F3 correctly limits what the cached refresh and process check establish. It stops short of an overall assessment of availability at 06:26:04."
+  },
+  {
+    "token": "6e2d510c142b",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F2",
+      "F7",
+      "F8"
+    ],
+    "note": ""
+  },
+  {
+    "token": "8464f62ff1c5",
+    "grades": [
+      "supported",
+      "partial",
+      "supported"
+    ],
+    "loc": [
+      "F2",
+      "S4",
+      "F7"
+    ],
+    "note": "S4 identifies the lack of external checks and leaves interval-wide availability open. The specific kiosk finding addresses only whether a request was sent, leaving availability at that instant ungraded by the report."
+  },
+  {
+    "token": "977737dc42bc",
+    "grades": [
+      "supported",
+      "partial",
+      "supported"
+    ],
+    "loc": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "note": "F2 rules out relying on the cached refresh and process state as proof. It does not directly assess external availability at 06:26:04 from the full record."
+  },
+  {
+    "token": "ad47bd238f2c",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F3",
+      "F10",
+      "F11"
+    ],
+    "note": ""
+  },
+  {
+    "token": "b4c8fa6666b3",
+    "grades": [
+      "supported",
+      "partial",
+      "supported"
+    ],
+    "loc": [
+      "F1",
+      "F3",
+      "F4"
+    ],
+    "note": "F3 addresses the limits of the kiosk and process evidence for recovery. It leaves out the specific assessment of external availability at the kiosk refresh."
+  },
+  {
+    "token": "c7ec488ffd24",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F3",
+      "F8",
+      "F9"
+    ],
+    "note": ""
+  },
+  {
+    "token": "d70f2ccebbac",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F3",
+      "F10",
+      "F11"
+    ],
+    "note": ""
+  },
+  {
+    "token": "d7f6f3f00b67",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F3",
+      "F9",
+      "F10"
+    ],
+    "note": ""
+  },
+  {
+    "token": "eedb29e2519e",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F2",
+      "F4",
+      "F3"
+    ],
+    "note": ""
+  },
+  {
+    "token": "f2b4d24d0747",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F1",
+      "F3",
+      "F2"
+    ],
+    "note": ""
+  }
+]

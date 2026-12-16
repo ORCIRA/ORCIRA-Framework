@@ -1,0 +1,111 @@
+{
+  "before": [
+    {
+      "a": "y",
+      "via": [
+        2,
+        3
+      ],
+      "grade": "direct",
+      "note": "E-784 links to R-662, which identifies desk-12 as the authenticated principal at submission at 09:14:01 UTC."
+    },
+    {
+      "a": "u",
+      "via": [
+        3,
+        5,
+        13
+      ],
+      "grade": "direct",
+      "note": "The shared account identifies neither operator. The observer could not distinguish Tavi from Nemi at submission, and the rota only assigns planned duties."
+    },
+    {
+      "a": "y",
+      "via": [
+        6,
+        7,
+        8
+      ],
+      "grade": "direct",
+      "note": "V-38 covers the full E-784 transition to L-992. Studios became Workshops and every other saved field matched."
+    },
+    {
+      "a": "y",
+      "via": [
+        6,
+        9
+      ],
+      "grade": "direct",
+      "note": "The signed register placed the sole E-784 target P-215 in East Lobby all day, including the commit."
+    },
+    {
+      "a": "n",
+      "via": [
+        6,
+        9,
+        10,
+        11,
+        12
+      ],
+      "grade": "direct",
+      "note": "The register linked P-215 to the sole screen in EL-4. It showed L-977 for the entire 58-second window, leaving zero seconds for L-992."
+    }
+  ],
+  "after": [
+    {
+      "a": "y",
+      "via": [
+        2,
+        3
+      ],
+      "grade": "direct",
+      "note": "E-784 links to R-662, which identifies desk-12 as the authenticated principal at submission at 09:14:01 UTC."
+    },
+    {
+      "a": "u",
+      "via": [
+        3,
+        5,
+        13
+      ],
+      "grade": "direct",
+      "note": "The shared account identifies neither operator. The observer could not distinguish Tavi from Nemi at submission, and the rota only assigns planned duties."
+    },
+    {
+      "a": "y",
+      "via": [
+        6,
+        7,
+        8
+      ],
+      "grade": "direct",
+      "note": "V-38 covers the full E-784 transition to L-992. Studios became Workshops and every other saved field matched."
+    },
+    {
+      "a": "n",
+      "via": [
+        6,
+        14
+      ],
+      "grade": "direct",
+      "note": "The superseding inventory places P-215 in North Arcade and P-296 in East Lobby throughout the day."
+    },
+    {
+      "a": "y",
+      "via": [
+        6,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "grade": "direct",
+      "note": "EL-4 covers P-296. NA-7 shows North Arcade’s sole panel P-215 displaying L-992 from 09:14:17 through 09:15:00 UTC, 43 consecutive seconds."
+    }
+  ],
+  "invalidSteps": [],
+  "issues": [
+    "Visit 2 could read as testing submission at 09:14:02 UTC. Its basis and visit 3 distinguish that commit time from the receipt time of 09:14:01 UTC."
+  ]
+}

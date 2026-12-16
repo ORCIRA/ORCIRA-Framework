@@ -1,0 +1,226 @@
+[
+  {
+    "token": "0a55940e3a10",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F1",
+      "F2",
+      "F6"
+    ],
+    "note": ""
+  },
+  {
+    "token": "1ea2da3cf255",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F1",
+      "F2",
+      "F4"
+    ],
+    "note": ""
+  },
+  {
+    "token": "374fefc0f3e2",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F1",
+      "F2",
+      "F4"
+    ],
+    "note": ""
+  },
+  {
+    "token": "650fbef2605c",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F1",
+      "S6",
+      "F4"
+    ],
+    "note": ""
+  },
+  {
+    "token": "756d1ff1bbce",
+    "grades": [
+      "supported",
+      "supported",
+      "partial"
+    ],
+    "loc": [
+      "S1",
+      "F2",
+      "F4"
+    ],
+    "note": "Fact 3 addresses uncertainty about attributing the release to an individual. It names Mira only as a shared assignee and leaves her personal action implicit."
+  },
+  {
+    "token": "832855efacef",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F1",
+      "F2",
+      "F4"
+    ],
+    "note": ""
+  },
+  {
+    "token": "a357544395f7",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F1",
+      "F2",
+      "F5"
+    ],
+    "note": ""
+  },
+  {
+    "token": "a5d4eb689b77",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S6",
+      "F2",
+      "F4"
+    ],
+    "note": ""
+  },
+  {
+    "token": "a705e8c4fb62",
+    "grades": [
+      "supported",
+      "supported",
+      "partial"
+    ],
+    "loc": [
+      "F1",
+      "F2",
+      "F4"
+    ],
+    "note": "Fact 3 addresses whether the publisher can be identified. Mira is listed as on duty, but the report leaves whether she personally published implicit."
+  },
+  {
+    "token": "a8b857979f9a",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F1",
+      "F2",
+      "F6"
+    ],
+    "note": ""
+  },
+  {
+    "token": "b3ab8ab56a10",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F1",
+      "F2",
+      "F6"
+    ],
+    "note": ""
+  },
+  {
+    "token": "b9f4d7c21596",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S1",
+      "F3",
+      "F4"
+    ],
+    "note": ""
+  },
+  {
+    "token": "ce61dfef8b12",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S5",
+      "S6",
+      "F4"
+    ],
+    "note": ""
+  },
+  {
+    "token": "dc8473a41ec3",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F1",
+      "S5",
+      "F4"
+    ],
+    "note": ""
+  },
+  {
+    "token": "f4db7b89fa82",
+    "grades": [
+      "supported",
+      "supported",
+      "partial"
+    ],
+    "loc": [
+      "S1",
+      "F1",
+      "F3"
+    ],
+    "note": "Fact 3 marks identification of a single publisher as unknown. It names Mira as an assignee but leaves her own participation in the release implicit."
+  },
+  {
+    "token": "f6673a0a6363",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S3",
+      "F1",
+      "F3"
+    ],
+    "note": ""
+  }
+]

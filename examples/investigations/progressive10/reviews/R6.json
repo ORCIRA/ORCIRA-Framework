@@ -1,0 +1,18 @@
+{
+  "before": [
+    {"a":"y","via":[2],"grade":"direct","note":"Receipt C certifies that Q-771 selected V8 at 10:31:24 UTC. Its coverage ends at lookup."},
+    {"a":"n","via":[1,2,3,4],"grade":"direct","note":"Q-771 ran as P14 and selected V8 according to C. D records a denial of all V8 content reads without exception."},
+    {"a":"y","via":[1,5,6,7],"grade":"direct","note":"At selection M39 showed P14 active in G9, qualifying for basin-4 reads under K12. The later console default concerns new revisions."},
+    {"a":"u","via":[1,8],"grade":"direct","note":"E62 entry 971 combines content with overhead and variable padding. The failed split counter leaves both zero and some outbound content possible."},
+    {"a":"n","via":[1,9],"grade":"direct","note":"The sole response closed at 3,072 bytes including overhead and uncompressed content. The requested range required 4,096 content bytes."}
+  ],
+  "after": [
+    {"a":"n","via":[1,10],"grade":"direct","note":"U withdrew the receipt's revision field and identified L55 slot 882 as authoritative. J shows V7 selected and pinned through release."},
+    {"a":"y","via":[1,5,6,7,10,11,12],"grade":"direct","note":"The selected V7 inherited basin-4 rights exactly. P14 qualified under K12 through active G9 membership in M39."},
+    {"a":"y","via":[1,5,6,7],"grade":"direct","note":"P14's active G9 membership in M39 qualified under K12 at selection. The receipt correction leaves the parent entitlement unchanged."},
+    {"a":"u","via":[1,8],"grade":"direct","note":"The corrected selection leaves the E62 entry 971 split unresolved. The aggregate still allows either zero or partial content."},
+    {"a":"n","via":[1,9],"grade":"direct","note":"The sole response still totaled 3,072 bytes including overhead, below the 4,096 uncompressed content bytes requested."}
+  ],
+  "invalidSteps": [],
+  "issues": []
+}

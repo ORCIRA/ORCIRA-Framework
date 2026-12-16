@@ -1,0 +1,17 @@
+{
+  "opening": [2, -1, -4, -3, -4],
+  "reports": [
+    ["y13", "Y7", "y6", "y2", "U8"],
+    ["y13", "N19", "n18", "y2", "U8"],
+    ["y13", "n38", "n29", "n25", "U37"]
+  ],
+  "flags": [],
+  "extra": [
+    "Can an individual operator be identified for the save?",
+    "Did dispatch approve publication of Q62?",
+    "Did a visitor actually see the night desk number on East Pier?",
+    "Did calls prompted by East Pier reach the night desk?",
+    "Was the public East Pier callback restored to the day desk by 14:30?"
+  ],
+  "note": "The opening asks about the edit, publication and what East Pier readers were served. It does not explicitly count saved assignments, distinguish configuration from display, check continued activation at 14:20 or ask about opens across all ferry notices. Visits 7 and 19 count live notices. Their bases tie the five and then three Estuary notices to the saved Q62 rule while Q62 was live. Visit 38 directly counts the saved assignments. Visits 8 and 37 test East Pier alone, but the reported pooling of ferry and bus opens without category detail also leaves any ferry open unresolved."
+}

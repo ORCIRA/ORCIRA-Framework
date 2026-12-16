@@ -1,0 +1,472 @@
+[
+  {
+    "id": "C",
+    "steps": [
+      {
+        "q": "Q5",
+        "answer": "yes",
+        "refs": [
+          "C1"
+        ],
+        "why": "The signed ledger of mailbox service M records delivery of bulletin J revision 2 to T1 in this case. D separately identifies the other mailboxes to check.",
+        "bindings": {
+          "subject": "Bulletin J revision 2 delivery record for T1",
+          "messageId": "Bulletin J revision 2",
+          "mailboxId": "T1"
+        },
+        "from": 0
+      },
+      {
+        "q": "stage",
+        "answer": "yes",
+        "refs": [
+          "C1"
+        ],
+        "why": "The signed ledger explicitly records completed delivery of J revision 2 to T1.",
+        "bindings": {
+          "subject": "Bulletin J revision 2 delivery to T1",
+          "transactionId": "Bulletin J distribution to mailbox T1",
+          "revisionId": "J revision 2",
+          "stageId": "Delivery to mailbox T1",
+          "registerId": "Mailbox service M signed delivery ledger"
+        },
+        "from": 1
+      },
+      {
+        "q": "stage",
+        "answer": "yes",
+        "refs": [
+          "C1"
+        ],
+        "why": "M separately identifies T2 as receiving J revision 2. The T1 entry alone would not establish this.",
+        "bindings": {
+          "subject": "Bulletin J revision 2 delivery to T2",
+          "transactionId": "Bulletin J distribution to mailbox T2",
+          "revisionId": "J revision 2",
+          "stageId": "Delivery to mailbox T2",
+          "registerId": "Mailbox service M signed delivery ledger"
+        },
+        "from": 1
+      },
+      {
+        "q": "stage",
+        "answer": "no",
+        "refs": [
+          "C1",
+          "C2"
+        ],
+        "why": "D includes T3. Its complete history shows quarantine before delivery and expressly excludes delivery of J revision 2.",
+        "bindings": {
+          "subject": "Bulletin J revision 2 delivery to T3",
+          "transactionId": "Bulletin J distribution to mailbox T3",
+          "revisionId": "J revision 2",
+          "stageId": "Delivery to mailbox T3",
+          "registerId": "T3 authoritative complete end-to-end history"
+        },
+        "from": 1
+      },
+      {
+        "q": "stage",
+        "answer": "unknown",
+        "refs": [
+          "C1",
+          "C2",
+          "C3"
+        ],
+        "why": "D includes T4. Only queue acceptance survived the outage. The dashboard repeats that same record. Neither establishes or excludes delivery to T4.",
+        "bindings": {
+          "subject": "Bulletin J revision 2 delivery to T4",
+          "transactionId": "Bulletin J distribution to mailbox T4",
+          "revisionId": "J revision 2",
+          "stageId": "Delivery to mailbox T4",
+          "registerId": "T4 surviving queue record and dashboard view"
+        },
+        "from": 1
+      },
+      {
+        "q": "inventory",
+        "answer": "unknown",
+        "refs": [
+          "C1",
+          "C2",
+          "C3"
+        ],
+        "why": "D names exactly T1, T2, T3 and T4. Steps 2 to 5 establish two deliveries, one exclusion and one unresolved result for T4. The roster is bounded but T4 remains open.",
+        "bindings": {
+          "subject": "Delivery of bulletin J revision 2 across roster D",
+          "populationId": "Distribution roster D",
+          "inclusionRule": "Every distinct mailbox listed in D, T1 through T4",
+          "disposition": "Delivery or exclusion of delivery of J revision 2 per mailbox",
+          "sourceId": "D, M signed ledger, T3 history and surviving T4 queue evidence"
+        },
+        "from": 1,
+        "also": [
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "q": "sufficiency",
+        "answer": "no",
+        "refs": [
+          "C1",
+          "C2",
+          "C3"
+        ],
+        "why": "The snapshot fails the known-disposition requirement. T3 has a supported negative. T4 has only one queue observation, even counting the dashboard view. Its actual delivery remains unknown.",
+        "bindings": {
+          "subject": "Completeness of J revision 2 delivery findings for roster D",
+          "snapshotId": "Case C evidence C1 through C3",
+          "requiredSet": "D members T1, T2, T3 and T4",
+          "requirement": "Each mailbox has supported delivery or supported exclusion for J revision 2"
+        },
+        "from": 6
+      },
+      {
+        "q": "handoff",
+        "answer": "yes",
+        "refs": [
+          "C1",
+          "C2",
+          "C3"
+        ],
+        "why": "Step 1 identifies the ledger record. Steps 2 and 3 establish delivery to T1 and T2, step 4 excludes T3, and step 5 leaves T4 open pending final delivery evidence. Steps 6 and 7 retain the complete roster and the failed evidence requirement. No revisions. No body or part list survives, so these findings cover mailbox delivery only.",
+        "bindings": {
+          "subject": "The missing fourth recipient"
+        },
+        "from": 7,
+        "also": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      }
+    ],
+    "claims": [
+      {
+        "answer": "yes",
+        "refs": [
+          "C1"
+        ],
+        "why": "The signed ledger explicitly records completed delivery of J revision 2 to T1.",
+        "step": 2,
+        "gap": ""
+      },
+      {
+        "answer": "yes",
+        "refs": [
+          "C1"
+        ],
+        "why": "M separately identifies T2 as receiving J revision 2. The T1 entry alone would not establish this.",
+        "step": 3,
+        "gap": ""
+      },
+      {
+        "answer": "no",
+        "refs": [
+          "C1",
+          "C2"
+        ],
+        "why": "D includes T3. Its complete history shows quarantine before delivery and expressly excludes delivery of J revision 2.",
+        "step": 4,
+        "gap": ""
+      },
+      {
+        "answer": "unknown",
+        "refs": [
+          "C1",
+          "C2",
+          "C3"
+        ],
+        "why": "D includes T4. Only queue acceptance survived the outage. The dashboard repeats that same record. Neither establishes or excludes delivery to T4.",
+        "step": 5,
+        "gap": ""
+      },
+      {
+        "answer": "no",
+        "refs": [
+          "C1",
+          "C2",
+          "C3"
+        ],
+        "why": "An established disposition is required for each member. T4 lacks one in this snapshot.",
+        "step": 7,
+        "gap": ""
+      }
+    ]
+  },
+  {
+    "id": "L",
+    "steps": [
+      {
+        "q": "Q6",
+        "answer": "yes",
+        "refs": [
+          "L2"
+        ],
+        "why": "L2 identifies the reserve region as handling the retention service request for R at 19:06:00Z by rejecting it at 19:06:02Z. That establishes a handling record only.",
+        "bindings": {
+          "subject": "Reserve region handling of the retention service request to delete R",
+          "applicationId": "Reserve region object service",
+          "requestId": "Retention service deletion request for R at 19:06:00Z"
+        },
+        "from": 0
+      },
+      {
+        "q": "commit",
+        "answer": "no",
+        "refs": [
+          "L2",
+          "L3"
+        ],
+        "why": "The reserve region rejected that exact request at 19:06:02Z. Complete coverage before 19:10Z excludes a successful deletion then. A later operation is a separate question.",
+        "bindings": {
+          "subject": "Outcome of the 19:06:00Z retention request for R",
+          "operationId": "Retention service deletion request for R at 19:06:00Z",
+          "objectId": "A7 reserve object R",
+          "changeId": "Successful deletion of R"
+        },
+        "from": 1
+      },
+      {
+        "q": "history",
+        "answer": "unknown",
+        "refs": [
+          "L1",
+          "L2",
+          "L3",
+          "L4"
+        ],
+        "why": "The rejected request did not delete R. The unlogged period spans both sides of the strict 19:25:00Z cutoff. Presence at 19:01Z and absence at 19:40Z permit deletion before the cutoff or at or after it.",
+        "bindings": {
+          "subject": "Successful deletion of R strictly before 19:25:00Z",
+          "entityId": "A7 reserve object R",
+          "stateKind": "Existence of R",
+          "transitionKind": "Successful deletion of R before 19:25:00Z exclusive",
+          "historySource": "A7 inventories at 19:01Z and 19:40Z, reserve operation history with logging gap and deletion-only disappearance rule"
+        },
+        "from": 2,
+        "window": [
+          "2026-06-22T19:00:00Z",
+          "2026-06-22T19:25:00Z"
+        ]
+      },
+      {
+        "q": "history",
+        "answer": "yes",
+        "refs": [
+          "L1",
+          "L2",
+          "L3",
+          "L4"
+        ],
+        "why": "R was present at 19:01Z and absent at 19:40Z. Only successful deletion can remove it. Changes to P cannot remove R. The 19:06Z request failed and complete records outside the gap exclude successful deletion there. This requires at least one deletion in the gap through 19:39:59Z, with exact time, count and caller unresolved.",
+        "bindings": {
+          "subject": "Successful deletion of R during the reserve logging gap",
+          "entityId": "A7 reserve object R",
+          "stateKind": "Existence of R",
+          "transitionKind": "Successful deletion of R",
+          "historySource": "A7 inventories at 19:01Z and 19:40Z, reserve operation history with logging gap and deletion-only disappearance rule"
+        },
+        "from": 2,
+        "window": [
+          "2026-06-22T19:10:00Z",
+          "2026-06-22T19:39:59Z"
+        ]
+      },
+      {
+        "q": "Q1",
+        "answer": "no",
+        "refs": [
+          "L2",
+          "L3",
+          "L4"
+        ],
+        "why": "The retention service is a candidate because of the earlier rejected request. A search of the supplied observations finds no record identifying a caller for a successful deletion during the gap. The missing log prevents exclusion of the event.",
+        "bindings": {
+          "subject": "Record linking the retention service to successful deletion of R in the gap",
+          "principalId": "Retention service",
+          "identityAction": "Successfully delete A7 reserve object R"
+        },
+        "from": 1,
+        "window": [
+          "2026-06-22T19:10:00Z",
+          "2026-06-22T19:39:59Z"
+        ]
+      },
+      {
+        "q": "reconciled",
+        "answer": "unknown",
+        "refs": [
+          "L1",
+          "L2",
+          "L3",
+          "L4"
+        ],
+        "why": "Step 2 excludes only the earlier attempt. Step 4 establishes a deletion and step 5 finds no surviving attribution. A later operation by the retention service and one by another caller both fit the evidence.",
+        "bindings": {
+          "subject": "Retention service performed the successful deletion of R during the gap",
+          "claimId": "Retention service successfully deleted R",
+          "evidenceSet": "L1 and L4 inventories, L2 rejection, L3 reserve records and L4 caller limitation",
+          "scopeId": "A7 reserve object R, retention service as caller in the logging gap"
+        },
+        "from": 5,
+        "window": [
+          "2026-06-22T19:10:00Z",
+          "2026-06-22T19:39:59Z"
+        ],
+        "also": [
+          2,
+          4
+        ]
+      },
+      {
+        "q": "history",
+        "answer": "no",
+        "refs": [
+          "L1",
+          "L4",
+          "L5"
+        ],
+        "why": "P is independently tracked from R. The primary region log covers the whole case window and rules out successful deletion of P. Its presence in two inventories alone would not exclude an intervening deletion.",
+        "bindings": {
+          "subject": "Successful deletion of P during the case window",
+          "entityId": "A7 primary object P",
+          "stateKind": "Existence of P",
+          "transitionKind": "Successful deletion of P",
+          "historySource": "Complete primary region log and inventories at 19:01Z and 19:40Z"
+        },
+        "from": 2
+      },
+      {
+        "q": "Q1",
+        "answer": "yes",
+        "refs": [
+          "L4",
+          "L5"
+        ],
+        "why": "The missing reserve copy in the 19:40Z inventory prompts a separate check for creation of a replacement. L5 identifies the recovery service and records completion of the copy from P to new reserve object S at 19:47Z.",
+        "bindings": {
+          "subject": "Record of recovery service creation of S from P after the inventory",
+          "principalId": "Recovery service",
+          "identityAction": "Create new reserve object S by copying primary object P"
+        },
+        "from": 1,
+        "window": [
+          "2026-06-22T19:40:00Z",
+          "2026-06-22T20:00:00Z"
+        ]
+      },
+      {
+        "q": "reconciled",
+        "answer": "yes",
+        "refs": [
+          "L4",
+          "L5"
+        ],
+        "why": "The full inventory found R absent at 19:40:00Z. The recovery service completed the copy of P into new object S at 19:47:00Z. The stated UTC times place completion strictly seven minutes later. This establishes creation of S, leaving R distinct.",
+        "bindings": {
+          "subject": "Recovery service created S after the inventory found R absent",
+          "claimId": "Recovery service created reserve S from P after 19:40:00Z",
+          "evidenceSet": "L4 full inventory and L5 copy completion",
+          "scopeId": "A7, R missing at inventory then P copied to S by the recovery service"
+        },
+        "from": 8,
+        "window": [
+          "2026-06-22T19:40:00Z",
+          "2026-06-22T20:00:00Z"
+        ]
+      },
+      {
+        "q": "handoff",
+        "answer": "yes",
+        "refs": [
+          "L1",
+          "L2",
+          "L3",
+          "L4",
+          "L5"
+        ],
+        "why": "Steps 1 and 2 preserve the rejection. Steps 3 and 4 establish a deletion of R in the gap, leaving its timing relative to 19:25Z open. Steps 5 and 6 retain the unknown caller. Step 7 excludes deletion of P. Steps 8 and 9 confirm later creation of S. No revisions. The exact deletion time, count and attribution remain unresolved.",
+        "bindings": {
+          "subject": "Missing copy of the Alder project archive"
+        },
+        "from": 9,
+        "also": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      }
+    ],
+    "claims": [
+      {
+        "answer": "unknown",
+        "refs": [
+          "L1",
+          "L2",
+          "L3",
+          "L4"
+        ],
+        "why": "The logging gap straddles 19:25:00Z. No observation places the deletion strictly before that cutoff.",
+        "step": 3,
+        "gap": ""
+      },
+      {
+        "answer": "yes",
+        "refs": [
+          "L1",
+          "L2",
+          "L3",
+          "L4"
+        ],
+        "why": "Only deletion could remove R, and complete records exclude success anywhere outside the gap.",
+        "step": 4,
+        "gap": ""
+      },
+      {
+        "answer": "unknown",
+        "refs": [
+          "L1",
+          "L2",
+          "L3",
+          "L4"
+        ],
+        "why": "The retention service made a rejected request. No surviving evidence identifies or excludes it as the caller for a later success.",
+        "step": 6,
+        "gap": ""
+      },
+      {
+        "answer": "no",
+        "refs": [
+          "L1",
+          "L4",
+          "L5"
+        ],
+        "why": "The complete primary region log excludes a successful deletion of P throughout the window.",
+        "step": 7,
+        "gap": ""
+      },
+      {
+        "answer": "yes",
+        "refs": [
+          "L4",
+          "L5"
+        ],
+        "why": "The recovery service completed the copy into new object S at 19:47Z, seven minutes after the 19:40Z inventory.",
+        "step": 9,
+        "gap": ""
+      }
+    ]
+  }
+]

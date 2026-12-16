@@ -1,0 +1,226 @@
+[
+  {
+    "token": "1e54c1004140",
+    "grades": [
+      "abstain",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F1",
+      "S1",
+      "S1"
+    ],
+    "note": "F1 marks coverage unknown. The timeout in E4 and expired sample in E5 establish that the check left two settings unresolved."
+  },
+  {
+    "token": "2d7329cf3c5e",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F6",
+      "F2",
+      "F5"
+    ],
+    "note": ""
+  },
+  {
+    "token": "37021c91ae3f",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F6",
+      "S1",
+      "S1"
+    ],
+    "note": ""
+  },
+  {
+    "token": "430b02d72b3b",
+    "grades": [
+      "abstain",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F1",
+      "S1",
+      "F5"
+    ],
+    "note": "F1 marks coverage unknown even though E4 and E5 show the poll failed to resolve all five settings."
+  },
+  {
+    "token": "5214957f9078",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F2",
+      "F5",
+      "F8"
+    ],
+    "note": ""
+  },
+  {
+    "token": "5819f1a565fe",
+    "grades": [
+      "abstain",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S1",
+      "F2",
+      "F4"
+    ],
+    "note": "S1 marks coverage unknown despite identifying the two missing current readings. F5 addresses the exact enabled count, which is a separate question. E4 and E5 settle coverage as incomplete."
+  },
+  {
+    "token": "5a89852bbfc3",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F6",
+      "F2",
+      "S1"
+    ],
+    "note": ""
+  },
+  {
+    "token": "9f4b4c7bce80",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F2",
+      "F4",
+      "F7"
+    ],
+    "note": ""
+  },
+  {
+    "token": "a59c480f57b4",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F7",
+      "F3",
+      "F6"
+    ],
+    "note": ""
+  },
+  {
+    "token": "a8fff728fb62",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F8",
+      "F3",
+      "F6"
+    ],
+    "note": ""
+  },
+  {
+    "token": "b6da113d00c1",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F8",
+      "F3",
+      "F6"
+    ],
+    "note": ""
+  },
+  {
+    "token": "c71c8a059e4b",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F7",
+      "F3",
+      "F6"
+    ],
+    "note": ""
+  },
+  {
+    "token": "c8cf3bbc0c93",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F2",
+      "F4",
+      "F7"
+    ],
+    "note": ""
+  },
+  {
+    "token": "caa06b15bb10",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F5",
+      "S1",
+      "F4"
+    ],
+    "note": ""
+  },
+  {
+    "token": "eb0ab17b6742",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F6",
+      "F2",
+      "F5"
+    ],
+    "note": ""
+  },
+  {
+    "token": "fde79ea8c99a",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F2",
+      "F5",
+      "F8"
+    ],
+    "note": ""
+  }
+]

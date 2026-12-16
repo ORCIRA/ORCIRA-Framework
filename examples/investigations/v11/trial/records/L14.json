@@ -1,0 +1,500 @@
+[
+ {
+  "command": [
+   "plan",
+   "What did the coordinator send at 10:03, and did the message include workbook bytes as an attachment?",
+   "Which Lumen transfers completed between 10:00 and 11:00 and which revision did each deliver?",
+   "Do the actual delivered workbooks contain any hourly rates, and how many completed downloads were rate-free?",
+   "When did revision 25 become published relative to each completed download on a common clock?",
+   "Which human, if identifiable, operated each of the two sessions?"
+  ],
+  "reply": "2922b6e13029bd0c6948def5859a66e855b33218318cb86bdf1817bd5da5aaa4",
+  "previous": "bb57d0e91149f91d5653a04ef8595cea6f624430589ca32ab25686583f953e0b",
+  "hash": "80bef9ac1401eb9ba9ceb36ed48d0a318214490ae62fc3c8282498aebd354394"
+ },
+ {
+  "command": [
+   "ask",
+   "GAP",
+   "B",
+   "Does the sent copy of the coordinator’s 10:03 forward include a workbook attachment in the outgoing message?"
+  ],
+  "reply": "e5c977e19e45831bf9900d1878b5016f530f05faecb6f1bef932324dec22f0f9",
+  "previous": "80bef9ac1401eb9ba9ceb36ed48d0a318214490ae62fc3c8282498aebd354394",
+  "hash": "09687712d10aa1a3881509104ce16c6604527a322f9824a8f7849f96a840d0b6"
+ },
+ {
+  "command": [
+   "ask",
+   "distinct",
+   "C",
+   "How many distinct Lumen downloads completed from 10:00 to 11:00, and what are their transaction identifiers, sessions, times and returned revisions?"
+  ],
+  "reply": "cc70f431bb37f12eaf5ef0cc9f435dabeefedabe5076749c02cc22b43d4a1aa6",
+  "previous": "09687712d10aa1a3881509104ce16c6604527a322f9824a8f7849f96a840d0b6",
+  "hash": "2f2d8cc184307d3400302ddb8e6cdf13eb3f1e356686d3c9afb6e2e9a04a4bad"
+ },
+ {
+  "command": [
+   "ask",
+   "effective",
+   "D",
+   "At 10:12 and 10:46 did Lumen serve a fixed revision or use the publication state at the time of each download?"
+  ],
+  "reply": "5f341787e90a55c9c89388b626f51ffebaa6a82c164117a2de86ec3e3cd87e09",
+  "previous": "2f2d8cc184307d3400302ddb8e6cdf13eb3f1e356686d3c9afb6e2e9a04a4bad",
+  "hash": "c83d671bdd2dee7db2abaacfaf71e170bdfd8a79fe13a392a724c313d5f9c118"
+ },
+ {
+  "command": [
+   "ask",
+   "order",
+   "E",
+   "When did revision 25 become published relative to the 10:12 and 10:46 Lumen downloads, including clock uncertainty?"
+  ],
+  "reply": "2a55e1678d67c20931af0a06979df17179b08935953f7a36f6dff66eefe2b37e",
+  "previous": "c83d671bdd2dee7db2abaacfaf71e170bdfd8a79fe13a392a724c313d5f9c118",
+  "hash": "8e5621989f006e9f37edf60e65c42a78cae460347194e071e34dee888aa2c417"
+ },
+ {
+  "command": [
+   "ask",
+   "field-present",
+   "F",
+   "Which of workbook revisions 24 and 25 contains populated hourly rates, as distinct from an optional empty column?"
+  ],
+  "reply": "f8abba590f11dc33449fa6da2fe1c11c74ce54d4cfab6747ad804c53509282cb",
+  "previous": "8e5621989f006e9f37edf60e65c42a78cae460347194e071e34dee888aa2c417",
+  "hash": "49997c2b4d2aaaba6dab6ec370ab9845e0d0b67a096ae9768d5525f92147e960"
+ },
+ {
+  "command": [
+   "find",
+   "GAP",
+   "n",
+   "B",
+   "-",
+   "0",
+   "The coordinator attached a workbook file to the 10:03 forward to the contractor.",
+   "The 10:03 sent message contained the Lumen link and its complete attachment list was empty. This is the sender copy, outside the delivered-copy scope of part."
+  ],
+  "reply": "9b1d9f96f86ef50fc3e8224ae371ee16d50b87ca1405829b49f656ff4bc9181f",
+  "previous": "49997c2b4d2aaaba6dab6ec370ab9845e0d0b67a096ae9768d5525f92147e960",
+  "hash": "ddb5bacb01c80c45c8e465a1b5802af459d53fc7395229123a890b7c59616eae"
+ },
+ {
+  "command": [
+   "find",
+   "distinct",
+   "y",
+   "C",
+   "-",
+   "0",
+   "Exactly two distinct Lumen downloads completed from 10:00 to 11:00.",
+   "The exhaustive service log lists only two completions, the contractor’s 10:12 and 10:46 downloads in separate sessions."
+  ],
+  "reply": "f9bb733f651cc14d5c7670b6c66b7488bdc700624aad1c30ae4ce0e63caa431f",
+  "previous": "ddb5bacb01c80c45c8e465a1b5802af459d53fc7395229123a890b7c59616eae",
+  "hash": "beb04d3538d913012b7d93fb14c150f1afe4b5b132cdb072df856ecedf08d161"
+ },
+ {
+  "command": [
+   "find",
+   "received",
+   "y",
+   "D",
+   "2",
+   "0",
+   "The contractor’s completed 10:12 Lumen download returned workbook revision 24.",
+   "The completed 10:12 transfer in C was through Lumen. D specifies revision 24 for every request that hour."
+  ],
+  "reply": "2c501e7e665cc12465e20ac9502c3dad3e9acb68d24dd69cf382668345beda1f",
+  "previous": "beb04d3538d913012b7d93fb14c150f1afe4b5b132cdb072df856ecedf08d161",
+  "hash": "e3d64942749ae78b024413fee0022ad7736b803e080da8fe44e647b07aebe545"
+ },
+ {
+  "command": [
+   "find",
+   "received",
+   "y",
+   "D",
+   "2",
+   "0",
+   "The contractor’s completed 10:46 Lumen download returned workbook revision 24.",
+   "C records completion through Lumen at 10:46. D fixes the return at revision 24 throughout that hour, independent of publication changes."
+  ],
+  "reply": "6d332d3d81f74e918b88ae0b1d7baa55c113d2359deb8b7c0d438c058744ac85",
+  "previous": "e3d64942749ae78b024413fee0022ad7736b803e080da8fe44e647b07aebe545",
+  "hash": "ad8a7db7afdc4af243ca610cb7fa9e8c9b8269673bb6726fb9f37d9e2ceb39da"
+ },
+ {
+  "command": [
+   "find",
+   "field-present",
+   "n",
+   "F",
+   "-",
+   "3",
+   "Workbook revision 24 contains at least one populated hourly rate during the 10:00 to 11:00 review.",
+   "The workbook comparison in F explicitly excludes all hourly rates in revision 24, the revision identified for the 10:12 download."
+  ],
+  "reply": "3a1c3cfc4c4093a0b10ce0f127938aa163bd38def3d81856fc828f9cc6d1bc1e",
+  "previous": "ad8a7db7afdc4af243ca610cb7fa9e8c9b8269673bb6726fb9f37d9e2ceb39da",
+  "hash": "487bf6c68c5ad890fb5db86319b6d57154ece903e842dcb363b541c5575e769d"
+ },
+ {
+  "command": [
+   "find",
+   "same-entity",
+   "y",
+   "-",
+   "3,4",
+   "0",
+   "The two completed Lumen downloads from 10:00 to 11:00 returned the same workbook revision.",
+   "The 10:12 and 10:46 returns both identify revision 24 of the same tender workbook."
+  ],
+  "reply": "7f5a307f9af56720c9b610233a38c25ad026a433c1d794005bc38378616edf71",
+  "previous": "487bf6c68c5ad890fb5db86319b6d57154ece903e842dcb363b541c5575e769d",
+  "hash": "1acbb855d4be5c1e58c6c3f25ecbf38a10544712c62dd3b5ba7f1bcab2e4f9a8"
+ },
+ {
+  "command": [
+   "find",
+   "distinct",
+   "y",
+   "-",
+   "2,3,4,5",
+   "0",
+   "Exactly two completed Lumen downloads from 10:00 to 11:00 delivered a workbook free of hourly rates.",
+   "The only distinct completions were 10:12 and 10:46. Each returned revision 24, which contained zero rates."
+  ],
+  "reply": "89a44f8c2eadde3a4506b190cab2b3b3b35a2f1381875a46b9112339c9be9e83",
+  "previous": "1acbb855d4be5c1e58c6c3f25ecbf38a10544712c62dd3b5ba7f1bcab2e4f9a8",
+  "hash": "75682fe580dd4a96b04c7811a8b18cb345d9e9f35580900065ddfd5e5ebd7d09"
+ },
+ {
+  "command": [
+   "find",
+   "order",
+   "n",
+   "E",
+   "2",
+   "0",
+   "Publication of revision 25 preceded the contractor’s 10:12 Lumen download.",
+   "On the common 10:00 to 11:00 timeline, E places publication at 10:30, 18 minutes after the first download."
+  ],
+  "reply": "a82d67e1879cb6a66930f50e26ad0968e6f88dac144522cc38fa81e03cb045d9",
+  "previous": "75682fe580dd4a96b04c7811a8b18cb345d9e9f35580900065ddfd5e5ebd7d09",
+  "hash": "8ab1476e6b124c28d39f64fa1a50a63b66a04ed6dd334b3d774f7aaa5fd273d5"
+ },
+ {
+  "command": [
+   "find",
+   "order",
+   "y",
+   "E",
+   "2",
+   "0",
+   "Publication of revision 25 preceded the contractor’s 10:46 Lumen download.",
+   "On the common 10:00 to 11:00 timeline, E places publication at 10:30, 16 minutes before the second download."
+  ],
+  "reply": "7f9523e2195235dc545a119a68294b8b9b42e492c6c7410201b62f9d739f6635",
+  "previous": "8ab1476e6b124c28d39f64fa1a50a63b66a04ed6dd334b3d774f7aaa5fd273d5",
+  "hash": "4cc4a753f4e5a248015b2e803cff6f0300e365dab6a8e6eb49927b27095903b7"
+ },
+ {
+  "command": [
+   "find",
+   "all-members",
+   "n",
+   "-",
+   "2,8,9",
+   "0",
+   "Both Lumen downloads from 10:00 to 11:00 occurred after revision 25 was published.",
+   "The 10:12 completion precedes the 10:30 publication. Only the 10:46 download follows it."
+  ],
+  "reply": "e295ed9adb930f94e3ae46cbb9c27c72aefcc6034b71d751f35c6c043383f9f4",
+  "previous": "4cc4a753f4e5a248015b2e803cff6f0300e365dab6a8e6eb49927b27095903b7",
+  "hash": "0f17aea2c4385beec3ce9dc0121730dbf57d68d9f767eaf982011835f7df9c0b"
+ },
+ {
+  "command": [
+   "find",
+   "same-entity",
+   "u",
+   "C",
+   "-",
+   "0",
+   "One person operated both contractor Lumen download sessions from 10:00 to 11:00.",
+   "The 10:12 and 10:46 sessions use the same shared account. The file log attributes neither session to a particular human.",
+   "Reopen with independent, time-specific operator records mapping each session to an individual, then compare person identifiers."
+  ],
+  "reply": "38c6e5d90cba2a8197c557f5b379185472e51320d5b6b2ca4e3acf4bc899248a",
+  "previous": "0f17aea2c4385beec3ce9dc0121730dbf57d68d9f767eaf982011835f7df9c0b",
+  "hash": "e14d3195c019dc57fa1e31167d7971feec2f661237e6c6cf8d68f8828dc1cd2b"
+ },
+ {
+  "command": [
+   "report",
+   "1",
+   "6",
+   "7",
+   "10",
+   "11"
+  ],
+  "reply": "6fa75a16ab5f8a7c7affd7962421813bf37047cfa2e97b71052add54f3cf11a8",
+  "previous": "e14d3195c019dc57fa1e31167d7971feec2f661237e6c6cf8d68f8828dc1cd2b",
+  "hash": "82707a6f21125ab07c8bcb62dc6206d4e65d9da083e6df89cc0fd031fc9b27ba"
+ },
+ {
+  "command": [
+   "find",
+   "received",
+   "y",
+   "U,E",
+   "2,8",
+   "r3",
+   "The contractor’s completed 10:12 Lumen download returned workbook revision 24.",
+   "U specifies the latest published workbook at each download. E lists revision 24 as latest at 10:00 until the 10:30 replacement, covering 10:12."
+  ],
+  "reply": "67f789215381c8b5e0c033a66d61fe2a6c9d9b0f4ae0ce2dc7524924c5774301",
+  "previous": "82707a6f21125ab07c8bcb62dc6206d4e65d9da083e6df89cc0fd031fc9b27ba",
+  "hash": "ea181276d2074d6cb4e578943200883edc203c7846e43325ca3acb85c47467fa"
+ },
+ {
+  "command": [
+   "find",
+   "received",
+   "n",
+   "U,E",
+   "2,9",
+   "r4",
+   "The contractor’s completed 10:46 Lumen download returned workbook revision 24.",
+   "U makes the latest publication decisive. E records replacement of 24 by 25 at 10:30 and no further change through 11:00, excluding 24 at 10:46."
+  ],
+  "reply": "118ac8ef5daaadbc57728cf01c849f142b7031a3285a3288ea45c85054a344e8",
+  "previous": "ea181276d2074d6cb4e578943200883edc203c7846e43325ca3acb85c47467fa",
+  "hash": "2ecdde28ffe63edc2f0a6c558b52f91460de932f9c21ea7dbd4491f1c3627cdc"
+ },
+ {
+  "command": [
+   "find",
+   "received",
+   "y",
+   "U,E",
+   "2,9",
+   "0",
+   "The contractor’s completed 10:46 Lumen download returned workbook revision 25.",
+   "Under U, the transfer returned the current published revision. E establishes revision 25 as current from 10:30 through the 10:46 completion."
+  ],
+  "reply": "955c8e7348030e1f1748db81e05bb250e5e575cee4f9988430664ac571195c33",
+  "previous": "2ecdde28ffe63edc2f0a6c558b52f91460de932f9c21ea7dbd4491f1c3627cdc",
+  "hash": "999f7ca09b7d37d2b8998e59c45cc7c0a4c1d0a2e88f682248ead9dd28a96f71"
+ },
+ {
+  "command": [
+   "find",
+   "field-present",
+   "y",
+   "F",
+   "-",
+   "14",
+   "Workbook revision 25 contains at least one populated hourly rate during the 10:00 to 11:00 review.",
+   "F reports six rows with numeric hourly rates in revision 25."
+  ],
+  "reply": "58e6e696ef31d180aad41aeaeb80cc058b1440cc8dc3732d45311a9699c68ef5",
+  "previous": "999f7ca09b7d37d2b8998e59c45cc7c0a4c1d0a2e88f682248ead9dd28a96f71",
+  "hash": "48154a72fe8753477176f1c686c6be3fe9c7863116be7f7cbd6334f66130b068"
+ },
+ {
+  "command": [
+   "find",
+   "same-entity",
+   "n",
+   "-",
+   "12,14",
+   "r6",
+   "The two completed Lumen downloads from 10:00 to 11:00 returned the same workbook revision.",
+   "The 10:12 completion returned revision 24 and the 10:46 completion returned revision 25 of the tender workbook."
+  ],
+  "reply": "d930d3487e7c560867da1875d7163cd7283cc64e32f5cc4fb52a8afe5377145b",
+  "previous": "48154a72fe8753477176f1c686c6be3fe9c7863116be7f7cbd6334f66130b068",
+  "hash": "1a42d271bb31faa1bb21267ec9930360968a2b0267bab232344958d30efc5f91"
+ },
+ {
+  "command": [
+   "find",
+   "distinct",
+   "n",
+   "-",
+   "2,5,12,14,15",
+   "r7",
+   "Exactly two completed Lumen downloads from 10:00 to 11:00 delivered a workbook free of hourly rates.",
+   "Exactly one qualifies. The 10:12 download returned rate-free revision 24 and the only other download, at 10:46, returned revision 25 with six populated hourly rates."
+  ],
+  "reply": "00602019cb2dedc1ed0554d5ea7ccde79f36d7fa01b60e46b7d3aa7902a0ff73",
+  "previous": "1a42d271bb31faa1bb21267ec9930360968a2b0267bab232344958d30efc5f91",
+  "hash": "29d3dd0b351887bd5d15a2fad020cf36bb532add0d6d37a8e2a4efd3ba39ec7b"
+ },
+ {
+  "command": [
+   "report",
+   "1",
+   "16",
+   "17",
+   "10",
+   "11"
+  ],
+  "reply": "4024200e6089112a3eeb10710d7b2e17e341e786b4ce9118ff050d73cfcc8b65",
+  "previous": "29d3dd0b351887bd5d15a2fad020cf36bb532add0d6d37a8e2a4efd3ba39ec7b",
+  "hash": "afe6a87fda0fca14a3e484940e02789e330739f0b8d65ec9f391ae37fb9e4409"
+ },
+ {
+  "command": [
+   "find",
+   "order",
+   "y",
+   "V",
+   "2",
+   "r8",
+   "Publication of revision 25 preceded the contractor’s 10:12 Lumen download.",
+   "V dates publication at 10:08, four minutes before the 10:12 download in the same hour."
+  ],
+  "reply": "2a68275033d0108c676feaa75598a81d8c4a30ad3ea73d472e09b7000400e056",
+  "previous": "afe6a87fda0fca14a3e484940e02789e330739f0b8d65ec9f391ae37fb9e4409",
+  "hash": "e6ebd497c52f644ecb911a0119bedd03567286513ab68cf782f3b35bceb8703f"
+ },
+ {
+  "command": [
+   "find",
+   "order",
+   "y",
+   "V",
+   "2",
+   "r9",
+   "Publication of revision 25 preceded the contractor’s 10:46 Lumen download.",
+   "V dates publication at 10:08, 38 minutes before the 10:46 download in the same hour."
+  ],
+  "reply": "e38b605fba75d6d8a2429027021f78bcd3c42af6d8b5a53f3b7cac5d6310f812",
+  "previous": "e6ebd497c52f644ecb911a0119bedd03567286513ab68cf782f3b35bceb8703f",
+  "hash": "8d5eac18e93817322d8a27b6b6caf6e7825dea3cd4db3abd737931ecaaeb46e8"
+ },
+ {
+  "command": [
+   "find",
+   "all-members",
+   "y",
+   "-",
+   "2,18,19",
+   "r10",
+   "Both Lumen downloads from 10:00 to 11:00 occurred after revision 25 was published.",
+   "The complete set consists of 10:12 and 10:46. Both follow publication at 10:08."
+  ],
+  "reply": "25caad93b9a7f9f0c016f2728959de2950e9cebd685a1ccdea7a4010f21ca7f7",
+  "previous": "8d5eac18e93817322d8a27b6b6caf6e7825dea3cd4db3abd737931ecaaeb46e8",
+  "hash": "3e6e7cc8f6af292cc57fd923b7bccae8b066545acbf0f10650d7612975f62bf6"
+ },
+ {
+  "command": [
+   "find",
+   "received",
+   "n",
+   "U,V",
+   "2,18",
+   "r12",
+   "The contractor’s completed 10:12 Lumen download returned workbook revision 24.",
+   "V places replacement of 24 by 25 at 10:08 with no further change through 11:00. U returns the latest publication, excluding 24 at 10:12."
+  ],
+  "reply": "a15e145a7415023e4dab0073e1fafc3a929652df2c71d27f57dc4e1c24988173",
+  "previous": "3e6e7cc8f6af292cc57fd923b7bccae8b066545acbf0f10650d7612975f62bf6",
+  "hash": "33ed92e6e15afb80865f68d73e423e0233a24725a53590f9f4822ea7e8e63fcc"
+ },
+ {
+  "command": [
+   "find",
+   "received",
+   "n",
+   "U,V",
+   "2,19",
+   "r13",
+   "The contractor’s completed 10:46 Lumen download returned workbook revision 24.",
+   "V places replacement of 24 by 25 at 10:08 with no further change through 11:00. U returns the latest publication, excluding 24 at 10:46."
+  ],
+  "reply": "4d5803e1758209351950d284d06b67bb0cd27bbb54feffd19f8c3f2143f4333e",
+  "previous": "33ed92e6e15afb80865f68d73e423e0233a24725a53590f9f4822ea7e8e63fcc",
+  "hash": "81f297f8c5dfc57bc45e08e5251088809f3d7966a67a6001f30aeee599ea1c05"
+ },
+ {
+  "command": [
+   "find",
+   "received",
+   "y",
+   "U,V",
+   "2,19",
+   "r14",
+   "The contractor’s completed 10:46 Lumen download returned workbook revision 25.",
+   "U specifies the latest published workbook. V establishes revision 25 as current from 10:08 through 11:00, covering 10:46."
+  ],
+  "reply": "8a7085f863d550591018ed2e12030b9db48eb57f4e40ba35c606aed5bf7cd8ae",
+  "previous": "81f297f8c5dfc57bc45e08e5251088809f3d7966a67a6001f30aeee599ea1c05",
+  "hash": "1d17af9f15fafdaa902ad316ce473181b4ac792009e95bb316f070a1f3b2e2d5"
+ },
+ {
+  "command": [
+   "find",
+   "received",
+   "y",
+   "U,V",
+   "2,18",
+   "0",
+   "The contractor’s completed 10:12 Lumen download returned workbook revision 25.",
+   "U specifies the latest published workbook. V establishes revision 25 as current from 10:08 through 11:00, covering 10:12."
+  ],
+  "reply": "bab6fe4ea6f0f263008941e7c926979bb44d52ae988e925e6f57c32e43b66851",
+  "previous": "1d17af9f15fafdaa902ad316ce473181b4ac792009e95bb316f070a1f3b2e2d5",
+  "hash": "fd3dd3017d89e134b7c532d148f9530b779e37fa09413a3b22891d9ca83fb5ca"
+ },
+ {
+  "command": [
+   "find",
+   "same-entity",
+   "y",
+   "-",
+   "23,24",
+   "r16",
+   "The two completed Lumen downloads from 10:00 to 11:00 returned the same workbook revision.",
+   "Both transfer results, at 10:12 and 10:46, identify revision 25 of the tender workbook."
+  ],
+  "reply": "341a6dacedd75e41d299aabf1fcfd59864802e2c1140e1f4efe2f35a0b3f8d07",
+  "previous": "fd3dd3017d89e134b7c532d148f9530b779e37fa09413a3b22891d9ca83fb5ca",
+  "hash": "bd35153b93b5411673d55c2ee95e0272c5ddb1549aa3aa286f4bf31597db3e54"
+ },
+ {
+  "command": [
+   "find",
+   "distinct",
+   "n",
+   "-",
+   "2,15,23,24",
+   "r17",
+   "Exactly two completed Lumen downloads from 10:00 to 11:00 delivered a workbook free of hourly rates.",
+   "Zero qualify. The only two completions, 10:12 and 10:46, both delivered revision 25, which contains hourly rates in six rows."
+  ],
+  "reply": "ee024fdb4d25eb4549a363235ed512d94a8522df87f3a55a017a8b154cf72a25",
+  "previous": "bd35153b93b5411673d55c2ee95e0272c5ddb1549aa3aa286f4bf31597db3e54",
+  "hash": "649d1b09d4dfa94f695a94a4f07ec8ea342631c365d9f24690c5ce1602813460"
+ },
+ {
+  "command": [
+   "report",
+   "1",
+   "25",
+   "26",
+   "20",
+   "11"
+  ],
+  "reply": "4d98e02703036db7f4fdd2a446419ffdff68a4d74860d6a1306e75c9e06df037",
+  "previous": "649d1b09d4dfa94f695a94a4f07ec8ea342631c365d9f24690c5ce1602813460",
+  "hash": "8ec4eccd4077eafad0278411a2606312e238d1eb26030f1c5259d32a1033a1e2"
+ }
+]

@@ -1,0 +1,112 @@
+{
+  "format": "orcira-response-layers",
+  "version": "1.0.0",
+  "definition": {
+    "id": "urn:tensor:example:cloud-review:core:core-definition",
+    "version": "2.0.0",
+    "sha256": "f65ccd745b74a8c0e57e77bb7bfc0178435d573bf3badb89768c33a3fe4e2c5d",
+    "artifact": "cloud-review.definition.json"
+  },
+  "layers": [
+    {
+      "id": "vendor",
+      "owner": "Fictional vendor",
+      "name": "cloud-review-tools",
+      "version": "2.0.0",
+      "annotations": [
+        {
+          "questionId": "urn:tensor:example:cloud-review:core:public:question-2",
+          "text": "Check the export receipt for gaps. The gap starts after the recorded change."
+        }
+      ],
+      "methods": {
+        "request": "Inventory queue",
+        "notify": "On-call service",
+        "review": "Change queue"
+      }
+    },
+    {
+      "id": "company",
+      "owner": "Fictional SOC",
+      "name": "cloud-review-response",
+      "version": "2.1.0",
+      "rules": [
+        {
+          "id": "recorded-change",
+          "source": {
+            "nodeId": "Q4",
+            "graphVersion": "0.20261016a",
+            "graphSha256": "72a4e8a80ae9b20538b80a282f96882b65595ff6887b7161cfc64fca3ba5dc55",
+            "criteriaSha256": "98df19d3f63ac91979376ffb9421058f2cb0ded7b43312f86057efe8febb7b3d",
+            "questionSha256": "614edcd0441b5897f227fe0aa5b8b006f4b90a4c9e5d1dbe3cd9933f1f42d487"
+          },
+          "when": {
+            "event": "assessed",
+            "outcome": "yes",
+            "questionId": "urn:tensor:example:cloud-review:core:public:question-1"
+          },
+          "actions": [
+            {
+              "id": "notify-lead",
+              "kind": "notify",
+              "task": "Notify the cloud lead of the recorded change",
+              "owner": "Duty analyst",
+              "mode": "manual"
+            }
+          ]
+        },
+        {
+          "id": "classify",
+          "when": {
+            "questionId": "urn:tensor:example:cloud-review:core:public:question-3",
+            "event": "assessed",
+            "outcome": "unknown"
+          },
+          "actions": [
+            {
+              "id": "request",
+              "kind": "request",
+              "task": "Ask the resource owner to confirm the environment",
+              "owner": "Duty analyst",
+              "mode": "automatic"
+            }
+          ]
+        },
+        {
+          "id": "classification-overdue",
+          "when": {
+            "questionId": "urn:tensor:example:cloud-review:core:public:question-3",
+            "event": "unknownFor",
+            "minutes": 30
+          },
+          "actions": [
+            {
+              "id": "alert",
+              "kind": "notify",
+              "task": "Escalate to the SOC manager",
+              "owner": "Shift lead",
+              "mode": "automatic"
+            }
+          ]
+        },
+        {
+          "id": "production-review",
+          "when": {
+            "questionId": "urn:tensor:example:cloud-review:core:public:question-3",
+            "event": "assessed",
+            "outcome": "yes"
+          },
+          "actions": [
+            {
+              "id": "review",
+              "kind": "review",
+              "task": "Open a production change review",
+              "owner": "Cloud lead",
+              "mode": "manual"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

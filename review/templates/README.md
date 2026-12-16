@@ -26,7 +26,7 @@ npm ci
 npm run check
 ```
 
-These checks cover schemas, Core tests listed in `validation.json`, binding examples, cross-domain cases and the current dataset inventory. They do not run the historical-preservation Python regressions.
+These checks cover schemas, Core tests listed in `validation.json`, binding examples, cross-domain cases and the current dataset inventory. They also exercise the separate v4 investigation draft in `examples/investigations/v4/` with 20 synthetic histories. The draft is included for testing and does not replace the current Lab pin. The full-history Python regressions run separately.
 
 ### Full reproduction: verified checkout with history
 

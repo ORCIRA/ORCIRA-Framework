@@ -1,0 +1,8 @@
+A Communication provenance, routing and delivery of consequential digital messages, including discrepancies across communication channels.
+B Destructive loss, retention and survival of independent copies of digital information, distinct from general service restoration.
+C Contested movement of information across digital boundaries, distinguishing attempted transfer, actual transit and receipt.
+D Authenticity, alterations and provenance of consequential digital documents or media. Distinguish content from copies, endorsements and provenance assertions.
+E Contested reuse of collected data for a different purpose or population. Establish actual processing and scope, no legal or policy judgment.
+F Integrity of automated decisions and their inputs or transformations, including evidence of which populations or results were actually affected.
+G Indirect propagation of a digital incident through an organizational dependency. Distinguish an upstream assertion from actual downstream effects.
+H Contested third-party possession claims, deceptive publication claims or purported disclosure, including alternatives to a claimed possession. No operational details.

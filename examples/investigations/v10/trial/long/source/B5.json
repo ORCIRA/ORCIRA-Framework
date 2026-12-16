@@ -1,0 +1,802 @@
+[
+  {
+    "id": "Q13-yes-coverage",
+    "record": "The edge log shows request R340 at Ledger16. A separate runtime counter journal records its handler starting at 09:11 on worker W340.",
+    "follow": "Ledger16 returned continuous handler samples for every worker from 09:00 through 10:00. All 60 minute markers and sequence numbers reconciled.",
+    "verdict": "y",
+    "gate": "Identify the event type, source, population and interval whose collection and retrieval coverage matters independently.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q13-yes-distinct",
+    "record": "The edge log shows request R347 at Ledger17. A separate runtime counter journal records its handler starting at 09:18 on worker W347.",
+    "follow": "The hourly total of two requests comes from a branch register using local request numbers. Three branches issued R347 and the register omits branch codes.",
+    "verdict": "-",
+    "gate": "Specify the count claim, population, time bounds and namespaced event identity rule before comparing copies.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q14-yes-Q149",
+    "record": "Alongside the directory journal, an independently collected volume snapshot lists file F354 on system S18 at 09:25 with the same content digest.",
+    "follow": "The snapshot header names S18 and F354. The capture appliance retained two incompatible clock corrections for the hour containing 09:25.",
+    "verdict": "u",
+    "gate": "Require an identifiable, separately originating record for this exact event before testing its provenance, clock and meaning.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q147-yes-Q1",
+    "record": "The separate mailbox journal came directly from store B19. Its synchronized 09:14 entry codes M361 as delivered to B19 according to the store schema.",
+    "follow": "The delivery header names Finance. Two directories list that alias for different principals with membership changes at 09:14 and neither includes the mailbox identifier.",
+    "verdict": "-",
+    "gate": "A separate record must connect this event to a particular principal and account action in the correct directory.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q147-yes-Q224",
+    "record": "The separate mailbox journal came directly from store B20. Its synchronized 09:21 entry codes M368 as delivered to B20 according to the store schema.",
+    "follow": "The payroll bulletin requires envelope E368 on M368. The original deposit stamp in B20 identifies a different envelope from the benefits bulletin.",
+    "verdict": "n",
+    "gate": "Specify a falsifiable explanation with discriminating criteria and a plausible alternative for the validated event.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q147-yes-Q7",
+    "record": "The separate mailbox journal came directly from store B21. Its synchronized 09:28 entry codes M375 as delivered to B21 according to the store schema.",
+    "follow": "The attachment manifest for M375 in B21 identifies file F375 and destination S21. The synchronized filesystem journal records that exact digest locally at 09:42.",
+    "verdict": "y",
+    "gate": "Require a separate link to a specific file version and system within the event interval.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q148-yes-Q1",
+    "record": "The independent trace originated inside Ledger22. Its schema identifies a handler start for R382 at 09:17 UTC, with clock drift below 20 milliseconds.",
+    "follow": "The context of R382 names principal P382 and membership update A382 in D22. The directory journal loses the interval containing that update.",
+    "verdict": "u",
+    "gate": "A separate record must connect this event to a particular principal and account action in the correct directory.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q148-yes-Q225",
+    "record": "The independent trace originated inside Ledger23. Its schema identifies a handler start for R389 at 09:24 UTC, with clock drift below 20 milliseconds.",
+    "follow": "The reconciliation run requires batch J389 and branch 42 on R389. Both appear on the handler trace and distinguish the run from interactive calculations.",
+    "verdict": "y",
+    "gate": "Specify a falsifiable explanation with discriminating criteria and a plausible alternative for the validated event.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q148-yes-Q4",
+    "record": "The independent trace originated inside Ledger24. Its schema identifies a handler start for R396 at 09:13 UTC, with clock drift below 20 milliseconds.",
+    "follow": "A resize on volume V24 carries request number R396 at 09:13. Two tenants independently assign those numbers and the request export lacks its tenant column.",
+    "verdict": "-",
+    "gate": "A separate observation must bind the event to a specific operation and resource in the correct tenant.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q150-yes-Q4",
+    "record": "A separate directory journal from realm D25 records principal P403 joining Finance at 09:20. The original schema confirms membership took effect on that synchronized timestamp.",
+    "follow": "The grant notice for P403 identifies planned resize O403 on V25 in T25. The complete tenant journal records cancellation before any resize began.",
+    "verdict": "n",
+    "gate": "A separate observation must bind the event to a specific operation and resource in the correct tenant.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q150-yes-Q5",
+    "record": "A separate directory journal from realm D26 records principal P410 joining Finance at 09:27. The original schema confirms membership took effect on that synchronized timestamp.",
+    "follow": "Two mailboxes use the Finance alias. Both received membership notices at 09:27 with identical subject lines and no directory or grant reference.",
+    "verdict": "-",
+    "gate": "Require a separate event link to a specific message and destination mailbox in the same namespace.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q150-yes-inventory",
+    "record": "A separate directory journal from realm D27 records principal P417 joining Finance at 09:16. The original schema confirms membership took effect on that synchronized timestamp.",
+    "follow": "Finance roster D27 lists P417 among 17 expected members at 09:40. Only 16 results survive and the final roster page lacks a checksum.",
+    "verdict": "u",
+    "gate": "Bind the assignment to an explicit population, inclusion rule, snapshot and per-member result source.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q150-yes-operator",
+    "record": "A separate directory journal from realm D28 records principal P424 joining Finance at 09:23. The original schema confirms membership took effect on that synchronized timestamp.",
+    "follow": "The directory entry carries operation A424 on D28. A witnessed console recording identifies Mara submitting that exact membership change at 09:23.",
+    "verdict": "y",
+    "gate": "Bind individual evidence to this operation, system and time. An account assignment alone cannot identify the operator.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q151-yes-Q221",
+    "record": "A separately timed scheduler trace from H29 has a running-state sample for process P431 at 09:12 UTC. The trace header confirms the originating host and format.",
+    "follow": "A scheduled index run requires parent Scheduler29. The synchronized process tree for P431 on H29 records a manual console as its sole parent.",
+    "verdict": "n",
+    "gate": "Specify a falsifiable explanation with discriminating criteria and a plausible alternative for the validated event.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q151-yes-Q3",
+    "record": "A separately timed scheduler trace from H30 has a running-state sample for process P438 at 09:19 UTC. The trace header confirms the originating host and format.",
+    "follow": "The socket ledger for P438 on H30 names flow C438 to Relay438. A separate interface log records bytes crossing in both directions at 09:19.",
+    "verdict": "y",
+    "gate": "Require a separate link to both endpoints and a particular communication within the relevant interval.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q151-yes-Q6",
+    "record": "A separately timed scheduler trace from H31 has a running-state sample for process P445 at 09:26 UTC. The trace header confirms the originating host and format.",
+    "follow": "The application trace reports worker P445 on the same minute. Worker numbers repeat across the cluster and the trace lacks a host or run reference.",
+    "verdict": "-",
+    "gate": "Require an independent bridge to the request identifier and handling application within their local namespace.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q152-yes-Q1",
+    "record": "The original sensor log for link L32 identifies flow C452 from K32 to Relay452 at 09:15. Its calibrated timestamps and schema confirm exchanged bytes.",
+    "follow": "The transfer envelope for C452 references grant A452 for P452 in D32. The directory has contradictory completion states for that grant at 09:15.",
+    "verdict": "u",
+    "gate": "A separate record must connect this event to a particular principal and account action in the correct directory.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q152-yes-Q2",
+    "record": "The original sensor log for link L33 identifies flow C459 from K33 to Relay459 at 09:22. Its calibrated timestamps and schema confirm exchanged bytes.",
+    "follow": "The relay trace names process 42 for C459. Both backends ran process 42 at 09:22 and the relay retained only their common service alias.",
+    "verdict": "-",
+    "gate": "Require a process instance, host and time linked to the event through a discriminating observation.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q153-yes-Q3",
+    "record": "The original tenant T34 journal identifies resize O466 on volume V34 at 09:11. Its schema denotes an applied change and the clock agrees with UTC.",
+    "follow": "The resize manifest specifies expected flow C466 from V34 to Archive466. Both interfaces have continuous records for the hour and neither shows that exchange.",
+    "verdict": "n",
+    "gate": "Require a separate link to both endpoints and a particular communication within the relevant interval.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q153-yes-operator",
+    "record": "The original tenant T35 journal identifies resize O473 on volume V35 at 09:18. Its schema denotes an applied change and the clock agrees with UTC.",
+    "follow": "The control journal binds O473 to console C35 at 09:18. Two operators shared the console and the witness record ends before submission.",
+    "verdict": "u",
+    "gate": "Bind individual evidence to this operation, system and time. An account assignment alone cannot identify the operator.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q154-yes-Q1",
+    "record": "Store B36 produced the primary mailbox entry at 09:25. Its documented status marks M480 delivered into B36 and the server clock matched UTC.",
+    "follow": "The notice payload in M480 identifies membership grant G480 to P480 on D36. The directory journal records effective membership under G480 at 09:25.",
+    "verdict": "y",
+    "gate": "A separate record must connect this event to a particular principal and account action in the correct directory.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q154-yes-Q7",
+    "record": "Store B37 produced the primary mailbox entry at 09:14. Its documented status marks M487 delivered into B37 and the server clock matched UTC.",
+    "follow": "Two branch computers named Reception report a file matching the attachment name in M487. Neither inventory carries a mailbox reference or content digest.",
+    "verdict": "-",
+    "gate": "Require a separate link to a specific file version and system within the event interval.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q155-yes-Q4",
+    "record": "The native directory log on D38 records P494 entering Finance at 09:21. Its event code denotes effective membership and clock calibration confirms the timestamp.",
+    "follow": "The change request for P494 references resize O494 on V38 in T38. The operation index covers the hour but its completion records are unreadable.",
+    "verdict": "u",
+    "gate": "A separate observation must bind the event to a specific operation and resource in the correct tenant.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q155-yes-Q5",
+    "record": "The native directory log on D39 records P501 entering Finance at 09:28. Its event code denotes effective membership and clock calibration confirms the timestamp.",
+    "follow": "The grant for P501 reserves notification M501 for mailbox B39. The transport register records final rejection and the complete mailbox journal shows no deposit.",
+    "verdict": "n",
+    "gate": "Require a separate event link to a specific message and destination mailbox in the same namespace.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q155-yes-history",
+    "record": "The native directory log on D40 records P508 entering Finance at 09:17. Its event code denotes effective membership and clock calibration confirms the timestamp.",
+    "follow": "A role history export lists P508 gaining Finance access at 09:17. It combines three realms that reuse principal numbers and omits the realm field.",
+    "verdict": "-",
+    "gate": "Identify the affected entity, proposed transition and interval in a journal capable of showing reversals.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q188-yes-Q284",
+    "record": "The resize of volume V41 in tenant T41 at 09:24 meets both scheduled maintenance criteria. Verified operation O515 names the planned batch and approved size.",
+    "follow": "The reconciled journal for T41 limits O515 to V41 from 09:24 through 09:30. Every other volume shows uninterrupted prior state throughout the hour.",
+    "verdict": "y",
+    "gate": "Bound the observed event using independent subject and interval evidence regardless of the proposed explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q2-yes-Q151",
+    "record": "The process ledger on H42 lists process P522 running the indexer at 09:13 with 38 milliseconds of CPU time in that sample.",
+    "follow": "An additional process display shows P522 on H42 at 09:13. Its export receipt traces each displayed row directly to the same process ledger.",
+    "verdict": "-",
+    "gate": "Require an identifiable, separately originating record for this exact event before testing its provenance, clock and meaning.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q3-yes-Q1",
+    "record": "The link journal records C529 carrying 470 bytes from station K43 to Relay529 at 09:20 and a 61 byte reply one second later.",
+    "follow": "The payload receipt for C529 identifies principal P529 and grant G529. The directory journal in D43 confirms that exact membership change at 09:20.",
+    "verdict": "y",
+    "gate": "A separate record must connect this event to a particular principal and account action in the correct directory.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q3-yes-Q2",
+    "record": "The link journal records C536 carrying 470 bytes from station K44 to Relay536 at 09:27 and a 61 byte reply one second later.",
+    "follow": "The endpoint register links C536 to expected process P536 on K44 through a unique socket reference. Host samples stop three minutes before 09:27.",
+    "verdict": "u",
+    "gate": "Require a process instance, host and time linked to the event through a discriminating observation.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q323-yes-Q441",
+    "record": "Independent mailbox and transport journals agree that envelope E543 deposited M543 into B45 at 09:16. Both carry the same unique deposit reference.",
+    "follow": "The proposed origin for M543 was relay R45. The unique envelope trace shows R45 forwarding an existing message generated on service Bulletin543.",
+    "verdict": "n",
+    "gate": "Identify a candidate technical origin and evidence distinguishing that origin from intermediaries for this event.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q345-yes-Q4",
+    "record": "Ledger46 handled R550 at 09:23. Its trace and the independent work register carry the same unique job reference linking this request to job J550.",
+    "follow": "The manifest for J550 names tenant T46, volume V46 and resize O550. The original resource register shows that resize completed at 09:39.",
+    "verdict": "y",
+    "gate": "A separate observation must bind the event to a specific operation and resource in the correct tenant.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q346-yes-Q5",
+    "record": "A snapshot of S47 at 09:12 contains file F557 revision 3. An independent import manifest links its exact digest and inode to import I557.",
+    "follow": "Import I557 points to attachment M557 in mailbox B47 by its original deposit reference. The mailbox archive is missing that deposit sequence.",
+    "verdict": "u",
+    "gate": "Require a separate event link to a specific message and destination mailbox in the same namespace.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q348-yes-Q6",
+    "record": "Scheduler records and an independent host trace agree that process P564 on H48 ran job J564 at 09:19 under the same unique run number.",
+    "follow": "The request ledger lists J564 for a Ledger48 calculation at 09:19. Job numbers repeat by host and only a pool name survives on the request.",
+    "verdict": "-",
+    "gate": "Require an independent bridge to the request identifier and handling application within their local namespace.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q348-yes-recoverable",
+    "record": "Scheduler records and an independent host trace agree that process P571 on H49 ran job J571 at 09:26 under the same unique run number.",
+    "follow": "Job J571 names report F571 revision 3 on H49. Verified recovery set C49 contains its catalog entry but readback fails on two required pages.",
+    "verdict": "n",
+    "gate": "Identify an affected object version, recovery copy and readability criterion independently of the process observation.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q356-yes-Q1",
+    "record": "The relay ledger and independent station trace both associate transfer X578 with flow C578 from K50 to Relay578 at 09:15 using its unique transfer tag.",
+    "follow": "The transfer manifest for X578 identifies role change A578 for account P578 in D50. Its directory log confirms the change at 09:15.",
+    "verdict": "y",
+    "gate": "A separate record must connect this event to a particular principal and account action in the correct directory.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q364-yes-Q3",
+    "record": "Tenant T51 recorded resize O585 on V51 at 09:22. An independent batch ledger and the volume trace link that change to job J585 by transaction number.",
+    "follow": "A flow from a storage pool to Relay585 carries job number J585. Two tenants share the pool and independently issue that job number.",
+    "verdict": "-",
+    "gate": "Require a separate link to both endpoints and a particular communication within the relevant interval.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q364-yes-Q440",
+    "record": "Tenant T52 recorded resize O592 on V52 at 09:11. An independent batch ledger and the volume trace link that change to job J592 by transaction number.",
+    "follow": "The proposed origin of O592 is Scheduler52. The original launch receipt for J592 contains a service alias shared by that scheduler and an import service.",
+    "verdict": "u",
+    "gate": "Identify a candidate technical origin and evidence distinguishing that origin from intermediaries for this event.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q364-yes-Q6",
+    "record": "Tenant T53 recorded resize O599 on V53 at 09:18. An independent batch ledger and the volume trace link that change to job J599 by transaction number.",
+    "follow": "Job J599 reserves request R599 for Ledger53. The complete request register records upstream cancellation before the request reached any Ledger53 handler.",
+    "verdict": "n",
+    "gate": "Require an independent bridge to the request identifier and handling application within their local namespace.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q379-yes-Q5",
+    "record": "Realm D54 recorded P606 joining Finance at 09:25. The independent personnel register connects the same effective change to assignment A606 through a unique grant number.",
+    "follow": "A mailbox notice quotes assignment A606 at 09:25. Two sites issue that number and the message omits both site and directory principal.",
+    "verdict": "-",
+    "gate": "Require a separate event link to a specific message and destination mailbox in the same namespace.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q4-yes-Q11",
+    "record": "Tenant T55 logged operation O613 resizing volume V55 from 40 to 60 gigabytes at 09:14. The resource journal marks the resize complete.",
+    "follow": "A separate controller journal for V55 in T55 records O613 at 09:14, including the same size change, from its own device counters.",
+    "verdict": "y",
+    "gate": "Compare the same event and interval across separately originating records while grouping copied observations.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q4-yes-Q3",
+    "record": "Tenant T56 logged operation O620 resizing volume V56 from 40 to 60 gigabytes at 09:21. The resource journal marks the resize complete.",
+    "follow": "The transfer plan for O620 specifies C620 from V56 to Mirror620. Both interfaces lack flow records between 09:10 and 09:35.",
+    "verdict": "u",
+    "gate": "Require a separate link to both endpoints and a particular communication within the relevant interval.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q4-yes-Q83",
+    "record": "Tenant T57 logged operation O627 resizing volume V57 from 40 to 60 gigabytes at 09:28. The resource journal marks the resize complete.",
+    "follow": "The separate device record for O627 on V57 in T57 has a verified timestamp. Its schema defines the reported size as a forecast only.",
+    "verdict": "n",
+    "gate": "Require an identifiable, separately originating record for this exact event before testing its provenance, clock and meaning.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q4-yes-history",
+    "record": "Tenant T58 logged operation O634 resizing volume V58 from 40 to 60 gigabytes at 09:17. The resource journal marks the resize complete.",
+    "follow": "The state journal lists a second size transition for V58 at 09:45. Three tenants reuse this volume label and the journal omits tenant identifiers.",
+    "verdict": "-",
+    "gate": "Identify the affected entity, proposed transition and interval in a journal capable of showing reversals.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q426-yes-Q493",
+    "record": "Process P641 started on H59 at 09:24. Its parent instance and a separate launch receipt identify scheduler S59 as the originating service for that run.",
+    "follow": "For all eight cores on H59, mean utilization rose from 24 to 68 percent between adjacent ten minute intervals immediately before and after P641 started.",
+    "verdict": "y",
+    "gate": "Require the same population, metric, units and comparable intervals. Attribution is independent of the measured effect.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q5-yes-Q12",
+    "record": "Mailbox B60 received message M648 at 09:13. The local delivery log shows a final deposit of 2841 bytes in its inbox.",
+    "follow": "The only additional item for M648 in B60 reproduces the original mailbox row verbatim. The complete source inventory identifies no separate deposit recorder.",
+    "verdict": "n",
+    "gate": "Compare the same event and interval across separately originating records while grouping copied observations.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q5-yes-Q147",
+    "record": "Mailbox B61 received message M655 at 09:20. The local delivery log shows a final deposit of 2841 bytes in its inbox.",
+    "follow": "A separate storage trace records M655 entering B61 at 09:20. The native device header, calibrated clock and event dictionary confirm a completed deposit.",
+    "verdict": "y",
+    "gate": "Require an identifiable, separately originating record for this exact event before testing its provenance, clock and meaning.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q5-yes-commit",
+    "record": "Mailbox B62 received message M662 at 09:27. The local delivery log shows a final deposit of 2841 bytes in its inbox.",
+    "follow": "The instruction in M662 names operation O662 changing order A62 to revision 3. Its transaction journal shows preparation followed by an unreadable final page.",
+    "verdict": "u",
+    "gate": "Require a separate transaction reference binding the proposed change to an operation and object revision.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q5-yes-lineage",
+    "record": "Mailbox B63 received message M669 at 09:16. The local delivery log shows a final deposit of 2841 bytes in its inbox.",
+    "follow": "A report quotes the same delivery minute and subject as M669. Four inboxes received that subject and the report contains only a daily aggregate.",
+    "verdict": "-",
+    "gate": "Identify the two records and the exact assertion whose derivation is in question.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q509-yes-recovery",
+    "record": "Ledger64 handled R676 at 09:30. Across the same 20 branches, failed submissions rose from 2 to 12 per thousand between consecutive 15 minute periods ending 09:45.",
+    "follow": "Ledger64 recorded 3, 4 and 8 failures per thousand across three five minute samples after 09:45 for those branches. The limit was five throughout.",
+    "verdict": "n",
+    "gate": "Require an identified metric, stable population, acceptable range and bounded follow-up interval.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q6-yes-Q148",
+    "record": "The request journal for Ledger65 records handler entry for request R683 at 09:12 followed by a completed calculation 85 milliseconds later.",
+    "follow": "An independent runtime probe identifies R683 on Ledger65 at 09:12. Two schema versions assign different meanings to the recorded event code and its version header is missing.",
+    "verdict": "u",
+    "gate": "Require an identifiable, separately originating record for this exact event before testing its provenance, clock and meaning.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q6-yes-controller",
+    "record": "The request journal for Ledger66 records handler entry for request R690 at 09:19 followed by a completed calculation 85 milliseconds later.",
+    "follow": "The terminal report lists session S690 at 09:19 under the same shared account as R690. Four simultaneous sessions used that account on Ledger66.",
+    "verdict": "-",
+    "gate": "Require an identified session explicitly linked to this request and independent evidence of human control.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q7-yes-Q149",
+    "record": "The 09:26 directory inventory for S67 lists file F697 revision 3 under reports with a length of 8210 bytes and an allocated inode.",
+    "follow": "A separate synchronized disk survey on S67 lists F697 revision 3 at 09:26. Its original volume header and extent map confirm allocated content.",
+    "verdict": "y",
+    "gate": "Require an identifiable, separately originating record for this exact event before testing its provenance, clock and meaning.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q7-yes-Q5",
+    "record": "The 09:15 directory inventory for S68 lists file F704 revision 3 under reports with a length of 8210 bytes and an allocated inode.",
+    "follow": "The file manifest cites expected message M704 for mailbox B68. The final transport receipt and complete deposit journal establish rejection before delivery.",
+    "verdict": "n",
+    "gate": "Require a separate event link to a specific message and destination mailbox in the same namespace.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q82-yes-Q1",
+    "record": "The independent interface recorder on K69 shows communication C711 with Relay711 at 09:22 UTC. Its frame schema and calibrated clock confirm a completed exchange.",
+    "follow": "The relay receipt for C711 names account P711 and membership operation A711 on D69. Two directory replicas disagree about whether that change took effect.",
+    "verdict": "u",
+    "gate": "A separate record must connect this event to a particular principal and account action in the correct directory.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q82-yes-Q2",
+    "record": "The independent interface recorder on K70 shows communication C718 with Relay718 at 09:11 UTC. Its frame schema and calibrated clock confirm a completed exchange.",
+    "follow": "The workstation journal records process P718 beside connection number C718. Each interface numbers connections locally and the journal lacks interface and remote endpoint fields.",
+    "verdict": "-",
+    "gate": "Require a process instance, host and time linked to the event through a discriminating observation.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q83-yes-Q3",
+    "record": "Volume V71 supplied its own change journal, separate from the tenant log. Its synchronized 09:18 entry confirms applied resize O725 under tenant T71.",
+    "follow": "The journal for O725 identifies replication flow C725 from V71 to Mirror725. An independent interface counter records 82 megabytes exchanged on that flow at 09:18.",
+    "verdict": "y",
+    "gate": "Require a separate link to both endpoints and a particular communication within the relevant interval.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q83-yes-Q6",
+    "record": "Volume V72 supplied its own change journal, separate from the tenant log. Its synchronized 09:25 entry confirms applied resize O732 under tenant T72.",
+    "follow": "An invocation manifest links O732 to request R732 on Ledger72. The application journal covers receipt at its front end but loses the handler interval.",
+    "verdict": "u",
+    "gate": "Require an independent bridge to the request identifier and handling application within their local namespace.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q83-yes-operator",
+    "record": "Volume V73 supplied its own change journal, separate from the tenant log. Its synchronized 09:14 entry confirms applied resize O739 under tenant T73.",
+    "follow": "The complete launch record for O739 on T73 shows an autonomous timer originating the resize. No interactive submission occurred for this operation.",
+    "verdict": "n",
+    "gate": "Bind individual evidence to this operation, system and time. An account assignment alone cannot identify the operator.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q85-yes-Q4",
+    "record": "The primary trace came from Ledger74 itself. Its event dictionary identifies a handler start for request R746 at 09:21 on a synchronized application clock.",
+    "follow": "The resource console shows request R746 beside a volume resize at 09:21. Its export combines two application namespaces that independently assign request numbers.",
+    "verdict": "-",
+    "gate": "A separate observation must bind the event to a specific operation and resource in the correct tenant.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q86-yes-Q5",
+    "record": "The original catalog from S75 lists revision 3 of file F753 at 09:28. Its documented allocation code indicates local residency and its clock matches UTC.",
+    "follow": "The provenance header for F753 on S75 carries the deposit reference for M753 in B75. The mailbox journal confirms that exact delivery at 09:28.",
+    "verdict": "y",
+    "gate": "Require a separate event link to a specific message and destination mailbox in the same namespace.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "assignment-yes-custody",
+    "record": "The delegation ledger names Mara as holder of account P760 for inventory counts at site S76 from 09:00 through 10:00, including the 09:17 count.",
+    "follow": "The equipment sheet names Mara and inventory station S76. Two scanners were reserved for that station under separate loans with different recipients.",
+    "verdict": "-",
+    "gate": "Require a linked physical asset, specific transfer and named parties beyond the account delegation.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "commit-yes-coverage",
+    "record": "The durable journal on Ledger77 records operation O767 committing the new quantity of 42 to order A77 revision 3 at 09:24 under transaction T767.",
+    "follow": "The audit archive for Ledger77 drops commit records for orders including A77 between 09:40 and 09:50. Its retrieval index confirms that interval is empty.",
+    "verdict": "n",
+    "gate": "Identify the event type, source, population and interval whose collection and retrieval coverage matters independently.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "commit-yes-stage",
+    "record": "The durable journal on Ledger78 records operation O774 committing the new quantity of 42 to order A78 revision 3 at 09:13 under transaction T774.",
+    "follow": "The independent dispatch register records transaction T774 for order A78 revision 3 passing dispatch at 09:42 with its unique outbound receipt.",
+    "verdict": "y",
+    "gate": "Bind the transaction and revision to a named stage, independent register and interval.",
+    "judgment": "keep"
+  },
+  {
+    "id": "confirmation-yes-commit",
+    "record": "At 09:20, the independent confirmation register records Mara quoting instruction I781 revision 3 and confirming its exact quantity of 42 for order A79.",
+    "follow": "The transaction register binds I781 revision 3 to quantity change O781 on A79. The complete journal records rollback and no later commit.",
+    "verdict": "n",
+    "gate": "Require a separate transaction reference binding the proposed change to an operation and object revision.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "controller-yes-mail-rule",
+    "record": "A witnessed terminal record and contemporaneous attendance log identify Mara as the only person controlling session S788 on workstation W80 from 09:05 through 09:45.",
+    "follow": "The mailbox change request names session S788 and forwarding rule revision F788. The rule journal shows that revision but its creator entry is incomplete.",
+    "verdict": "u",
+    "gate": "Require a specific rule revision and an independent link to the identified session during its control interval.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "delivery-yes-relation",
+    "record": "The final receiving ledger at depot D81 confirms arrival of package C795 revision 3 at 09:16 with all 42 parts and a matching content digest.",
+    "follow": "The independent depot receipt R795 names C795 revision 3 at D81 with the same unique consignment stamp and exact package digest.",
+    "verdict": "y",
+    "gate": "Require a specific receipt, delivery and relationship discriminator from independently originating records.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "receipt-yes-approval",
+    "record": "Receipt A802 bears the collection identifier of tenant T82 and names its volume audit journal as the source for 09:00 through 10:00 UTC.",
+    "follow": "The approval register lists a volume review for T82 during the same hour. Four collections used that description with separate activity numbers.",
+    "verdict": "-",
+    "gate": "Identify the exact activity, scope, time and particular authorization source independently of collection provenance.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "relation-yes-lineage",
+    "record": "The dispatch register and independent receiving journal agree that receipt A809 covers shipment S16 at 09:12 through their shared unique consignment number and package digest.",
+    "follow": "Report H809 repeats the quantity on receipt A809. The archived draft and origin ledger show that quantity was independently entered before A809 existed.",
+    "verdict": "n",
+    "gate": "Identify the two records and the exact assertion whose derivation is in question.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "use-yes-coverage",
+    "record": "The file access journal and renderer trace agree that process P816 on S17 read all of file F816 revision 3 for preview at 09:19.",
+    "follow": "The preview journal for S17 records P816 reading F816 but lacks collector heartbeats for 09:35 through 09:50. Retention records for that period are incomplete.",
+    "verdict": "u",
+    "gate": "Identify the event type, source, population and interval whose collection and retrieval coverage matters independently.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q149-yes-Q2",
+    "record": "A separately acquired volume catalog from S18 identifies F823 revision 3 as resident at 09:26 UTC. The catalog schema and capture clock were verified.",
+    "follow": "The host chart lists process P823 beside a file called F823 at 09:26. The chart combines volumes from multiple systems under a shared display name.",
+    "verdict": "-",
+    "gate": "Require a process instance, host and time linked to the event through a discriminating observation.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q149-yes-Q219",
+    "record": "A separately acquired volume catalog from S19 identifies F830 revision 3 as resident at 09:15 UTC. The catalog schema and capture clock were verified.",
+    "follow": "The published release criterion for F830 revision 3 requires digest D830 and size 8210 bytes. An independent readback from S19 matches both values.",
+    "verdict": "y",
+    "gate": "Specify a falsifiable explanation with discriminating criteria and a plausible alternative for the validated event.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q149-yes-Q259",
+    "record": "A separately acquired volume catalog from S20 identifies F837 revision 3 as resident at 09:22 UTC. The catalog schema and capture clock were verified.",
+    "follow": "The proposed boundary includes only S20 for this hour. A synchronized fleet survey also locates the identical file F837 revision 3 on host H837.",
+    "verdict": "n",
+    "gate": "Bound the observed event using independent subject and interval evidence regardless of the proposed explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q149-yes-Q5",
+    "record": "A separately acquired volume catalog from S21 identifies F844 revision 3 as resident at 09:11 UTC. The catalog schema and capture clock were verified.",
+    "follow": "A separate attachment index connects the digest of F844 to M844 in B21. The synchronized mailbox register records the final deposit at 09:11.",
+    "verdict": "y",
+    "gate": "Require a separate event link to a specific message and destination mailbox in the same namespace.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q149-yes-artifact-risk",
+    "record": "A separately acquired volume catalog from S22 identifies F851 revision 3 as resident at 09:18 UTC. The catalog schema and capture clock were verified.",
+    "follow": "The isolated compatibility report for F851 revision 3 tests unintended document loss during conversion against a clean reference. The final integrity comparison is missing.",
+    "verdict": "u",
+    "gate": "Require the exact artifact version, test conditions, harm criterion and competing explanation independent of local use.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q149-yes-use",
+    "record": "A separately acquired volume catalog from S23 identifies F858 revision 3 as resident at 09:25 UTC. The catalog schema and capture clock were verified.",
+    "follow": "The preview register lists F858 under process P858 at 09:25. Two revisions of F858 coexisted on S23 and the preview register stores only filenames.",
+    "verdict": "-",
+    "gate": "Identify the process, system, file version and proposed operation with a discriminator beyond the filename.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q219-no-Q259",
+    "record": "File F865 revision 3 was present on S24 at 09:14. The release copy requires digest D865. The verified digest was D24.",
+    "follow": "The complete fleet catalog places F865 revision 3 solely on S24 from 09:05 to 09:45, matching both proposed time limits and system scope.",
+    "verdict": "y",
+    "gate": "Bound the observed event using independent subject and interval evidence regardless of the proposed explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q219-unknown-Q259",
+    "record": "File F872 revision 3 was present on S25 at 09:21. The release copy requires digest D872. The catalog omits the digest.",
+    "follow": "The proposed scope covers S25 alone from 09:05 through 09:45. The other five systems lack catalog samples covering the middle ten minutes.",
+    "verdict": "u",
+    "gate": "Bound the observed event using independent subject and interval evidence regardless of the proposed explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q219-yes-Q259",
+    "record": "File F879 revision 3 was present on S26 at 09:28. The release copy requires digest D879. The independently measured digest was D879.",
+    "follow": "The proposed interval for F879 on S26 ends at 09:35. The synchronized local catalog still records revision 3 resident at 09:52.",
+    "verdict": "n",
+    "gate": "Bound the observed event using independent subject and interval evidence regardless of the proposed explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q221-no-Q261",
+    "record": "Process P886 ran on H27 at 09:17. The scheduled run requires parent instance Scheduler27. The verified parent was Console886.",
+    "follow": "The proposed run of P886 on H27 ends at 09:40. A scheduler sample with the same boot and start identifiers records it running at 09:46.",
+    "verdict": "n",
+    "gate": "Bound the observed event using independent subject and interval evidence regardless of the proposed explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q221-unknown-Q261",
+    "record": "Process P893 ran on H28 at 09:24. The scheduled run requires parent instance Scheduler28. The parent field was truncated.",
+    "follow": "The reported interval for P893 comes from a pooled scheduler export. Three hosts reuse process numbers and the export carries only a cluster alias.",
+    "verdict": "-",
+    "gate": "Bound the observed event using independent subject and interval evidence regardless of the proposed explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q221-yes-Q261",
+    "record": "Process P900 ran on H29 at 09:13. The scheduled run requires parent instance Scheduler29. The recorded parent was Scheduler29.",
+    "follow": "The proposed 09:05 through 09:45 run on H29 matches the complete scheduler history for P900 including both start and exit timestamps.",
+    "verdict": "y",
+    "gate": "Bound the observed event using independent subject and interval evidence regardless of the proposed explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q224-no-Q257",
+    "record": "Mailbox B30 received M907 at 09:20. The scheduled bulletin requires envelope E907. The original delivery stamp identifies envelope E30 instead.",
+    "follow": "The proposed recipient set contains only B30 for M907 during this hour. One of four recipient journals lost the page containing its delivery sequence.",
+    "verdict": "u",
+    "gate": "Bound the observed event using independent subject and interval evidence regardless of the proposed explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q224-unknown-Q257",
+    "record": "Mailbox B31 received M914 at 09:27. The scheduled bulletin requires envelope E914. The delivery stamp lacks its envelope number.",
+    "follow": "The proposed single mailbox scope for M914 excludes Archive914. Its independently timed deposit journal shows the same message arriving there at 09:43.",
+    "verdict": "n",
+    "gate": "Bound the observed event using independent subject and interval evidence regardless of the proposed explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q224-yes-Q257",
+    "record": "Mailbox B32 received M921 at 09:16. The scheduled bulletin requires envelope E921. The verified delivery stamp identifies envelope E921.",
+    "follow": "The proposed recipient set of B32 alone during this hour matches the reconciled delivery ledger for M921 across all six mailbox partitions.",
+    "verdict": "y",
+    "gate": "Bound the observed event using independent subject and interval evidence regardless of the proposed explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q225-no-Q258",
+    "record": "Ledger33 handled R928 at 09:23. The nightly reconciliation requires batch tag J928. The validated trace shows a different batch J33.",
+    "follow": "The proposed boundary of Ledger33 alone between 09:05 and 09:45 matches all R928 handler timestamps in the reconciled four instance register.",
+    "verdict": "y",
+    "gate": "Bound the observed event using independent subject and interval evidence regardless of the proposed explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q225-unknown-Q258",
+    "record": "Ledger34 handled R935 at 09:12. The nightly reconciliation requires batch tag J935. The batch field is missing from the trace.",
+    "follow": "The proposed branch interval comes from a register keyed solely by R935. Two applications issued that local number in the same branch during the hour.",
+    "verdict": "-",
+    "gate": "Bound the observed event using independent subject and interval evidence regardless of the proposed explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q225-yes-Q258",
+    "record": "Ledger35 handled R942 at 09:19. The nightly reconciliation requires batch tag J942. The verified trace records batch J942 on this handler.",
+    "follow": "The proposed range ends at 09:40 for R942 on Ledger35. A missing worker partition leaves the final handler completion time unresolved.",
+    "verdict": "u",
+    "gate": "Bound the observed event using independent subject and interval evidence regardless of the proposed explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q257-yes-Q323",
+    "record": "The complete mailbox register puts delivery of M949 solely in B36 at 09:26. No other mailbox appears in the reconciled hourly recipient list.",
+    "follow": "The transport ledger names envelope E949 as the carrier for M949. Its unique deposit stamp matches the independently generated mailbox receipt in B36.",
+    "verdict": "y",
+    "gate": "Require a second named observation, a precise proposed relationship and a discriminator beyond temporal proximity.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q258-yes-Q345",
+    "record": "The reconciled runtime register limits handling of R956 to Ledger37 between 09:20 and 09:21. All four application instances reported throughout the hour.",
+    "follow": "Job J956 was attributed to R956 on Ledger37. Independent, complete transaction registers assign J956 exclusively to a different request with another invocation key.",
+    "verdict": "n",
+    "gate": "Require a second named observation, a precise proposed relationship and a discriminator beyond temporal proximity.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q259-yes-Q346",
+    "record": "The complete fleet catalog places file F963 revision 3 only on S38 between 09:15 and 09:40. Both boundary snapshots agree with the change journal.",
+    "follow": "Import I963 claims the digest of F963 revision 3 on S38. Two simultaneous imports supplied identical bytes and the destination inode reference is truncated.",
+    "verdict": "u",
+    "gate": "Require a second named observation, a precise proposed relationship and a discriminator beyond temporal proximity.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q261-yes-Q348",
+    "record": "The reconciled process history limits run P970 to H39 between 09:15 and 09:40. All 12 hosts have complete start and exit records.",
+    "follow": "A batch summary mentions P970 at 09:22 alongside job J970. It merges local process numbers from 12 hosts without recording their originating machines.",
+    "verdict": "-",
+    "gate": "Require a second named observation, a precise proposed relationship and a discriminator beyond temporal proximity.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q284-yes-Q364",
+    "record": "The full tenant journal and synchronized resource history restrict resize O977 to volume V40 in T40 between 09:15 and 09:16, with all partitions accounted for.",
+    "follow": "The independent job receipt for J977 and volume journal for O977 on V40 in T40 carry the same unique resize transaction and start timestamp.",
+    "verdict": "y",
+    "gate": "Require a second named observation, a precise proposed relationship and a discriminator beyond temporal proximity.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q440-no-Q507",
+    "record": "Tenant T41 applied resize O984 to V41 at 09:30. The proposed origin was scheduler S41. The launch receipt uniquely identifies console C984.",
+    "follow": "For V41 in T41, mean read time increased from 6 to 13 milliseconds across equal 15 minute periods immediately before and after O984.",
+    "verdict": "y",
+    "gate": "Require the same population, metric, units and comparable intervals. Attribution is independent of the measured effect.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q440-unknown-Q507",
+    "record": "Tenant T42 applied resize O991 to V42 at 09:30. The proposed origin was scheduler S42. Two services share the recorded launch alias.",
+    "follow": "Mean write time for V42 in T42 remained 7 milliseconds across both complete 15 minute intervals bracketing O991, with the same request mix.",
+    "verdict": "n",
+    "gate": "Require the same population, metric, units and comparable intervals. Attribution is independent of the measured effect.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q440-yes-Q507",
+    "record": "Tenant T43 applied resize O998 to V43 at 09:30. The proposed origin was scheduler S43. Independent launch records identify that scheduler instance.",
+    "follow": "The proposed measure is mean read time on V43 before and after O998. The second 15 minute interval lacks readings for seven minutes.",
+    "verdict": "u",
+    "gate": "Require the same population, metric, units and comparable intervals. Attribution is independent of the measured effect.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q441-no-Q508",
+    "record": "Mailbox B44 received M1005 at 09:30. The proposed originating service was relay R44. The complete origin trace identifies sender service X1005.",
+    "follow": "For B44, both complete 15 minute periods surrounding delivery of M1005 show a mean deposit delay of 12 seconds across the same sender group.",
+    "verdict": "n",
+    "gate": "Require the same population, metric, units and comparable intervals. Attribution is independent of the measured effect.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q441-unknown-Q508",
+    "record": "Mailbox B45 received M1012 at 09:30. The proposed originating service was relay R45. The origin stamp covers two indistinguishable relays.",
+    "follow": "A report shows increased delay for mailbox alias Sales at 09:30. Two regions share that alias and the report contains only regional display names.",
+    "verdict": "-",
+    "gate": "Require the same population, metric, units and comparable intervals. Attribution is independent of the measured effect.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q441-yes-Q508",
+    "record": "Mailbox B46 received M1019 at 09:30. The proposed originating service was relay R46. The originating spool and delivery stamp independently identify R46.",
+    "follow": "For B46, mean delivery delay across the same sender group rose from 4 to 17 seconds between adjacent 15 minute periods bracketing M1019.",
+    "verdict": "y",
+    "gate": "Require the same population, metric, units and comparable intervals. Attribution is independent of the measured effect.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q507-yes-service-effect",
+    "record": "Tenant T47 resized volume V47 under O1026 at 09:30. Its mean read delay rose from 4 to 10 milliseconds across adjacent 15 minute intervals.",
+    "follow": "The reporting service maps V47 to 12 branches. Their completed reports stayed at 98 per hundred submissions in both 15 minute intervals around O1026.",
+    "verdict": "n",
+    "gate": "Identify the service, population, metric and comparable baseline before interpreting service changes independently of technical attribution.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q508-yes-service-effect",
+    "record": "Mailbox B48 received M1033 at 09:30. Mean deposit delay for that mailbox rose from 6 to 18 seconds across adjacent 15 minute intervals.",
+    "follow": "Mailbox B48 serves the returns desk. Its baseline was 84 timely replies per hundred cases, but the matching follow-up interval lacks a complete case count.",
+    "verdict": "u",
+    "gate": "Identify the service, population, metric and comparable baseline before interpreting service changes independently of technical attribution.",
+    "judgment": "narrow"
+  }
+]

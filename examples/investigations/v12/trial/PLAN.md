@@ -1,0 +1,17 @@
+# Draft.12 development comparison
+
+Preserve the draft.11 question IDs, outcome guards, relationships, review thresholds and source binding rules. A poorly presented decision can look like a missing link. First test presentation and explicit finding requirements without adding questions.
+
+## Evidence and exclusion
+
+Only use the already exposed draft.11 development panel and controlled structural examples. The 12 paired investigations are historical, including their previously published gaps. Never use them or their variants in the 3,000. Keep the 100 prospective leads outside tuning. Those aggregate index matches and notification letters alone cannot supply an independent answer key. The final holdout is unassigned. Freeze evidence, independent keys, assignments, engine versions, exclusions, conditions and scoring before any trial admissions.
+
+## Measurements
+
+1. Compare the previous direct-link order with a compact ranked shortlist over the identical enabled direct edges. For each linked visit look at the alert and its recorded parent claim, basis and reopening condition. No target, reference key, graded outcome, target text, subsequent evidence or guided checklist may enter ranking. Count choices first, within three and within five. Show reciprocal rank, coverage, ties and observed candidate burden by arm. Report a paired breakdown and every regression. Separate difficult menus with more than three alternatives. Historical selections can be flawed. These are descriptive navigation proxies. They cannot establish due-question discovery, work saved, correct routing or analyst efficacy.
+2. Record all 1,596 question and outcome menus, including conditional resumes and prior visits. Surface required findings separately. Show at most three optional groups first and preserve access to the rest. Test identical choice sets, opt-out, deterministic ordering and no implicit selection. A shorter initial list does not remove an obligation.
+3. Use the existing blinded mappings for a retrospective omission audit only. Compare recoverable answers, directly answered objectives, explicit findings with every keyed source, and entire reports. Keep the key outside the operational selector. An omitted finding remains missing even if a reviewer can infer it. Check the size and direction of any error from a second reader. This is an audit of previous records and grading rules. No credit for improving existing work.
+4. Challenge the completion contract using affirmative, negative and genuinely unresolved findings, supported non-applicability, copied evidence, multiple material issues for the same test, bundled submissions, overlapping and sequential withdrawals, independent branches and inconsistent scope. A correction that preserves a conclusion must still trigger a fresh evidentiary check. Count rejection and acceptance separately. Cross-check dependency closure with a separate implementation. An automatic rejection is a control property, not independent analyst skill.
+5. Rebuild from the immutable pin. Require exact question and edge identity after removing version and added guidance only. Replay all prior route and receiver checks on the new pin. Preserve failures and alternative explanations when a test shows a problem. Do not release a candidate on aggregate improvements alone. Report unmeasured end-to-end gates separately.
+
+No operational endpoint, external effects, vendor workflow, response playbook or case status belongs in the candidate. Ship only local research material.

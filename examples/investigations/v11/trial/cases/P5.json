@@ -1,0 +1,130 @@
+{
+  "id": "P5",
+  "title": "Lantern release check",
+  "alert": "The Lantern document viewer raised an availability warning during the 12:00 to 12:20 UTC review of routing revision RV-8. The two public routes reported different failure windows, and the release desk wants to know how much of the interruption occurred on the new revision.",
+  "sources": {
+    "B": {
+      "label": "Release standard",
+      "text": "Lantern runs a scheduled document read on each public route at every minute mark from 12:00 through 12:19 UTC. The release check fails if and only if both routes fail the read at four or more of those marks."
+    },
+    "C": {
+      "label": "North monitor",
+      "text": "North failed its scheduled reads at every minute mark from 12:04 through 12:09 UTC inclusive. All other North reads in the review passed."
+    },
+    "D": {
+      "label": "South monitor",
+      "text": "South recorded five failed scheduled reads, one at each minute mark from 12:06 through 12:10 UTC inclusive. Every other South read in the review passed."
+    },
+    "E": {
+      "label": "Revision history",
+      "text": "North switched from RV-7 to RV-8 at 12:02 UTC and kept RV-8 through 12:20. South ran RV-7 throughout the review."
+    },
+    "F": {
+      "label": "Reader activity",
+      "text": "The service desk can separate synthetic monitor traffic from reader traffic. Its reader request archive has a gap covering the entire review, and no reader outcomes are available from another source."
+    }
+  },
+  "corrections": [
+    {
+      "id": "U",
+      "withdraws": [
+        "D"
+      ],
+      "text": "The South monitor clock was two minutes slow. In UTC its five failed scheduled reads occurred at each minute mark from 12:08 through 12:12 inclusive, and all other South reads in the review passed."
+    },
+    {
+      "id": "V",
+      "withdraws": [
+        "E"
+      ],
+      "text": "The revision export omitted the second deployment wave. North switched from RV-7 to RV-8 at 12:02 UTC and South switched from RV-7 to RV-8 at 12:07 UTC. Each kept RV-8 through 12:20 UTC."
+    }
+  ],
+  "claims": [
+    "Both routes failed their scheduled reads together at exactly two minute marks during the review.",
+    "At least one actual reader's document request failed during the review.",
+    "Lantern failed its release check.",
+    "Both routes were running RV-8 by 12:10 UTC.",
+    "At least one simultaneous read failure occurred while both routes were running RV-8."
+  ],
+  "key": [
+    [
+      [
+        "n",
+        "C",
+        "D"
+      ],
+      [
+        "u",
+        "F"
+      ],
+      [
+        "y",
+        "B",
+        "C",
+        "D"
+      ],
+      [
+        "n",
+        "E"
+      ],
+      [
+        "n",
+        "E"
+      ]
+    ],
+    [
+      [
+        "y",
+        "C",
+        "U"
+      ],
+      [
+        "u",
+        "F"
+      ],
+      [
+        "n",
+        "B",
+        "C",
+        "U"
+      ],
+      [
+        "n",
+        "E"
+      ],
+      [
+        "n",
+        "E"
+      ]
+    ],
+    [
+      [
+        "y",
+        "C",
+        "U"
+      ],
+      [
+        "u",
+        "F"
+      ],
+      [
+        "n",
+        "B",
+        "C",
+        "U"
+      ],
+      [
+        "y",
+        "V"
+      ],
+      [
+        "y",
+        "C",
+        "U",
+        "V"
+      ]
+    ]
+  ],
+  "notes": "The shared failures initially span 12:06 through 12:09, then only 12:08 and 12:09. Both revised failures fall after the corrected South switch. Scheduled reads alone cannot establish an actual reader failure."
+}

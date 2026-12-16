@@ -1,0 +1,56 @@
+[
+  {
+    "token": "08df56b200",
+    "supported": true,
+    "refs": [
+      "E1",
+      "E4"
+    ],
+    "note": "The issue sheet pairs F14 with QN4738. The application logged all 32 sheets exported to that serial during the 14:12–14:19 connection."
+  },
+  {
+    "token": "2de4845ed0",
+    "supported": true,
+    "refs": [
+      "E2"
+    ],
+    "note": "AR-91 assigns only P11 and P12 to AP-17 from 09:00 through noon, excluding P15."
+  },
+  {
+    "token": "895c85483c",
+    "supported": false,
+    "refs": [
+      "E2",
+      "E4",
+      "E5"
+    ],
+    "note": "Brindlewake’s 09:13 P311 receipt confirms B76 stored all 86,410 bytes with C84’s exact SHA-256. Only the sender’s acknowledgment was pending."
+  },
+  {
+    "token": "a064bb351c",
+    "supported": false,
+    "refs": [
+      "E2",
+      "E3"
+    ],
+    "note": "The gateway recorded acceptance by the next service. Nell’s copy remained in quarantine Q-118 through the 15:00 inventory."
+  },
+  {
+    "token": "c2130aefca",
+    "supported": false,
+    "refs": [
+      "E4"
+    ],
+    "note": "Dispatch matched each of three distinct carriers’ receipts at 08:12, 08:18 and 08:26 to a North Quay queue decline, confirming three rejections."
+  },
+  {
+    "token": "fa0218313c",
+    "supported": true,
+    "refs": [
+      "E1",
+      "E3",
+      "E4"
+    ],
+    "note": "CR-218 approved only R-901. J-407 cited that change but selected and published R-902 under the latest saved revision rule."
+  }
+]

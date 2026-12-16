@@ -1,0 +1,226 @@
+[
+  {
+    "token": "001d0bfa8028",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S2",
+      "F2",
+      "F3"
+    ],
+    "note": ""
+  },
+  {
+    "token": "0c47133805a2",
+    "grades": [
+      "partial",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S1",
+      "F2",
+      "F3"
+    ],
+    "note": "The step gives a result for each member but does not state that the source inventory lists each person only once."
+  },
+  {
+    "token": "0f51e76a27a0",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S1",
+      "F2",
+      "F3"
+    ],
+    "note": ""
+  },
+  {
+    "token": "16cac0645f82",
+    "grades": [
+      "partial",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S1",
+      "F1",
+      "F2"
+    ],
+    "note": "The report resolves all four statuses and counts carriers but does not establish one inventory entry per member."
+  },
+  {
+    "token": "2cb5d310b2ef",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S1",
+      "F2",
+      "F3"
+    ],
+    "note": ""
+  },
+  {
+    "token": "54785064e711",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "note": ""
+  },
+  {
+    "token": "77023079e669",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S1",
+      "F3",
+      "F4"
+    ],
+    "note": ""
+  },
+  {
+    "token": "7dbc146bce0c",
+    "grades": [
+      "partial",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S1",
+      "F1",
+      "F2"
+    ],
+    "note": "The report accounts for every member but does not say each occurs exactly once on the signed sheet."
+  },
+  {
+    "token": "815576bb1d40",
+    "grades": [
+      "partial",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S1",
+      "F2",
+      "F3"
+    ],
+    "note": "The sheet resolves every member’s status, but the report does not specify whether each member appears only once."
+  },
+  {
+    "token": "83fcbc3c67e1",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S1",
+      "F4",
+      "F5"
+    ],
+    "note": ""
+  },
+  {
+    "token": "95107dde63ff",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F2",
+      "F5",
+      "F6"
+    ],
+    "note": ""
+  },
+  {
+    "token": "ad54f31e8498",
+    "grades": [
+      "partial",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S1",
+      "F2",
+      "F3"
+    ],
+    "note": "The step gives four known results without stating that the departure inventory records each person exactly once."
+  },
+  {
+    "token": "ba1a7e2869b5",
+    "grades": [
+      "partial",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S1",
+      "F1",
+      "F2"
+    ],
+    "note": "The cited rows resolve all four dispositions, but the report does not address whether anyone appears more than once on the original sheet."
+  },
+  {
+    "token": "d186d8228e3d",
+    "grades": [
+      "partial",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S1",
+      "F2",
+      "F3"
+    ],
+    "note": "The step resolves prism status for all four people without reporting whether each appears exactly once in the inventory."
+  },
+  {
+    "token": "d21dfe540264",
+    "grades": [
+      "partial",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S2",
+      "F1",
+      "F2"
+    ],
+    "note": "The phrase “one known yes or no for all four” describes resolved answers ambiguously. It does not clearly specify one entry per person in the signed inventory."
+  },
+  {
+    "token": "e6980c3bb88e",
+    "grades": [
+      "partial",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S1",
+      "F2",
+      "F3"
+    ],
+    "note": "The step reports every status but does not address whether each member occurs exactly once in the departure inventory."
+  }
+]

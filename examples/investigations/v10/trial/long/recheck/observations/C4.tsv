@@ -1,0 +1,56 @@
+1	y	-	-	Missing namespace leaves tenant aliases unresolved
+2	u	Q581	y	Six readers’ latency doubled to 16 ms
+3	y	use	y	P73 read revision 3 with matching digest
+4	y	Q7	n	Opening inventory empty for F2282, creation excluded
+5	y	-	-	Two pools reuse PID and controller identifiers
+6	y	Q2	y	Scheduler recorded PID 3178 during boot B17
+7	n	Q501	u	Later report covers only two of sixteen
+8	y	Q184	u	Only six digest characters survived
+9	n	Q493	n	Five editors measured 76 ms both intervals
+10	u	Q299	u	Missing destination page leaves other recipients unresolved
+11	y	Q185	u	S442 lacks initial submission result
+12	y	distinct	n	Complete register has one distinct dispatch key
+13	y	Q343	n	Minimum separation 5.2 seconds exceeds three
+14	n	Q245	u	Journal skips proposed removal at 09:42
+15	n	order	n	Enqueue followed handoff by at least nine seconds
+16	y	Q245	n	F753 present since 09:06, before proposed start
+17	n	Q268	y	Boot B672 confirms both lifetime boundaries
+18	y	Q6	y	Archive logged R4347 entering search handler
+19	y	Q6	u	Archive lost its entire 09:12 handler segment
+20	u	Q457	u	Later export lacks delivery times
+21	y	Q233	y	Unique shared job and scheduler receipt
+22	y	Q510	n	Twelve editors averaged 315 ms both intervals
+23	n	Q508	n	Outbound processing remained at 102 ms
+24	y	-	-	Two mailboxes share local M193 identifier
+25	u	Q245	n	Same generation still present at 09:22
+26	y	Q6	y	Ledger31 logged R16 entering calculation handler
+27	y	Q3	y	Both endpoints recorded frame 810
+28	u	Q487	u	Only read count survived for later interval
+29	n	order	n	Registration preceded connection even with clock uncertainty
+30	u	Q498	n	Same pool averaged 42 ms both intervals
+31	y	Q4	u	Journal omits D4501 partition
+32	y	Q4	u	Acknowledgment survives, final transaction records missing
+33	y	Q2	y	Two dispatches and 41 milliseconds CPU time
+34	n	Q299	n	Second signed receipt confirms B652 delivery
+35	n	Q493	y	Fixed group login time fell to 1.6 seconds
+36	y	Q430	u	Origin trace ends at shared service pool
+37	n	Q581	y	Same readers’ latency rose to 51 ms
+38	y	Q506	n	Relay handshake median stayed at 56 ms
+39	y	-	-	Two branches recorded local F250 identifiers
+40	n	Q303	y	Both endpoints confirm interval and packet count
+41	n	Q508	y	Queue delivery fell from twelve to seven seconds
+42	y	Q345	n	Cache miss followed by direct origin response
+43	y	Q492	n	Pool approval latency stayed at 45 seconds
+44	y	Q161	n	Direct individual submission excludes batch dispatch
+45	u	Q261	y	Complete fleet journal confirms both run boundaries
+46	y	Q348	u	Output ledger cannot distinguish two producers
+47	y	Q87	n	Three relays exceed weekday maximum of two
+48	u	Q299	u	Destination ledger ends before proposed completion
+49	y	Q223	n	Register confirms manual selection and excludes scheduled dispatch
+50	y	Q2	u	Scheduler records stop before sign-in
+51	y	Q279	y	Complete trace confirms App913 and excludes App921
+52	y	-	-	Two regions independently issue identical tenant-resource-operation labels
+53	y	Q279	u	Final byte timestamp missing
+54	y	lineage	y	Import I38 traces R18 timestamp to D56
+55	y	Q3	n	Both interfaces exclude exchange after cancellation
+56	y	Q3	u	Packet accounting stops before planned transmission

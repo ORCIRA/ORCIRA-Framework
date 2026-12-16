@@ -1,0 +1,15 @@
+{
+  "opening": [-2, -4, 2, 3, 2],
+  "reports": [
+    ["Y1", "U8", "n4", "y5", "y6"],
+    ["Y1", "U8", "Y12", "n13", "n14"],
+    ["N15", "U8", "N19", "n20", "n21"]
+  ],
+  "flags": [],
+  "extra": [
+    "Which agent registrations belonged to the same physical terminal?",
+    "Was TraceCut launched specifically at the stencil desk, and could the operator be identified?",
+    "Did the launch recorder cover the afternoon shift?"
+  ],
+  "note": "Opening 2 seeks the complete terminal set, including desk membership, but does not ask for the raw positive record count. Visits 1 and 15 count distinct registrations. Their bases specify one record each, yielding five and then three positives. Visit 8 addresses only the desk. The offline recorder and lack of surviving alternative launch records support uncertainty about the wider shop, with no explicit shopwide finding. Visit 4 reports three terminals directly. Visits 12 and 19 reject three, with the actual two and then one given in their bases."
+}

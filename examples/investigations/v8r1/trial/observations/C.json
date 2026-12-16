@@ -1,0 +1,2306 @@
+[
+  {
+    "id": "P01",
+    "steps": [
+      {
+        "q": "inventory",
+        "a": "unknown",
+        "from": 0,
+        "deps": [],
+        "refs": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5"
+        ],
+        "claim": "The live high_tide_banner setting is determined for each Pier Line feed on the 17 May 2026 08:00 UTC registry during the 08:00:03–08:00:14 collection.",
+        "why": "The full registry names five feeds with separate settings. Three returned live values.",
+        "rows": [
+          {
+            "member": "P11",
+            "time": "2026-05-17 08:00:03 UTC",
+            "a": "yes",
+            "refs": [
+              "E2"
+            ],
+            "basis": "Live true."
+          },
+          {
+            "member": "P12",
+            "time": "2026-05-17 08:00:03 UTC",
+            "a": "no",
+            "refs": [
+              "E2"
+            ],
+            "basis": "Live false."
+          },
+          {
+            "member": "P13",
+            "time": "2026-05-17 08:00:04 UTC",
+            "a": "no",
+            "refs": [
+              "E3"
+            ],
+            "basis": "Live false."
+          },
+          {
+            "member": "P14",
+            "time": "2026-05-17 08:00:04–08:00:14 UTC",
+            "a": "unknown",
+            "refs": [
+              "E4"
+            ],
+            "basis": "No reply in ten seconds. Blank value."
+          },
+          {
+            "member": "P15",
+            "time": "2026-05-17 08:00:05 UTC",
+            "a": "unknown",
+            "refs": [
+              "E5"
+            ],
+            "basis": "True sampled 14 May at 19:20 UTC exceeded five-minute expiry."
+          }
+        ],
+        "gap": "P14 and P15 have no current values.",
+        "reopen": "Recover source logs of their settings during this collection."
+      },
+      {
+        "q": "sufficiency",
+        "a": "no",
+        "from": 1,
+        "deps": [],
+        "refs": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5"
+        ],
+        "claim": "The 17 May 08:00 UTC monitor snapshot supports five current binary settings for the Pier Line registry.",
+        "why": "P14 timed out and P15 supplied expired data. Both explicit false readings are usable."
+      }
+    ],
+    "findings": [
+      {
+        "claim": "The Pier Line registry covers five feeds at 08:00 UTC on 17 May.",
+        "a": "yes",
+        "via": [
+          1
+        ],
+        "refs": [
+          "E1"
+        ]
+      },
+      {
+        "claim": "P11 had the banner enabled at 08:00:03 UTC.",
+        "a": "yes",
+        "via": [
+          1
+        ],
+        "refs": [
+          "E2"
+        ]
+      },
+      {
+        "claim": "P12 had the banner enabled at 08:00:03 UTC.",
+        "a": "no",
+        "via": [
+          1
+        ],
+        "refs": [
+          "E2"
+        ]
+      },
+      {
+        "claim": "P13 had the banner enabled at 08:00:04 UTC.",
+        "a": "no",
+        "via": [
+          1
+        ],
+        "refs": [
+          "E3"
+        ]
+      },
+      {
+        "claim": "P14 had the banner enabled during its unanswered read.",
+        "a": "unknown",
+        "via": [
+          1
+        ],
+        "refs": [
+          "E4"
+        ]
+      },
+      {
+        "claim": "P15 had the banner enabled at 08:00:05 UTC despite the expired true sample.",
+        "a": "unknown",
+        "via": [
+          1
+        ],
+        "refs": [
+          "E5"
+        ]
+      },
+      {
+        "claim": "The collection establishes all five settings. One is on, two are off and two remain unresolved.",
+        "a": "no",
+        "via": [
+          2
+        ],
+        "refs": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5"
+        ]
+      }
+    ],
+    "stuck": []
+  },
+  {
+    "id": "P02",
+    "steps": [
+      {
+        "q": "custody",
+        "a": "yes",
+        "from": 0,
+        "deps": [],
+        "refs": [
+          "E1",
+          "E2"
+        ],
+        "claim": "North Quay's clerk handed SM-4186 to the Vale courier at 14:10 UTC on 9 June 2026.",
+        "why": "Both signed for SM-4186. The courier read the engraving inside Q7, consistent with the register."
+      },
+      {
+        "q": "Q2",
+        "a": "yes",
+        "from": 0,
+        "deps": [],
+        "refs": [
+          "E4"
+        ],
+        "claim": "The internal journal records the scheduled self-test running on SM-4186 at 15:00 UTC on 9 June.",
+        "why": "The meter records its own timer starting and finishing the test."
+      },
+      {
+        "q": "Q156",
+        "a": "yes",
+        "from": 2,
+        "deps": [],
+        "refs": [
+          "E4"
+        ],
+        "claim": "The SM-4186 journal directly supports execution of its 15:00 self-test.",
+        "why": "Device-specific start and completion entries distinguish an actual run from a schedule alone."
+      },
+      {
+        "q": "Q214",
+        "a": "yes",
+        "from": 3,
+        "deps": [],
+        "refs": [
+          "E4"
+        ],
+        "claim": "The SM-4186 15:00 self-test was timer-driven.",
+        "why": "The journal attributes both actions to the onboard timer in unattended mode. Manual operation would conflict with that mode and unchanged control count of 31."
+      },
+      {
+        "q": "Q268",
+        "a": "yes",
+        "from": 4,
+        "deps": [],
+        "refs": [
+          "E1",
+          "E2",
+          "E3",
+          "E4"
+        ],
+        "claim": "The scope for the SM-4186 test and its earlier receipt is bounded to 9 June 14:10–15:00 UTC.",
+        "why": "Use the engraved serial through transfer, Vale check-in and timer run. Q7 alone is excluded as proof. Continuous possession between observations is unresolved."
+      },
+      {
+        "q": "Q348",
+        "a": "yes",
+        "from": 5,
+        "deps": [
+          3
+        ],
+        "refs": [
+          "E1",
+          "E3",
+          "E4"
+        ],
+        "claim": "The meter running the 15:00 self-test is the SM-4186 checked in at Vale at 14:52 and read by the dock at 14:54 UTC.",
+        "why": "Vale's equipment reader and the meter's own journal independently bind the same registered serial. This establishes device identity only."
+      },
+      {
+        "q": "operator",
+        "a": "no",
+        "from": 6,
+        "deps": [
+          4
+        ],
+        "refs": [
+          "E4"
+        ],
+        "claim": "A human operated SM-4186 for its 15:00 self-test on 9 June.",
+        "why": "The timer explicitly started and completed the test unattended. The unchanged counter corroborates that mode. The blank operator field alone would be inconclusive."
+      }
+    ],
+    "findings": [
+      {
+        "claim": "Q7 contained engraved SM-4186 at the signed 14:10 transfer to the Vale courier.",
+        "a": "yes",
+        "via": [
+          1
+        ],
+        "refs": [
+          "E1",
+          "E2"
+        ]
+      },
+      {
+        "claim": "Vale received the same meter at 14:52 UTC with a 14:54 dock read.",
+        "a": "yes",
+        "via": [
+          1,
+          6
+        ],
+        "refs": [
+          "E1",
+          "E2",
+          "E3"
+        ]
+      },
+      {
+        "claim": "SM-4186 completed its scheduled self-test at 15:00 UTC under timer control.",
+        "a": "yes",
+        "via": [
+          4
+        ],
+        "refs": [
+          "E4"
+        ]
+      },
+      {
+        "claim": "A person manually operated the meter during that self-test.",
+        "a": "no",
+        "via": [
+          7
+        ],
+        "refs": [
+          "E4"
+        ]
+      }
+    ],
+    "stuck": []
+  },
+  {
+    "id": "P03",
+    "steps": [
+      {
+        "q": "Q1",
+        "a": "yes",
+        "from": 0,
+        "deps": [],
+        "refs": [
+          "E2"
+        ],
+        "claim": "The catalogue records Atlas Desk publishing West Weir revision 8 at 13:26:14 UTC on 21 June 2026.",
+        "why": "The release record specifies account, console, sheet, revision and time."
+      },
+      {
+        "q": "reconciled",
+        "a": "yes",
+        "from": 1,
+        "deps": [],
+        "refs": [
+          "E1",
+          "E2",
+          "E3",
+          "E4"
+        ],
+        "claim": "Atlas Desk published West Weir revision 8 from the reading room console at 13:26:14 UTC.",
+        "why": "The direct catalogue record and public mirror agree on the release. Shared account use limits personal attribution only."
+      },
+      {
+        "q": "relation",
+        "a": "yes",
+        "from": 1,
+        "deps": [],
+        "refs": [
+          "E2",
+          "E3"
+        ],
+        "claim": "The public mirror's West Weir file at 13:26:19 UTC is the archived revision 8 published five seconds earlier.",
+        "why": "The mirror independently records availability of that sheet and revision with the archive's digest."
+      },
+      {
+        "q": "relation",
+        "a": "unknown",
+        "from": 1,
+        "deps": [],
+        "refs": [
+          "E1",
+          "E2",
+          "E4"
+        ],
+        "claim": "The Atlas Desk release at 13:26:14 UTC links to one individual editor in the 12:00–16:00 shift records.",
+        "why": "Mira Pell and Orin Vale shared the account and were both present. Console and joint shift records provide no individual release marker.",
+        "gap": "No person-specific observation for the publication.",
+        "reopen": "Obtain a contemporaneous observation matching one editor to this release at the console."
+      }
+    ],
+    "findings": [
+      {
+        "claim": "Atlas Desk published West Weir revision 8 from the reading room console at 13:26:14 UTC.",
+        "a": "yes",
+        "via": [
+          2
+        ],
+        "refs": [
+          "E2"
+        ]
+      },
+      {
+        "claim": "The matching revision was publicly available by 13:26:19 UTC.",
+        "a": "yes",
+        "via": [
+          3
+        ],
+        "refs": [
+          "E2",
+          "E3"
+        ]
+      },
+      {
+        "claim": "Atlas Desk was shared by Mira Pell and Orin Vale, both on duty.",
+        "a": "yes",
+        "via": [
+          4
+        ],
+        "refs": [
+          "E1",
+          "E4"
+        ]
+      },
+      {
+        "claim": "The individual publisher of revision 8 can be identified.",
+        "a": "unknown",
+        "via": [
+          4
+        ],
+        "refs": [
+          "E1",
+          "E2",
+          "E4"
+        ]
+      }
+    ],
+    "stuck": [
+      {
+        "at": 4,
+        "wanted": "Assess the release operator directly.",
+        "why": "Neither Q1 nor relation leads to operator. Controller requires a particular session, which this event record does not name."
+      }
+    ]
+  },
+  {
+    "id": "P04",
+    "steps": [
+      {
+        "q": "inventory",
+        "a": "yes",
+        "from": 0,
+        "deps": [],
+        "refs": [
+          "E1",
+          "E2",
+          "E3",
+          "E4"
+        ],
+        "claim": "The signed departure sheet determines prism carriage for every Ridge crew member leaving at 07:30 UTC on 6 July 2026.",
+        "why": "All four roster names occur once. There were no substitutes and the negative rows are explicit.",
+        "rows": [
+          {
+            "member": "Ena Moss",
+            "time": "2026-07-06 07:30 UTC",
+            "a": "yes",
+            "refs": [
+              "E2",
+              "E3"
+            ],
+            "basis": "Carried RP-22."
+          },
+          {
+            "member": "Kai Bell",
+            "time": "2026-07-06 07:30 UTC",
+            "a": "no",
+            "refs": [
+              "E2",
+              "E3"
+            ],
+            "basis": "Explicitly no prism."
+          },
+          {
+            "member": "Teo Lake",
+            "time": "2026-07-06 07:30 UTC",
+            "a": "no",
+            "refs": [
+              "E2",
+              "E4"
+            ],
+            "basis": "Explicitly no prism."
+          },
+          {
+            "member": "Dot Wynn",
+            "time": "2026-07-06 07:30 UTC",
+            "a": "yes",
+            "refs": [
+              "E2",
+              "E4"
+            ],
+            "basis": "Carried RP-29."
+          }
+        ]
+      },
+      {
+        "q": "sufficiency",
+        "a": "yes",
+        "from": 1,
+        "deps": [],
+        "refs": [
+          "E1",
+          "E2",
+          "E3",
+          "E4"
+        ],
+        "claim": "The 6 July 07:30 departure evidence provides a supported yes or no for each signed Ridge crew roster entry.",
+        "why": "Four names match four signed rows with two explicit negatives."
+      }
+    ],
+    "findings": [
+      {
+        "claim": "All four Ridge crew members have determinate departure results.",
+        "a": "yes",
+        "via": [
+          2
+        ],
+        "refs": [
+          "E1",
+          "E2",
+          "E3",
+          "E4"
+        ]
+      },
+      {
+        "claim": "Ena Moss carried RP-22 at departure.",
+        "a": "yes",
+        "via": [
+          1
+        ],
+        "refs": [
+          "E2",
+          "E3"
+        ]
+      },
+      {
+        "claim": "Kai Bell carried a prism at departure.",
+        "a": "no",
+        "via": [
+          1
+        ],
+        "refs": [
+          "E2",
+          "E3"
+        ]
+      },
+      {
+        "claim": "Teo Lake carried a prism at departure.",
+        "a": "no",
+        "via": [
+          1
+        ],
+        "refs": [
+          "E2",
+          "E4"
+        ]
+      },
+      {
+        "claim": "Dot Wynn carried RP-29 at departure.",
+        "a": "yes",
+        "via": [
+          1
+        ],
+        "refs": [
+          "E2",
+          "E4"
+        ]
+      },
+      {
+        "claim": "Exactly two of the four crew members carried prisms at 07:30 UTC.",
+        "a": "yes",
+        "via": [
+          1
+        ],
+        "refs": [
+          "E1",
+          "E2",
+          "E3",
+          "E4"
+        ]
+      }
+    ],
+    "stuck": []
+  },
+  {
+    "id": "P05",
+    "steps": [
+      {
+        "q": "Q6",
+        "a": "yes",
+        "from": 0,
+        "deps": [],
+        "refs": [
+          "E1"
+        ],
+        "claim": "The Cinder Ridge queue records handling FC-81 as J-602 on 12 August 2026 at 06:12 UTC.",
+        "why": "The office queue assigned this immutable job ID."
+      },
+      {
+        "q": "stage",
+        "a": "yes",
+        "from": 1,
+        "deps": [],
+        "refs": [
+          "E1"
+        ],
+        "claim": "FC-81 job J-602 entered the office queue at 06:12:00 UTC.",
+        "why": "The queue explicitly records creation for the museum print shop."
+      },
+      {
+        "q": "stage",
+        "a": "yes",
+        "from": 2,
+        "deps": [],
+        "refs": [
+          "E2"
+        ],
+        "claim": "FC-81 job J-602 completed the sending worker's outgoing write at 06:12:03 UTC.",
+        "why": "The worker finished writing before disconnect. It received no reply."
+      },
+      {
+        "q": "relation",
+        "a": "no",
+        "from": 1,
+        "deps": [],
+        "refs": [
+          "E1",
+          "E4"
+        ],
+        "claim": "The sole FC-81 receipt in the office through 09:00 UTC corresponds to J-602.",
+        "why": "The print shop receipt names immutable J-619, which differs from the original queue ID."
+      },
+      {
+        "q": "stage",
+        "a": "unknown",
+        "from": 3,
+        "deps": [
+          4
+        ],
+        "refs": [
+          "E1",
+          "E2",
+          "E4"
+        ],
+        "claim": "The print shop accepted FC-81 in J-602 by 09:00 UTC on 12 August.",
+        "why": "The worker saw no response and no later job entry. The other job's receipt cannot settle this attempt.",
+        "gap": "No J-602 receipt or available shop intake history.",
+        "reopen": "Recover the shop receipt or complete acceptance log for J-602 through 09:00 UTC."
+      },
+      {
+        "q": "Q6",
+        "a": "yes",
+        "from": 0,
+        "deps": [],
+        "refs": [
+          "E3"
+        ],
+        "claim": "The queue records handling FC-81 as retry J-619 on 12 August at 06:13 UTC.",
+        "why": "The retry explicitly refers back to J-602 and carries the same digest under a new immutable ID."
+      },
+      {
+        "q": "stage",
+        "a": "yes",
+        "from": 6,
+        "deps": [],
+        "refs": [
+          "E3"
+        ],
+        "claim": "The queue created FC-81 retry J-619 at 06:13:00 UTC.",
+        "why": "The retry record binds J-619 to the same file digest as J-602."
+      },
+      {
+        "q": "stage",
+        "a": "yes",
+        "from": 7,
+        "deps": [],
+        "refs": [
+          "E3"
+        ],
+        "claim": "The worker dispatched FC-81 retry J-619 at 06:13:02 UTC.",
+        "why": "The send record specifies J-619."
+      },
+      {
+        "q": "stage",
+        "a": "yes",
+        "from": 8,
+        "deps": [],
+        "refs": [
+          "E3",
+          "E4"
+        ],
+        "claim": "The museum print shop accepted FC-81 job J-619 at 06:13:04 UTC.",
+        "why": "The shop's receipt names this job and its acceptance time."
+      },
+      {
+        "q": "distinct",
+        "a": "unknown",
+        "from": 0,
+        "deps": [
+          5,
+          9
+        ],
+        "refs": [
+          "E1",
+          "E2",
+          "E3",
+          "E4"
+        ],
+        "claim": "Exactly one of FC-81 jobs J-602 and J-619 was accepted by the museum print shop through 09:00 UTC on 12 August.",
+        "why": "Count accepted immutable job IDs, not digests. One acceptance is certain. Both remain possible because the intake journal is missing.",
+        "gap": "Acceptance status for J-602.",
+        "reopen": "Obtain the print shop's J-602 disposition."
+      },
+      {
+        "q": "coverage",
+        "a": "no",
+        "from": 10,
+        "deps": [],
+        "refs": [
+          "E2",
+          "E4"
+        ],
+        "claim": "The available shop intake journal covers FC-81 acceptances for both attempts from 06:12 to 09:00 UTC.",
+        "why": "The morning journal is unavailable. The office's receipt folder cannot substitute for complete shop-side coverage."
+      }
+    ],
+    "findings": [
+      {
+        "claim": "The office queued J-602 and completed its outgoing write without receiving a response.",
+        "a": "yes",
+        "via": [
+          2,
+          3
+        ],
+        "refs": [
+          "E1",
+          "E2"
+        ]
+      },
+      {
+        "claim": "J-619 was a distinct queued and sent retry of J-602 with the same FC-81 digest.",
+        "a": "yes",
+        "via": [
+          7,
+          8
+        ],
+        "refs": [
+          "E3"
+        ]
+      },
+      {
+        "claim": "The one FC-81 receipt through 09:00 acknowledges J-602.",
+        "a": "no",
+        "via": [
+          4
+        ],
+        "refs": [
+          "E1",
+          "E4"
+        ]
+      },
+      {
+        "claim": "The print shop accepted J-602 by 09:00 UTC.",
+        "a": "unknown",
+        "via": [
+          5
+        ],
+        "refs": [
+          "E1",
+          "E2",
+          "E4"
+        ]
+      },
+      {
+        "claim": "The shop accepted J-619 at 06:13:04 UTC.",
+        "a": "yes",
+        "via": [
+          9
+        ],
+        "refs": [
+          "E3",
+          "E4"
+        ]
+      },
+      {
+        "claim": "At least one FC-81 job was accepted.",
+        "a": "yes",
+        "via": [
+          9
+        ],
+        "refs": [
+          "E4"
+        ]
+      },
+      {
+        "claim": "Both attempts were accepted by 09:00 UTC.",
+        "a": "unknown",
+        "via": [
+          10
+        ],
+        "refs": [
+          "E1",
+          "E2",
+          "E3",
+          "E4"
+        ]
+      }
+    ],
+    "stuck": []
+  },
+  {
+    "id": "P06",
+    "steps": [
+      {
+        "q": "lineage",
+        "a": "yes",
+        "from": 0,
+        "deps": [],
+        "refs": [
+          "E2",
+          "E4"
+        ],
+        "claim": "The two field binder copies and monthly copy of R-31 at 10:05 UTC on 3 September 2026 derive their export reference from the original R-31.",
+        "why": "The filing log identifies the source and retained X-704 operation number and 09:08:23 UTC time."
+      },
+      {
+        "q": "lineage",
+        "a": "yes",
+        "from": 0,
+        "deps": [],
+        "refs": [
+          "E3",
+          "E4"
+        ],
+        "claim": "The monthly copy of R-46 at 10:05 UTC derives its export reference from the original R-46.",
+        "why": "The copy log links the retained operation number and time to R-46 for X-719 at 09:37:41 UTC."
+      },
+      {
+        "q": "distinct",
+        "a": "yes",
+        "from": 1,
+        "deps": [
+          2
+        ],
+        "refs": [
+          "E1",
+          "E2",
+          "E3",
+          "E4"
+        ],
+        "claim": "Exactly two East Bluff contour map exports completed at Aster Dunes on 3 September 2026 from 09:00 through 09:59 UTC.",
+        "why": "The complete sealed ledger assigns distinct operation numbers X-704 and X-719. R-31 and its three copies identify X-704. R-46 and its one copy identify X-719."
+      },
+      {
+        "q": "coverage",
+        "a": "yes",
+        "from": 3,
+        "deps": [],
+        "refs": [
+          "E1",
+          "E2",
+          "E3"
+        ],
+        "claim": "The sealed Aster Dunes ledger covers all completed exports for the stated 09:00–09:59 UTC hour.",
+        "why": "The stipulated complete two-row ledger supplies both timed operations and original receipts."
+      }
+    ],
+    "findings": [
+      {
+        "claim": "X-704 exported East Bluff to the field archive at 09:08:23 UTC with receipt R-31.",
+        "a": "yes",
+        "via": [
+          3
+        ],
+        "refs": [
+          "E1",
+          "E2"
+        ]
+      },
+      {
+        "claim": "X-719 exported East Bluff to the exhibit archive at 09:37:41 UTC with receipt R-46.",
+        "a": "yes",
+        "via": [
+          3
+        ],
+        "refs": [
+          "E1",
+          "E3"
+        ]
+      },
+      {
+        "claim": "The 10:05 filing produced three R-31 copies and one R-46 copy of existing operations.",
+        "a": "yes",
+        "via": [
+          1,
+          2
+        ],
+        "refs": [
+          "E2",
+          "E3",
+          "E4"
+        ]
+      },
+      {
+        "claim": "Exactly two distinct East Bluff exports completed during the sealed hour.",
+        "a": "yes",
+        "via": [
+          3
+        ],
+        "refs": [
+          "E1",
+          "E2",
+          "E3",
+          "E4"
+        ]
+      }
+    ],
+    "stuck": []
+  },
+  {
+    "id": "P07",
+    "steps": [
+      {
+        "q": "custody",
+        "a": "yes",
+        "from": 0,
+        "deps": [],
+        "refs": [
+          "E1",
+          "E2"
+        ],
+        "claim": "T-09 released BD-381 to B-14 on TS-71 at 08:42 CDT on 8 April 2026.",
+        "why": "The clerk checked the permanent engraving. The printed Heron label was stale. BD-381 became Reed at 08:15 and Heron moved to BD-402 at 08:20."
+      },
+      {
+        "q": "custody",
+        "a": "unknown",
+        "from": 1,
+        "deps": [],
+        "refs": [
+          "E1",
+          "E3"
+        ],
+        "claim": "B-14 handed BD-381 to B-26 at the foil bench at 08:55 CDT.",
+        "why": "The register maps Reed to BD-381. SB-12 records B-14 claiming transfer at 09:03 and B-26 denying it at 09:11, reporting foil only. The receipt is blank.",
+        "gap": "No resolution of the opposed accounts.",
+        "reopen": "Obtain independent footage or an acknowledged receipt binding BD-381 and both binders to the 08:55 exchange."
+      },
+      {
+        "q": "Q2",
+        "a": "yes",
+        "from": 0,
+        "deps": [],
+        "refs": [
+          "E5"
+        ],
+        "claim": "The Press 3 register records execution of the 09:05:44 CDT stroke during 09:05:10–09:06:02 on 8 April.",
+        "why": "Cycle register C-983 records completion at 8.2 kN under AM-2."
+      },
+      {
+        "q": "Q156",
+        "a": "yes",
+        "from": 3,
+        "deps": [],
+        "refs": [
+          "E4",
+          "E5"
+        ],
+        "claim": "C-983 supports the Press 3 stroke at 09:05:44 CDT.",
+        "why": "The machine's own completion and load record agrees with the continuous Press 3 inspection video."
+      },
+      {
+        "q": "Q214",
+        "a": "yes",
+        "from": 4,
+        "deps": [],
+        "refs": [
+          "E4",
+          "E5"
+        ],
+        "claim": "The 09:05:44 Press 3 stroke was a loaded impression cycle.",
+        "why": "Completion at 8.2 kN and a visible fresh impression exclude mere clamping without pressing."
+      },
+      {
+        "q": "Q268",
+        "a": "yes",
+        "from": 5,
+        "deps": [],
+        "refs": [
+          "E1",
+          "E4",
+          "E5"
+        ],
+        "claim": "The Press 3 stroke investigation is bounded to the cycle at 09:05:44 within V-520 on 8 April, 09:05:10–09:06:02 CDT.",
+        "why": "Use Press 3, the stroke and visible BD-381 engraving. Exclude BD-402 and other AM-2 strokes. Hands are unidentified."
+      },
+      {
+        "q": "Q348",
+        "a": "yes",
+        "from": 6,
+        "deps": [
+          4
+        ],
+        "refs": [
+          "E4",
+          "E5"
+        ],
+        "claim": "The completed Press 3 stroke corresponds to the filmed use of BD-381 during 09:05:10–09:06:02 CDT.",
+        "why": "Continuous V-520 shows the engraved die clamped, pressed into a blank cover and lifted with a new impression. C-983 independently confirms a loaded stroke on the same press within the shot."
+      },
+      {
+        "q": "relation",
+        "a": "yes",
+        "from": 7,
+        "deps": [
+          1
+        ],
+        "refs": [
+          "E1",
+          "E2",
+          "E4"
+        ],
+        "claim": "The die released on TS-71 and the one used in V-520 are the same physical BD-381.",
+        "why": "The 08:42 visual check and 09:05 video independently establish identical permanent engraving despite the reused rack label."
+      },
+      {
+        "q": "operator",
+        "a": "unknown",
+        "from": 7,
+        "deps": [],
+        "refs": [
+          "E2",
+          "E3",
+          "E4",
+          "E5"
+        ],
+        "claim": "A particular person can be identified as operating Press 3 for the 09:05:44 CDT stroke.",
+        "why": "Only gloved hands are visible. AM-2 is shared. Release to B-14 and the disputed B-26 exchange do not identify who pressed the cover.",
+        "gap": "No independent link between a person and that stroke.",
+        "reopen": "Obtain a wider continuous view or direct witness identification of the operator during the stroke."
+      },
+      {
+        "q": "sufficiency",
+        "a": "no",
+        "from": 9,
+        "deps": [],
+        "refs": [
+          "E2",
+          "E3",
+          "E4",
+          "E5"
+        ],
+        "claim": "TS-71, SB-12, V-520 and C-983 provide person-specific evidence of the 09:05:44 Press 3 operator.",
+        "why": "The only direct operation evidence shows hands and a shared shift code."
+      }
+    ],
+    "findings": [
+      {
+        "claim": "At release BD-381 was Reed. The Heron rack name then belonged to BD-402.",
+        "a": "yes",
+        "via": [
+          1
+        ],
+        "refs": [
+          "E1",
+          "E2"
+        ]
+      },
+      {
+        "claim": "T-09 handed engraved BD-381 to B-14 at 08:42 CDT.",
+        "a": "yes",
+        "via": [
+          1
+        ],
+        "refs": [
+          "E1",
+          "E2"
+        ]
+      },
+      {
+        "claim": "B-14 transferred BD-381 to B-26 at 08:55 CDT.",
+        "a": "unknown",
+        "via": [
+          2
+        ],
+        "refs": [
+          "E1",
+          "E3"
+        ]
+      },
+      {
+        "claim": "BD-381, the same die checked on TS-71, made a fresh impression during the Press 3 stroke.",
+        "a": "yes",
+        "via": [
+          7,
+          8
+        ],
+        "refs": [
+          "E1",
+          "E2",
+          "E4",
+          "E5"
+        ]
+      },
+      {
+        "claim": "The operator of the 09:05:44 Press 3 stroke can be identified.",
+        "a": "unknown",
+        "via": [
+          9
+        ],
+        "refs": [
+          "E2",
+          "E3",
+          "E4",
+          "E5"
+        ]
+      },
+      {
+        "claim": "The supplied records distinguish an individual operator for this stroke.",
+        "a": "no",
+        "via": [
+          10
+        ],
+        "refs": [
+          "E2",
+          "E3",
+          "E4",
+          "E5"
+        ]
+      }
+    ],
+    "stuck": []
+  },
+  {
+    "id": "P08",
+    "steps": [
+      {
+        "q": "inventory",
+        "a": "unknown",
+        "from": 0,
+        "deps": [],
+        "refs": [
+          "E1",
+          "E2",
+          "E3"
+        ],
+        "claim": "Each House 4 valve on R-18 has a determinate IR-6 readiness result at noon EDT on 18 May 2026.",
+        "why": "Use each listed ID once and its last completed test during 10:00–12:00 inclusive in L-18. Three have qualifying results.",
+        "rows": [
+          {
+            "member": "V-21",
+            "time": "2026-05-18 10:12 EDT",
+            "a": "yes",
+            "refs": [
+              "E1",
+              "E3"
+            ],
+            "basis": "FLOW."
+          },
+          {
+            "member": "V-22",
+            "time": "2026-05-18 10:20 EDT",
+            "a": "no",
+            "refs": [
+              "E1",
+              "E3"
+            ],
+            "basis": "BLOCKED."
+          },
+          {
+            "member": "V-23",
+            "time": "2026-05-18 11:41 EDT",
+            "a": "yes",
+            "refs": [
+              "E1",
+              "E3"
+            ],
+            "basis": "Last FLOW supersedes 10:33 BLOCKED."
+          },
+          {
+            "member": "V-24",
+            "time": "2026-05-18 10:00–12:00 EDT",
+            "a": "unknown",
+            "refs": [
+              "E1",
+              "E3"
+            ],
+            "basis": "09:47 FLOW precedes the allowed window."
+          }
+        ],
+        "gap": "No qualifying V-24 completion.",
+        "reopen": "A verified correction to L-18 establishing a qualifying V-24 completion would warrant review."
+      },
+      {
+        "q": "sufficiency",
+        "a": "no",
+        "from": 1,
+        "deps": [],
+        "refs": [
+          "E1",
+          "E2",
+          "E3"
+        ],
+        "claim": "R-18 and L-18 establish four in-window IR-6 results for 18 May noon.",
+        "why": "V-24 lacks a qualifying completion despite complete ledger coverage."
+      },
+      {
+        "q": "inventory",
+        "a": "unknown",
+        "from": 0,
+        "deps": [],
+        "refs": [
+          "E1",
+          "E2",
+          "E4",
+          "E5"
+        ],
+        "claim": "Each House 4 valve on replacement roster R-19 has a determinate IR-6 readiness result at noon EDT on 19 May 2026.",
+        "why": "Count each R-19 ID once using its last L-19 completion from 10:00 through 12:00 inclusive. V-25 replaces V-22, so exclude V-22's 10:02 FLOW.",
+        "rows": [
+          {
+            "member": "V-21",
+            "time": "2026-05-19 10:00–12:00 EDT",
+            "a": "unknown",
+            "refs": [
+              "E1",
+              "E5"
+            ],
+            "basis": "No completion in L-19. Prior-day FLOW does not qualify."
+          },
+          {
+            "member": "V-23",
+            "time": "2026-05-19 11:57 EDT",
+            "a": "no",
+            "refs": [
+              "E1",
+              "E5"
+            ],
+            "basis": "Last BLOCKED supersedes 10:11 FLOW."
+          },
+          {
+            "member": "V-24",
+            "time": "2026-05-19 10:16 EDT",
+            "a": "yes",
+            "refs": [
+              "E1",
+              "E5"
+            ],
+            "basis": "FLOW."
+          },
+          {
+            "member": "V-25",
+            "time": "2026-05-19 10:31 EDT",
+            "a": "yes",
+            "refs": [
+              "E1",
+              "E5"
+            ],
+            "basis": "FLOW."
+          }
+        ],
+        "gap": "No qualifying V-21 completion.",
+        "reopen": "A verified correction to L-19 establishing an in-window V-21 completion would warrant review."
+      },
+      {
+        "q": "sufficiency",
+        "a": "no",
+        "from": 3,
+        "deps": [],
+        "refs": [
+          "E1",
+          "E4",
+          "E5"
+        ],
+        "claim": "R-19 and L-19 establish four in-window IR-6 results for 19 May noon.",
+        "why": "V-21 has no qualifying test. An off-roster test cannot fill that gap."
+      }
+    ],
+    "findings": [
+      {
+        "claim": "On 18 May at noon R-18 contains V-21, V-22, V-23 and V-24.",
+        "a": "yes",
+        "via": [
+          1
+        ],
+        "refs": [
+          "E1",
+          "E2"
+        ]
+      },
+      {
+        "claim": "V-21 was ready at noon on 18 May.",
+        "a": "yes",
+        "via": [
+          1
+        ],
+        "refs": [
+          "E1",
+          "E2",
+          "E3"
+        ]
+      },
+      {
+        "claim": "V-22 was ready at noon on 18 May.",
+        "a": "no",
+        "via": [
+          1
+        ],
+        "refs": [
+          "E1",
+          "E2",
+          "E3"
+        ]
+      },
+      {
+        "claim": "V-23 was ready at noon on 18 May after the 11:41 FLOW.",
+        "a": "yes",
+        "via": [
+          1
+        ],
+        "refs": [
+          "E1",
+          "E2",
+          "E3"
+        ]
+      },
+      {
+        "claim": "V-24 was ready at noon on 18 May.",
+        "a": "unknown",
+        "via": [
+          1
+        ],
+        "refs": [
+          "E1",
+          "E2",
+          "E3"
+        ]
+      },
+      {
+        "claim": "On 19 May R-19 replaces V-22 with V-25 and excludes the V-22 FLOW.",
+        "a": "yes",
+        "via": [
+          3
+        ],
+        "refs": [
+          "E1",
+          "E2",
+          "E4",
+          "E5"
+        ]
+      },
+      {
+        "claim": "V-21 was ready at noon on 19 May.",
+        "a": "unknown",
+        "via": [
+          3
+        ],
+        "refs": [
+          "E1",
+          "E4",
+          "E5"
+        ]
+      },
+      {
+        "claim": "V-23 was ready at noon on 19 May after the 11:57 BLOCKED.",
+        "a": "no",
+        "via": [
+          3
+        ],
+        "refs": [
+          "E1",
+          "E4",
+          "E5"
+        ]
+      },
+      {
+        "claim": "V-24 was ready at noon on 19 May.",
+        "a": "yes",
+        "via": [
+          3
+        ],
+        "refs": [
+          "E1",
+          "E4",
+          "E5"
+        ]
+      },
+      {
+        "claim": "V-25 was ready at noon on 19 May.",
+        "a": "yes",
+        "via": [
+          3
+        ],
+        "refs": [
+          "E1",
+          "E4",
+          "E5"
+        ]
+      },
+      {
+        "claim": "Each noon roster has two ready, one failed and one unknown, with different member results.",
+        "a": "yes",
+        "via": [
+          1,
+          3
+        ],
+        "refs": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5"
+        ]
+      },
+      {
+        "claim": "All four dispositions are supported on 18 May.",
+        "a": "no",
+        "via": [
+          2
+        ],
+        "refs": [
+          "E1",
+          "E2",
+          "E3"
+        ]
+      },
+      {
+        "claim": "All four dispositions are supported on 19 May.",
+        "a": "no",
+        "via": [
+          4
+        ],
+        "refs": [
+          "E1",
+          "E4",
+          "E5"
+        ]
+      }
+    ],
+    "stuck": []
+  },
+  {
+    "id": "P09",
+    "steps": [
+      {
+        "q": "read",
+        "a": "yes",
+        "from": 0,
+        "deps": [],
+        "refs": [
+          "E1",
+          "E2",
+          "E4"
+        ],
+        "claim": "Account A-52 displayed the body of D-610 revision 7 during 13:00–14:00 BST on 12 June 2026.",
+        "why": "AX-208 sequence 482 records READ_OK at 13:26 via a pinned link. VD-4 defines this as body display and PUB-93 permits earlier pinned revisions."
+      },
+      {
+        "q": "relation",
+        "a": "no",
+        "from": 1,
+        "deps": [],
+        "refs": [
+          "E1",
+          "E2",
+          "E4"
+        ],
+        "claim": "Sequence 482 displayed the D-610 revision current at 13:26 BST.",
+        "why": "PUB-93 made revision 8 current at 13:20. The viewer recorded immutable revision 7."
+      },
+      {
+        "q": "coverage",
+        "a": "no",
+        "from": 1,
+        "deps": [],
+        "refs": [
+          "E2",
+          "E3",
+          "E4"
+        ],
+        "claim": "AX-208 returned the entire 13:00–14:00 BST A-52 event window for D-610 body reads on 12 June.",
+        "why": "The export receipt identifies sequences 481–487, but only 481–483 and 486–487 arrived. The segment containing 484–485 timed out."
+      },
+      {
+        "q": "Q6",
+        "a": "yes",
+        "from": 0,
+        "deps": [],
+        "refs": [
+          "E2",
+          "E4"
+        ],
+        "claim": "The viewer recorded A-52's D-610 title selection at 13:33 BST on 12 June.",
+        "why": "Sequence 483 is SELECT. VD-4 places this before version resolution."
+      },
+      {
+        "q": "relation",
+        "a": "no",
+        "from": 4,
+        "deps": [],
+        "refs": [
+          "E2",
+          "E4"
+        ],
+        "claim": "Sequence 483 itself constitutes a completed display of the D-610 revision 8 body under VD-4.",
+        "why": "The viewer records SELECT. A completed display requires its own READ_OK sequence with a revision."
+      },
+      {
+        "q": "read",
+        "a": "unknown",
+        "from": 0,
+        "deps": [
+          3,
+          5
+        ],
+        "refs": [
+          "E1",
+          "E2",
+          "E3",
+          "E4"
+        ],
+        "claim": "Account A-52 displayed D-610 revision 8's body at any point in 13:00–14:00 BST on 12 June 2026.",
+        "why": "The only supplied D-610 READ_OK identifies revision 7. The 13:33 title click resolves no version and two events are missing.",
+        "gap": "Unknown event types and targets of sequences 484 and 485.",
+        "reopen": "Recover sequences 484–485 with any READ_OK targets or obtain a complete independent body-display log."
+      }
+    ],
+    "findings": [
+      {
+        "claim": "Revision 8 superseded revision 7 as current for D-610 at 13:20 BST.",
+        "a": "yes",
+        "via": [
+          2
+        ],
+        "refs": [
+          "E1"
+        ]
+      },
+      {
+        "claim": "A-52 successfully displayed the pinned revision 7 body at 13:26 BST.",
+        "a": "yes",
+        "via": [
+          1
+        ],
+        "refs": [
+          "E1",
+          "E2",
+          "E4"
+        ]
+      },
+      {
+        "claim": "Sequence 482 displayed the then-current revision.",
+        "a": "no",
+        "via": [
+          2
+        ],
+        "refs": [
+          "E1",
+          "E2",
+          "E4"
+        ]
+      },
+      {
+        "claim": "Sequence 483 records a title selection at 13:33 BST.",
+        "a": "yes",
+        "via": [
+          4
+        ],
+        "refs": [
+          "E2",
+          "E4"
+        ]
+      },
+      {
+        "claim": "That SELECT event proves a completed revision 8 display.",
+        "a": "no",
+        "via": [
+          5
+        ],
+        "refs": [
+          "E2",
+          "E4"
+        ]
+      },
+      {
+        "claim": "AX-208 covers all seven A-52 sequences. Sequences 484 and 485 are missing.",
+        "a": "no",
+        "via": [
+          3
+        ],
+        "refs": [
+          "E3",
+          "E4"
+        ]
+      },
+      {
+        "claim": "A-52 successfully displayed the revision 8 body during the hour.",
+        "a": "unknown",
+        "via": [
+          6
+        ],
+        "refs": [
+          "E1",
+          "E2",
+          "E3",
+          "E4"
+        ]
+      }
+    ],
+    "stuck": []
+  },
+  {
+    "id": "P10",
+    "steps": [
+      {
+        "q": "custody",
+        "a": "yes",
+        "from": 0,
+        "deps": [],
+        "refs": [
+          "E1"
+        ],
+        "claim": "The equipment counter handed recorder FR-68 to Ivo Pell N-17 at 15:05 MDT on 17 March 2026.",
+        "why": "LN-812 names the borrower and records the serial plate check at checkout."
+      },
+      {
+        "q": "custody",
+        "a": "yes",
+        "from": 1,
+        "deps": [],
+        "refs": [
+          "E1"
+        ],
+        "claim": "N-17 returned FR-68 to the counter at 16:02 MDT.",
+        "why": "LN-812 records the returning student and a second plate check."
+      },
+      {
+        "q": "lineage",
+        "a": "yes",
+        "from": 0,
+        "deps": [],
+        "refs": [
+          "E1",
+          "E3"
+        ],
+        "claim": "TL-68's N-17 borrower field derives from LN-812 at the 15:05 checkout.",
+        "why": "The take log explicitly identifies the receipt as the source. It records no independent operator identity in that field."
+      },
+      {
+        "q": "Q2",
+        "a": "yes",
+        "from": 0,
+        "deps": [],
+        "refs": [
+          "E3"
+        ],
+        "claim": "FR-68 records execution of take TK-309 from 15:31:08 to 15:33:21 MDT on 17 March.",
+        "why": "Its internal log TL-68 records front-panel start and stop."
+      },
+      {
+        "q": "Q156",
+        "a": "yes",
+        "from": 4,
+        "deps": [],
+        "refs": [
+          "E3",
+          "E5"
+        ],
+        "claim": "TL-68 supports the FR-68 recording of TK-309 at 15:31:08–15:33:21.",
+        "why": "The device's own timed take record agrees with continuous CAM-44 showing recorder, slate and both actions."
+      },
+      {
+        "q": "Q214",
+        "a": "yes",
+        "from": 5,
+        "deps": [],
+        "refs": [
+          "E3",
+          "E4",
+          "E5"
+        ],
+        "claim": "FR-68 recording TK-309 was locally key-operated.",
+        "why": "TL-68 attributes both transitions to front-panel keys, corroborated by direct observation and video. An unattended take would not explain these key presses."
+      },
+      {
+        "q": "Q268",
+        "a": "yes",
+        "from": 6,
+        "deps": [],
+        "refs": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5"
+        ],
+        "claim": "The Studio B operation under review is bounded to FR-68, TK-309 at 15:31:08–15:33:21 MDT on 17 March.",
+        "why": "The slate and plate select this take within CAM-44 and the exercise window. Exclude the loan events as operations. Attendance alone leaves the operator open."
+      },
+      {
+        "q": "Q348",
+        "a": "yes",
+        "from": 7,
+        "deps": [
+          5
+        ],
+        "refs": [
+          "E3",
+          "E4",
+          "E5"
+        ],
+        "claim": "The FR-68 take in TL-68 matches the operation shown in CAM-44 and witnessed on OC-309.",
+        "why": "Continuous 15:30:58–15:33:30 footage binds recorder label, slate and key actions to TK-309. The signed observer checked the plate independently."
+      },
+      {
+        "q": "operator",
+        "a": "yes",
+        "from": 8,
+        "deps": [
+          3
+        ],
+        "refs": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5"
+        ],
+        "claim": "Mira Fen N-38 personally operated both FR-68 keys for TK-309 at 15:31:08–15:33:21 MDT.",
+        "why": "N-04 witnessed both actions. CAM-44 shows N-38 using the keys and AT-44 identifies her. N-17 read the script. His copied borrower field and N-42's attendance do not establish operation."
+      }
+    ],
+    "findings": [
+      {
+        "claim": "Ivo Pell N-17 checked out FR-68 at 15:05 MDT.",
+        "a": "yes",
+        "via": [
+          1
+        ],
+        "refs": [
+          "E1"
+        ]
+      },
+      {
+        "claim": "N-17 returned FR-68 at 16:02 MDT.",
+        "a": "yes",
+        "via": [
+          2
+        ],
+        "refs": [
+          "E1"
+        ]
+      },
+      {
+        "claim": "TL-68 copied its N-17 borrower value from LN-812.",
+        "a": "yes",
+        "via": [
+          3
+        ],
+        "refs": [
+          "E1",
+          "E3"
+        ]
+      },
+      {
+        "claim": "FR-68 recorded TK-309 by front-panel controls at 15:31:08–15:33:21 MDT.",
+        "a": "yes",
+        "via": [
+          6,
+          8
+        ],
+        "refs": [
+          "E3",
+          "E4",
+          "E5"
+        ]
+      },
+      {
+        "claim": "Mira Fen N-38 started and stopped TK-309 herself.",
+        "a": "yes",
+        "via": [
+          9
+        ],
+        "refs": [
+          "E2",
+          "E3",
+          "E4",
+          "E5"
+        ]
+      },
+      {
+        "claim": "Ivo Pell operated either key during TK-309.",
+        "a": "no",
+        "via": [
+          9
+        ],
+        "refs": [
+          "E3",
+          "E4",
+          "E5"
+        ]
+      },
+      {
+        "claim": "Ivo read the script for TK-309.",
+        "a": "yes",
+        "via": [
+          9
+        ],
+        "refs": [
+          "E4"
+        ]
+      }
+    ],
+    "stuck": []
+  },
+  {
+    "id": "P11",
+    "steps": [
+      {
+        "q": "inventory",
+        "a": "no",
+        "from": 0,
+        "deps": [],
+        "refs": [
+          "E1",
+          "E2",
+          "E3"
+        ],
+        "claim": "M-57 has exactly one row per sealed LR-57 tag for L-57 at 11:30 CEST on 2 July 2026 under QC-9.",
+        "why": "Five rows cover four distinct roster tags. R-102 is duplicated and R-104 omitted. Four PASS rows count only three distinct tags.",
+        "rows": [
+          {
+            "member": "R-101",
+            "time": "2026-07-02 11:30 CEST",
+            "a": "yes",
+            "refs": [
+              "E3"
+            ],
+            "basis": "One PASS row."
+          },
+          {
+            "member": "R-102",
+            "time": "2026-07-02 11:30 CEST",
+            "a": "no",
+            "refs": [
+              "E3"
+            ],
+            "basis": "Rows 2 and 4 both say PASS."
+          },
+          {
+            "member": "R-103",
+            "time": "2026-07-02 11:30 CEST",
+            "a": "yes",
+            "refs": [
+              "E3"
+            ],
+            "basis": "One FAIL row."
+          },
+          {
+            "member": "R-104",
+            "time": "2026-07-02 11:30 CEST",
+            "a": "no",
+            "refs": [
+              "E1",
+              "E3"
+            ],
+            "basis": "Roster tag absent from the full manifest."
+          },
+          {
+            "member": "R-105",
+            "time": "2026-07-02 11:30 CEST",
+            "a": "yes",
+            "refs": [
+              "E3"
+            ],
+            "basis": "One PASS row."
+          }
+        ]
+      },
+      {
+        "q": "inventory",
+        "a": "unknown",
+        "from": 0,
+        "deps": [],
+        "refs": [
+          "E1",
+          "E2",
+          "E4",
+          "E5"
+        ],
+        "claim": "QC-9 width pass status is determined for each distinct LR-57 roll using signed scans received by 11:30 CEST on 2 July 2026.",
+        "why": "Count only final signed tag scans in J-57A and J-57B. Widths at or above 140.0 cm pass. Four tags have results.",
+        "rows": [
+          {
+            "member": "R-101",
+            "time": "2026-07-02 08:54 CEST",
+            "a": "yes",
+            "refs": [
+              "E2",
+              "E4"
+            ],
+            "basis": "J-57A signed 141.2 cm."
+          },
+          {
+            "member": "R-102",
+            "time": "2026-07-02 09:07 CEST",
+            "a": "yes",
+            "refs": [
+              "E2",
+              "E4"
+            ],
+            "basis": "J-57A signed 140.0 cm meets the inclusive limit."
+          },
+          {
+            "member": "R-103",
+            "time": "2026-07-02 09:22 CEST",
+            "a": "no",
+            "refs": [
+              "E2",
+              "E4"
+            ],
+            "basis": "J-57A signed 139.4 cm falls below 140.0 cm."
+          },
+          {
+            "member": "R-104",
+            "time": "2026-07-02 08:00–11:30 CEST",
+            "a": "unknown",
+            "refs": [
+              "E1",
+              "E2",
+              "E4",
+              "E5"
+            ],
+            "basis": "Neither received sheet supplies a signed measurement."
+          },
+          {
+            "member": "R-105",
+            "time": "2026-07-02 10:16 CEST",
+            "a": "yes",
+            "refs": [
+              "E2",
+              "E5"
+            ],
+            "basis": "J-57B signed 142.1 cm."
+          }
+        ],
+        "gap": "R-104's width is unresolved.",
+        "reopen": "Obtain an authenticated signed scan of R-104 applicable to the inspection."
+      },
+      {
+        "q": "sufficiency",
+        "a": "no",
+        "from": 2,
+        "deps": [],
+        "refs": [
+          "E1",
+          "E2",
+          "E4",
+          "E5"
+        ],
+        "claim": "The 11:30 archive establishes a final QC-9 result for every LR-57 tag.",
+        "why": "R-104 lacks a signed scan. R-103 has a known failing result."
+      },
+      {
+        "q": "sufficiency",
+        "a": "no",
+        "from": 2,
+        "deps": [],
+        "refs": [
+          "E1",
+          "E2",
+          "E4",
+          "E5"
+        ],
+        "claim": "All five LR-57 rolls meet the QC-9 signed width requirement for lot L-57 to pass.",
+        "why": "The signed R-103 scan is 139.4 cm. This failure alone rules out an all-pass lot irrespective of R-104."
+      }
+    ],
+    "findings": [
+      {
+        "claim": "M-57 satisfies the one-row-per-tag rule for the five LR-57 rolls.",
+        "a": "no",
+        "via": [
+          1
+        ],
+        "refs": [
+          "E1",
+          "E2",
+          "E3"
+        ]
+      },
+      {
+        "claim": "R-102 occurs twice and R-104 is missing from M-57.",
+        "a": "yes",
+        "via": [
+          1
+        ],
+        "refs": [
+          "E1",
+          "E3"
+        ]
+      },
+      {
+        "claim": "The footer represents four distinct passing rolls.",
+        "a": "no",
+        "via": [
+          1
+        ],
+        "refs": [
+          "E1",
+          "E3"
+        ]
+      },
+      {
+        "claim": "R-101 passes at 141.2 cm.",
+        "a": "yes",
+        "via": [
+          2
+        ],
+        "refs": [
+          "E2",
+          "E4"
+        ]
+      },
+      {
+        "claim": "R-102 passes at exactly 140.0 cm.",
+        "a": "yes",
+        "via": [
+          2
+        ],
+        "refs": [
+          "E2",
+          "E4"
+        ]
+      },
+      {
+        "claim": "R-103 passes at 139.4 cm.",
+        "a": "no",
+        "via": [
+          2
+        ],
+        "refs": [
+          "E2",
+          "E4"
+        ]
+      },
+      {
+        "claim": "R-104 meets the width threshold.",
+        "a": "unknown",
+        "via": [
+          2
+        ],
+        "refs": [
+          "E1",
+          "E2",
+          "E4",
+          "E5"
+        ]
+      },
+      {
+        "claim": "R-105 passes at 142.1 cm.",
+        "a": "yes",
+        "via": [
+          2
+        ],
+        "refs": [
+          "E2",
+          "E5"
+        ]
+      },
+      {
+        "claim": "The signed scans establish three passes, one failure and one unresolved roll by 11:30.",
+        "a": "yes",
+        "via": [
+          2
+        ],
+        "refs": [
+          "E1",
+          "E2",
+          "E4",
+          "E5"
+        ]
+      },
+      {
+        "claim": "Lot L-57 passes QC-9.",
+        "a": "no",
+        "via": [
+          4
+        ],
+        "refs": [
+          "E1",
+          "E2",
+          "E4"
+        ]
+      }
+    ],
+    "stuck": []
+  },
+  {
+    "id": "P12",
+    "steps": [
+      {
+        "q": "service-effect",
+        "a": "yes",
+        "from": 0,
+        "deps": [],
+        "refs": [
+          "E1",
+          "E2",
+          "E5"
+        ],
+        "claim": "TT-6's MX-8 external success fraction differed between 06:10–06:15 and 06:35–06:40 PDT on 21 August 2026 using two checks per window.",
+        "why": "IN-62 requires all 24 S-318 sailings within three seconds. Following 06:05 success in 1.3 s, both baseline checks timed out. The later pair succeeded in 1.8 and 1.6 s, a change from 0/2 to 2/2."
+      },
+      {
+        "q": "Q2",
+        "a": "yes",
+        "from": 0,
+        "deps": [],
+        "refs": [
+          "E3"
+        ],
+        "claim": "OP-24 records TT-6 running internally at 06:21:20 PDT on 21 August.",
+        "why": "The process check reads RUNNING after the 06:21:12 restart. It tests no external request."
+      },
+      {
+        "q": "Q6",
+        "a": "no",
+        "from": 0,
+        "deps": [],
+        "refs": [
+          "E4"
+        ],
+        "claim": "K-7's log records a live TT-6 request for the 06:26:04 PDT kiosk refresh on 21 August.",
+        "why": "The display journal expressly says no network request occurred. The 24 S-318 sailings came from a 06:02:17 local copy. This is confined to that refresh."
+      },
+      {
+        "q": "recovery",
+        "a": "unknown",
+        "from": 1,
+        "deps": [
+          2,
+          3
+        ],
+        "refs": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5"
+        ],
+        "claim": "TT-6 met the IN-62 external response test from its 06:21:12 restart through 06:34:59 PDT.",
+        "why": "MX-8 ran no checks from 06:15:01 through 06:34:59. Neither internal RUNNING nor a cached screen verifies an external response. The first later check ended at 06:35.",
+        "gap": "No comparable external checks during the restart interval.",
+        "reopen": "Recover timed external TT-6 responses covering that interval with edition, count and elapsed time."
+      },
+      {
+        "q": "recovery",
+        "a": "yes",
+        "from": 1,
+        "deps": [],
+        "refs": [
+          "E1",
+          "E5"
+        ],
+        "claim": "TT-6 met IN-62 on all three observed MX-8 checks from 06:35 to 06:45 PDT.",
+        "why": "The 06:35, 06:40 and 06:45 requests each returned all 24 S-318 sailings in 1.8, 1.6 and 1.7 seconds. This covers only the sampled checks."
+      },
+      {
+        "q": "stable",
+        "a": "unknown",
+        "from": 1,
+        "deps": [
+          4,
+          5
+        ],
+        "refs": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5"
+        ],
+        "claim": "The first actual ten-minute qualifying run after the 06:10 and 06:15 failures can be identified by 06:45 PDT, testing three consecutive five-minute MX-8 checks against IN-62.",
+        "why": "The earliest documented run under this observational test spans 06:35–06:45. The monitoring gap could conceal earlier restoration. IN-62 itself sets no minimum duration.",
+        "gap": "Earlier post-failure service behavior during the collector restart.",
+        "reopen": "Recover a comparable series through the gap. Continuous evidence would be needed to date actual restoration between checks."
+      },
+      {
+        "q": "contribution",
+        "a": "unknown",
+        "from": 1,
+        "deps": [],
+        "refs": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5"
+        ],
+        "claim": "The 06:21:12 TT-6 restart contributed to the observed improvement in MX-8 responses.",
+        "why": "Process state and later good responses cannot separate a restart effect from independent recovery of the external path during the collector gap.",
+        "gap": "No external request trace linking restoration to the restarted process while controlling for the network path.",
+        "reopen": "Compare synchronized end-to-end traces, process readiness and independent network observations across the restart."
+      }
+    ],
+    "findings": [
+      {
+        "claim": "TT-6 met IN-62 at the 06:05 MX-8 check in 1.3 seconds.",
+        "a": "yes",
+        "via": [
+          1
+        ],
+        "refs": [
+          "E1",
+          "E2"
+        ]
+      },
+      {
+        "claim": "The 06:10 and 06:15 MX-8 checks met the external availability test.",
+        "a": "no",
+        "via": [
+          1
+        ],
+        "refs": [
+          "E1",
+          "E2"
+        ]
+      },
+      {
+        "claim": "TT-6 restarted at 06:21:12 and was internally RUNNING at 06:21:20 PDT.",
+        "a": "yes",
+        "via": [
+          2
+        ],
+        "refs": [
+          "E3"
+        ]
+      },
+      {
+        "claim": "The kiosk made a live request at 06:26:04 PDT.",
+        "a": "no",
+        "via": [
+          3
+        ],
+        "refs": [
+          "E4"
+        ]
+      },
+      {
+        "claim": "MX-8 conducted no checks from 06:15:01 through 06:34:59.",
+        "a": "yes",
+        "via": [
+          4
+        ],
+        "refs": [
+          "E2"
+        ]
+      },
+      {
+        "claim": "External availability was restored at the TT-6 restart.",
+        "a": "unknown",
+        "via": [
+          4
+        ],
+        "refs": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5"
+        ]
+      },
+      {
+        "claim": "The first documented successful external check after the timeouts finished at 06:35 PDT.",
+        "a": "yes",
+        "via": [
+          4,
+          5
+        ],
+        "refs": [
+          "E1",
+          "E2",
+          "E5"
+        ]
+      },
+      {
+        "claim": "All three MX-8 checks from 06:35 through 06:45 passed, the earliest documented three-check recovery run.",
+        "a": "yes",
+        "via": [
+          5,
+          6
+        ],
+        "refs": [
+          "E1",
+          "E2",
+          "E5"
+        ]
+      },
+      {
+        "claim": "06:35 PDT was the actual start of sustained recovery.",
+        "a": "unknown",
+        "via": [
+          6
+        ],
+        "refs": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5"
+        ]
+      },
+      {
+        "claim": "Restarting TT-6 contributed to the measured improvement.",
+        "a": "unknown",
+        "via": [
+          7
+        ],
+        "refs": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5"
+        ]
+      }
+    ],
+    "stuck": []
+  }
+]

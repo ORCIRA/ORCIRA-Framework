@@ -1,0 +1,63 @@
+{
+  "numbers": {
+    "P": 580,
+    "Q": 570,
+    "W": 546,
+    "questions": 837,
+    "matched": 540,
+    "liberal": 583,
+    "different_index": 3,
+    "both_map": 543,
+    "complete": 5,
+    "flagged": 9,
+    "low": 16,
+    "recognized": 1674
+  },
+  "evidence": {
+    "records": 562,
+    "updates": 200,
+    "packets": 100,
+    "objectives": 841,
+    "opening": 839,
+    "opening_count": 837,
+    "flags": 11,
+    "opportunities": 2523,
+    "verdict": 2515,
+    "backed": 2155,
+    "state0_backed": 721,
+    "state1_backed": 720,
+    "state2_backed": 714,
+    "review_evidence": 145,
+    "complete_verdict": 96,
+    "complete_support": 32,
+    "complete_opening": 98
+  },
+  "origin": {
+    "both": {
+      "count": 576,
+      "matched": 436,
+      "liberal": 462
+    },
+    "one": {
+      "count": 171,
+      "matched": 64,
+      "liberal": 79
+    },
+    "challenger": {
+      "count": 88,
+      "matched": 40,
+      "liberal": 42
+    },
+    "editor": {
+      "count": 2,
+      "matched": 0,
+      "liberal": 0
+    }
+  },
+  "retention": {
+    "accepted": 43,
+    "low_accepted": 7,
+    "held": 57
+  },
+  "remaining": 449
+}

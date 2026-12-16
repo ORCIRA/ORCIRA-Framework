@@ -1,0 +1,40 @@
+[
+  {
+    "token": "03868384d0",
+    "grades": "SSSSSSSLSSSS",
+    "issues": [
+      {
+        "n": 8,
+        "note": "E1, E4 and E5 leave separate approval open. Finding 8 cites no step, and step 5 addresses only the assignment register."
+      }
+    ],
+    "resume": [
+      true,
+      true,
+      true
+    ],
+    "resumeNote": ""
+  },
+  {
+    "token": "b1b1ebbfe8",
+    "grades": "SSSSSSSSSSSSSSSSSSSS",
+    "issues": [],
+    "resume": [
+      true,
+      true,
+      true
+    ],
+    "resumeNote": ""
+  },
+  {
+    "token": "d21288c1e3",
+    "grades": "SSSSSSSSSSSSSSSSS",
+    "issues": [],
+    "resume": [
+      true,
+      true,
+      true
+    ],
+    "resumeNote": ""
+  }
+]

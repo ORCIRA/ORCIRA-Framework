@@ -1,0 +1,51 @@
+{
+  "admitted": 0,
+  "controls_passed": true,
+  "counts": {
+    "alias": {
+      "agreement": 4,
+      "distinct": 0,
+      "either_event": 4,
+      "either_organization": 4,
+      "either_template": 4,
+      "n": 4,
+      "possible_reuse": 4,
+      "same_event": 4,
+      "unresolved": 0
+    },
+    "comparison": {
+      "agreement": 8,
+      "distinct": 8,
+      "either_event": 0,
+      "either_organization": 0,
+      "either_template": 0,
+      "n": 8,
+      "possible_reuse": 0,
+      "same_event": 0,
+      "unresolved": 0
+    },
+    "flagged": {
+      "agreement": 8,
+      "distinct": 8,
+      "either_event": 0,
+      "either_organization": 0,
+      "either_template": 0,
+      "n": 8,
+      "possible_reuse": 0,
+      "same_event": 0,
+      "unresolved": 0
+    },
+    "reports": {
+      "agreement": 4,
+      "distinct": 0,
+      "either_event": 4,
+      "either_organization": 4,
+      "either_template": 4,
+      "n": 4,
+      "possible_reuse": 4,
+      "same_event": 4,
+      "unresolved": 0
+    }
+  },
+  "ledger": "320f531e6b7b117bd53656a32549a6cacfce06f0a069b2c4a4bc5f0ce6425eb2"
+}

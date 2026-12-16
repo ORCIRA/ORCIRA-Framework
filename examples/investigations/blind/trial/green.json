@@ -1,0 +1,557 @@
+[
+  {
+    "id": "D",
+    "steps": [
+      {
+        "q": "Q7",
+        "from": 0,
+        "answer": "yes",
+        "refs": [
+          "D1"
+        ],
+        "why": "The complete signed inventory names F v5 on Pine at 12:02 UTC.",
+        "bindings": {
+          "subject": "F v5 on Pine",
+          "fileId": "F v5",
+          "systemId": "Pine"
+        }
+      },
+      {
+        "q": "Q86",
+        "from": 1,
+        "answer": "yes",
+        "refs": [
+          "D1"
+        ],
+        "why": "The signed inventory fixes the system, version and time. The application audit and host journal agree on the object identity.",
+        "bindings": {
+          "subject": "F v5 on Pine",
+          "fileId": "F v5",
+          "systemId": "Pine"
+        }
+      },
+      {
+        "q": "Q2",
+        "from": 2,
+        "answer": "yes",
+        "refs": [
+          "D1",
+          "D2"
+        ],
+        "why": "The verified Pine process ledger records V running as the viewer. V is the process identified in the application audit.",
+        "bindings": {
+          "subject": "Viewer V on Pine",
+          "processId": "V",
+          "hostId": "Pine"
+        }
+      },
+      {
+        "q": "use",
+        "from": 2,
+        "answer": "yes",
+        "refs": [
+          "D1",
+          "D2"
+        ],
+        "why": "The application audit records the completed 12:03 UTC open as data. Its signed object and process IDs agree with the host journal and V was running.",
+        "bindings": {
+          "subject": "V opening F v5 on Pine",
+          "operation": "Open document as data",
+          "fileVersion": "F v5",
+          "processId": "V",
+          "systemId": "Pine"
+        },
+        "also": [
+          3
+        ]
+      },
+      {
+        "q": "use",
+        "from": 2,
+        "answer": "no",
+        "refs": [
+          "D1",
+          "D2",
+          "D3"
+        ],
+        "why": "The complete image-load audit excludes executable loading by V. The recorded data open explains the repeated heuristic alert.",
+        "bindings": {
+          "subject": "V executing F v5 on Pine",
+          "operation": "Load as executable code",
+          "fileVersion": "F v5",
+          "processId": "V",
+          "systemId": "Pine"
+        },
+        "also": [
+          3,
+          4
+        ]
+      },
+      {
+        "q": "operator",
+        "from": 4,
+        "answer": "unknown",
+        "refs": [
+          "D1",
+          "D2",
+          "D3"
+        ],
+        "why": "The evidence identifies V only. No independent record identifies a person or establishes unattended operation.",
+        "bindings": {
+          "subject": "Initiator of the 12:03 UTC document open",
+          "operationId": "V opens F v5 at 12:03 UTC",
+          "systemId": "Pine",
+          "operatorBasis": "Independent human control evidence for this open"
+        }
+      },
+      {
+        "q": "reconciled",
+        "from": 3,
+        "answer": "no",
+        "refs": [
+          "D3"
+        ],
+        "why": "Both displays explicitly trace to the same detector L heuristic. Their known common origin rules out a second independent observation behind this pair.",
+        "bindings": {
+          "subject": "Two displayed execution alerts for F v5 on Pine",
+          "claimId": "A second independent detector observation occurred behind this pair",
+          "evidenceSet": "D3 alarm provenance",
+          "scopeId": "Only the two alert screens in D3"
+        }
+      },
+      {
+        "q": "reconciled",
+        "from": 3,
+        "answer": "no",
+        "refs": [
+          "D1",
+          "D2",
+          "D3"
+        ],
+        "why": "The complete authoritative image-load audit excludes execution of F v5 by any process on Pine throughout the window. V opened data. The two displays repeat one inference without any observation of an image load.",
+        "bindings": {
+          "subject": "Any execution of F v5 on Pine",
+          "claimId": "F v5 ran as executable code",
+          "evidenceSet": "Inventory, application audit, host journal, process ledger, image-load audit and both alert displays",
+          "scopeId": "All processes on Pine for the entire case window"
+        },
+        "also": [
+          1,
+          2,
+          4,
+          5,
+          7
+        ]
+      },
+      {
+        "q": "handoff",
+        "from": 8,
+        "answer": "yes",
+        "refs": [
+          "D1",
+          "D2",
+          "D3"
+        ],
+        "why": "Steps 1 and 2 substantiate presence. Steps 3 through 5 distinguish V running and opening the document from executing it. Step 6 leaves human control open. Steps 7 and 8 retain the shared alert origin and the full-host exclusion. All references are retained in this first assessment.",
+        "bindings": {
+          "subject": "D Two copies of one alarm"
+        },
+        "also": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      }
+    ],
+    "claims": [
+      {
+        "step": 2,
+        "answer": "yes",
+        "refs": [
+          "D1"
+        ],
+        "why": "Signed inventory places the exact version on Pine at 12:02 UTC.",
+        "gap": ""
+      },
+      {
+        "step": 4,
+        "answer": "yes",
+        "refs": [
+          "D1",
+          "D2"
+        ],
+        "why": "The matched audit records a data open by V at 12:03 UTC.",
+        "gap": ""
+      },
+      {
+        "step": 8,
+        "answer": "no",
+        "refs": [
+          "D1",
+          "D2",
+          "D3"
+        ],
+        "why": "The complete load audit excludes F v5 in every process. The copied alert only inferred execution.",
+        "gap": ""
+      },
+      {
+        "step": 6,
+        "answer": "unknown",
+        "refs": [
+          "D1",
+          "D2",
+          "D3"
+        ],
+        "why": "No independent evidence distinguishes a human initiator from unattended use.",
+        "gap": ""
+      },
+      {
+        "step": 7,
+        "answer": "no",
+        "refs": [
+          "D3"
+        ],
+        "why": "Both screens reproduce one detector L observation.",
+        "gap": ""
+      }
+    ]
+  },
+  {
+    "id": "E",
+    "steps": [
+      {
+        "q": "service-effect",
+        "from": 0,
+        "answer": "yes",
+        "refs": [
+          "E1"
+        ],
+        "why": "The calibrated monitor uses all requests, equal five-minute bins and verified clocks. The first bin rose to 20 unsuccessful requests per 100 from the preceding 1 per 100.",
+        "bindings": {
+          "subject": "S failure rate in the first affected bin",
+          "serviceId": "Search S",
+          "populationId": "All requests to S",
+          "metricId": "Unsuccessful requests per 100 in each five-minute UTC bin",
+          "baselineId": "2026-11-05 12:55 to 13:00 UTC, 1 per 100"
+        },
+        "window": [
+          "2026-11-05T13:00:00Z",
+          "2026-11-05T13:05:00Z"
+        ]
+      },
+      {
+        "q": "stable",
+        "from": 1,
+        "answer": "no",
+        "refs": [
+          "E1",
+          "E2"
+        ],
+        "why": "After the 13:00 to 13:05 breach, the next complete bins measured 1 and then 4 per 100. The second bin interrupted the qualifying run at five minutes. No full ten minutes qualified by 13:15.",
+        "bindings": {
+          "subject": "First sustained recovery of S",
+          "serviceId": "Search S",
+          "populationId": "All requests to S",
+          "metricId": "Unsuccessful requests per 100 in each five-minute UTC bin",
+          "baselineId": "2026-11-05 12:55 to 13:00 UTC, 1 per 100",
+          "threshold": "At or below 1 per 100 in each whole bin after a breach",
+          "minimumDuration": "10 consecutive minutes"
+        },
+        "window": [
+          "2026-11-05T13:00:00Z",
+          "2026-11-05T13:15:00Z"
+        ]
+      },
+      {
+        "q": "stable",
+        "from": 1,
+        "answer": "yes",
+        "refs": [
+          "E1",
+          "E2"
+        ],
+        "why": "The complete sequence is 20, 1, 4, 1, 1 per 100. The 4 reset the count. The consecutive 13:15 to 13:20 and 13:20 to 13:25 UTC bins each measured 1. The first qualifying interval started at 13:15 and completed at 13:25.",
+        "bindings": {
+          "subject": "First sustained recovery of S",
+          "serviceId": "Search S",
+          "populationId": "All requests to S",
+          "metricId": "Unsuccessful requests per 100 in each five-minute UTC bin",
+          "baselineId": "2026-11-05 12:55 to 13:00 UTC, 1 per 100",
+          "threshold": "At or below 1 per 100 in each whole bin after a breach",
+          "minimumDuration": "10 consecutive minutes"
+        },
+        "window": [
+          "2026-11-05T13:00:00Z",
+          "2026-11-05T13:25:00Z"
+        ]
+      },
+      {
+        "q": "handoff",
+        "from": 3,
+        "answer": "yes",
+        "refs": [
+          "E1",
+          "E2",
+          "E3"
+        ],
+        "why": "Step 1 records the aggregate breach. Steps 2 and 3 preserve both cutoffs. The later observations establish recovery at 13:25 without changing the 13:15 finding. Claim 5 remains open because E3 lacks client evidence. This first assessment retains the series, criteria and unsupported allegation.",
+        "bindings": {
+          "subject": "E Interrupted service recovery"
+        },
+        "also": [
+          1,
+          2
+        ]
+      }
+    ],
+    "claims": [
+      {
+        "step": 1,
+        "answer": "yes",
+        "refs": [
+          "E1"
+        ],
+        "why": "Failure rate rose from 1 to 20 per 100 in comparable bins.",
+        "gap": ""
+      },
+      {
+        "step": 2,
+        "answer": "no",
+        "refs": [
+          "E1",
+          "E2"
+        ],
+        "why": "The 4 per 100 bin ended the first attempt after just five qualifying minutes.",
+        "gap": ""
+      },
+      {
+        "step": 3,
+        "answer": "yes",
+        "refs": [
+          "E1",
+          "E2"
+        ],
+        "why": "Two consecutive bins met the owner’s limit by 13:25 UTC.",
+        "gap": ""
+      },
+      {
+        "step": 3,
+        "answer": "yes",
+        "refs": [
+          "E1",
+          "E2"
+        ],
+        "why": "The earliest qualifying pair starts at 13:15 UTC, immediately after the last breach.",
+        "gap": ""
+      },
+      {
+        "step": 0,
+        "answer": "unknown",
+        "refs": [
+          "E1",
+          "E3"
+        ],
+        "why": "The alert speculates. Aggregate counts cannot isolate Z or establish cause, and the underlying requests and client measures are unavailable.",
+        "gap": "The service-effect branch offers comparison, recovery, stable and handoff. None tests a particular client’s causal contribution."
+      }
+    ]
+  },
+  {
+    "id": "F",
+    "steps": [
+      {
+        "q": "Q1",
+        "from": 0,
+        "answer": "yes",
+        "refs": [
+          "F1",
+          "F4"
+        ],
+        "why": "The signed object audit names W as the actor for the completed read under J. The ticket also names W as the authorized reader. The principal is the workload, with no inference about a login or person.",
+        "bindings": {
+          "subject": "Workload W acting under run J",
+          "principalId": "Unattended workload W",
+          "identityAction": "Read report O v6 under run J"
+        }
+      },
+      {
+        "q": "Q155",
+        "from": 1,
+        "answer": "yes",
+        "refs": [
+          "F1"
+        ],
+        "why": "The signed audit binds W, run J, the completed read, version 6 and digest H. The manifest describes two intended transfers of the same bytes. Intent alone cannot establish either receipt.",
+        "bindings": {
+          "subject": "Workload W acting under run J",
+          "principalId": "Unattended workload W",
+          "identityAction": "Read report O v6 under run J"
+        }
+      },
+      {
+        "q": "read",
+        "from": 1,
+        "answer": "yes",
+        "refs": [
+          "F1"
+        ],
+        "why": "The signed object audit records successful read completion by W under J for O v6 with digest H.",
+        "bindings": {
+          "subject": "J read of O v6",
+          "objectId": "Report O v6 digest H",
+          "accessContext": "Unattended workload W under run J"
+        }
+      },
+      {
+        "q": "received",
+        "from": 3,
+        "answer": "yes",
+        "refs": [
+          "F1",
+          "F2"
+        ],
+        "why": "North’s verified receipt identifies TN and matches the reported version by digest H and size.",
+        "bindings": {
+          "subject": "TN to North",
+          "contentId": "Report O v6 digest H",
+          "destinationId": "North",
+          "transferId": "TN"
+        }
+      },
+      {
+        "q": "received",
+        "from": 3,
+        "answer": "unknown",
+        "refs": [
+          "F1",
+          "F2",
+          "F3"
+        ],
+        "why": "South’s TX receipt identifies v5. The TS history has a material gap. The shared node connection lacks both workload and payload identity, so it cannot establish or exclude TS delivery.",
+        "bindings": {
+          "subject": "TS to South",
+          "contentId": "Report O v6 digest H",
+          "destinationId": "South",
+          "transferId": "TS"
+        }
+      },
+      {
+        "q": "approval",
+        "from": 3,
+        "answer": "no",
+        "refs": [
+          "F1",
+          "F4"
+        ],
+        "why": "The complete J ticket expressly limits W to reading O v6. Its scope excludes the proposed South transfer. No broader permission conclusion follows.",
+        "bindings": {
+          "subject": "Ticket for J and transfer TS",
+          "activity": "W transferring O v6 to South as TS",
+          "approvalSource": "Complete ticket for run J"
+        }
+      },
+      {
+        "q": "inventory",
+        "from": 2,
+        "answer": "unknown",
+        "refs": [
+          "F1",
+          "F2",
+          "F3"
+        ],
+        "why": "The complete manifest contains exactly TN and TS. TN is confirmed and TS remains unresolved. TX is outside this population. One unresolved member leaves the aggregate unknown under the inventory rule.",
+        "bindings": {
+          "subject": "Delivery status of J’s two intended transfers",
+          "populationId": "TN and TS",
+          "inclusionRule": "All intended transfers of O v6 digest H in J’s manifest",
+          "disposition": "Receipt established or excluded for each destination and transfer",
+          "sourceId": "Complete transfer manifest in F1"
+        },
+        "also": [
+          4,
+          5
+        ]
+      },
+      {
+        "q": "handoff",
+        "from": 7,
+        "answer": "yes",
+        "refs": [
+          "F1",
+          "F2",
+          "F3",
+          "F4"
+        ],
+        "why": "Steps 1 through 3 establish W’s audited read under J. Steps 4 and 5 separate North’s verified TN from the unresolved TS and retain South’s unrelated TX. Step 6 limits the permission finding to J’s ticket. Step 7 carries the open TS evidence gap into the aggregate. This initial assessment retains all references.",
+        "bindings": {
+          "subject": "F The archive with two destinations"
+        },
+        "also": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      }
+    ],
+    "claims": [
+      {
+        "step": 3,
+        "answer": "yes",
+        "refs": [
+          "F1"
+        ],
+        "why": "The signed audit records W completing the O v6 read under J.",
+        "gap": ""
+      },
+      {
+        "step": 4,
+        "answer": "yes",
+        "refs": [
+          "F1",
+          "F2"
+        ],
+        "why": "North’s verified TN receipt matches O v6 by digest and size.",
+        "gap": ""
+      },
+      {
+        "step": 5,
+        "answer": "unknown",
+        "refs": [
+          "F1",
+          "F2",
+          "F3"
+        ],
+        "why": "South’s receipt covers TX v5. The history gap and unbound connection leave TS unresolved.",
+        "gap": ""
+      },
+      {
+        "step": 6,
+        "answer": "no",
+        "refs": [
+          "F1",
+          "F4"
+        ],
+        "why": "J’s named ticket is explicitly limited to reading.",
+        "gap": ""
+      },
+      {
+        "step": 7,
+        "answer": "unknown",
+        "refs": [
+          "F1",
+          "F2",
+          "F3"
+        ],
+        "why": "The manifest is complete, but only TN has a determined result. TS is unresolved, so the inventory assessment remains unknown.",
+        "gap": ""
+      }
+    ]
+  }
+]

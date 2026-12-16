@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Progressive evidence trial · ORCIRA</title>
+<style>
+:root{--paper:#faf9f5;--ink:#162d30;--dim:#485e60;--line:#cbd3cc;--teal:#006759;--wash:#e2f1eb;--rust:#923b18;--gold:#fff1d6}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;overflow-wrap:anywhere}
+header,main,footer{max-width:1200px;margin:auto;padding:0 4%}
+header{padding-top:22px;border-top:5px solid var(--teal)}
+header div,.row,.bar{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+header div,.kicker,.num{font:600 .76rem/1.45 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.08em;color:var(--teal)}
+header b{font:bold 1rem system-ui;letter-spacing:.15em}
+h1,h2,h3,p,ul{margin:0}
+h1,h2{font:normal clamp(2rem,4.6vw,3.45rem)/1.08 Georgia,serif;letter-spacing:-.032em;margin:.38em 0 .22em}
+h2{font-size:1.75rem}
+h3{font-size:1rem}
+p+p,li+li{margin-top:.6em}
+small,.fine,footer{color:var(--dim);font-size:.89rem}
+button,select{background:white;border:1px solid #8ea29e;color:inherit;font:inherit;cursor:pointer;min-height:42px;border-radius:5px;padding:.38rem .68rem}
+button:hover,summary:hover{background:var(--wash)}
+button[aria-pressed=true]{color:#fff;background:var(--teal);border-color:var(--teal)}
+:focus-visible{outline:3px solid #af4900;outline-offset:3px}
+select{max-width:100%;font-weight:600}
+.bar{margin:23px 0 14px;border-top:1px solid var(--ink);padding-top:14px}
+.bar label{display:flex;align-items:center;gap:12px;flex-wrap:wrap;min-width:0}
+details{border-bottom:1px solid var(--line);padding:0 0 1px}
+details[open]{padding-bottom:12px}
+summary{padding:.65rem 0;cursor:pointer;font-weight:600;color:var(--teal)}
+summary small{font-weight:400;margin-left:.4em}
+.compare,.columns,.sheet{display:grid;gap:12px}
+.compare{grid-template-columns:repeat(2,minmax(0,1fr));margin-bottom:8px}
+.choose{display:block;text-align:left;padding:.65rem}
+.choose strong{display:block;margin-bottom:5px;font-size:clamp(.91rem,3vw,1.03rem)}
+.choose span{display:block;font-size:.88rem;line-height:1.65}
+.choose span b{font-variant-numeric:tabular-nums}
+.choose[aria-pressed=true] strong:after{content:" ✓"}
+.columns{gap:22px;align-items:start;margin-top:22px}
+.columns>*,.sheet>*{min-width:0}
+.claim{display:grid;gap:5px;grid-template-columns:auto 1fr;text-align:left;align-items:baseline;width:100%;padding:.8rem .55rem .8rem .3rem;border:0;background:transparent;border-bottom:1px solid var(--line);border-radius:0;font-size:.96rem}
+.claim .num{font-size:.8rem;margin-right:4px}
+.claim .pair{grid-column:2;font-size:.87rem;font-weight:600;color:var(--teal)}
+.claim[aria-pressed=true]{background:var(--wash);color:var(--ink);box-shadow:inset 3px 0 var(--teal)}
+.claim em,.notice{background:var(--gold);color:var(--rust);font-style:normal}
+.notice{border-left:3px solid var(--rust);padding:.7rem}
+.sheet{background:white;border:1px solid var(--line);border-top:3px solid var(--teal);padding:clamp(12px,2vw,24px);gap:14px}
+.sheet h2{margin:0;font-size:1.55rem}
+.group{display:flex;align-items:center;flex-wrap:wrap;gap:6px}
+.group button{font-size:.91rem;font-weight:600}
+.subtle{padding:.8rem;background:#f2f5f2}
+.subtle p{margin-top:.45em}
+.links{display:grid;gap:6px}
+.links .group b{font-size:.88rem;min-width:7em}
+hr{border:0;border-top:1px solid var(--line);margin:2px 0}
+#visit,#decision{scroll-margin-top:14px}
+blockquote{white-space:pre-wrap;margin:6px 0 0;padding:.25rem .85rem;border-left:3px solid var(--teal);font:1.04rem/1.52 Georgia,serif}
+footer{padding-top:22px;padding-bottom:40px}
+footer p{border-top:1px solid var(--line);padding-top:15px}
+.sr{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+@media(min-width:600px){.choose{padding:12px 16px}.choose span{display:inline-block;margin-right:14px}}
+@media(min-width:880px){.columns{grid-template-columns:minmax(0,4fr) minmax(0,6fr);gap:32px}.claim{padding:.95rem .8rem}.compare{gap:16px}}
+@media(min-width:1200px){header,main,footer{padding-left:42px;padding-right:42px}}
+@media print{.columns{display:block}.sheet{margin-top:1em}button[aria-pressed=true]{background:white;color:var(--ink);border:2px solid var(--teal)}}
+.overview{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;padding-top:16px}
+.overview p{margin:0;padding:8px 0 4px;border-top:1px solid var(--line);font:500 .88rem/1.4 system-ui}
+.overview strong{display:block;color:var(--teal);font:normal clamp(1.22rem,4.5vw,2rem)/1.3 Georgia,serif}
+#findings{margin-top:10px}
+#findings p{max-width:80ch}
+#overview details{border:0}
+#overview+.bar{margin-top:5px}
+#inspection{margin-top:6px}
+@media(max-width:420px){.overview{gap:8px}.overview p{font-size:.81rem}.overview strong{white-space:nowrap}}
+</style>
+<header><div><b>ORCIRA</b>Core draft.10 &nbsp; / &nbsp; Research</div>
+<h1>Progressive evidence trial</h1>
+<p>Five synthetic alerts, each investigated twice. See what changed when new evidence arrived.</p>
+</header>
+<main>
+<section id="overview" aria-label="Study results">
+<div class="overview" id="counts"></div>
+<details id="findings"><summary>What the links contributed</summary></details>
+</section>
+<div class="bar"><label for="cases"><span class="kicker">Case</span><select id="cases"></select></label>
+<span class="fine">Graph suggests next questions · Catalog lists questions only</span></div>
+<div id="comparison" class="compare" role="group" aria-label="Choose an investigation"></div>
+<div id="context"></div><div id="withdrawal"></div>
+<div class="columns">
+<section aria-label="Investigator verdicts">
+<div class="row"><h2>Claims</h2><small>Initial → Final</small></div>
+<div id="claims"></div>
+<div id="notes"></div>
+</section>
+<article class="sheet" aria-label="Decision and evidence">
+<div id="decision" class="links" tabindex="-1"></div>
+<hr>
+<div id="visit" class="links" tabindex="-1"></div>
+</article>
+</div>
+<p class="sr" id="status" role="status"></p>
+</main>
+<footer><p>Ten model investigations with separate model readers. Readers assessed the recorded work without seeing the verdicts. Five matched pairs support descriptive comparisons only. No human participants.</p></footer>
+<noscript>Enable JavaScript to explore the embedded study offline.</noscript>
+<script id="study" type="application/json">__STUDY_JSON__</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const {runs,summary:totals}=JSON.parse($('study').textContent);
+const esc=x=>String(x).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+const nameOf={graph:'Graph',catalog:'Catalog'};
+const answer=a=>({y:'Yes',n:'No',u:'Unknown','?':'Unclear'})[a]||'Unclear';
+const phase={before:'Initial',after:'Final'};
+const route={start:'Independent start',linked:'Listed link',unlisted:'Unlisted link',gap:'Missing test',restricted:'Restricted start',revisit:'Revisit'};
+const {graph:g,catalog:c,lead_review:scope}=totals;
+$('counts').innerHTML=`<p><strong>${g.direct+c.direct} / ${g.verdicts+c.verdicts}</strong>Verdicts recovered</p>
+  <p><strong>${g.visits} vs ${c.visits}</strong>Visits <span class="fine">· Graph vs Catalog</span></p>
+  <p><strong>${g.recovered+c.recovered} / ${g.changed+c.changed}</strong>Corrections applied</p>`;
+$('findings').insertAdjacentHTML('beforeend',`<p>Both groups matched every answer key. Separate readers reconstructed each verdict from the recorded steps. The graph group used ${g.requests} new records and the catalog group used ${c.requests}. Most of the extra work involved interpreting records already in hand.</p>
+<p>Of ${g.leads} declared graph links, ${scope.consistent} appeared consistent, ${scope['changed scope']} changed the subject or identity rule and ${scope.uncertain} were unclear on later review. Only ${g.leads_requesting_source} accompanied a new record request. The desk showed the lead without all the conditions for keeping the same subject.</p>
+<p>In ${g.verdicts+c.verdicts-g.screened-c.screened} verdicts the evidence trail used a missing test or a step flagged by a reader. Explore P3 and P4 to see why. Counts include both reports and repeated findings. These five pairs cannot establish a general speed or accuracy advantage.</p>`);
+const cases=runs.filter(r=>r.arm==='graph').sort((a,b)=>a.case.localeCompare(b.case));
+$('cases').innerHTML=cases.map((r,i)=>`<option value="${i}">${esc(r.case)} · ${esc(r.title)}</option>`).join('');
+let run,idx,stage='after',current,source;
+const claim=()=>run[stage][idx];
+const step=id=>run.steps.find(s=>s.id===id);
+const pressed=x=>`aria-pressed="${!!x}"`;
+const alertBox=t=>`<p class="notice">${esc(t)}</p>`;
+function selectRun(arm,reset){
+  const pair=runs.filter(r=>r.case===cases[+$('cases').value].case);
+  run=pair.find(r=>r.arm===arm);
+  if(reset){
+    idx=Math.max(0,run.before.findIndex((v,i)=>v.expected!==run.after[i].expected));
+    $('context').innerHTML=`<details><summary>A · Initial alert <small>Unverified</small></summary><p>${esc(run.alert)}</p></details>
+      <details><summary>U · Correction <small>Released after the initial verdicts</small></summary><p>${esc(run.update)}</p></details>
+      <details><summary>Case caveat and measures</summary><p>${esc(run.trap)}</p>
+      <p>Requests count new records opened. Visits also include tests on existing records. Gaps count declared missing tests. A gap can still support a verdict. Flags count visits questioned by the independent reader. Catalog links are checked against the graph after the run.</p></details>`;
+  }
+  $('comparison').innerHTML=['graph','catalog'].map(a=>{
+    const r=pair.find(v=>v.arm===a),s=r.steps;
+    const metric=(n,label)=>`<span><b>${n}</b> ${n===1?label.slice(0,-1):label}</span>`;
+    return `<button class="choose" data-arm="${a}" ${pressed(a===arm)}><strong>${nameOf[a]}</strong>
+      ${metric(s.length,'visits')}${metric(s.filter(v=>v.source!=='-').length,'requests')}${metric(s.filter(v=>v.replaces).length,'revisits')}
+      ${metric(s.filter(v=>v.q==='GAP').length,'gaps')}${metric(s.filter(v=>v.flag).length,'reader flags')}</button>`;
+  }).join('');
+  $('notes').innerHTML=run.issues.length?`<details><summary>Reader concerns (${run.issues.length})</summary><ul>${run.issues.map(t=>`<li>${esc(t)}</li>`).join('')}</ul></details>`:'';
+  const sim=run.withdrawal;
+  const claimLinks=ns=>ns.map(n=>`<button data-claim="${n-1}">Claim ${n}</button>`).join('')||'<span>None</span>';
+  $('withdrawal').innerHTML=`<details><summary>Which answers need a second look?</summary>
+  <p>In a separate simulation, we withdrew the initial finding for claim ${sim.seed_claim} in this record. We checked which other answers each method would send back for review.</p>
+  <div class="group"><b>Follow evidence dependencies</b> ${claimLinks(sim.evidence_alerts)}</div>
+  <div class="group"><b>Follow navigation alone</b> ${claimLinks(sim.navigation_alerts)}</div>
+  <div class="group"><b>Actually changed</b> ${claimLinks(sim.expected_other)}</div>
+  <p class="fine">Across ten records, evidence dependencies identified the exact set in ${totals.post_trial.evidence_exact} runs and navigation alone in ${totals.post_trial.navigation_exact}. The initial finding to withdraw was supplied for this check. A dependency calls for rechecking the answer, never an automatic reversal.</p></details>`;
+  const inspect=run.steps.filter(s=>s.flag||s.q==='GAP'||s.route==='restricted'||(s.scopeReview&&s.scopeReview!=='consistent'));
+  if(inspect.length)$('notes').insertAdjacentHTML('beforeend',`<div id="inspection"><details><summary>Steps to inspect (${inspect.length})</summary><div class="group">${inspect.map(s=>`<button data-step="${s.id}">#${s.id} · ${s.flag?'Reader flag':s.q==='GAP'?'Missing test':s.route==='restricted'?'Restricted start':esc(s.scopeReview)}</button>`).join('')}</div></details></div>`);
+  selectClaim();
+}
+function selectClaim(){
+  const result=v=>answer(v.a)+(v.a!==v.expected?` <em>(key ${answer(v.expected)})</em>`:'');
+  $('claims').innerHTML=run.claims.map((t,i)=>`<button class="claim" data-claim="${i}" ${pressed(i===idx)}>
+    <span class="num">0${i+1}</span><span>${esc(t)}</span>
+    <span class="pair">${result(run.before[i])} → ${result(run.after[i])}</span></button>`).join('');
+  const v=claim();
+  showVisit(v.via[v.via.length-1]||v.trail[0]||run.steps[0].id);
+}
+function visitButtons(ids){
+  return ids.map(id=>`<button data-step="${esc(id)}" aria-label="Visit ${esc(id)} · ${esc(step(id).q)}${step(id).flag?' · flagged':''}" ${pressed(id===current)}>#${esc(id)}${step(id).flag?' !':''}</button>`).join('')||'<small>None</small>';
+}
+function links(title,ids){
+  return `<div class="group"><b>${title}</b>${visitButtons(ids)}</div>`;
+}
+function showVisit(id){
+  current=id;
+  const v=claim(),r=v.review,s=step(id);
+  source=s.refs.includes('U')?'U':s.refs.includes(s.source)?s.source:s.refs[0];
+  $('decision').innerHTML=`<div class="row"><span class="kicker">${nameOf[run.arm]} · Claim ${idx+1}</span><div class="group">
+    ${Object.keys(phase).map(k=>`<button data-phase="${k}" ${pressed(k===stage)}>${phase[k]} · ${answer(run[k][idx].a)}</button>`).join('')}</div></div>
+    <h2>${esc(run.claims[idx])}</h2>
+    <p class="${v.a===v.expected?'fine':'notice'}">${phase[stage]} verdict <b>${answer(v.a)}</b> · Answer key <b>${answer(v.expected)}</b></p>
+    ${v.missing.length?alertBox('Missing from the cited evidence · '+v.missing.join(', ')):''}
+    ${v.gaps.length||v.flags.length?alertBox('This verdict uses '+[v.gaps.length?'a missing test at '+v.gaps.map(i=>'#'+i).join(', '):'',v.flags.length?'a step flagged by a reader at '+v.flags.map(i=>'#'+i).join(', '):''].filter(Boolean).join(' and ')+'.'):''}
+    ${links('Cited visits',v.via)}
+    ${links('Also relied on',v.trail.filter(n=>!v.via.includes(n)))}
+    <div class="subtle"><h3>Independent reader · ${answer(r.a)} · ${r.grade==="direct"?"Direct support":esc(r.grade)}</h3>
+    <p>${esc(r.note)}</p>${links('Reader cites',r.via)}</div>`;
+  const outside=!v.trail.includes(id);
+  const lead=s.replaces?links('Reassesses',[s.replaces]):s.parent?links('Lead from',[s.parent]):'';
+  $('visit').innerHTML=`<div class="row"><span class="kicker">Visit ${esc(id)} · ${phase[s.stage]} · ${esc(s.q)}</span>
+    <label class="fine">All visits <select id="steps">${run.steps.map(t=>`<option value="${esc(t.id)}" ${id===t.id?'selected':''}>#${esc(t.id)} · ${esc(t.q)}${t.flag?' !':''}</option>`).join('')}</select></label></div>
+    ${outside?alertBox('Outside this verdict’s cited chain'):''}
+    <p class="fine">${esc(s.prompt||'Missing Core question')}</p>
+    <h3>${esc(s.claim)}</h3>
+    <p><b>${answer(s.a)}.</b> ${esc(s.basis)}</p>
+    ${s.reopen?`<p class="fine"><b>Reopen if</b> · ${esc(s.reopen)}</p>`:''}
+    ${s.flag?alertBox('Reader flag · '+s.flag):''}
+    <p class="fine">${route[s.route]} · ${s.source==='-'?'Existing records':'Requested '+esc(s.source)}</p>
+    ${lead}
+    ${s.scopeReview?`<div class="${s.scopeReview==='consistent'?'subtle':'notice'}"><b>Scope review · ${esc(s.scopeReview)}</b><p>${esc(s.scopeNote)}</p>${s.retained.length?`<p class="fine">Keep the same ${esc(s.retained.join(', '))}</p>`:''}</div>`:''}
+    ${s.rule?`<p class="fine"><b>${run.arm==='graph'?'Graph lead':'Graph match after review'}</b> · ${esc(s.rule)}</p>`:''}
+    ${links('Depends on',s.uses)}
+    <p class="fine">A lead explains navigation. Dependencies identify earlier findings used as evidence.</p>
+    <hr><div id="sources"></div>`;
+  displaySource();
+  $('status').textContent=`${run.title}, ${nameOf[run.arm]}, claim ${idx+1}, ${phase[stage]} ${answer(v.a)}, visit ${id}`;
+}
+function displaySource(){
+  $('sources').innerHTML=`<div class="group"><b>Cited records</b>${step(current).refs.map(k=>`<button data-source="${esc(k)}" ${pressed(k===source)}>${esc(k)}</button>`).join('')}</div>
+    <blockquote aria-live="polite"><b>${esc(source)}${source==='A'?' · Unverified alert':source==='U'?' · Correction':''}</b> &nbsp; ${esc(run.exhibits[source])}</blockquote>`;
+}
+function reveal(el){
+  el.focus({preventScroll:true});
+  const box=el.getBoundingClientRect();
+  if(box.top<0||box.top>innerHeight*.6)el.scrollIntoView({block:'start'});
+}
+document.addEventListener('change',e=>{
+  if(e.target.id==='cases')selectRun(run.arm,true);
+  if(e.target.id==='steps'){showVisit(+e.target.value);reveal($('steps'))}
+});
+document.addEventListener('click',e=>{
+  const btn=e.target.closest('button');
+  if(!btn)return;
+  const d=btn.dataset;
+  if(d.arm){selectRun(d.arm,false);reveal(document.querySelector('[data-arm][aria-pressed=true]'))}
+  if(d.claim!==undefined){idx=+d.claim;selectClaim();reveal($('decision'))}
+  if(d.phase){stage=d.phase;selectClaim();reveal(document.querySelector('[data-phase][aria-pressed=true]'))}
+  if(d.step){showVisit(+d.step);reveal($('visit'))}
+  if(d.source){source=d.source;displaySource();reveal(document.querySelector('[data-source][aria-pressed=true]'))}
+});
+selectRun('graph',true);
+</script>
+</html>

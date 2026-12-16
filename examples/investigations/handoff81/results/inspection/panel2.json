@@ -1,0 +1,45 @@
+[
+  {
+    "token": "188adefa9d",
+    "grades": "SSSSSSSUSSSSSSSSSSSSSSSSS",
+    "issues": [
+      {
+        "n": 8,
+        "note": "E2 assigns AP-17 only to P11 and P12 through noon. Step 1 correctly lists P15 as unassigned."
+      }
+    ],
+    "resume": [
+      true,
+      true,
+      true
+    ],
+    "resumeNote": ""
+  },
+  {
+    "token": "a05a5aaa9e",
+    "grades": "SSSSSSUSSSSSSSSSSSSSSSSSSS",
+    "issues": [
+      {
+        "n": 7,
+        "note": "E1 limits CR-218 to R-901. E3 and E4 show J-407 cited CR-218 but published R-902, which step 4 excludes from approval."
+      }
+    ],
+    "resume": [
+      true,
+      true,
+      true
+    ],
+    "resumeNote": ""
+  },
+  {
+    "token": "a7cff03e94",
+    "grades": "SSSSSSSSSSSSSSSSSSS",
+    "issues": [],
+    "resume": [
+      true,
+      true,
+      true
+    ],
+    "resumeNote": ""
+  }
+]

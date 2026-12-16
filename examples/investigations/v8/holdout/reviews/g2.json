@@ -1,0 +1,254 @@
+[
+  {
+    "token": "15c3cc85",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F1",
+      "F1",
+      "F5"
+    ],
+    "note": ""
+  },
+  {
+    "token": "3382dfaf",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F3",
+      "F1",
+      "F7"
+    ],
+    "note": ""
+  },
+  {
+    "token": "841c0ed7",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F2",
+      "F5",
+      "F10"
+    ],
+    "note": "F2 explicitly identifies two D4 PDFs as representing one weighing, a direct counterexample to four distinct weighings."
+  },
+  {
+    "token": "8e2a384b",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F2",
+      "F1",
+      "F6"
+    ],
+    "note": ""
+  },
+  {
+    "token": "97551d53",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F3",
+      "F1",
+      "F6"
+    ],
+    "note": ""
+  },
+  {
+    "token": "a30de331",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F3",
+      "F1",
+      "F6"
+    ],
+    "note": ""
+  },
+  {
+    "token": "1e9e0e88",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S3",
+      "F3",
+      "F11"
+    ],
+    "note": "The 14:00 rows cover the full roster and explicitly show two passes, P13 failing and P14 without a recorded result. E4 alone establishes the morning failure."
+  },
+  {
+    "token": "9b1515d8",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S3",
+      "F8",
+      "F9"
+    ],
+    "note": "The 14:00 rows cover the full roster and explicitly show two passes, P13 failing and P14 without a recorded result. E4 alone establishes the morning failure."
+  },
+  {
+    "token": "b3530dd9",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S2",
+      "F1",
+      "F7"
+    ],
+    "note": "The 14:00 rows cover the full roster and explicitly show two passes, P13 failing and P14 without a recorded result. E4 alone establishes the morning failure."
+  },
+  {
+    "token": "e0c7c021",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S2",
+      "F5",
+      "F9"
+    ],
+    "note": "The 14:00 rows cover the full roster and explicitly show two passes, P13 failing and P14 without a recorded result. E4 alone establishes the morning failure."
+  },
+  {
+    "token": "ed47df09",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S2",
+      "F2",
+      "F7"
+    ],
+    "note": "The 14:00 rows cover the full roster and explicitly show two passes, P13 failing and P14 without a recorded result. E4 alone establishes the morning failure."
+  },
+  {
+    "token": "f7d3ecdb",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S3",
+      "F4",
+      "F10"
+    ],
+    "note": "The 14:00 rows cover the full roster and explicitly show two passes, P13 failing and P14 without a recorded result. E4 alone establishes the morning failure."
+  },
+  {
+    "token": "0e834eb5",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F2",
+      "S2",
+      "F7"
+    ],
+    "note": "Fact 2 uses Fern House B3 as the location. E4 names that bench but does not separately establish that it is indoors."
+  },
+  {
+    "token": "38cab50b",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F3",
+      "F5",
+      "F8"
+    ],
+    "note": "Fact 2 uses Fern House B3 as the location. E4 names that bench but does not separately establish that it is indoors."
+  },
+  {
+    "token": "42b5d3b0",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S1",
+      "F4",
+      "F8"
+    ],
+    "note": "Fact 2 uses Fern House B3 as the location. E4 names that bench but does not separately establish that it is indoors."
+  },
+  {
+    "token": "7149290f",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F3",
+      "F5",
+      "F9"
+    ],
+    "note": "Fact 2 uses Fern House B3 as the location. E4 names that bench but does not separately establish that it is indoors."
+  },
+  {
+    "token": "8c2d7a28",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F2",
+      "F4",
+      "F8"
+    ],
+    "note": "Fact 2 uses Fern House B3 as the location. E4 names that bench but does not separately establish that it is indoors."
+  },
+  {
+    "token": "91b6437f",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S1",
+      "S2",
+      "F6"
+    ],
+    "note": "Fact 2 uses Fern House B3 as the location. E4 names that bench but does not separately establish that it is indoors."
+  }
+]

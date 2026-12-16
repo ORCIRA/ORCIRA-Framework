@@ -1,0 +1,344 @@
+[
+  {
+    "id": "N01",
+    "facts": [
+      {
+        "claim": "LP finished exactly one BR-9 proof impression during 10:00–10:15 UTC on March 4.",
+        "outcome": "yes",
+        "exhibits": [
+          "E1",
+          "E2"
+        ],
+        "rationale": "LP's counter advanced once, from 0416 to 0417. Its one line identifies BR-9 on proof stock at 10:07:12."
+      },
+      {
+        "claim": "Charge AC-785 represents a separate impression from the one behind ticket CT-820.",
+        "outcome": "no",
+        "exhibits": [
+          "E2",
+          "E3",
+          "E4"
+        ],
+        "rationale": "The desk took CT-820 from the controller feed for LP/0417. The charge imports that ticket with the same press and run key. Its later time records posting."
+      },
+      {
+        "claim": "The proof room produced exactly two BR-9 impressions during 10:00–10:15 UTC on March 4.",
+        "outcome": "yes",
+        "exhibits": [
+          "E1",
+          "E2",
+          "E5"
+        ],
+        "rationale": "Only LP and RP were present. Each independently advanced one count for BR-9. RP/0417 at 10:12:39 is distinct from LP/0417 at 10:07:12 despite the shared run number."
+      }
+    ]
+  },
+  {
+    "id": "N02",
+    "facts": [
+      {
+        "claim": "Session K-42 under R-208 completed a full vault read of the marked rehearsal part of S-17 on April 18.",
+        "outcome": "yes",
+        "exhibits": [
+          "E1",
+          "E2",
+          "E3"
+        ],
+        "rationale": "Transaction T-910 identifies V-78, the marked part. ST-6 rendered page 1 from that transaction. The register identifies the account and terminal only."
+      },
+      {
+        "claim": "K-42's export job J-61 began preparing the clean part of S-17.",
+        "outcome": "yes",
+        "exhibits": [
+          "E1",
+          "E4"
+        ],
+        "rationale": "J-61 specifies V-83, a distinct object from V-78 despite the identical filename. The worker prepared two of nine pages in temporary storage."
+      },
+      {
+        "claim": "J-61 released a file by 14:00 UTC on April 18.",
+        "outcome": "unknown",
+        "exhibits": [
+          "E4",
+          "E5"
+        ],
+        "rationale": "Release requires a separate record. The last surviving progress entry shows partial preparation, and the missing audit partition covers subsequent progress and releases."
+      }
+    ]
+  },
+  {
+    "id": "N03",
+    "facts": [
+      {
+        "claim": "Booth B-7 received the recording selected in Q-340 during 08:00–08:30 UTC on May 12.",
+        "outcome": "no",
+        "exhibits": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5"
+        ],
+        "rationale": "The selection and verified staging refer to M-62. Both complete ledgers show only D-712 through the sole input, and its outgoing and received digests identify M-89."
+      },
+      {
+        "claim": "B-7 completed receipt of the dusk recording A-240 in dispatch D-712.",
+        "outcome": "yes",
+        "exhibits": [
+          "E1",
+          "E3",
+          "E4"
+        ],
+        "rationale": "The catalog maps A-240 to M-89. The switch matched M-89 and the booth independently matched it on completion at 08:05:09."
+      },
+      {
+        "claim": "The listener played D-712 in B-7 during the 08:00–08:30 UTC interval.",
+        "outcome": "unknown",
+        "exhibits": [
+          "E4",
+          "E5"
+        ],
+        "rationale": "The receiver logs completed transfers regardless of Play. The reconciled ledgers cover transfers and give no playback evidence."
+      }
+    ]
+  },
+  {
+    "id": "N04",
+    "facts": [
+      {
+        "claim": "The logger in the open BLUE-3 case at the 06:21:08 UTC H-29 cradle check was LG-510.",
+        "outcome": "no",
+        "exhibits": [
+          "E1",
+          "E2",
+          "E3"
+        ],
+        "rationale": "Both LG-510 entries came from the shelf list. The cradle read LG-501 directly, and the linked photograph places that logger in BLUE-3."
+      },
+      {
+        "claim": "Team T-4 accepted LG-501 from custodian C-11 under H-29.",
+        "outcome": "yes",
+        "exhibits": [
+          "E3",
+          "E4"
+        ],
+        "rationale": "The handoff includes the measured LG-501 serial, C-11's release and team lead P-27's signed acceptance at 06:22:14 UTC."
+      },
+      {
+        "claim": "LG-501 was the only logger connected to the T-4 sled station in the 06:00–06:40 UTC connection journal on June 11.",
+        "outcome": "yes",
+        "exhibits": [
+          "E5"
+        ],
+        "rationale": "The station read LG-501 from the attached device under H-29 at 06:31:42. The complete journal lists no other connection."
+      }
+    ]
+  },
+  {
+    "id": "N05",
+    "facts": [
+      {
+        "claim": "R-11 went from exceeding the retention limit at its July 2 check to meeting it at its July 8 check.",
+        "outcome": "yes",
+        "exhibits": [
+          "E1",
+          "E2"
+        ],
+        "rationale": "The signed setting fell from 72 to 24 hours. The permit allows exactly 24 hours."
+      },
+      {
+        "claim": "All four active recorders met the retention setting limit at the July 8 field checks.",
+        "outcome": "no",
+        "exhibits": [
+          "E1",
+          "E2",
+          "E3"
+        ],
+        "rationale": "R-12 still reported 72 hours against the 24-hour maximum. That one reading rules out universal compliance even though R-11 and R-13 reported 24 and 12 hours respectively."
+      },
+      {
+        "claim": "R-14 was configured for 24 hours or less at its July 8 poll.",
+        "outcome": "unknown",
+        "exhibits": [
+          "E1",
+          "E4",
+          "E5"
+        ],
+        "rationale": "The last verified value was 48 hours on July 2. CO-28 reached the queue, the poll timed out, and there was no device acknowledgment or new reading through 10:00 UTC."
+      }
+    ]
+  },
+  {
+    "id": "N06",
+    "facts": [
+      {
+        "claim": "Mira Bell took custody of gauge G-14 at the 08:16 CDT checkout on June 12.",
+        "outcome": "yes",
+        "exhibits": [
+          "E1",
+          "E2"
+        ],
+        "rationale": "The clerk verified bed stamp 8K206 against the gauge identity, handed it to Bell and obtained her signature on L-801."
+      },
+      {
+        "claim": "Gauge G-14 was used to take a reading at 13:27 CDT on June 12.",
+        "outcome": "yes",
+        "exhibits": [
+          "E1",
+          "E4"
+        ],
+        "rationale": "The film shows the registered bed stamp 8K206 on the instrument as the operator takes the reading."
+      },
+      {
+        "claim": "Mira Bell was the operator who took the 13:27 CDT reading.",
+        "outcome": "unknown",
+        "exhibits": [
+          "E2",
+          "E3",
+          "E4",
+          "E5"
+        ],
+        "rationale": "Bell reported leaving the gauge for relief staff without a receiving signature. The open desk loan cannot resolve internal exchanges, and the camera shows only gloved hands."
+      }
+    ]
+  },
+  {
+    "id": "N07",
+    "facts": [
+      {
+        "claim": "K2 received at least two distinct button presses for the Coracle Club booking during 09:00–09:30 BST on August 3.",
+        "outcome": "yes",
+        "exhibits": [
+          "E1",
+          "E2"
+        ],
+        "rationale": "The roll shows R81 and R82. K2 assigns a new number on each press and preserves it on retries."
+      },
+      {
+        "claim": "The five Coracle Club transmissions in IN-66 represent five separate button presses.",
+        "outcome": "no",
+        "exhibits": [
+          "E2",
+          "E3"
+        ],
+        "rationale": "Two rows carry R81 and two carry R82. Those repeated identifiers establish retransmissions even if the remaining row was a new request."
+      },
+      {
+        "claim": "The 09:06:04 BST transmission came from a third distinct Coracle Club button press.",
+        "outcome": "unknown",
+        "exhibits": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5"
+        ],
+        "rationale": "The kiosk remained active during the paper jam. The torn row lacks its number, the queue was cleared and the counter spans all clubs. The forwarded remark adds no new request identifier."
+      }
+    ]
+  },
+  {
+    "id": "N08",
+    "facts": [
+      {
+        "claim": "East Dome verified stored content matching revision 18 of tide-loop.zip for J90.",
+        "outcome": "yes",
+        "exhibits": [
+          "E1",
+          "E2",
+          "E3"
+        ],
+        "rationale": "The signed receipt records a full SHA-256 match on stored-file readback against the pinned revision. Filename and byte count alone would fit either revision."
+      },
+      {
+        "claim": "East Dome's receipt register lists two stored objects for the two attempts of J90.",
+        "outcome": "no",
+        "exhibits": [
+          "E2",
+          "E3"
+        ],
+        "rationale": "The retry reused the job number after a lost reply. The register lists a single object, DO-91."
+      },
+      {
+        "claim": "The tape T-7 copy of tide-loop.zip contains revision 18.",
+        "outcome": "unknown",
+        "exhibits": [
+          "E1",
+          "E4",
+          "E5"
+        ],
+        "rationale": "The scan spanned replacement and both revisions have the cataloged size. T-7 lacks a file read time or digest. Drive verification and restoration of a different file cannot identify this copy's revision."
+      }
+    ]
+  },
+  {
+    "id": "N09",
+    "facts": [
+      {
+        "claim": "P07 contained a pattern card at the 09:00 CEST Hall C handover on October 7.",
+        "outcome": "no",
+        "exhibits": [
+          "E2",
+          "E5"
+        ],
+        "rationale": "Moss saw the bare backing in P07's open slot. The inspected contents were sealed unchanged and the seal remained intact."
+      },
+      {
+        "claim": "P16 contained a pattern card at the 09:00 CEST Hall C handover on October 7.",
+        "outcome": "no",
+        "exhibits": [
+          "E4",
+          "E5"
+        ],
+        "rationale": "Rey opened P16's empty slot. LC-11 was loose in the satchel, and the sealed pillow contents stayed unchanged."
+      },
+      {
+        "claim": "Exactly four of the six traveling Hall C pillows had a card in their slot at handover.",
+        "outcome": "yes",
+        "exhibits": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5"
+        ],
+        "rationale": "The complete roster and inspections place cards in P04, P09, P11 and P20. P07 and P16 were empty. All six sleeves remained sealed, and P21 stayed in the gallery."
+      }
+    ]
+  },
+  {
+    "id": "N10",
+    "facts": [
+      {
+        "claim": "Account C14 displayed edition W6 of the winter peal after W7 became the default.",
+        "outcome": "yes",
+        "exhibits": [
+          "E1",
+          "E4"
+        ],
+        "rationale": "Event 8801 records a W6 page displayed at 12:06 GMT through a bookmark, which preserves the saved edition despite the 11:30 default change."
+      },
+      {
+        "claim": "Account C14 successfully displayed W7 in the cabinet from 12:00 inclusive to 13:00 exclusive GMT on November 4.",
+        "outcome": "no",
+        "exhibits": [
+          "E2",
+          "E3",
+          "E4",
+          "E5"
+        ],
+        "rationale": "The tile names editor Ana Vale, who is assigned C14. The reconciled roll covers every display and assigns W7 preview 8803 to C32. C14's display and print were both W6."
+      },
+      {
+        "claim": "The cabinet issued a W7 print under account C32 at 12:52 GMT on November 4.",
+        "outcome": "yes",
+        "exhibits": [
+          "E2",
+          "E4",
+          "E5"
+        ],
+        "rationale": "Event 8804 records the issued W7 print under C32, assigned to Tom Pike. Reconciliation confirms release, while the identity of the paper handler remains unrecorded."
+      }
+    ]
+  }
+]

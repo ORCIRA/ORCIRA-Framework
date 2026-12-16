@@ -1,0 +1,737 @@
+[
+ {
+  "command": [
+   "plan",
+   "Which Alder snapshot and restoration to vault L-2 does the 18:40 UTC pause cover, and when was its state measured?",
+   "How many distinct statement PDFs and metadata records belong to the expected snapshot, and how many were actually restored?",
+   "Which statement identifiers have missing, duplicated, mismatched or unreadable counterparts, and what can be established about the cause?",
+   "Which records meet every requirement for a usable pair, and how large is the verified usable set?",
+   "Can the desk hand off a verified subset of that snapshot under the applicable rules, and what remains to be validated or withheld?"
+  ],
+  "reply": "caf98053376711fd67896ef5cfa238430af0845c4ae5321980dac7efab18859a",
+  "previous": "072c13690f99ebf1f0abf24a23d8f8b8c5cca06e3a6bc83b3dce32afa01fe7e2",
+  "hash": "3212552c35101d4bd82e2b1ce1102dc0cb4358416524dd366ab140f37b97431d"
+ },
+ {
+  "command": [
+   "ask",
+   "inventory",
+   "B",
+   "What is the authoritative Alder roster for vault L-2 at the pause, and what determines the completeness disposition of each member?"
+  ],
+  "reply": "1eb2ec4835d6ead052fd5ce380853a80d331adc52cbb69eb4cb3f513d5767cd6",
+  "previous": "3212552c35101d4bd82e2b1ce1102dc0cb4358416524dd366ab140f37b97431d",
+  "hash": "2653a099e9f30f0a00b939e4f2ee607ca124747881a962517e59f828014f3993"
+ },
+ {
+  "command": [
+   "ask",
+   "entity-count",
+   "C",
+   "How many of the 96 distinct Alder statement IDs have a restored PDF on the L-2 snapshot under review, and which are missing?"
+  ],
+  "reply": "1ff0853c5d95ca89aa684b2224a45019733fd68eb5ad2cb2f7915d735e293e7f",
+  "previous": "2653a099e9f30f0a00b939e4f2ee607ca124747881a962517e59f828014f3993",
+  "hash": "e34d8f332643b19d52ac4332b2177a5e51cb74f4812877be47abfb0a9f0de6b3"
+ },
+ {
+  "command": [
+   "ask",
+   "entity-count",
+   "D",
+   "How many of the 96 distinct Alder IDs have their matching JSON sidecar on the 18:40 UTC L-2 snapshot, and which, if any, lack one?"
+  ],
+  "reply": "f5497377897606688afb9814bfb6fac7cdaa14f34a94408d81842ef4091c18db",
+  "previous": "e34d8f332643b19d52ac4332b2177a5e51cb74f4812877be47abfb0a9f0de6b3",
+  "hash": "d7f03424c98adcaa9db2ef4982811fc1f33984a5aad903a29835a96c6e431378"
+ },
+ {
+  "command": [
+   "ask",
+   "all-members",
+   "E",
+   "Does every matching JSON sidecar in the Alder L-2 snapshot at 18:40 UTC actually contain a nonempty reportingPeriod, including any material exceptions?"
+  ],
+  "reply": "5b5569b559b1ff5fdd67a576bef8cd1a816a7957508ff2e742d47cdaf25cbf94",
+  "previous": "d7f03424c98adcaa9db2ef4982811fc1f33984a5aad903a29835a96c6e431378",
+  "hash": "c0516668fb5cb937bfc5b5d2fe2a21b6f2fcee0fbcc1b0be43d88448d0e94f33"
+ },
+ {
+  "command": [
+   "ask",
+   "recoverable",
+   "F",
+   "Which identified PDFs of the 18:40 UTC Alder L-2 snapshot have actually been checked for readability, and is the test tied to their required versions?"
+  ],
+  "reply": "653c2dbccb7e2a08ac35a0de2dacc42eaab3fdd5939f7c0723d50cf4f2b18e9d",
+  "previous": "c0516668fb5cb937bfc5b5d2fe2a21b6f2fcee0fbcc1b0be43d88448d0e94f33",
+  "hash": "9525a8efb57e0232740a2f8069697882e7dab428c6a1d591a3777a8bdf533365"
+ },
+ {
+  "command": [
+   "find",
+   "entity-count",
+   "y",
+   "B",
+   "-",
+   "0",
+   "The Alder catalog applicable to the 18:40 UTC L-2 snapshot contains exactly 96 distinct statement IDs.",
+   "The catalog enumerates 96 different IDs. Each can qualify once, with a restored PDF and one matching JSON sidecar with a nonempty reportingPeriod."
+  ],
+  "reply": "9bdf4bccaf73685e2842946dba5b4236afe1236425ecbf76174b47434cc12047",
+  "previous": "9525a8efb57e0232740a2f8069697882e7dab428c6a1d591a3777a8bdf533365",
+  "hash": "96b4aae637119604b791d4fbecf91e4a6f2684e963c47a76ee7293d8b45ec550"
+ },
+ {
+  "command": [
+   "find",
+   "all-members",
+   "n",
+   "C",
+   "1",
+   "1",
+   "Every one of the 96 Alder catalog IDs has a restored PDF in L-2 at 18:40 UTC.",
+   "The snapshot inventory C covers the catalog by statement ID and names AL-14 alone as missing a PDF."
+  ],
+  "reply": "3e8cf623d0cb88d5c2422dd196202b22efe4971f68bafe12de2fb59470c6529f",
+  "previous": "96b4aae637119604b791d4fbecf91e4a6f2684e963c47a76ee7293d8b45ec550",
+  "hash": "7aee35469ad70d897c4fb72f101454b9c12db72c7748fcab2a75051b8c475e0f"
+ },
+ {
+  "command": [
+   "find",
+   "entity-count",
+   "y",
+   "-",
+   "1,2",
+   "0",
+   "Exactly 95 distinct Alder catalog IDs have a restored PDF in L-2 at 18:40 UTC.",
+   "C covers all 96 IDs and excludes only AL-14 from PDF coverage, leaving 95."
+  ],
+  "reply": "71cb884abe67ba4b45206706f0380a9787bdb575cc261cc69770b17a5d069aed",
+  "previous": "7aee35469ad70d897c4fb72f101454b9c12db72c7748fcab2a75051b8c475e0f",
+  "hash": "88a15abf8912608de4411c4efc3a0b0a716cfc589d748c8bbe1931a05a1f8279"
+ },
+ {
+  "command": [
+   "find",
+   "all-members",
+   "y",
+   "D",
+   "1",
+   "1",
+   "Every one of the 96 Alder catalog IDs has a matching JSON sidecar in L-2 at 18:40 UTC.",
+   "Directory D accounts for each catalog ID exactly once by name. Its file names do not attest to field contents."
+  ],
+  "reply": "a502506980c2303cbb66c358282d4dd1e1f7fbb314ac8598bbfd7859a87cbc72",
+  "previous": "88a15abf8912608de4411c4efc3a0b0a716cfc589d748c8bbe1931a05a1f8279",
+  "hash": "b47ab8465310ae44ae0afe1fba02e7454544a065d3f4a168ea8aaa9d90471fb6"
+ },
+ {
+  "command": [
+   "find",
+   "field-present",
+   "n",
+   "D,E",
+   "-",
+   "0",
+   "The AL-27 JSON sidecar on the 18:40 UTC Alder L-2 snapshot contains a nonempty reportingPeriod.",
+   "D identifies a matching sidecar for AL-27 and E explicitly identifies its reportingPeriod as unpopulated after inspecting all present sidecars."
+  ],
+  "reply": "3a1c3cfc4c4093a0b10ce0f127938aa163bd38def3d81856fc828f9cc6d1bc1e",
+  "previous": "b47ab8465310ae44ae0afe1fba02e7454544a065d3f4a168ea8aaa9d90471fb6",
+  "hash": "774861105b36e7086e8e8522f0601c065f5da00fe44623ad541d9f269697dc40"
+ },
+ {
+  "command": [
+   "find",
+   "inventory",
+   "y",
+   "E",
+   "4,5",
+   "0",
+   "The reportingPeriod disposition is known for all 96 Alder catalog IDs in L-2 at 18:40 UTC.",
+   "D covers all 96 IDs. E validated every present sidecar, with AL-27 the sole unpopulated field and the other 95 populated."
+  ],
+  "reply": "d0844910fe3f9ebc73d02e14af9d205ae99807623afa9ef5932dfb6a8c07af32",
+  "previous": "774861105b36e7086e8e8522f0601c065f5da00fe44623ad541d9f269697dc40",
+  "hash": "14d86d0f4c07d283a568c983e3ee53f9e7a81d49ce754ac5f39641e462f176f4"
+ },
+ {
+  "command": [
+   "find",
+   "overlap",
+   "n",
+   "-",
+   "2,6",
+   "0",
+   "At least one Alder catalog ID in L-2 at 18:40 UTC both lacks a restored PDF and lacks a matching JSON sidecar with a populated reportingPeriod.",
+   "By catalog statement ID the full PDF exception set is {AL-14}, while the full metadata exception set is {AL-27}. The keys differ."
+  ],
+  "reply": "3adfefb9c2c2d34ae594ae6f901a48cccdf299de0c844498098419daf12f85af",
+  "previous": "14d86d0f4c07d283a568c983e3ee53f9e7a81d49ce754ac5f39641e462f176f4",
+  "hash": "b9d13cf246c32506f347e4029f15e4b29f554565e78f4162b3d44452c4fc2c50"
+ },
+ {
+  "command": [
+   "find",
+   "inventory",
+   "y",
+   "B",
+   "2,6,7",
+   "0",
+   "Every one of the 96 distinct Alder statement IDs has a known qualification outcome under the catalog rule on the 18:40 UTC L-2 snapshot.",
+   "B requires a PDF and a matching JSON with nonempty reportingPeriod. C excludes AL-14, D and E exclude AL-27 from valid metadata, and all other IDs meet both conditions."
+  ],
+  "reply": "8ab94981fa6a349ef6e9627ac834428cce8b58c33436233ab5b672a039417bbd",
+  "previous": "b9d13cf246c32506f347e4029f15e4b29f554565e78f4162b3d44452c4fc2c50",
+  "hash": "3a61879c8357d0f12de88bb0c54152f479f1d690ea1a7d391432edd180e4247f"
+ },
+ {
+  "command": [
+   "find",
+   "member",
+   "n",
+   "B,C",
+   "4",
+   "8",
+   "AL-14 qualifies under the Alder catalog rule in the 18:40 UTC L-2 snapshot.",
+   "Inventory C explicitly records a missing PDF for catalog ID AL-14. The matching sidecar in D alone cannot qualify it under B."
+  ],
+  "reply": "60631e4fca22dbdfc27e387ef096da750194b7e967e6f156c44c0ac2cd11549b",
+  "previous": "3a61879c8357d0f12de88bb0c54152f479f1d690ea1a7d391432edd180e4247f",
+  "hash": "dcb8c73f03b3a9bd478ce26be92b6ac00f36d6ffbb549b84db982edf6a8cef39"
+ },
+ {
+  "command": [
+   "find",
+   "member",
+   "n",
+   "B",
+   "3,5",
+   "8",
+   "AL-27 qualifies under the Alder catalog rule in the 18:40 UTC L-2 snapshot.",
+   "C includes AL-27 among restored PDFs, but E identifies an empty or absent reportingPeriod on its matching sidecar, failing B."
+  ],
+  "reply": "fe548441047636534c42fa23beff30ea2a9162afeb9d7d293bcdd710ede13816",
+  "previous": "dcb8c73f03b3a9bd478ce26be92b6ac00f36d6ffbb549b84db982edf6a8cef39",
+  "hash": "0f87863ba58c0ad382f9871ce55475facf316910dbba6a8e55b3cf7cd43eb65a"
+ },
+ {
+  "command": [
+   "find",
+   "entity-count",
+   "y",
+   "-",
+   "8",
+   "8",
+   "Exactly 94 distinct Alder statement IDs qualify on the 18:40 UTC L-2 snapshot.",
+   "B defines 96 unique keys. By catalog ID, C, D and E exclude the two distinct keys AL-14 and AL-27, leaving 96 minus 2, or 94."
+  ],
+  "reply": "2dc116354bbd04ad8e452b0457b8d54de45358f4083eb34e12ef0d2a41aea1ad",
+  "previous": "0f87863ba58c0ad382f9871ce55475facf316910dbba6a8e55b3cf7cd43eb65a",
+  "hash": "8c2a3af0e6a9bb7f114ccc81de9dd72632f8dc6702bce8080df6b77e91276886"
+ },
+ {
+  "command": [
+   "find",
+   "exceeds",
+   "n",
+   "B",
+   "11",
+   "11",
+   "The 18:40 UTC L-2 Alder snapshot has more than 94 distinct qualifying statement IDs, meeting the minimum of 95.",
+   "B sets the minimum at 95 whole IDs. The qualifying count [94,94] equals the strict comparison boundary [94,94] and is one short of the minimum."
+  ],
+  "reply": "e50ba9aca1c2270dac652b2daa5664ab57d5e7ec03ee498a31757264ccb1938d",
+  "previous": "8c2a3af0e6a9bb7f114ccc81de9dd72632f8dc6702bce8080df6b77e91276886",
+  "hash": "76ed7cf7297b081b2b54157c4246459e586b9e14f9fb7c234ed8b3ce7df42e85"
+ },
+ {
+  "command": [
+   "find",
+   "all-members",
+   "y",
+   "F",
+   "-",
+   "0",
+   "All 20 sampled PDFs from the 18:40 UTC Alder L-2 restore opened and rendered successfully.",
+   "F records successful viewing for every PDF in its sample of 20. It gives no statement IDs."
+  ],
+  "reply": "82a5e02f1aabb8dfefe414a036833ee629c4213bf396deb6ed0edc2b18a53ac3",
+  "previous": "76ed7cf7297b081b2b54157c4246459e586b9e14f9fb7c234ed8b3ce7df42e85",
+  "hash": "501dbb64a789da3f3e41f8316627fdd3a7e8b5399cd8c56edd49e1939a15ef0e"
+ },
+ {
+  "command": [
+   "find",
+   "all-members",
+   "u",
+   "F",
+   "3",
+   "3",
+   "Every restored Alder statement PDF in L-2 at 18:40 UTC is readable by opening and rendering.",
+   "F covers 20 successful PDFs. C establishes 95 restored statement IDs, so at least 75 IDs have no viewing result and no failed read is reported.",
+   "Obtain an exhaustive open and render result for each restored PDF on that snapshot, or a verified failed read for any one restored PDF."
+  ],
+  "reply": "a8e49a153012d3b3c04b7b912bb15bca30f1dc2397659d1bbde3f5b69af1be56",
+  "previous": "501dbb64a789da3f3e41f8316627fdd3a7e8b5399cd8c56edd49e1939a15ef0e",
+  "hash": "47f9fbf75fc1525563b4a7c49e3ff44257ea0e038bb2c5d63ebef16342566d85"
+ },
+ {
+  "command": [
+   "find",
+   "all-members",
+   "u",
+   "F",
+   "11",
+   "11",
+   "The PDF of every qualifying Alder statement ID in L-2 at 18:40 UTC is readable by opening and rendering.",
+   "F reports 20 successful sample reads with no ID crosswalk, far short of the 94 qualifying IDs identified using B through E. No failure is documented.",
+   "Match complete render checks to the qualifying statement IDs in that snapshot, or establish a failed read for a qualifying ID."
+  ],
+  "reply": "ca1cef68dda37d984be18757c902898971dc35aaa0caf4deae524e76a7ccc98e",
+  "previous": "47f9fbf75fc1525563b4a7c49e3ff44257ea0e038bb2c5d63ebef16342566d85",
+  "hash": "8868efcd77c25114270d55cc4eca933e2192c7ad12361e22460fcaac177e1743"
+ },
+ {
+  "command": [
+   "find",
+   "approval",
+   "u",
+   "B",
+   "-",
+   "0",
+   "The records desk authorized partial handoff of the qualifying subset of the Alder L-2 snapshot at 18:40 UTC.",
+   "The Alder catalog specifies the snapshot completeness test. It contains no authorization record for releasing a subset and the approval register is unavailable.",
+   "Check the records desk authorization register or a signed decision covering that snapshot, subset, activity and time."
+  ],
+  "reply": "50009c07243308c7aed65be0af3a24d573a147d0f36c513cf61c6c0d5bcfad79",
+  "previous": "8868efcd77c25114270d55cc4eca933e2192c7ad12361e22460fcaac177e1743",
+  "hash": "313483cddad89b55e39351f01f244abd10e5b88a8dee876a08d95810b8da6d6c"
+ },
+ {
+  "command": [
+   "report",
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10",
+   "11",
+   "12",
+   "13",
+   "14",
+   "15",
+   "16"
+  ],
+  "reply": "15c6dd7e504c8c1c108c37dffcfca5a52c0976fc85e3b3531744f503dee5c2c5",
+  "previous": "313483cddad89b55e39351f01f244abd10e5b88a8dee876a08d95810b8da6d6c",
+  "hash": "53442c23300943fa1d0c66cc86a67975beb7362920ca8282e43b3fe5d75bc647"
+ },
+ {
+  "command": [
+   "find",
+   "all-members",
+   "y",
+   "U",
+   "1",
+   "r2",
+   "Every one of the 96 Alder catalog IDs has a restored PDF in L-2 at 18:40 UTC.",
+   "The fresh listing U covers all catalog IDs in the same snapshot, including AL-14. An uppercase extension caused the earlier omission."
+  ],
+  "reply": "e78fd5af9950a6551b78c868bb60addbf2fde27629f9a24d779a53bd563c028d",
+  "previous": "53442c23300943fa1d0c66cc86a67975beb7362920ca8282e43b3fe5d75bc647",
+  "hash": "9c08fda7d5882f18b6a834d4a717fc5fbb2374d8cabf1cc89afbf5ff61b0bed2"
+ },
+ {
+  "command": [
+   "find",
+   "entity-count",
+   "n",
+   "-",
+   "1,17",
+   "r3",
+   "Exactly 95 distinct Alder catalog IDs have a restored PDF in L-2 at 18:40 UTC.",
+   "The complete listing U confirms PDFs for all 96 catalog IDs, exceeding 95 by one."
+  ],
+  "reply": "4f7c2170663dd7017943c53e989eb0f052ff85eb7cf4fe673f9882b1e15eba38",
+  "previous": "9c08fda7d5882f18b6a834d4a717fc5fbb2374d8cabf1cc89afbf5ff61b0bed2",
+  "hash": "7c511b6398722ce5516a03105c057f5ffe60e5f814213c2bcae13096ca1bf370"
+ },
+ {
+  "command": [
+   "find",
+   "overlap",
+   "n",
+   "-",
+   "17,6",
+   "r7",
+   "At least one Alder catalog ID in L-2 at 18:40 UTC both lacks a restored PDF and lacks a matching JSON sidecar with a populated reportingPeriod.",
+   "U leaves the missing PDF set empty, so no catalog ID can share both deficiencies. AL-27 alone fails metadata validation."
+  ],
+  "reply": "de57036c01e1d820d72dff41ce30627d14f8973799a5b50f0d271a6a66f29ea7",
+  "previous": "7c511b6398722ce5516a03105c057f5ffe60e5f814213c2bcae13096ca1bf370",
+  "hash": "e7a31e7d7c65f0009c6e3516fba43983b539f635cf1164c94e60f97713d38655"
+ },
+ {
+  "command": [
+   "find",
+   "inventory",
+   "y",
+   "B",
+   "17,6,19",
+   "r8",
+   "Every one of the 96 distinct Alder statement IDs has a known qualification outcome under the catalog rule on the 18:40 UTC L-2 snapshot.",
+   "U confirms all 96 PDFs. D and E establish that all 96 IDs have matching JSON and only AL-27 lacks a populated reportingPeriod. All others qualify under B."
+  ],
+  "reply": "e5ce716c638d6ebcdf15b0e61fe2f82ccdf51f6ab270547cc34f57b1bf7c61da",
+  "previous": "e7a31e7d7c65f0009c6e3516fba43983b539f635cf1164c94e60f97713d38655",
+  "hash": "cb9ce2e3b675f99858e0801f8cd1d5596ee6cfa0c6fea81db61e785e5128e899"
+ },
+ {
+  "command": [
+   "find",
+   "member",
+   "y",
+   "B",
+   "17,6",
+   "r9",
+   "AL-14 qualifies under the Alder catalog rule in the 18:40 UTC L-2 snapshot.",
+   "U confirms the AL-14 PDF. D and E cover AL-14 with a matching sidecar and a populated reportingPeriod, meeting B."
+  ],
+  "reply": "e84b27cbd1bc009ebe0e1ef69ffde11f170b7d725e13ae60f6162e748da3914b",
+  "previous": "cb9ce2e3b675f99858e0801f8cd1d5596ee6cfa0c6fea81db61e785e5128e899",
+  "hash": "264765af1b773e0dc200c823bd07329bc2c3b71c40580ddbdc73631ac1aceaef"
+ },
+ {
+  "command": [
+   "find",
+   "member",
+   "n",
+   "B",
+   "17,5",
+   "r10",
+   "AL-27 qualifies under the Alder catalog rule in the 18:40 UTC L-2 snapshot.",
+   "U confirms the AL-27 PDF but E still excludes a populated reportingPeriod on its sidecar, which B requires."
+  ],
+  "reply": "74f0d10044aa717fb7ca4628abdc07cdc9c1c03d9c66f9f3aee89c8139aba029",
+  "previous": "264765af1b773e0dc200c823bd07329bc2c3b71c40580ddbdc73631ac1aceaef",
+  "hash": "70bb83207988591e9e8c83228295e4de551c63af6b759b92b03db811a7692603"
+ },
+ {
+  "command": [
+   "find",
+   "entity-count",
+   "n",
+   "-",
+   "20",
+   "r11",
+   "Exactly 94 distinct Alder statement IDs qualify on the 18:40 UTC L-2 snapshot.",
+   "Only AL-27 fails the rule among all 96 IDs, leaving exactly 95 distinct qualifying IDs."
+  ],
+  "reply": "90785e58e75030b6b016c76b1318527a947559b671c432e3b3e4bf28a9bc9723",
+  "previous": "70bb83207988591e9e8c83228295e4de551c63af6b759b92b03db811a7692603",
+  "hash": "8b9e4455d4170c65072251f71cb448459ee834d26ed08ccd90f1f10206db30e8"
+ },
+ {
+  "command": [
+   "find",
+   "exceeds",
+   "y",
+   "B",
+   "23",
+   "r12",
+   "The 18:40 UTC L-2 Alder snapshot has more than 94 distinct qualifying statement IDs, meeting the minimum of 95.",
+   "The qualifying count [95,95] is greater than [94,94] IDs, meeting the B minimum of 95 exactly."
+  ],
+  "reply": "dccd1acdf6860e08aa3a4cb0dd335a9487a6b271a274bb91e4724b670528be9c",
+  "previous": "8b9e4455d4170c65072251f71cb448459ee834d26ed08ccd90f1f10206db30e8",
+  "hash": "db5ebba7f13164ea2bc9eb6e90165807894e9633394f52fe262496e10ee628c6"
+ },
+ {
+  "command": [
+   "find",
+   "all-members",
+   "u",
+   "F",
+   "18",
+   "r14",
+   "Every restored Alder statement PDF in L-2 at 18:40 UTC is readable by opening and rendering.",
+   "U establishes 96 PDF-bearing IDs. Only 20 PDFs opened and rendered in F, leaving at least 76 IDs untested. No failed read is reported.",
+   "Test every restored PDF for opening and rendering on that snapshot or document a verified failure."
+  ],
+  "reply": "07e62f8bd90268cc485b111499ad55e89ba3cf8c91171e097f02c812b850f51c",
+  "previous": "db5ebba7f13164ea2bc9eb6e90165807894e9633394f52fe262496e10ee628c6",
+  "hash": "6e1369bbfaa68e39ee5c45ea31d931aa4034c653aaf86f09d29137ec6dade1f6"
+ },
+ {
+  "command": [
+   "find",
+   "all-members",
+   "u",
+   "F",
+   "23",
+   "r15",
+   "The PDF of every qualifying Alder statement ID in L-2 at 18:40 UTC is readable by opening and rendering.",
+   "F gives no statement keys for 20 successful tests. At least 75 of 95 qualifying IDs lack a viewing result, with no confirmed failure.",
+   "Obtain rendering results for every qualifying ID on the same snapshot or identify a failed read among the qualifying IDs."
+  ],
+  "reply": "21ab041b04c7ba74068c00e7c672deb4631ad9d936f699384cdd8ff78f6af6e9",
+  "previous": "6e1369bbfaa68e39ee5c45ea31d931aa4034c653aaf86f09d29137ec6dade1f6",
+  "hash": "c46e221f9fadb632be8d82ede644c3f06a9e32f650e698be1cf3dadebd432eca"
+ },
+ {
+  "command": [
+   "find",
+   "entity-count",
+   "y",
+   "-",
+   "20",
+   "20",
+   "Exactly 95 distinct Alder statement IDs qualify on the 18:40 UTC L-2 snapshot.",
+   "U covers all 96 PDF keys, D matches every key, and E excludes AL-27 alone on reportingPeriod. The qualifying set is the catalog minus AL-27."
+  ],
+  "reply": "259fa99004943e5da29cc391a8cbc03aa343718b0aaf2679b7dd4c52d6bb2add",
+  "previous": "c46e221f9fadb632be8d82ede644c3f06a9e32f650e698be1cf3dadebd432eca",
+  "hash": "469dc9a083323e8f41e4a4463f2b445bc4e1ff38507241b7a758a7829dbd488c"
+ },
+ {
+  "command": [
+   "report",
+   "1",
+   "4",
+   "5",
+   "6",
+   "13",
+   "16",
+   "17",
+   "18",
+   "19",
+   "20",
+   "21",
+   "22",
+   "23",
+   "24",
+   "25",
+   "26",
+   "27"
+  ],
+  "reply": "ac84b668cee23baaca29ff57289c36a410ec5524a289996abd7029775452f9ec",
+  "previous": "469dc9a083323e8f41e4a4463f2b445bc4e1ff38507241b7a758a7829dbd488c",
+  "hash": "bfb02b52e00a700d40448480eaffd43f519b3824eec8b29d63fef7bbc632cdff"
+ },
+ {
+  "command": [
+   "find",
+   "field-present",
+   "n",
+   "D,V",
+   "-",
+   "0",
+   "The AL-50 JSON sidecar on the 18:40 UTC Alder L-2 snapshot contains a nonempty reportingPeriod.",
+   "D confirms the matching file and V names AL-50 among the two sidecars lacking a stored nonempty reportingPeriod. The validator had counted a default as stored data."
+  ],
+  "reply": "4d9ea426e8f3d98cd1fb7550a087e23992eea1fa094f969cf3e702d474a9996d",
+  "previous": "bfb02b52e00a700d40448480eaffd43f519b3824eec8b29d63fef7bbc632cdff",
+  "hash": "fb7555f1b418c3348436b25525570a2a95a7bec9db455e389d6015470f55844b"
+ },
+ {
+  "command": [
+   "find",
+   "field-present",
+   "n",
+   "D,V",
+   "-",
+   "r5",
+   "The AL-27 JSON sidecar on the 18:40 UTC Alder L-2 snapshot contains a nonempty reportingPeriod.",
+   "D identifies the matching file. V explicitly confirms no nonempty reportingPeriod stored for AL-27."
+  ],
+  "reply": "1507fbc94aad99d4b64eb94649c3b3a2f03141e24d17e0deb9d26b65c2e6bf05",
+  "previous": "fb7555f1b418c3348436b25525570a2a95a7bec9db455e389d6015470f55844b",
+  "hash": "d2b9c4c7004057b47c7af928a47e0e730eea4ddc470f055f43b88fc28ea47175"
+ },
+ {
+  "command": [
+   "find",
+   "inventory",
+   "y",
+   "V",
+   "4,28,29",
+   "r6",
+   "The reportingPeriod disposition is known for all 96 Alder catalog IDs in L-2 at 18:40 UTC.",
+   "D matches all 96 IDs. V inspected all 96 files and identified exactly AL-27 and AL-50 without a populated reportingPeriod. The other 94 have stored values."
+  ],
+  "reply": "e64523c5c8a8b49e226a57396afdbb0626381fd1b2aac3b6ce0afd4a1cf2a697",
+  "previous": "d2b9c4c7004057b47c7af928a47e0e730eea4ddc470f055f43b88fc28ea47175",
+  "hash": "1ac5996fb8c589c2d4bc2d489596e859b0a1ac15189e01f604f538da3c62f243"
+ },
+ {
+  "command": [
+   "find",
+   "overlap",
+   "n",
+   "-",
+   "17,30",
+   "r19",
+   "At least one Alder catalog ID in L-2 at 18:40 UTC both lacks a restored PDF and lacks a matching JSON sidecar with a populated reportingPeriod.",
+   "U confirms no missing PDF. Neither metadata exception in V, AL-27 or AL-50, shares a missing PDF."
+  ],
+  "reply": "f4e1dc84de07513cbbb3b16c7e5c178814b73733c4f622e41b35ec3c1b503f55",
+  "previous": "1ac5996fb8c589c2d4bc2d489596e859b0a1ac15189e01f604f538da3c62f243",
+  "hash": "b6a2e5f3b654155408a12aee065dd03edda3db40d4a10fb8b411ad1158b1d215"
+ },
+ {
+  "command": [
+   "find",
+   "inventory",
+   "y",
+   "B",
+   "17,30,31",
+   "r20",
+   "Every one of the 96 distinct Alder statement IDs has a known qualification outcome under the catalog rule on the 18:40 UTC L-2 snapshot.",
+   "U and D account for the PDFs and sidecars of all 96 catalog IDs. V identifies exactly AL-27 and AL-50 as failing the required field. All other IDs meet B."
+  ],
+  "reply": "267d5f91f1684ad12e1a4b5a94988dda91d47405d1b21ed14c6e0836b683a684",
+  "previous": "b6a2e5f3b654155408a12aee065dd03edda3db40d4a10fb8b411ad1158b1d215",
+  "hash": "35f40c3cfba48a4048e9f9a9309ad9638843975a7d0bc9fe64fe804bc1f12521"
+ },
+ {
+  "command": [
+   "find",
+   "member",
+   "y",
+   "B",
+   "17,30",
+   "r21",
+   "AL-14 qualifies under the Alder catalog rule in the 18:40 UTC L-2 snapshot.",
+   "U includes AL-14. D matches its JSON, and V excludes only AL-27 and AL-50 from populated reportingPeriod coverage. AL-14 meets B."
+  ],
+  "reply": "711c44939a9d70e0a6943ca6326fcc729f7ea836b9f48c294d1d439b3925ebcd",
+  "previous": "35f40c3cfba48a4048e9f9a9309ad9638843975a7d0bc9fe64fe804bc1f12521",
+  "hash": "a3dfc81e4c824afeffb054bb7d3b1103b28a35fc4f55f21c2717400746ff523b"
+ },
+ {
+  "command": [
+   "find",
+   "member",
+   "n",
+   "B",
+   "17,29",
+   "r22",
+   "AL-27 qualifies under the Alder catalog rule in the 18:40 UTC L-2 snapshot.",
+   "U includes AL-27, but the matching file lacks the stored nonempty reportingPeriod required by B, as verified in V."
+  ],
+  "reply": "2abc2f1cd63cdecd2aaeaa4bfabdf68385655382d532897d21ad9627a8efef32",
+  "previous": "a3dfc81e4c824afeffb054bb7d3b1103b28a35fc4f55f21c2717400746ff523b",
+  "hash": "f2e27829730849bcab54a4e68e629a94e4883d3d12671086847045bcbd3da93f"
+ },
+ {
+  "command": [
+   "find",
+   "entity-count",
+   "y",
+   "-",
+   "32",
+   "r23",
+   "Exactly 94 distinct Alder statement IDs qualify on the 18:40 UTC L-2 snapshot.",
+   "U and D cover 96 distinct catalog keys. V excludes two distinct keys, AL-27 and AL-50, leaving exactly 94 qualifying IDs."
+  ],
+  "reply": "780018d00b6242a20fcd27f4d7ce0078bae67f816e4cacd9b89ed294d0715931",
+  "previous": "f2e27829730849bcab54a4e68e629a94e4883d3d12671086847045bcbd3da93f",
+  "hash": "93e74f815f80bbfb8c9313557ce54676b531b0ea1e5100383f63d4bf6aeeb17b"
+ },
+ {
+  "command": [
+   "find",
+   "exceeds",
+   "n",
+   "B",
+   "35",
+   "r24",
+   "The 18:40 UTC L-2 Alder snapshot has more than 94 distinct qualifying statement IDs, meeting the minimum of 95.",
+   "The qualifying count [94,94] equals the strict boundary [94,94] IDs. It falls one ID short of the minimum of 95 in B."
+  ],
+  "reply": "4f9cc047807c14bce3b18c259eee30d7ac46688ec29157921dfd7e23a2dfed5a",
+  "previous": "93e74f815f80bbfb8c9313557ce54676b531b0ea1e5100383f63d4bf6aeeb17b",
+  "hash": "8f164a0da04884242702f9e2a95b234121dbf80cb05775ccc21c9b7175a5d203"
+ },
+ {
+  "command": [
+   "find",
+   "all-members",
+   "u",
+   "F",
+   "35",
+   "r26",
+   "The PDF of every qualifying Alder statement ID in L-2 at 18:40 UTC is readable by opening and rendering.",
+   "F verifies opening and rendering for 20 PDFs without listing IDs. At least 74 of the 94 qualifying IDs have no viewing result. No failed read is documented.",
+   "Obtain successful viewing results linked to all 94 qualifying IDs on this snapshot or a verified failed read for any one of those IDs."
+  ],
+  "reply": "d3038f2dceb0fb173b2af010a407b508936df95305da4b25166c2ca1cfc6fe17",
+  "previous": "8f164a0da04884242702f9e2a95b234121dbf80cb05775ccc21c9b7175a5d203",
+  "hash": "4fa1a0dcfa1484d5f642bacd3751004e296c932d2217845198f6857278521af2"
+ },
+ {
+  "command": [
+   "find",
+   "entity-count",
+   "n",
+   "-",
+   "32",
+   "r27",
+   "Exactly 95 distinct Alder statement IDs qualify on the 18:40 UTC L-2 snapshot.",
+   "The complete corrected roster contains 94 distinct qualifying IDs, the 96 catalog keys except AL-27 and AL-50."
+  ],
+  "reply": "83acc33b3b726c096eaea345a0861fe973f7dc8aa7e4aaa107b6d0fb993c4a44",
+  "previous": "4fa1a0dcfa1484d5f642bacd3751004e296c932d2217845198f6857278521af2",
+  "hash": "0b14ca9ba82aa6eccbc5e8973a3e16ad44f958d7d29eb586af92573a894ea98c"
+ },
+ {
+  "command": [
+   "find",
+   "member",
+   "n",
+   "B",
+   "17,28",
+   "32",
+   "AL-50 qualifies under the Alder catalog rule in the 18:40 UTC L-2 snapshot.",
+   "U confirms the PDF and D matches the sidecar, but V identifies AL-50 as missing the stored nonempty reportingPeriod required by B."
+  ],
+  "reply": "16d614001b7ad832d66b9b807a865edb8c373533d954bcd9b9d2261c966cf93c",
+  "previous": "0b14ca9ba82aa6eccbc5e8973a3e16ad44f958d7d29eb586af92573a894ea98c",
+  "hash": "00f80d113dd500269bcd6bd01d1379c90c3070e8be0fc5e973df1a759d8e7b2b"
+ },
+ {
+  "command": [
+   "report",
+   "1",
+   "4",
+   "13",
+   "16",
+   "17",
+   "18",
+   "25",
+   "28",
+   "29",
+   "30",
+   "31",
+   "32",
+   "33",
+   "34",
+   "35",
+   "36",
+   "37",
+   "38",
+   "39"
+  ],
+  "reply": "4d98e02703036db7f4fdd2a446419ffdff68a4d74860d6a1306e75c9e06df037",
+  "previous": "00f80d113dd500269bcd6bd01d1379c90c3070e8be0fc5e973df1a759d8e7b2b",
+  "hash": "5a61e700a68f6260d82b323aa1946bf385a28e9c8639204cb0456cf27215969d"
+ }
+]
