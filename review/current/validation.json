@@ -1,6 +1,6 @@
 {
   "status": "observed-author-side-validation",
-  "date": "2026-12-14",
+  "date": "2026-12-16",
   "sourceIdentity": "See manifest.json sourceCommit; this record accompanies the exact archived source.",
   "environment": {
     "node": "24.21.0",
@@ -107,6 +107,21 @@
       "command": "python3 scripts/validate_release_contract.py",
       "status": "pass",
       "executionContext": "full-history checkout"
+    },
+    {
+      "command": "npm run check:research",
+      "status": "pass",
+      "executionContext": "Public checks through 225, development comparison and standalone scope example",
+      "skipped": "Question paths require finalized scores through 250."
+    },
+    {
+      "command": "sh examples/investigations/v17/verify.sh",
+      "status": "pass",
+      "executionContext": "Offline draft.17 graph and scope checks",
+      "questions": 533,
+      "connections": 1410,
+      "structuralChecks": 31997,
+      "scopeChecks": 31669
     }
   ],
   "limits": [
@@ -117,7 +132,8 @@
     "The 16 October answer/context repair is author reviewed. Independent external review of these new routes remains pending.",
     "The v4 investigation draft is evaluated against authored cases. It is separate from the current v3 Lab examples. Its cases select 204 distinct routes.",
     "Blind trials replay frozen AI submissions. Same-model readers, synthetic cases and an adapter-generated handoff index cannot establish field performance. In the last two repeated cases, 20 answers matched and 19 links passed the narrower reviewer screen.",
-    "The 100 additional cases use fictional evidence for bounded decisions selected from a public VCDB frequency ranking. Their authored histories and the original twenty stay within the primary region. Cases, structural probes and the two supplementary resumes measure different properties."
+    "The 100 additional cases use fictional evidence for bounded decisions selected from a public VCDB frequency ranking. Their authored histories and the original twenty stay within the primary region. Cases, structural probes and the two supplementary resumes measure different properties.",
+    "The registered investigation study is paused. The last finalized checkpoint covers 225 cases. The following 25 await review completion and scoring. No graph has qualified. Restricted evidence is excluded from the public archive."
   ],
   "reproduction": {
     "standaloneArchive": "Use the standalone instructions in the review brief to verify the archive and repeat the Node checks.",
