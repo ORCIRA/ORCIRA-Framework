@@ -1,0 +1,212 @@
+{
+  "admitted": 0,
+  "affected": {
+    "pending": 1,
+    "reopened": 3
+  },
+  "attempted": 0,
+  "candidates": 21,
+  "contrasts": {
+    "comparison": {
+      "both": 1,
+      "distinct": 29,
+      "either": 2,
+      "events": 0,
+      "n": 31,
+      "same": 30,
+      "uncertain": 0
+    },
+    "flagged": {
+      "both": 13,
+      "distinct": 13,
+      "either": 18,
+      "events": 0,
+      "n": 31,
+      "same": 26,
+      "uncertain": 0
+    }
+  },
+  "exposure": {
+    "both": 89,
+    "cases": 21,
+    "cases_stable_retired": 21,
+    "cases_variable": 1,
+    "changed_both": 62,
+    "changed_due": 63,
+    "changed_necessary": 63,
+    "changed_new_without_old": 0,
+    "changed_possible": 63,
+    "changed_replacement": 62,
+    "changed_variable": 0,
+    "due": 178,
+    "necessary": 90,
+    "new_without_old": 0,
+    "possible": 91,
+    "replacement": 89,
+    "stable_both": 27,
+    "stable_due": 115,
+    "stable_necessary": 27,
+    "stable_new_without_old": 0,
+    "stable_possible": 28,
+    "stable_replacement": 27,
+    "stable_variable": 1,
+    "updates": 42,
+    "variable": 1
+  },
+  "inventory": "4fa5ad247cd9933c49ec9a23ccb057fb7a7ea36118b6dd660c44adf074465069",
+  "latest": {
+    "blocks": [
+      {
+        "n": 10,
+        "selected": 1,
+        "status": {
+          "pending": 2,
+          "reopened": 7,
+          "standing": 1
+        },
+        "warnings": {
+          "origin": 4,
+          "protected": 5
+        }
+      },
+      {
+        "n": 10,
+        "selected": 0,
+        "status": {
+          "reopened": 10
+        },
+        "warnings": {
+          "additional origin": 2,
+          "origin": 8,
+          "protected": 5
+        }
+      },
+      {
+        "n": 10,
+        "selected": 6,
+        "status": {
+          "pending": 3,
+          "reopened": 3,
+          "standing": 4
+        },
+        "warnings": {
+          "evidence": 1,
+          "omission": 2,
+          "protected": 1
+        }
+      },
+      {
+        "n": 10,
+        "selected": 2,
+        "status": {
+          "reopened": 8,
+          "standing": 2
+        },
+        "warnings": {
+          "origin": 6,
+          "protected": 2
+        }
+      },
+      {
+        "n": 10,
+        "selected": 2,
+        "status": {
+          "pending": 1,
+          "reopened": 7,
+          "standing": 2
+        },
+        "warnings": {
+          "origin": 4,
+          "protected": 3
+        }
+      },
+      {
+        "n": 10,
+        "selected": 6,
+        "status": {
+          "reopened": 5,
+          "standing": 5
+        },
+        "warnings": {
+          "additional origin": 2,
+          "omission": 1,
+          "origin": 3,
+          "protected": 1,
+          "shape": 1
+        }
+      },
+      {
+        "n": 10,
+        "selected": 1,
+        "status": {
+          "pending": 3,
+          "reopened": 7
+        },
+        "warnings": {
+          "evidence": 1,
+          "omission": 1,
+          "origin": 1,
+          "protected": 5
+        }
+      },
+      {
+        "n": 10,
+        "selected": 2,
+        "status": {
+          "pending": 2,
+          "reopened": 6,
+          "standing": 2
+        },
+        "warnings": {
+          "origin": 2,
+          "protected": 4
+        }
+      }
+    ],
+    "selected_interval": {
+      "groups": 8,
+      "high": 0.4,
+      "low": 0.1125,
+      "undefined": 0
+    },
+    "total": {
+      "n": 80,
+      "selected": 20,
+      "status": {
+        "pending": 11,
+        "reopened": 53,
+        "standing": 16
+      },
+      "warnings": {
+        "additional origin": 4,
+        "evidence": 2,
+        "omission": 4,
+        "origin": 28,
+        "protected": 26,
+        "shape": 1
+      }
+    },
+    "yield_interval": {
+      "groups": 8,
+      "high": 0.3125,
+      "low": 0.0875,
+      "undefined": 0
+    }
+  },
+  "locked": 0,
+  "new_links": 2,
+  "opening_added": 2,
+  "opening_linked": 2,
+  "opening_watch": 45,
+  "previous_remaining": 5,
+  "provisional": "017f87a9ca4ff6aacd994d56d087de316b3e96afe16585107b82e158060cd070",
+  "states": {
+    "excluded": 612,
+    "opening": 100,
+    "pending": 42,
+    "reopen": 7,
+    "reopened": 127,
+    "standing": 21
+  },
+  "still_needed": 479
+}

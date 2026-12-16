@@ -1,0 +1,48 @@
+A|A capacity report quotes a team label.|Did the named team account perform the recorded activity?
+A|The portal displays an unexpected profile.|Was the membership of the named account changed?
+AB|A user account had an unusual event during a disruption.|Was that account used? Was the catalog unavailable?
+AG|A loan unit is involved in a disputed session.|Who held the unit? Which account performed the operation?
+X|The operator name on a printout is stipulated and irrelevant.|Was the subject matter of a public presentation covered by the organizer's invitation?
+X|The account's existence and use are stipulated.|Was the project a member of an approved collaborative research program?
+B|Users report that a lookup tool stopped responding.|Did readers lose access to the service?
+B|A queue resumed after a scheduled pause.|Did the service resume accepting requests by the promised time?
+BC|A published application update coincided with a service interruption.|Was the deployed release approved? Could customers still reach the service?
+BH|A health survey and a service status note conflict.|Did the service recover? Did the monitoring channel miss any samples?
+X|A hall booking service was available throughout.|Was the conference a sponsored event in the stated program?
+X|Demand grew while availability stayed unchanged.|Was the daily allowance of volunteer time exhausted?
+C|A scheduled release was distributed.|Did the distributed package match the approved build?
+C|A change window closed with a disputed deployment.|Did the software version deployed to the fleet have release approval?
+CD|A release notice coincides with a workstation change.|Was the software package the approved release? Did the application run on the workstation?
+CE|A package launch and invoice are disputed independently.|Was a different build distributed? Was the invoice amount accurate?
+X|Release dates and approved versions are stipulated.|Did an educational showcase have the permission of its sponsor?
+X|A build identifier is used solely as a meeting reference.|Did two independent teams attend the same public workshop?
+D|A workstation appears on a usage list.|Was the diagnostic utility present on the endpoint?
+D|An object was scheduled to expire in shared storage.|Did a copy remain on the volume?
+DF|A file may have been left on a public terminal.|Did the file persist on the device? Was its restricted content visible to a visitor?
+DG|A laptop went missing after a demonstration.|Who physically handled it? Was a local copy saved on its disk?
+X|A document from an archive supplies the agenda.|Did the panel have the required number of independent representatives?
+X|All devices and stored material are accounted for.|Did the presentation address the topic promised to attendees?
+E|A corrected ledger is under review.|Does the recorded total accurately reflect qualifying contributions?
+E|Staff noticed a repeated request in a workflow.|Was a single contribution processed twice?
+EF|A corrected announcement reached unexpected readers.|Was a material value altered in the final record? Did a restricted item become visible to the public?
+EH|A disputed order is compared to a malfunctioning counter.|Was the order duplicated? Was the event counter complete?
+X|Two stipulated totals describe attendance.|Did turnout exceed the agreed minimum for the session?
+X|An unchallenged, complete roster is available.|Was a department represented at the joint meeting?
+F|A public link appeared in a staff bulletin.|Was a staff-only item visible to nonmembers?
+F|A guest received a bulk distribution.|Did the guest receive private information designated for the host alone?
+FG|A removable drive containing internal material was lent out.|Did the custodian relinquish possession? Could unauthorized recipients see the contents?
+FH|A recording of an internal broadcast may be incomplete.|Was the broadcast visible to unintended viewers? Did the monitoring feed cover the whole broadcast?
+X|All information is public and nonpersonal.|Did the public exhibition include the selected works within its allotted time?
+X|Audience eligibility and privacy are stipulated.|Was the activity within the planned geography of the festival?
+G|A delivery confirmation mentions a tablet.|Who actually took possession of the tablet?
+G|An inventory count prompted a physical search.|Was a removable drive lost in transit?
+BG|A hardware replacement may have prolonged an interruption.|Who had custody of the hardware? Did the service return to use?
+CG|A physical carrier arrived at a distribution site.|Was the carrier delivered to the designated custodian? Was the software release genuine?
+X|A badge reader list is merely a source of attendance counts.|Were enough attendees present for the official demonstration?
+X|Equipment possession is stipulated and peripheral.|Did the team participate in the regional practice program?
+H|A report shows a sequence that depends on two clock sources.|Were the clocks aligned for ordering the events?
+H|A monitoring summary seems sparse.|Did the collector cover the whole interval?
+AH|A disputed account event was recorded by two clocks.|Was the account used? Were the observations in the correct sequence?
+DH|A local maintenance record conflicts with a collection schedule.|Was the file erased from storage? Were monitoring samples missing?
+X|A log provides undisputed attendance figures.|Was attendance above the enrollment target?
+X|The clock has been validated and timing is agreed.|Was the requested workshop conducted in the approved language?

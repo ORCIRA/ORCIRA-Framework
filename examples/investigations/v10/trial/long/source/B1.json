@@ -1,0 +1,1298 @@
+[
+  {
+    "id": "Q160-no-Q256",
+    "record": "At 09:26, tenant T137 recorded job start operation O137 on resource R137. The preliminary explanation was a scheduled launch. A manual dispatch initiated this run.",
+    "follow": "The proposed limit of R137 during 09:26–09:32 matches the complete tenant audit for T137 operation O137. All other entries concern different events.",
+    "verdict": "y",
+    "gate": "Bind the proposed subjects and interval to the same tenant, operation and resource independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q160-unknown-Q256",
+    "record": "At 09:29 UTC, tenant T354 recorded job start operation O354 on resource R354. The initial report suggested a scheduled launch. Dispatch records omit the trigger type.",
+    "follow": "The summary limits T354 operation O354 to R354 during 09:29–09:32, but the complete tenant audit also places it on R362 at 09:32.",
+    "verdict": "n",
+    "gate": "Bind the proposed subjects and interval to the same tenant, operation and resource independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q160-yes-Q256",
+    "record": "Tenant T571 recorded job start operation O571 on resource R571 at 09:17. An early note proposed a scheduled launch. The scheduler ticket initiated this run.",
+    "follow": "A provisional interval of 09:17–09:20 covers T571 operation O571 (R571). The journal resumes after a five-minute gap spanning the proposed end.",
+    "verdict": "u",
+    "gate": "Bind the proposed subjects and interval to the same tenant, operation and resource independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q162-no-Q279",
+    "record": "At 09:20, App788 logged a document preview under request R788. The preliminary explanation was a cached version. The digest matches only the new upload.",
+    "follow": "The archive pairs request R788 with App788 for 09:20–09:24. It combines records from both locations, where two deployments share the application alias and independently number requests.",
+    "verdict": "-",
+    "gate": "Bind the proposed subjects and interval to the same application instance and request independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q162-unknown-Q279",
+    "record": "At 09:39, App194 logged a document preview under request R194. The preliminary explanation was a cached version. The rendered digest is missing.",
+    "follow": "The proposed limit of App194 during 09:39–09:46 matches the complete request trace for request R194. All other entries concern different events.",
+    "verdict": "y",
+    "gate": "Bind the proposed subjects and interval to the same application instance and request independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q162-yes-Q279",
+    "record": "At 09:30 UTC, App411 logged a document preview under request R411. The initial report suggested a cached version. The rendered digest matches only the cache.",
+    "follow": "The timeline ends at 09:37 for request R411 (App411). Yet the complete request trace records another matching application entry at 09:40 for this same event.",
+    "verdict": "n",
+    "gate": "Bind the proposed subjects and interval to the same application instance and request independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q163-no-Q245",
+    "record": "The system S628 journal lists file F628 during a policy update event at 09:30. An early note proposed creation by policy. The file predates the first applicable policy.",
+    "follow": "The summary limits file F628 to S628 during 09:30–09:37. The first matching entry survives, but the journal stops before the proposed cutoff.",
+    "verdict": "u",
+    "gate": "Bind the proposed subjects and interval to the same system, volume and file identity independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q163-unknown-Q245",
+    "record": "At 09:19, the system S845 journal lists file F845 during a policy update event. The preliminary explanation was creation by policy. The policy manifest lacks file identifiers.",
+    "follow": "The archive pairs file F845 with S845 for 09:19–09:23. It combines records from both locations, where two cloned systems share the volume label and local file numbering.",
+    "verdict": "-",
+    "gate": "Bind the proposed subjects and interval to the same system, volume and file identity independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q163-yes-Q245",
+    "record": "At 09:23, the system S251 journal lists file F251 during a policy update event. The preliminary explanation was creation by policy. The policy receipt lists this exact new file.",
+    "follow": "The proposed limit of S251 during 09:23–09:27 matches complete volume histories for file F251. All other entries concern different events.",
+    "verdict": "y",
+    "gate": "Bind the proposed subjects and interval to the same system, volume and file identity independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q164-no-Q307",
+    "record": "At 09:37 UTC, the directory logged a read event for principal U468 under reference A468. The initial report suggested a bulk read. One row returned under a single lookup.",
+    "follow": "The timeline ends at 09:43 for read A468 (U468). Yet the complete identity ledger records another matching principal entry at 09:46 for this same event.",
+    "verdict": "n",
+    "gate": "Bind the proposed subjects and interval to the same directory, principal and account action independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q164-unknown-Q307",
+    "record": "The directory logged a read event for principal U685 under reference A685 at 09:17. An early note proposed a bulk read. The response lacks a row count.",
+    "follow": "A provisional interval of 09:17–09:20 covers read A685 (U685). The journal resumes after a five-minute gap spanning the proposed end.",
+    "verdict": "u",
+    "gate": "Bind the proposed subjects and interval to the same directory, principal and account action independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q164-yes-Q307",
+    "record": "At 09:11, the directory logged a read event for principal U902 under reference A902. The preliminary explanation was a bulk read. All 64 rows belong to one batch.",
+    "follow": "The archive pairs read A902 with U902 for 09:11–09:18. It combines records from both locations, where two directories use that account label and issue audit references independently.",
+    "verdict": "-",
+    "gate": "Bind the proposed subjects and interval to the same directory, principal and account action independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q165-no-Q308",
+    "record": "At 09:24, host H308 recorded an API call event for process P308. The preliminary explanation was a repeated submission. Complete receipts contain a single submission.",
+    "follow": "The timeline ends at 09:28 for H308 process P308 (boot B308). Yet the full process lifetime journal records another matching boot entry at 09:31 for this same event.",
+    "verdict": "n",
+    "gate": "Bind the proposed subjects and interval to the same host, boot and process lifetime independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q165-unknown-Q308",
+    "record": "At 09:29 UTC, host H525 recorded an API call event for process P525. The initial report suggested a repeated submission. Receipt coverage ends after the first submission.",
+    "follow": "A provisional interval of 09:29–09:32 covers H525 process P525 (boot B525). The journal resumes after a five-minute gap spanning the proposed end.",
+    "verdict": "u",
+    "gate": "Bind the proposed subjects and interval to the same host, boot and process lifetime independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q165-yes-Q308",
+    "record": "Host H742 recorded an API call event for process P742 at 09:36. An early note proposed a repeated submission. The same transaction appeared twice with distinct receipts.",
+    "follow": "At 09:36, a journal entry pairs boot B742 with H742 process P742. The index merges sources where the host label covers two virtual machines with independent process numbering.",
+    "verdict": "-",
+    "gate": "Bind the proposed subjects and interval to the same host, boot and process lifetime independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q166-no-Q269",
+    "record": "The session renewal on flow C148 linked edge148 to hub148 at 09:24. An early note proposed overlapping sessions. The first session closed before renewal.",
+    "follow": "The register of client devices for flow C148 names edge148 and edge156. Separate receipts at 09:24 establish both as distinct participants.",
+    "verdict": "y",
+    "gate": "Link the search for other client devices to the same both endpoints and the communication instance. Require full coverage for exclusion.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q166-unknown-Q269",
+    "record": "At 09:23, the session renewal on flow C365 linked edge365 to hub365. The preliminary explanation was overlapping sessions. The first session lacks an end time.",
+    "follow": "The complete list of client devices for flow C365 contains only edge365. Registry history confirms edge373 was an alias of edge365 at 09:23.",
+    "verdict": "n",
+    "gate": "Link the search for other client devices to the same both endpoints and the communication instance. Require full coverage for exclusion.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q166-yes-Q269",
+    "record": "At 09:25 UTC, the session renewal on flow C582 linked edge582 to hub582. The initial report suggested overlapping sessions. Both session clocks show simultaneous traffic.",
+    "follow": "The register of client devices for flow C582 names edge582. A second entry at 09:25 lost its identifier, leaving a possible duplicate.",
+    "verdict": "u",
+    "gate": "Link the search for other client devices to the same both endpoints and the communication instance. Require full coverage for exclusion.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q167-no-Q256",
+    "record": "Tenant T799 recorded revision save operation O799 on resource R799 at 09:23. An early note proposed a shared edit. Only the private owner signed the complete revision.",
+    "follow": "At 09:23, a journal entry pairs R799 with T799 operation O799. The index merges sources where tenant aliases share that resource name and operation numbers restart per tenant.",
+    "verdict": "-",
+    "gate": "Bind the proposed subjects and interval to the same tenant, operation and resource independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q167-unknown-Q256",
+    "record": "Tenant T205 recorded revision save operation O205 on resource R205 at 09:31. An early note proposed a shared edit. The contributor list was truncated.",
+    "follow": "Independent records link T205 operation O205 exclusively to R205 within 09:31–09:34. Across the full hour, the complete tenant audit excludes R213.",
+    "verdict": "y",
+    "gate": "Bind the proposed subjects and interval to the same tenant, operation and resource independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q167-yes-Q256",
+    "record": "At 09:28, tenant T422 recorded revision save operation O422 on resource R422. The preliminary explanation was a shared edit. Two distinct collaborators signed the change.",
+    "follow": "The summary limits T422 operation O422 to R422 during 09:28–09:32, but the complete tenant audit also places it on R430 at 09:32.",
+    "verdict": "n",
+    "gate": "Bind the proposed subjects and interval to the same tenant, operation and resource independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q168-no-Q299",
+    "record": "At 09:38 UTC, mailbox B639 received message M639 with a report attachment record. The initial report suggested automatic attachment insertion. The submission journal records a manual upload.",
+    "follow": "A provisional interval of 09:38–09:44 covers message M639 (B639). The journal resumes after a five-minute gap spanning the proposed end.",
+    "verdict": "u",
+    "gate": "Bind the proposed subjects and interval to the same message, mailbox and delivery instance independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q168-unknown-Q299",
+    "record": "Mailbox B856 received message M856 with a report attachment record at 09:32. An early note proposed automatic attachment insertion. The attachment lacks an origin stamp.",
+    "follow": "At 09:32, a journal entry pairs B856 with message M856. The index merges sources where two mail domains share that mailbox alias and assign local message numbers.",
+    "verdict": "-",
+    "gate": "Bind the proposed subjects and interval to the same message, mailbox and delivery instance independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q168-yes-Q299",
+    "record": "Mailbox B262 received message M262 with a report attachment record at 09:15. An early note proposed automatic attachment insertion. The scheduled mailer attached that exact report.",
+    "follow": "Independent records link message M262 exclusively to B262 within 09:15–09:20. Across the full hour, the complete delivery journal excludes B270.",
+    "verdict": "y",
+    "gate": "Bind the proposed subjects and interval to the same message, mailbox and delivery instance independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q169-no-Q279",
+    "record": "At 09:39, App479 logged a page rendering under request R479. The preliminary explanation was a background worker. The live request handler rendered it directly.",
+    "follow": "A provisional interval of 09:39–09:46 covers request R479 (App479). The journal resumes after a five-minute gap spanning the proposed end.",
+    "verdict": "u",
+    "gate": "Bind the proposed subjects and interval to the same application instance and request independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q169-unknown-Q279",
+    "record": "At 09:27 UTC, App696 logged a page rendering under request R696. The initial report suggested a background worker. Parent details expired before collection.",
+    "follow": "The application summary lists request R696 with App696 for 09:27–09:32. Its export omits the namespace, and two deployments share the application alias and independently number requests.",
+    "verdict": "-",
+    "gate": "Bind the proposed subjects and interval to the same application instance and request independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q169-yes-Q279",
+    "record": "App913 logged a page rendering under request R913 at 09:21. An early note proposed a background worker. The recorded parent is the batch renderer.",
+    "follow": "Independent records link request R913 exclusively to App913 within 09:21–09:27. Across the full hour, the complete request trace excludes App921.",
+    "verdict": "y",
+    "gate": "Bind the proposed subjects and interval to the same application instance and request independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q170-no-Q245",
+    "record": "The system S319 journal lists file F319 during a new revision event at 09:13. An early note proposed an exact copy. The two complete digests differ.",
+    "follow": "The timeline ends at 09:18 for file F319 (S319). Yet complete volume histories records another matching system entry at 09:21 for this same event.",
+    "verdict": "n",
+    "gate": "Bind the proposed subjects and interval to the same system, volume and file identity independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q170-unknown-Q245",
+    "record": "At 09:25, the system S536 journal lists file F536 during a new revision event. The preliminary explanation was an exact copy. Only the source digest survived.",
+    "follow": "The summary limits file F536 to S536 during 09:25–09:32. The first matching entry survives, but the journal stops before the proposed cutoff.",
+    "verdict": "u",
+    "gate": "Bind the proposed subjects and interval to the same system, volume and file identity independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q170-yes-Q245",
+    "record": "At 09:14 UTC, the system S753 journal lists file F753 during a new revision event. The initial report suggested an exact copy. Both complete file digests match.",
+    "follow": "The system summary lists file F753 with S753 for 09:14–09:21. Its export omits the namespace, and two cloned systems share the volume label and local file numbering.",
+    "verdict": "-",
+    "gate": "Bind the proposed subjects and interval to the same system, volume and file identity independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q173-no-Q276",
+    "record": "At 09:23 UTC, the management session on flow C159 linked edge159 to hub159. The initial report suggested elevated access. The entire session used a viewer role.",
+    "follow": "The register of management clients for flow C159 names edge159 and edge167. Separate receipts at 09:23 establish both as distinct participants.",
+    "verdict": "y",
+    "gate": "Link the search for other management clients to the same both endpoints and the communication instance. Require full coverage for exclusion.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q173-unknown-Q276",
+    "record": "The management session on flow C376 linked edge376 to hub376 at 09:33. An early note proposed elevated access. The role history omits this interval.",
+    "follow": "The complete list of management clients for flow C376 contains only edge376. Registry history confirms edge384 was an alias of edge376 at 09:33.",
+    "verdict": "n",
+    "gate": "Link the search for other management clients to the same both endpoints and the communication instance. Require full coverage for exclusion.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q173-yes-Q276",
+    "record": "At 09:41, the management session on flow C593 linked edge593 to hub593. The preliminary explanation was elevated access. The session audit records an active admin role.",
+    "follow": "The register of management clients for flow C593 names edge593. A second entry at 09:41 lost its identifier, leaving a possible duplicate.",
+    "verdict": "u",
+    "gate": "Link the search for other management clients to the same both endpoints and the communication instance. Require full coverage for exclusion.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q174-no-Q256",
+    "record": "At 09:35 UTC, tenant T810 recorded session refresh operation O810 on resource R810. The initial report suggested an early renewal. The previous lease had already expired.",
+    "follow": "The resource summary lists T810 operation O810 with R810 for 09:35–09:42. Its export omits the namespace, and tenant aliases share that resource name and operation numbers restart per tenant.",
+    "verdict": "-",
+    "gate": "Bind the proposed subjects and interval to the same tenant, operation and resource independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q174-unknown-Q256",
+    "record": "At 09:22 UTC, tenant T216 recorded session refresh operation O216 on resource R216. The initial report suggested an early renewal. The prior lease expiry is absent.",
+    "follow": "For T216 operation O216, the complete tenant audit confirms only R216 during 09:22–09:27. The adjacent entry for R224 belongs to a separate event.",
+    "verdict": "y",
+    "gate": "Bind the proposed subjects and interval to the same tenant, operation and resource independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q174-yes-Q256",
+    "record": "Tenant T433 recorded session refresh operation O433 on resource R433 at 09:33. An early note proposed an early renewal. The old lease still had twelve minutes remaining.",
+    "follow": "The timeline ends at 09:37 for T433 operation O433 (R433). Yet the complete tenant audit records another matching resource entry at 09:40 for this same event.",
+    "verdict": "n",
+    "gate": "Bind the proposed subjects and interval to the same tenant, operation and resource independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q175-no-Q299",
+    "record": "At 09:12, mailbox B650 received message M650 with a document link record. The preliminary explanation was a coauthored draft. The complete history lists one author.",
+    "follow": "The archive pairs message M650 with B650 for 09:12–09:15. It combines records from both locations, where two mail domains share that mailbox alias and assign local message numbers.",
+    "verdict": "-",
+    "gate": "Bind the proposed subjects and interval to the same message, mailbox and delivery instance independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q175-unknown-Q299",
+    "record": "At 09:41 UTC, mailbox B867 received message M867 with a document link record. The initial report suggested a coauthored draft. The revision lacks author history.",
+    "follow": "For message M867, the complete delivery journal confirms only B867 during 09:41–09:47. The adjacent entry for B875 belongs to a separate event.",
+    "verdict": "y",
+    "gate": "Bind the proposed subjects and interval to the same message, mailbox and delivery instance independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q175-yes-Q299",
+    "record": "At 09:32 UTC, mailbox B273 received message M273 with a document link record. The initial report suggested a coauthored draft. The linked revision records three distinct authors.",
+    "follow": "The timeline ends at 09:37 for message M273 (B273). Yet the complete delivery journal records another matching mailbox entry at 09:40 for this same event.",
+    "verdict": "n",
+    "gate": "Bind the proposed subjects and interval to the same message, mailbox and delivery instance independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q176-no-Q279",
+    "record": "App490 logged an invoice render under request R490 at 09:38. An early note proposed a queued run. A direct handler completed rendering inline.",
+    "follow": "The summary limits request R490 to App490 during 09:38–09:41. The first matching entry survives, but the journal stops before the proposed cutoff.",
+    "verdict": "u",
+    "gate": "Bind the proposed subjects and interval to the same application instance and request independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q176-unknown-Q279",
+    "record": "At 09:27, App707 logged an invoice render under request R707. The preliminary explanation was a queued run. Dispatch telemetry omits the execution mode.",
+    "follow": "The archive pairs request R707 with App707 for 09:27–09:32. It combines records from both locations, where two deployments share the application alias and independently number requests.",
+    "verdict": "-",
+    "gate": "Bind the proposed subjects and interval to the same application instance and request independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q176-yes-Q279",
+    "record": "At 09:38 UTC, App924 logged an invoice render under request R924. The initial report suggested a queued run. A queue receipt precedes worker execution.",
+    "follow": "For request R924, the complete request trace confirms only App924 during 09:38–09:42. The adjacent entry for App932 belongs to a separate event.",
+    "verdict": "y",
+    "gate": "Bind the proposed subjects and interval to the same application instance and request independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q177-no-Q245",
+    "record": "At 09:37 UTC, the system S330 journal lists file F330 during a new file event. The initial report suggested creation by the installer. The recorded creator was the editor.",
+    "follow": "The timeline ends at 09:44 for file F330 (S330). Yet complete volume histories records another matching system entry at 09:47 for this same event.",
+    "verdict": "n",
+    "gate": "Bind the proposed subjects and interval to the same system, volume and file identity independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q177-unknown-Q245",
+    "record": "The system S547 journal lists file F547 during a new file event at 09:28. An early note proposed creation by the installer. The creator process identifier was lost.",
+    "follow": "A provisional interval of 09:28–09:33 covers file F547 (S547). The journal resumes after a five-minute gap spanning the proposed end.",
+    "verdict": "u",
+    "gate": "Bind the proposed subjects and interval to the same system, volume and file identity independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q177-yes-Q245",
+    "record": "At 09:11, the system S764 journal lists file F764 during a new file event. The preliminary explanation was creation by the installer. The installer owns the creation handle.",
+    "follow": "The archive pairs file F764 with S764 for 09:11–09:15. It combines records from both locations, where two cloned systems share the volume label and local file numbering.",
+    "verdict": "-",
+    "gate": "Bind the proposed subjects and interval to the same system, volume and file identity independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q178-no-Q301",
+    "record": "At 09:13, the directory logged a sign-in event for principal U170 under reference A170. The preliminary explanation was a workload sign-in. The issuer records an interactive user.",
+    "follow": "The proposed limit of U170 during 09:13–09:16 matches the complete identity ledger for sign-in A170. All other entries concern different events.",
+    "verdict": "y",
+    "gate": "Bind the proposed subjects and interval to the same directory, principal and account action independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q178-unknown-Q301",
+    "record": "At 09:20 UTC, the directory logged a sign-in event for principal U387 under reference A387. The initial report suggested a workload sign-in. The issuer omitted the principal class.",
+    "follow": "The timeline ends at 09:24 for sign-in A387 (U387). Yet the complete identity ledger records another matching principal entry at 09:27 for this same event.",
+    "verdict": "n",
+    "gate": "Bind the proposed subjects and interval to the same directory, principal and account action independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q178-yes-Q301",
+    "record": "The directory logged a sign-in event for principal U604 under reference A604 at 09:19. An early note proposed a workload sign-in. The issuer identifies the scheduled worker.",
+    "follow": "The summary limits sign-in A604 to U604 during 09:19–09:22. The first matching entry survives, but the journal stops before the proposed cutoff.",
+    "verdict": "u",
+    "gate": "Bind the proposed subjects and interval to the same directory, principal and account action independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q179-no-Q302",
+    "record": "At 09:21, host H821 recorded a login callback event for process P821. The preliminary explanation was a federated login. The local provider handled authentication exclusively.",
+    "follow": "The proposed limit of boot B821 during 09:21–09:28 matches the full process lifetime journal for H821 process P821. All other entries concern different events.",
+    "verdict": "y",
+    "gate": "Bind the proposed subjects and interval to the same host, boot and process lifetime independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q179-unknown-Q302",
+    "record": "At 09:33, host H227 recorded a login callback event for process P227. The preliminary explanation was a federated login. The provider field was omitted.",
+    "follow": "The timeline ends at 09:40 for H227 process P227 (boot B227). Yet the full process lifetime journal records another matching boot entry at 09:43 for this same event.",
+    "verdict": "n",
+    "gate": "Bind the proposed subjects and interval to the same host, boot and process lifetime independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q179-yes-Q302",
+    "record": "At 09:28 UTC, host H444 recorded a login callback event for process P444. The initial report suggested a federated login. The verified issuer is the federation service.",
+    "follow": "The summary limits H444 process P444 to boot B444 during 09:28–09:34. The first matching entry survives, but the journal stops before the proposed cutoff.",
+    "verdict": "u",
+    "gate": "Bind the proposed subjects and interval to the same host, boot and process lifetime independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q180-no-Q303",
+    "record": "The data transfer on flow C661 linked edge661 to hub661 at 09:33. An early note proposed a resumed connection. A complete fresh handshake is recorded.",
+    "follow": "At 09:33, a journal entry pairs edge661 to hub661 with flow C661. The index merges sources where two sites reuse both endpoint names and independently number flows.",
+    "verdict": "-",
+    "gate": "Bind the proposed subjects and interval to the same both endpoints and the communication instance independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q180-unknown-Q303",
+    "record": "At 09:31, the data transfer on flow C878 linked edge878 to hub878. The preliminary explanation was a resumed connection. The opening handshake was not retained.",
+    "follow": "The proposed limit of edge878 to hub878 during 09:31–09:34 matches the complete flow journal for flow C878. All other entries concern different events.",
+    "verdict": "y",
+    "gate": "Bind the proposed subjects and interval to the same both endpoints and the communication instance independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q180-yes-Q303",
+    "record": "At 09:38, the data transfer on flow C284 linked edge284 to hub284. The preliminary explanation was a resumed connection. The transport log confirms session resumption.",
+    "follow": "The timeline ends at 09:45 for flow C284 (edge284 to hub284). Yet the complete flow journal records another matching path entry at 09:48 for this same event.",
+    "verdict": "n",
+    "gate": "Bind the proposed subjects and interval to the same both endpoints and the communication instance independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q181-no-Q256",
+    "record": "At 09:29 UTC, tenant T501 recorded configuration read operation O501 on resource R501. The initial report suggested an elevated role. A standard reader grant alone authorized access.",
+    "follow": "A provisional interval of 09:29–09:34 covers T501 operation O501 (R501). The journal resumes after a five-minute gap spanning the proposed end.",
+    "verdict": "u",
+    "gate": "Bind the proposed subjects and interval to the same tenant, operation and resource independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q181-unknown-Q256",
+    "record": "Tenant T718 recorded configuration read operation O718 on resource R718 at 09:26. An early note proposed an elevated role. The receipt omits the effective grant.",
+    "follow": "At 09:26, a journal entry pairs R718 with T718 operation O718. The index merges sources where tenant aliases share that resource name and operation numbers restart per tenant.",
+    "verdict": "-",
+    "gate": "Bind the proposed subjects and interval to the same tenant, operation and resource independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q181-yes-Q256",
+    "record": "At 09:37, tenant T935 recorded configuration read operation O935 on resource R935. The preliminary explanation was an elevated role. The access receipt cites an active administrator grant.",
+    "follow": "The proposed limit of R935 during 09:37–09:43 matches the complete tenant audit for T935 operation O935. All other entries concern different events.",
+    "verdict": "y",
+    "gate": "Bind the proposed subjects and interval to the same tenant, operation and resource independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q182-no-Q299",
+    "record": "At 09:18, mailbox B341 received message M341 with a message submission record. The preliminary explanation was a second mail session. All client events share one continuous session.",
+    "follow": "The timeline ends at 09:21 for message M341 (B341). Yet the complete delivery journal records another matching mailbox entry at 09:24 for this same event.",
+    "verdict": "n",
+    "gate": "Bind the proposed subjects and interval to the same message, mailbox and delivery instance independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q182-unknown-Q299",
+    "record": "At 09:24 UTC, mailbox B558 received message M558 with a message submission record. The initial report suggested a second mail session. The second client entry lacks session details.",
+    "follow": "The summary limits message M558 to B558 during 09:24–09:27. The first matching entry survives, but the journal stops before the proposed cutoff.",
+    "verdict": "u",
+    "gate": "Bind the proposed subjects and interval to the same message, mailbox and delivery instance independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q182-yes-Q299",
+    "record": "Mailbox B775 received message M775 with a message submission record at 09:40. An early note proposed a second mail session. Concurrent client sessions have distinct identifiers.",
+    "follow": "At 09:40, a journal entry pairs B775 with message M775. The index merges sources where two mail domains share that mailbox alias and assign local message numbers.",
+    "verdict": "-",
+    "gate": "Bind the proposed subjects and interval to the same message, mailbox and delivery instance independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q183-no-Q279",
+    "record": "App181 logged a comment save under request R181 at 09:12. An early note proposed a coauthored note. The full edit history identifies one author.",
+    "follow": "The timeline ends at 09:17 for request R181 (App181). Yet the complete request trace records another matching application entry at 09:20 for this same event.",
+    "verdict": "n",
+    "gate": "Bind the proposed subjects and interval to the same application instance and request independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q183-unknown-Q279",
+    "record": "At 09:12, App398 logged a comment save under request R398. The preliminary explanation was a coauthored note. The note history lacks contributor ids.",
+    "follow": "The summary limits request R398 to App398 during 09:12–09:16. The first matching entry survives, but the journal stops before the proposed cutoff.",
+    "verdict": "u",
+    "gate": "Bind the proposed subjects and interval to the same application instance and request independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q183-yes-Q279",
+    "record": "At 09:36 UTC, App615 logged a comment save under request R615. The initial report suggested a coauthored note. Two contributors signed this revision.",
+    "follow": "The application summary lists request R615 with App615 for 09:36–09:42. Its export omits the namespace, and two deployments share the application alias and independently number requests.",
+    "verdict": "-",
+    "gate": "Bind the proposed subjects and interval to the same application instance and request independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q185-no-Q253",
+    "record": "The directory logged a mail submission event for principal U832 under reference A832 at 09:11. An early note proposed delegated sending. The mailbox owner submitted directly.",
+    "follow": "Independent records link mail submission A832 exclusively to U832 within 09:11–09:16. Across the full hour, the complete identity ledger excludes U840.",
+    "verdict": "y",
+    "gate": "Bind the proposed subjects and interval to the same directory, principal and account action independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q185-unknown-Q253",
+    "record": "The directory logged a mail submission event for principal U238 under reference A238 at 09:41. An early note proposed delegated sending. The submission lacks its delegation field.",
+    "follow": "The timeline ends at 09:46 for mail submission A238 (U238). Yet the complete identity ledger records another matching principal entry at 09:49 for this same event.",
+    "verdict": "n",
+    "gate": "Bind the proposed subjects and interval to the same directory, principal and account action independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q185-yes-Q253",
+    "record": "At 09:28, the directory logged a mail submission event for principal U455 under reference A455. The preliminary explanation was delegated sending. The recorded sender acted under a delegation grant.",
+    "follow": "A provisional interval of 09:28–09:31 covers mail submission A455 (U455). The journal resumes after a five-minute gap spanning the proposed end.",
+    "verdict": "u",
+    "gate": "Bind the proposed subjects and interval to the same directory, principal and account action independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q186-no-Q268",
+    "record": "At 09:16 UTC, host H672 recorded a service startup event for process P672. The initial report suggested a workload account. The runtime identifies a personal account.",
+    "follow": "The boot summary lists H672 process P672 with boot B672 for 09:16–09:19. Its export omits the namespace, and the host label covers two virtual machines with independent process numbering.",
+    "verdict": "-",
+    "gate": "Bind the proposed subjects and interval to the same host, boot and process lifetime independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q186-unknown-Q268",
+    "record": "Host H889 recorded a service startup event for process P889 at 09:26. An early note proposed a workload account. The account classification is missing.",
+    "follow": "Independent records link H889 process P889 exclusively to boot B889 within 09:26–09:29. Across the full hour, the full process lifetime journal excludes boot B897.",
+    "verdict": "y",
+    "gate": "Bind the proposed subjects and interval to the same host, boot and process lifetime independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q186-yes-Q268",
+    "record": "Host H295 recorded a service startup event for process P295 at 09:39. An early note proposed a workload account. The service identity maps to a managed worker.",
+    "follow": "The timeline ends at 09:42 for H295 process P295 (boot B295). Yet the full process lifetime journal records another matching boot entry at 09:45 for this same event.",
+    "verdict": "n",
+    "gate": "Bind the proposed subjects and interval to the same host, boot and process lifetime independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q189-no-Q299",
+    "record": "At 09:30, mailbox B512 received message M512 with a delivery record. The preliminary explanation was an administrator redirect. The complete route followed ordinary recipient settings.",
+    "follow": "The summary limits message M512 to B512 during 09:30–09:33. The first matching entry survives, but the journal stops before the proposed cutoff.",
+    "verdict": "u",
+    "gate": "Bind the proposed subjects and interval to the same message, mailbox and delivery instance independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q189-unknown-Q299",
+    "record": "At 09:38 UTC, mailbox B729 received message M729 with a delivery record. The initial report suggested an administrator redirect. The route lacks its policy decision.",
+    "follow": "The mailbox summary lists message M729 with B729 for 09:38–09:41. Its export omits the namespace, and two mail domains share that mailbox alias and assign local message numbers.",
+    "verdict": "-",
+    "gate": "Bind the proposed subjects and interval to the same message, mailbox and delivery instance independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q189-yes-Q299",
+    "record": "Mailbox B946 received message M946 with a delivery record at 09:36. An early note proposed an administrator redirect. The route receipt names an administrator override.",
+    "follow": "Independent records link message M946 exclusively to B946 within 09:36–09:41. Across the full hour, the complete delivery journal excludes B954.",
+    "verdict": "y",
+    "gate": "Bind the proposed subjects and interval to the same message, mailbox and delivery instance independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q191-no-Q245",
+    "record": "The system S352 journal lists file F352 during a revision save event at 09:24. An early note proposed a joint edit. The complete change history names one editor.",
+    "follow": "The summary limits file F352 to S352 during 09:24–09:28. The first matching entry survives, but the journal stops before the proposed cutoff.",
+    "verdict": "u",
+    "gate": "Bind the proposed subjects and interval to the same system, volume and file identity independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q191-unknown-Q245",
+    "record": "At 09:12, the system S569 journal lists file F569 during a revision save event. The preliminary explanation was a joint edit. Editor attribution was truncated.",
+    "follow": "The archive pairs file F569 with S569 for 09:12–09:15. It combines records from both locations, where two cloned systems share the volume label and local file numbering.",
+    "verdict": "-",
+    "gate": "Bind the proposed subjects and interval to the same system, volume and file identity independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q191-yes-Q245",
+    "record": "At 09:25 UTC, the system S786 journal lists file F786 during a revision save event. The initial report suggested a joint edit. Two distinct editors signed the saved version.",
+    "follow": "For file F786, complete volume histories confirms only S786 during 09:25–09:31. The adjacent entry for S794 belongs to a separate event.",
+    "verdict": "y",
+    "gate": "Bind the proposed subjects and interval to the same system, volume and file identity independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q192-no-Q253",
+    "record": "At 09:33 UTC, the directory logged an artifact signing event for principal U192 under reference A192. The initial report suggested a release signature. The signer belongs exclusively to testing.",
+    "follow": "The timeline ends at 09:38 for artifact signing A192 (U192). Yet the complete identity ledger records another matching principal entry at 09:41 for this same event.",
+    "verdict": "n",
+    "gate": "Bind the proposed subjects and interval to the same directory, principal and account action independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q192-unknown-Q253",
+    "record": "The directory logged an artifact signing event for principal U409 under reference A409 at 09:16. An early note proposed a release signature. Historical signer ownership is unavailable.",
+    "follow": "A provisional interval of 09:16–09:19 covers artifact signing A409 (U409). The journal resumes after a five-minute gap spanning the proposed end.",
+    "verdict": "u",
+    "gate": "Bind the proposed subjects and interval to the same directory, principal and account action independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q192-yes-Q253",
+    "record": "At 09:22, the directory logged an artifact signing event for principal U626 under reference A626. The preliminary explanation was a release signature. The verified signer belongs to release engineering.",
+    "follow": "The archive pairs artifact signing A626 with U626 for 09:22–09:25. It combines records from both locations, where two directories use that account label and issue audit references independently.",
+    "verdict": "-",
+    "gate": "Bind the proposed subjects and interval to the same directory, principal and account action independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q193-no-Q268",
+    "record": "At 09:31 UTC, host H843 recorded a mail processing event for process P843. The initial report suggested a relay handoff. The local delivery receipt rules out forwarding.",
+    "follow": "For H843 process P843, the full process lifetime journal confirms only boot B843 during 09:31–09:36. The adjacent entry for boot B851 belongs to a separate event.",
+    "verdict": "y",
+    "gate": "Bind the proposed subjects and interval to the same host, boot and process lifetime independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q193-unknown-Q268",
+    "record": "At 09:38 UTC, host H249 recorded a mail processing event for process P249. The initial report suggested a relay handoff. The queue record lacks its destination.",
+    "follow": "The timeline ends at 09:41 for H249 process P249 (boot B249). Yet the full process lifetime journal records another matching boot entry at 09:44 for this same event.",
+    "verdict": "n",
+    "gate": "Bind the proposed subjects and interval to the same host, boot and process lifetime independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q193-yes-Q268",
+    "record": "Host H466 recorded a mail processing event for process P466 at 09:35. An early note proposed a relay handoff. The relay receipt matches the queue entry.",
+    "follow": "The summary limits H466 process P466 to boot B466 during 09:35–09:39. The first matching entry survives, but the journal stops before the proposed cutoff.",
+    "verdict": "u",
+    "gate": "Bind the proposed subjects and interval to the same host, boot and process lifetime independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q194-no-Q241",
+    "record": "At 09:17, the document transfer on flow C683 linked edge683 to hub683. The preliminary explanation was an unchanged copy. The received digest differs from the source.",
+    "follow": "A list of document recipients shows hub691 alongside hub683 at 09:17 under flow C683. The merged index lacks site codes, and two sites reuse both endpoint names and independently number flows.",
+    "verdict": "-",
+    "gate": "Link the search for other document recipients to the same both endpoints and the communication instance. Require full coverage for exclusion.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q194-unknown-Q241",
+    "record": "At 09:29 UTC, the document transfer on flow C900 linked edge900 to hub900. The initial report suggested an unchanged copy. The destination digest was not retained.",
+    "follow": "The register of document recipients for flow C900 names hub900 and hub908. Separate receipts at 09:29 establish both as distinct participants.",
+    "verdict": "y",
+    "gate": "Link the search for other document recipients to the same both endpoints and the communication instance. Require full coverage for exclusion.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q194-yes-Q241",
+    "record": "At 09:19 UTC, the document transfer on flow C306 linked edge306 to hub306. The initial report suggested an unchanged copy. Source and received digests match.",
+    "follow": "The complete list of document recipients for flow C306 contains only hub306. Registry history confirms hub314 was an alias of hub306 at 09:19.",
+    "verdict": "n",
+    "gate": "Link the search for other document recipients to the same both endpoints and the communication instance. Require full coverage for exclusion.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q195-no-Q256",
+    "record": "Tenant T523 recorded configuration write operation O523 on resource R523 at 09:11. An early note proposed a policy revision. Only the resource description changed.",
+    "follow": "At 09:11, a journal entry pairs R523 with T523 operation O523. The index merges sources where tenant aliases share that resource name and operation numbers restart per tenant.",
+    "verdict": "-",
+    "gate": "Bind the proposed subjects and interval to the same tenant, operation and resource independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q195-unknown-Q256",
+    "record": "At 09:35, tenant T740 recorded configuration write operation O740 on resource R740. The preliminary explanation was a policy revision. The journal omits changed fields.",
+    "follow": "The proposed limit of R740 during 09:35–09:40 matches the complete tenant audit for T740 operation O740. All other entries concern different events.",
+    "verdict": "y",
+    "gate": "Bind the proposed subjects and interval to the same tenant, operation and resource independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q195-yes-Q256",
+    "record": "At 09:18, tenant T146 recorded configuration write operation O146 on resource R146. The preliminary explanation was a policy revision. The change journal records a new policy version.",
+    "follow": "The summary limits T146 operation O146 to R146 during 09:18–09:24, but the complete tenant audit also places it on R154 at 09:24.",
+    "verdict": "n",
+    "gate": "Bind the proposed subjects and interval to the same tenant, operation and resource independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q196-no-Q299",
+    "record": "At 09:11 UTC, mailbox B363 received message M363 with a delivery record. The initial report suggested an second relay. The complete route contains only one relay.",
+    "follow": "A provisional interval of 09:11–09:18 covers message M363 (B363). The journal resumes after a five-minute gap spanning the proposed end.",
+    "verdict": "u",
+    "gate": "Bind the proposed subjects and interval to the same message, mailbox and delivery instance independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q196-unknown-Q299",
+    "record": "Mailbox B580 received message M580 with a delivery record at 09:39. An early note proposed an second relay. One routing header is incomplete.",
+    "follow": "At 09:39, a journal entry pairs B580 with message M580. The index merges sources where two mail domains share that mailbox alias and assign local message numbers.",
+    "verdict": "-",
+    "gate": "Bind the proposed subjects and interval to the same message, mailbox and delivery instance independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q196-yes-Q299",
+    "record": "At 09:34, mailbox B797 received message M797 with a delivery record. The preliminary explanation was an second relay. The route contains two intermediate relays.",
+    "follow": "The proposed limit of B797 during 09:34–09:39 matches the complete delivery journal for message M797. All other entries concern different events.",
+    "verdict": "y",
+    "gate": "Bind the proposed subjects and interval to the same message, mailbox and delivery instance independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q197-no-Q279",
+    "record": "At 09:14, App203 logged a report download under request R203. The preliminary explanation was an admin override. Ordinary read permission alone authorized the request.",
+    "follow": "The timeline ends at 09:19 for request R203 (App203). Yet the complete request trace records another matching application entry at 09:22 for this same event.",
+    "verdict": "n",
+    "gate": "Bind the proposed subjects and interval to the same application instance and request independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q197-unknown-Q279",
+    "record": "At 09:38 UTC, App420 logged a report download under request R420. The initial report suggested an admin override. The decision lacks its grant source.",
+    "follow": "The summary limits request R420 to App420 during 09:38–09:43. The first matching entry survives, but the journal stops before the proposed cutoff.",
+    "verdict": "u",
+    "gate": "Bind the proposed subjects and interval to the same application instance and request independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q197-yes-Q279",
+    "record": "App637 logged a report download under request R637 at 09:33. An early note proposed an admin override. The access decision cites an administrator exception.",
+    "follow": "At 09:33, a journal entry pairs App637 with request R637. The index merges sources where two deployments share the application alias and independently number requests.",
+    "verdict": "-",
+    "gate": "Bind the proposed subjects and interval to the same application instance and request independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q198-no-Q245",
+    "record": "At 09:18, the system S854 journal lists file F854 during a document write event. The preliminary explanation was a concurrent edit. The previous session closed before this write.",
+    "follow": "The proposed limit of S854 during 09:18–09:25 matches complete volume histories for file F854. All other entries concern different events.",
+    "verdict": "y",
+    "gate": "Bind the proposed subjects and interval to the same system, volume and file identity independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q198-unknown-Q245",
+    "record": "At 09:26, the system S260 journal lists file F260 during a document write event. The preliminary explanation was a concurrent edit. The earlier session lacks a closing timestamp.",
+    "follow": "The timeline ends at 09:31 for file F260 (S260). Yet complete volume histories records another matching system entry at 09:34 for this same event.",
+    "verdict": "n",
+    "gate": "Bind the proposed subjects and interval to the same system, volume and file identity independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q198-yes-Q245",
+    "record": "At 09:13 UTC, the system S477 journal lists file F477 during a document write event. The initial report suggested a concurrent edit. Two editor sessions overlap at save time.",
+    "follow": "A provisional interval of 09:13–09:16 covers file F477 (S477). The journal resumes after a five-minute gap spanning the proposed end.",
+    "verdict": "u",
+    "gate": "Bind the proposed subjects and interval to the same system, volume and file identity independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q199-no-Q253",
+    "record": "The directory logged a device registration event for principal U694 under reference A694 at 09:14. An early note proposed a new enrollment. The same device renewed an existing registration.",
+    "follow": "Independent records link device registration A694 exclusively to U694 within 09:14–09:17. Across the full hour, the complete identity ledger excludes U702.",
+    "verdict": "y",
+    "gate": "Bind the proposed subjects and interval to the same directory, principal and account action independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q199-unknown-Q253",
+    "record": "At 09:25, the directory logged a device registration event for principal U911 under reference A911. The preliminary explanation was a new enrollment. Earlier inventory records are incomplete.",
+    "follow": "The timeline ends at 09:32 for device registration A911 (U911). Yet the complete identity ledger records another matching principal entry at 09:35 for this same event.",
+    "verdict": "n",
+    "gate": "Bind the proposed subjects and interval to the same directory, principal and account action independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q199-yes-Q253",
+    "record": "At 09:32, the directory logged a device registration event for principal U317 under reference A317. The preliminary explanation was a new enrollment. The device had no prior entry in complete inventory.",
+    "follow": "A provisional interval of 09:32–09:39 covers device registration A317 (U317). The journal resumes after a five-minute gap spanning the proposed end.",
+    "verdict": "u",
+    "gate": "Bind the proposed subjects and interval to the same directory, principal and account action independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q200-no-Q268",
+    "record": "At 09:24 UTC, host H534 recorded a package load event for process P534. The initial report suggested an official build. The digest matches only a local rebuild.",
+    "follow": "The boot summary lists H534 process P534 with boot B534 for 09:24–09:27. Its export omits the namespace, and the host label covers two virtual machines with independent process numbering.",
+    "verdict": "-",
+    "gate": "Bind the proposed subjects and interval to the same host, boot and process lifetime independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q200-unknown-Q268",
+    "record": "Host H751 recorded a package load event for process P751 at 09:15. An early note proposed an official build. The release manifest lacks this component.",
+    "follow": "Independent records link H751 process P751 exclusively to boot B751 within 09:15–09:18. Across the full hour, the full process lifetime journal excludes boot B759.",
+    "verdict": "y",
+    "gate": "Bind the proposed subjects and interval to the same host, boot and process lifetime independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q200-yes-Q268",
+    "record": "Host H157 recorded a package load event for process P157 at 09:21. An early note proposed an official build. The digest matches the signed release manifest.",
+    "follow": "The timeline ends at 09:24 for H157 process P157 (boot B157). Yet the full process lifetime journal records another matching boot entry at 09:27 for this same event.",
+    "verdict": "n",
+    "gate": "Bind the proposed subjects and interval to the same host, boot and process lifetime independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q201-no-Q248",
+    "record": "At 09:41, the service connection on flow C374 linked edge374 to hub374. The initiator was worker374. The preliminary explanation was a child worker. The owner runs independently under the service manager.",
+    "follow": "The register of originating processes for flow C374 names worker374. A second entry at 09:41 lost its identifier, leaving a possible duplicate.",
+    "verdict": "u",
+    "gate": "Link the search for other originating processes to the same both endpoints and the communication instance. Require full coverage for exclusion.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q201-unknown-Q248",
+    "record": "At 09:34 UTC, the service connection on flow C591 linked edge591 to hub591. The initiator was worker591. The initial report suggested a child worker. The socket owner lacks parent metadata.",
+    "follow": "A list of originating processes shows worker599 alongside worker591 at 09:34 under flow C591. The merged index lacks site codes, and two sites reuse both endpoint names and independently number flows.",
+    "verdict": "-",
+    "gate": "Link the search for other originating processes to the same both endpoints and the communication instance. Require full coverage for exclusion.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q201-yes-Q248",
+    "record": "The service connection on flow C808 linked edge808 to hub808 at 09:27. The initiator was worker808. An early note proposed a child worker. The socket owner descends from the dispatcher.",
+    "follow": "The register of originating processes for flow C808 names worker808 and worker816. Separate receipts at 09:27 establish both as distinct participants.",
+    "verdict": "y",
+    "gate": "Link the search for other originating processes to the same both endpoints and the communication instance. Require full coverage for exclusion.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q202-no-Q256",
+    "record": "Tenant T214 recorded object save operation O214 on resource R214 at 09:21. An early note proposed an unchanged replica. The full digest differs from the replica.",
+    "follow": "The summary limits T214 operation O214 to R214 during 09:21–09:25, but the complete tenant audit also places it on R222 at 09:25.",
+    "verdict": "n",
+    "gate": "Bind the proposed subjects and interval to the same tenant, operation and resource independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q202-unknown-Q256",
+    "record": "At 09:13, tenant T431 recorded object save operation O431 on resource R431. The preliminary explanation was an unchanged replica. The source replica lacks a retained digest.",
+    "follow": "A provisional interval of 09:13–09:20 covers T431 operation O431 (R431). The journal resumes after a five-minute gap spanning the proposed end.",
+    "verdict": "u",
+    "gate": "Bind the proposed subjects and interval to the same tenant, operation and resource independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q202-yes-Q256",
+    "record": "At 09:40 UTC, tenant T648 recorded object save operation O648 on resource R648. The initial report suggested an unchanged replica. The full object matches the replica digest.",
+    "follow": "The resource summary lists T648 operation O648 with R648 for 09:40–09:47. Its export omits the namespace, and tenant aliases share that resource name and operation numbers restart per tenant.",
+    "verdict": "-",
+    "gate": "Bind the proposed subjects and interval to the same tenant, operation and resource independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q203-no-Q299",
+    "record": "Mailbox B865 received message M865 with a delivery record at 09:34. An early note proposed a routing rule change. An unchanged default rule determined the route.",
+    "follow": "The timeline ends at 09:40 for message M865 (B865). Yet the complete delivery journal records another matching mailbox entry at 09:43 for this same event.",
+    "verdict": "n",
+    "gate": "Bind the proposed subjects and interval to the same message, mailbox and delivery instance independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q203-unknown-Q299",
+    "record": "Mailbox B271 received message M271 with a delivery record at 09:35. An early note proposed a routing rule change. Rule revision details are missing.",
+    "follow": "A provisional interval of 09:35–09:38 covers message M271 (B271). The journal resumes after a five-minute gap spanning the proposed end.",
+    "verdict": "u",
+    "gate": "Bind the proposed subjects and interval to the same message, mailbox and delivery instance independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q203-yes-Q299",
+    "record": "At 09:30, mailbox B488 received message M488 with a delivery record. The preliminary explanation was a routing rule change. A newly activated rule determined this route.",
+    "follow": "The archive pairs message M488 with B488 for 09:30–09:34. It combines records from both locations, where two mail domains share that mailbox alias and assign local message numbers.",
+    "verdict": "-",
+    "gate": "Bind the proposed subjects and interval to the same message, mailbox and delivery instance independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q204-no-Q279",
+    "record": "At 09:33 UTC, App705 logged a report fetch under request R705. The initial report suggested a reused connection. This was the first request after connection setup.",
+    "follow": "For request R705, the complete request trace confirms only App705 during 09:33–09:38. The adjacent entry for App713 belongs to a separate event.",
+    "verdict": "y",
+    "gate": "Bind the proposed subjects and interval to the same application instance and request independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q204-unknown-Q279",
+    "record": "App922 logged a report fetch under request R922 at 09:39. An early note proposed a reused connection. The connection start was not recorded.",
+    "follow": "The summary limits request R922 to App922 during 09:39–09:45, but the complete request trace also places it on App930 at 09:45.",
+    "verdict": "n",
+    "gate": "Bind the proposed subjects and interval to the same application instance and request independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q204-yes-Q279",
+    "record": "App328 logged a report fetch under request R328 at 09:29. An early note proposed a reused connection. An earlier request used the same continuous stream.",
+    "follow": "The summary limits request R328 to App328 during 09:29–09:32. The first matching entry survives, but the journal stops before the proposed cutoff.",
+    "verdict": "u",
+    "gate": "Bind the proposed subjects and interval to the same application instance and request independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q205-no-Q245",
+    "record": "At 09:39, the system S545 journal lists file F545 during a file creation event. The preliminary explanation was elevated access. Ordinary owner permissions alone authorized creation.",
+    "follow": "The archive pairs file F545 with S545 for 09:39–09:42. It combines records from both locations, where two cloned systems share the volume label and local file numbering.",
+    "verdict": "-",
+    "gate": "Bind the proposed subjects and interval to the same system, volume and file identity independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q205-unknown-Q245",
+    "record": "At 09:24 UTC, the system S762 journal lists file F762 during a file creation event. The initial report suggested elevated access. The receipt omits effective permissions.",
+    "follow": "For file F762, complete volume histories confirms only S762 during 09:24–09:28. The adjacent entry for S770 belongs to a separate event.",
+    "verdict": "y",
+    "gate": "Bind the proposed subjects and interval to the same system, volume and file identity independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q205-yes-Q245",
+    "record": "At 09:12 UTC, the system S168 journal lists file F168 during a file creation event. The initial report suggested elevated access. The write receipt cites an administrator grant.",
+    "follow": "The timeline ends at 09:16 for file F168 (S168). Yet complete volume histories records another matching system entry at 09:19 for this same event.",
+    "verdict": "n",
+    "gate": "Bind the proposed subjects and interval to the same system, volume and file identity independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q206-no-Q253",
+    "record": "The directory logged a sign-in event for principal U385 under reference A385 at 09:29. An early note proposed a site change. Both endpoints resolve to the same office.",
+    "follow": "A provisional interval of 09:29–09:34 covers sign-in A385 (U385). The journal resumes after a five-minute gap spanning the proposed end.",
+    "verdict": "u",
+    "gate": "Bind the proposed subjects and interval to the same directory, principal and account action independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q206-unknown-Q253",
+    "record": "At 09:33, the directory logged a sign-in event for principal U602 under reference A602. The preliminary explanation was a site change. The previous endpoint lacks a site assignment.",
+    "follow": "The archive pairs sign-in A602 with U602 for 09:33–09:39. It combines records from both locations, where two directories use that account label and issue audit references independently.",
+    "verdict": "-",
+    "gate": "Bind the proposed subjects and interval to the same directory, principal and account action independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q206-yes-Q253",
+    "record": "At 09:23 UTC, the directory logged a sign-in event for principal U819 under reference A819. The initial report suggested a site change. Consecutive verified endpoints belong to distinct sites.",
+    "follow": "For sign-in A819, the complete identity ledger confirms only U819 during 09:23–09:26. The adjacent entry for U827 belongs to a separate event.",
+    "verdict": "y",
+    "gate": "Bind the proposed subjects and interval to the same directory, principal and account action independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q207-no-Q268",
+    "record": "At 09:24 UTC, host H225 recorded a service launch event for process P225. The initial report suggested a startup change. Its startup setting remained unchanged all day.",
+    "follow": "A provisional interval of 09:24–09:30 covers H225 process P225 (boot B225). The journal resumes after a five-minute gap spanning the proposed end.",
+    "verdict": "u",
+    "gate": "Bind the proposed subjects and interval to the same host, boot and process lifetime independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q207-unknown-Q268",
+    "record": "Host H442 recorded a service launch event for process P442 at 09:13. An early note proposed a startup change. The preceding startup setting is unavailable.",
+    "follow": "At 09:13, a journal entry pairs boot B442 with H442 process P442. The index merges sources where the host label covers two virtual machines with independent process numbering.",
+    "verdict": "-",
+    "gate": "Bind the proposed subjects and interval to the same host, boot and process lifetime independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q207-yes-Q268",
+    "record": "At 09:27, host H659 recorded a service launch event for process P659. The preliminary explanation was a startup change. The service entered automatic startup that minute.",
+    "follow": "The proposed limit of boot B659 during 09:27–09:31 matches the full process lifetime journal for H659 process P659. All other entries concern different events.",
+    "verdict": "y",
+    "gate": "Bind the proposed subjects and interval to the same host, boot and process lifetime independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q208-no-Q255",
+    "record": "At 09:12 UTC, the service call on flow C876 linked edge876 to hub876. The initiator was worker876. The initial report suggested a scheduled run. The initiating process maps to an interactive request.",
+    "follow": "The complete list of initiating services for flow C876 contains only worker876. Registry history confirms worker884 was an alias of worker876 at 09:12.",
+    "verdict": "n",
+    "gate": "Link the search for other initiating services to the same both endpoints and the communication instance. Require full coverage for exclusion.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q208-unknown-Q255",
+    "record": "At 09:37 UTC, the service call on flow C282 linked edge282 to hub282. The initiator was worker282. The initial report suggested a scheduled run. The process lacks its launch context.",
+    "follow": "The register of initiating services for flow C282 names worker282. A second entry at 09:37 lost its identifier, leaving a possible duplicate.",
+    "verdict": "u",
+    "gate": "Link the search for other initiating services to the same both endpoints and the communication instance. Require full coverage for exclusion.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q208-yes-Q255",
+    "record": "The service call on flow C499 linked edge499 to hub499 at 09:13. The initiator was worker499. An early note proposed a scheduled run. The initiating process maps to a timer invocation.",
+    "follow": "A list of initiating services shows worker507 alongside worker499 at 09:13 under flow C499. The merged index lacks site codes, and two sites reuse both endpoint names and independently number flows.",
+    "verdict": "-",
+    "gate": "Link the search for other initiating services to the same both endpoints and the communication instance. Require full coverage for exclusion.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q209-no-Q256",
+    "record": "At 09:39, tenant T716 recorded worker start operation O716 on resource R716. The preliminary explanation was a recycled worker. A fresh worker started with a new parent.",
+    "follow": "The proposed limit of R716 during 09:39–09:42 matches the complete tenant audit for T716 operation O716. All other entries concern different events.",
+    "verdict": "y",
+    "gate": "Bind the proposed subjects and interval to the same tenant, operation and resource independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q209-unknown-Q256",
+    "record": "At 09:21 UTC, tenant T933 recorded worker start operation O933 on resource R933. The initial report suggested a recycled worker. The worker history lacks instance identifiers.",
+    "follow": "The timeline ends at 09:28 for T933 operation O933 (R933). Yet the complete tenant audit records another matching resource entry at 09:31 for this same event.",
+    "verdict": "n",
+    "gate": "Bind the proposed subjects and interval to the same tenant, operation and resource independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q209-yes-Q256",
+    "record": "At 09:38 UTC, tenant T339 recorded worker start operation O339 on resource R339. The initial report suggested a recycled worker. The same worker resumed its previous process.",
+    "follow": "A provisional interval of 09:38–09:43 covers T339 operation O339 (R339). The journal resumes after a five-minute gap spanning the proposed end.",
+    "verdict": "u",
+    "gate": "Bind the proposed subjects and interval to the same tenant, operation and resource independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q210-no-Q299",
+    "record": "Mailbox B556 received message M556 with an attachment delivery record at 09:19. An early note proposed a revised attachment. The digest equals the archived original.",
+    "follow": "At 09:19, a journal entry pairs B556 with message M556. The index merges sources where two mail domains share that mailbox alias and assign local message numbers.",
+    "verdict": "-",
+    "gate": "Bind the proposed subjects and interval to the same message, mailbox and delivery instance independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q210-unknown-Q299",
+    "record": "At 09:20, mailbox B773 received message M773 with an attachment delivery record. The preliminary explanation was a revised attachment. The archived attachment digest is missing.",
+    "follow": "The proposed limit of B773 during 09:20–09:23 matches the complete delivery journal for message M773. All other entries concern different events.",
+    "verdict": "y",
+    "gate": "Bind the proposed subjects and interval to the same message, mailbox and delivery instance independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q210-yes-Q299",
+    "record": "At 09:22, mailbox B179 received message M179 with an attachment delivery record. The preliminary explanation was a revised attachment. The digest differs from the archived original.",
+    "follow": "The timeline ends at 09:27 for message M179 (B179). Yet the complete delivery journal records another matching mailbox entry at 09:30 for this same event.",
+    "verdict": "n",
+    "gate": "Bind the proposed subjects and interval to the same message, mailbox and delivery instance independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q211-no-Q279",
+    "record": "At 09:16 UTC, App396 logged a settings save under request R396. The initial report suggested a permissions change. Only the display name changed.",
+    "follow": "The application summary lists request R396 with App396 for 09:16–09:22. Its export omits the namespace, and two deployments share the application alias and independently number requests.",
+    "verdict": "-",
+    "gate": "Bind the proposed subjects and interval to the same application instance and request independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q211-unknown-Q279",
+    "record": "App613 logged a settings save under request R613 at 09:25. An early note proposed a permissions change. The previous grants were not recorded.",
+    "follow": "Independent records link request R613 exclusively to App613 within 09:25–09:28. Across the full hour, the complete request trace excludes App621.",
+    "verdict": "y",
+    "gate": "Bind the proposed subjects and interval to the same application instance and request independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q211-yes-Q279",
+    "record": "At 09:21, App830 logged a settings save under request R830. The preliminary explanation was a permissions change. The before and after grants differ.",
+    "follow": "The summary limits request R830 to App830 during 09:21–09:26, but the complete request trace also places it on App838 at 09:26.",
+    "verdict": "n",
+    "gate": "Bind the proposed subjects and interval to the same application instance and request independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q212-no-Q245",
+    "record": "At 09:19, the system S236 journal lists file F236 during a file arrival event. The preliminary explanation was a network transfer. A local export created the file directly.",
+    "follow": "The summary limits file F236 to S236 during 09:19–09:23. The first matching entry survives, but the journal stops before the proposed cutoff.",
+    "verdict": "u",
+    "gate": "Bind the proposed subjects and interval to the same system, volume and file identity independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q212-unknown-Q245",
+    "record": "At 09:28 UTC, the system S453 journal lists file F453 during a file arrival event. The initial report suggested a network transfer. The creation journal lacks its source.",
+    "follow": "The system summary lists file F453 with S453 for 09:28–09:33. Its export omits the namespace, and two cloned systems share the volume label and local file numbering.",
+    "verdict": "-",
+    "gate": "Bind the proposed subjects and interval to the same system, volume and file identity independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q212-yes-Q245",
+    "record": "The system S670 journal lists file F670 during a file arrival event at 09:32. An early note proposed a network transfer. An inbound transfer receipt names this file.",
+    "follow": "Independent records link file F670 exclusively to S670 within 09:32–09:37. Across the full hour, complete volume histories excludes S678.",
+    "verdict": "y",
+    "gate": "Bind the proposed subjects and interval to the same system, volume and file identity independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q213-no-Q253",
+    "record": "At 09:30, the directory logged an API call event for principal U887 under reference A887. The preliminary explanation was a duplicate invocation. The complete ledger contains just one invocation.",
+    "follow": "The timeline ends at 09:33 for API call A887 (U887). Yet the complete identity ledger records another matching principal entry at 09:36 for this same event.",
+    "verdict": "n",
+    "gate": "Bind the proposed subjects and interval to the same directory, principal and account action independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q213-unknown-Q253",
+    "record": "At 09:39, the directory logged an API call event for principal U293 under reference A293. The preliminary explanation was a duplicate invocation. The second receipt lacks a transaction key.",
+    "follow": "A provisional interval of 09:39–09:44 covers API call A293 (U293). The journal resumes after a five-minute gap spanning the proposed end.",
+    "verdict": "u",
+    "gate": "Bind the proposed subjects and interval to the same directory, principal and account action independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q213-yes-Q253",
+    "record": "At 09:20 UTC, the directory logged an API call event for principal U510 under reference A510. The initial report suggested a duplicate invocation. Two distinct completions share one transaction key.",
+    "follow": "The principal summary lists API call A510 with U510 for 09:20–09:24. Its export omits the namespace, and two directories use that account label and issue audit references independently.",
+    "verdict": "-",
+    "gate": "Bind the proposed subjects and interval to the same directory, principal and account action independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q215-no-Q262",
+    "record": "The document sync on flow C727 linked edge727 to hub727 at 09:35. An early note proposed a coauthored revision. The complete revision history names only one author.",
+    "follow": "The register of sync clients for flow C727 names edge727 and edge735. Separate receipts at 09:35 establish both as distinct participants.",
+    "verdict": "y",
+    "gate": "Link the search for other sync clients to the same both endpoints and the communication instance. Require full coverage for exclusion.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q215-unknown-Q262",
+    "record": "At 09:31, the document sync on flow C944 linked edge944 to hub944. The preliminary explanation was a coauthored revision. The revision lacks its author list.",
+    "follow": "The complete list of sync clients for flow C944 contains only edge944. Registry history confirms edge952 was an alias of edge944 at 09:31.",
+    "verdict": "n",
+    "gate": "Link the search for other sync clients to the same both endpoints and the communication instance. Require full coverage for exclusion.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q215-yes-Q262",
+    "record": "At 09:34, the document sync on flow C350 linked edge350 to hub350. The preliminary explanation was a coauthored revision. Two distinct authors signed the revision.",
+    "follow": "The register of sync clients for flow C350 names edge350. A second entry at 09:34 lost its identifier, leaving a possible duplicate.",
+    "verdict": "u",
+    "gate": "Link the search for other sync clients to the same both endpoints and the communication instance. Require full coverage for exclusion.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q217-no-Q299",
+    "record": "At 09:24 UTC, mailbox B567 received message M567 with a message submission record. The initial report suggested a child mailer. The desktop client submitted directly.",
+    "follow": "For message M567, the complete delivery journal confirms only B567 during 09:24–09:30. The adjacent entry for B575 belongs to a separate event.",
+    "verdict": "y",
+    "gate": "Bind the proposed subjects and interval to the same message, mailbox and delivery instance independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q217-unknown-Q299",
+    "record": "Mailbox B784 received message M784 with a message submission record at 09:39. An early note proposed a child mailer. The submitter lacks parent information.",
+    "follow": "The timeline ends at 09:43 for message M784 (B784). Yet the complete delivery journal records another matching mailbox entry at 09:46 for this same event.",
+    "verdict": "n",
+    "gate": "Bind the proposed subjects and interval to the same message, mailbox and delivery instance independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q217-yes-Q299",
+    "record": "Mailbox B190 received message M190 with a message submission record at 09:33. An early note proposed a child mailer. The submitting process descends from the batch agent.",
+    "follow": "The summary limits message M190 to B190 during 09:33–09:38. The first matching entry survives, but the journal stops before the proposed cutoff.",
+    "verdict": "u",
+    "gate": "Bind the proposed subjects and interval to the same message, mailbox and delivery instance independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q227-no-Q304",
+    "record": "At 09:28, the directory logged a login event for principal U407 under reference A407. The preliminary explanation was a federated login. Only the local provider handled authentication.",
+    "follow": "For login A407 at 09:28, broker407 requested the login decision from directory407. Paired request and response traces verify that broker407 consumed its reply.",
+    "verdict": "y",
+    "gate": "Require an event-linked pair of candidate endpoints for the login decision before testing direction or reliance.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q227-unknown-Q304",
+    "record": "At 09:25 UTC, the directory logged a login event for principal U624 under reference A624. The initial report suggested a federated login. The issuer field is missing.",
+    "follow": "The proposed reliance of broker624 on directory624 conflicts with complete traces for login A624. At 09:25, directory624 fetched the login decision from broker624 instead.",
+    "verdict": "n",
+    "gate": "Require an event-linked pair of candidate endpoints for the login decision before testing direction or reliance.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q227-yes-Q304",
+    "record": "The directory logged a login event for principal U841 under reference A841 at 09:41. An early note proposed a federated login. The issuer confirms federation.",
+    "follow": "Both broker841 and directory841 recorded the same login decision transaction for login A841 at 09:41. Neither record retained which endpoint requested the result.",
+    "verdict": "u",
+    "gate": "Require an event-linked pair of candidate endpoints for the login decision before testing direction or reliance.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q228-no-Q305",
+    "record": "Host H247 recorded a table read event for process P247 at 09:39. An early note proposed a full scan. Only one indexed page was read.",
+    "follow": "At 09:39, reader247 and cache247 exchanged a table result under the same local reference as H247 process P247. Separate clusters allocate these references independently.",
+    "verdict": "-",
+    "gate": "Require an event-linked pair of candidate endpoints for the table result before testing direction or reliance.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q228-unknown-Q305",
+    "record": "At 09:12, host H464 recorded a table read event for process P464. The preliminary explanation was a full scan. Page totals were not retained.",
+    "follow": "For H464 process P464 at 09:12, reader464 requested the table result from cache464. Paired request and response traces verify that reader464 consumed its reply.",
+    "verdict": "y",
+    "gate": "Require an event-linked pair of candidate endpoints for the table result before testing direction or reliance.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q228-yes-Q305",
+    "record": "At 09:36 UTC, host H681 recorded a table read event for process P681. The initial report suggested a full scan. All 300 pages were read.",
+    "follow": "The proposed reliance of reader681 on cache681 conflicts with complete traces for H681 process P681. At 09:36, cache681 fetched the table result from reader681 instead.",
+    "verdict": "n",
+    "gate": "Require an event-linked pair of candidate endpoints for the table result before testing direction or reliance.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q231-no-Q288",
+    "record": "The directory logged a sign-in event for principal U898 under reference A898 at 09:11. An early note proposed a child process. The recorded caller was the original service process.",
+    "follow": "The complete list of calling accounts for sign-in A898 contains only U898. Registry history confirms U906 was an alias of U898 at 09:11.",
+    "verdict": "n",
+    "gate": "Link the search for other calling accounts to the same directory, principal and account action. Require full coverage for exclusion.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q231-unknown-Q288",
+    "record": "The directory logged a sign-in event for principal U304 under reference A304 at 09:25. An early note proposed a child process. The caller lacks its parent identifier.",
+    "follow": "The register of calling accounts for sign-in A304 names U304. A second entry at 09:25 lost its identifier, leaving a possible duplicate.",
+    "verdict": "u",
+    "gate": "Link the search for other calling accounts to the same directory, principal and account action. Require full coverage for exclusion.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q231-yes-Q288",
+    "record": "At 09:14, the directory logged a sign-in event for principal U521 under reference A521. The preliminary explanation was a child process. The recorded caller descends from the batch agent.",
+    "follow": "A list of calling accounts shows U529 alongside U521 at 09:14 under sign-in A521. The merged index lacks site codes, and two directories use that account label and issue audit references independently.",
+    "verdict": "-",
+    "gate": "Link the search for other calling accounts to the same directory, principal and account action. Require full coverage for exclusion.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q232-no-Q289",
+    "record": "At 09:21 UTC, host H738 recorded a document edit event for process P738. The initial report suggested a changed version. The saved digest matches the original.",
+    "follow": "The complete list of document writers for H738 process P738 contains only P738. Registry history confirms P746 was an alias of P738 at 09:21.",
+    "verdict": "n",
+    "gate": "Link the search for other document writers to the same host, boot and process lifetime. Require full coverage for exclusion.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q232-unknown-Q289",
+    "record": "At 09:30 UTC, host H144 recorded a document edit event for process P144. The initial report suggested a changed version. The original digest is unavailable.",
+    "follow": "The register of document writers for H144 process P144 names P144. A second entry at 09:30 lost its identifier, leaving a possible duplicate.",
+    "verdict": "u",
+    "gate": "Link the search for other document writers to the same host, boot and process lifetime. Require full coverage for exclusion.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q232-yes-Q289",
+    "record": "Host H361 recorded a document edit event for process P361 at 09:19. An early note proposed a changed version. The saved digest differs from the original.",
+    "follow": "A list of document writers shows P369 alongside P361 at 09:19 under H361 process P361. The merged index lacks site codes, and the host label covers two virtual machines with independent process numbering.",
+    "verdict": "-",
+    "gate": "Link the search for other document writers to the same host, boot and process lifetime. Require full coverage for exclusion.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q234-no-Q268",
+    "record": "At 09:17, host H578 recorded a socket opening event for process P578. The preliminary explanation was an outbound connection. The process accepted an inbound connection.",
+    "follow": "The proposed limit of boot B578 during 09:17–09:21 matches the full process lifetime journal for H578 process P578. All other entries concern different events.",
+    "verdict": "y",
+    "gate": "Bind the proposed subjects and interval to the same host, boot and process lifetime independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q234-unknown-Q268",
+    "record": "At 09:27 UTC, host H795 recorded a socket opening event for process P795. The initial report suggested an outbound connection. The opening direction was not captured.",
+    "follow": "The timeline ends at 09:31 for H795 process P795 (boot B795). Yet the full process lifetime journal records another matching boot entry at 09:34 for this same event.",
+    "verdict": "n",
+    "gate": "Bind the proposed subjects and interval to the same host, boot and process lifetime independently of the explanation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q234-yes-Q268",
+    "record": "At 09:23 UTC, host H201 recorded a socket opening event for process P201. The initial report suggested an outbound connection. The process initiated the connection.",
+    "follow": "A provisional interval of 09:23–09:27 covers H201 process P201 (boot B201). The journal resumes after a five-minute gap spanning the proposed end.",
+    "verdict": "u",
+    "gate": "Bind the proposed subjects and interval to the same host, boot and process lifetime independently of the explanation.",
+    "judgment": "keep"
+  }
+]

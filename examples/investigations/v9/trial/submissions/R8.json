@@ -1,0 +1,109 @@
+{
+  "id": "T4",
+  "steps": [
+    {
+      "q": "order",
+      "a": "unknown",
+      "from": 0,
+      "deps": [],
+      "claim": "P9 completed before T9 started on 3 November.",
+      "refs": [
+        "E1",
+        "E2"
+      ],
+      "why": "The corrected UTC intervals 10:02:01–05 and 10:02:04–07 overlap at 10:02:04–05.",
+      "gap": "Both sequences and simultaneity remain possible.",
+      "reopen": "Tighter clock bounds or a common ordering token establishing relative order."
+    },
+    {
+      "q": "order",
+      "a": "yes",
+      "from": 0,
+      "deps": [],
+      "claim": "P9 completed before T9 reached its acceptance gate on 3 November.",
+      "refs": [
+        "E1",
+        "E3"
+      ],
+      "why": "The latest P9 completion at 10:02:05 UTC precedes the earliest gate event at 10:02:10 UTC."
+    },
+    {
+      "q": "relation",
+      "a": "unknown",
+      "from": 1,
+      "deps": [],
+      "claim": "P9 on Cedar initiated transfer T9.",
+      "refs": [
+        "E1",
+        "E2"
+      ],
+      "why": "The journal identifies P9. The gateway records T9 but serves six devices and identifies no originating process.",
+      "gap": "No process-to-transfer identifier distinguishes P9 from other origins.",
+      "reopen": "An independent record tying T9 to the initiating process instance or excluding P9."
+    },
+    {
+      "q": "service-effect",
+      "a": "yes",
+      "from": 0,
+      "deps": [],
+      "claim": "The service's failed delivery count increased in the matched five-minute window.",
+      "refs": [
+        "E4"
+      ],
+      "why": "Validated counts rose from zero to six in the same bounded population with equal observation windows."
+    }
+  ],
+  "answers": [
+    {
+      "a": "unknown",
+      "via": [
+        1
+      ],
+      "refs": [
+        "E1",
+        "E2"
+      ],
+      "gap": "Overlapping bounds and no independent ordering token."
+    },
+    {
+      "a": "yes",
+      "via": [
+        2
+      ],
+      "refs": [
+        "E1",
+        "E3"
+      ],
+      "gap": ""
+    },
+    {
+      "a": "unknown",
+      "via": [
+        3
+      ],
+      "refs": [
+        "E1",
+        "E2"
+      ],
+      "gap": "A shared gateway and timing cannot identify T9's initiating process."
+    },
+    {
+      "a": "no",
+      "via": [],
+      "refs": [
+        "E3"
+      ],
+      "gap": "The complete destination ledger records final rejection and zero payload bytes for T9. No direct transfer byte test is available. Delivery and receipt require identified content, and the stage route requires a transaction revision absent here."
+    },
+    {
+      "a": "yes",
+      "via": [
+        4
+      ],
+      "refs": [
+        "E4"
+      ],
+      "gap": ""
+    }
+  ]
+}

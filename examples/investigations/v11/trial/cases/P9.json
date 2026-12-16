@@ -1,0 +1,134 @@
+{
+  "id": "P9",
+  "title": "Packing floor print release",
+  "alert": "A supervisor reported loose transfer register pages at the packing floor printer after a release from the shared Dahlia kiosk at 11:24 UTC on 4 November. The shift lead disputes running the batch, and staff are reconciling the output through 11:30 UTC.",
+  "sources": {
+    "B": {
+      "label": "Spool tickets",
+      "text": "Ticket M48 requested two copies of a six-page transfer register. Ticket M49 requested two copies of a two-page route map. Both tickets specify single-sided printing, one page per sheet."
+    },
+    "C": {
+      "label": "Kiosk journal",
+      "text": "Dahlia recorded pass 735 for the 11:24 UTC release. Its complete batch consisted of tickets M48 and M49."
+    },
+    "D": {
+      "label": "Printer accounting",
+      "text": "By 11:30 UTC the printer had delivered all requested copies of tickets M48 and M49. Neither ticket produced partial copies or extra sheets."
+    },
+    "E": {
+      "label": "Shift pass ledger",
+      "text": "For the entire 4 November shift, pass 735 was assigned to the shift lead. Pass 753 was assigned to the loading clerk."
+    },
+    "F": {
+      "label": "Floor supervisor interview",
+      "text": "Staff routinely passed their assigned cards to colleagues at Dahlia. No one saw who ran the 11:24 release, and the kiosk recorded only a pass number for operator identification."
+    }
+  },
+  "corrections": [
+    {
+      "id": "U",
+      "withdraws": [
+        "D"
+      ],
+      "text": "The printer technician replaced the queue acceptance report with the output tray log. By 11:30 UTC M48 had delivered one complete copy and its second copy had been cancelled before printing. M49 had delivered both complete copies. Neither ticket produced partial copies or extra sheets."
+    },
+    {
+      "id": "V",
+      "withdraws": [
+        "E"
+      ],
+      "text": "The shift office found two transposed entries in its typed ledger. The signed checkout sheet assigns pass 735 to the loading clerk and pass 753 to the shift lead for the entire 4 November shift."
+    }
+  ],
+  "claims": [
+    "The pass recorded for the 11:24 release was assigned to the shift lead.",
+    "The 11:24 batch included a route map.",
+    "The 11:24 batch delivered exactly 16 printed sheets by 11:30 UTC.",
+    "The transfer register ticket produced two complete copies by 11:30 UTC.",
+    "The shift lead personally ran the 11:24 release."
+  ],
+  "key": [
+    [
+      [
+        "y",
+        "C",
+        "E"
+      ],
+      [
+        "y",
+        "B",
+        "C"
+      ],
+      [
+        "y",
+        "B",
+        "C",
+        "D"
+      ],
+      [
+        "y",
+        "B",
+        "D"
+      ],
+      [
+        "u",
+        "F"
+      ]
+    ],
+    [
+      [
+        "y",
+        "C",
+        "E"
+      ],
+      [
+        "y",
+        "B",
+        "C"
+      ],
+      [
+        "n",
+        "B",
+        "C",
+        "U"
+      ],
+      [
+        "n",
+        "B",
+        "U"
+      ],
+      [
+        "u",
+        "F"
+      ]
+    ],
+    [
+      [
+        "n",
+        "C",
+        "V"
+      ],
+      [
+        "y",
+        "B",
+        "C"
+      ],
+      [
+        "n",
+        "B",
+        "C",
+        "U"
+      ],
+      [
+        "n",
+        "B",
+        "U"
+      ],
+      [
+        "u",
+        "F"
+      ]
+    ]
+  ],
+  "notes": "The tray delivered six register sheets plus four map sheets instead of twelve plus four. The pass assignment changes independently. A shared card cannot establish who ran the release."
+}

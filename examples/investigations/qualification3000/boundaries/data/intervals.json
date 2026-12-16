@@ -1,0 +1,145 @@
+{
+  "digest": "88274fdfb435a62cbb81db7efc8d7e597b52d10f09082f36ff4bdf15d5d46060",
+  "questions": 532,
+  "noBinding": 0,
+  "oneBinding": 0,
+  "win": {
+    "start": "2024-02-29T23:45:00Z",
+    "end": "2024-03-01T00:15:00Z",
+    "status": "bounded"
+  },
+  "zones": {
+    "zero": {
+      "start": "2024-02-29T23:45:00+00:00",
+      "end": "2024-03-01T00:15:00+00:00",
+      "status": "bounded"
+    },
+    "previous": {
+      "start": "2024-02-29T17:45:00-06:00",
+      "end": "2024-02-29T18:15:00-06:00",
+      "status": "bounded"
+    },
+    "half": {
+      "start": "2024-03-01T05:15:00+05:30",
+      "end": "2024-03-01T05:45:00+05:30",
+      "status": "bounded"
+    },
+    "start": {
+      "start": "2024-02-29T17:45:01-06:00",
+      "end": "2024-02-29T18:15:00-06:00",
+      "status": "bounded"
+    },
+    "finish": {
+      "start": "2024-02-29T17:45:00-06:00",
+      "end": "2024-02-29T18:14:59-06:00",
+      "status": "bounded"
+    },
+    "precision": {
+      "start": "2024-02-29T23:45:00Z",
+      "end": "2024-03-01T00:15:00Z",
+      "status": "bounded",
+      "precision": "minute"
+    },
+    "digits": {
+      "start": "2024-02-29T23:45:00.000Z",
+      "end": "2024-03-01T00:15:00.000Z",
+      "status": "bounded"
+    },
+    "uncertain": {
+      "start": "2024-02-29T23:45:00-00:00",
+      "end": "2024-03-01T00:15:00-00:00",
+      "status": "bounded"
+    }
+  },
+  "group": {
+    "repeat": {
+      "examples": 532,
+      "two": 0,
+      "hinted": 0
+    },
+    "shuffle": {
+      "examples": 532,
+      "two": 0,
+      "hinted": 0
+    },
+    "event": {
+      "examples": 532,
+      "two": 532,
+      "hinted": 0
+    },
+    "subject": {
+      "examples": 532,
+      "two": 532,
+      "hinted": 0
+    },
+    "zero": {
+      "examples": 532,
+      "two": 532,
+      "hinted": 532
+    },
+    "previous": {
+      "examples": 532,
+      "two": 532,
+      "hinted": 532
+    },
+    "half": {
+      "examples": 532,
+      "two": 532,
+      "hinted": 532
+    },
+    "start": {
+      "examples": 532,
+      "two": 532,
+      "hinted": 0
+    },
+    "finish": {
+      "examples": 532,
+      "two": 532,
+      "hinted": 0
+    },
+    "precision": {
+      "examples": 532,
+      "two": 532,
+      "hinted": 0
+    },
+    "digits": {
+      "examples": 532,
+      "two": 532,
+      "hinted": 0
+    },
+    "uncertain": {
+      "examples": 532,
+      "two": 532,
+      "hinted": 0
+    }
+  },
+  "counts": {
+    "source history immutable": {
+      "tested": 6384,
+      "passed": 6384
+    },
+    "two origins preserved": {
+      "tested": 6384,
+      "passed": 6384
+    },
+    "order invariant identity": {
+      "tested": 6384,
+      "passed": 6384
+    },
+    "order invariant suggestions": {
+      "tested": 6384,
+      "passed": 6384
+    },
+    "no withdrawn suggestions": {
+      "tested": 6384,
+      "passed": 6384
+    },
+    "two keys on hint": {
+      "tested": 6384,
+      "passed": 6384
+    }
+  },
+  "misses": [],
+  "checks": 6384,
+  "trace": "9a94fded214a52676ca5f6a5cc1e3e5ff18ce06b5db76f075dc764966a7b0a8d"
+}

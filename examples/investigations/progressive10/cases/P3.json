@@ -1,0 +1,145 @@
+{
+  "id": "P3",
+  "alert": "At 2026-11-18T09:18:00Z a destination check flagged production dispatch DG-574 of the temporary lodging report. The sender displayed Quay Lodging and the receipt displayed Quay Stores. The delivery counter showed 15 rows.",
+  "claims": [
+    "The inbox that accepted DG-574 was its assigned destination at the time of acceptance.",
+    "The delivered rows of DG-574 represented exactly 12 distinct households.",
+    "Every household on roster RH-17 had at least one row delivered to an unassigned inbox in DG-574.",
+    "A person viewed the contents of DG-574 in the receiving inbox by 2026-11-18T09:30:00Z.",
+    "The production file for DG-574 contained at least one household's full street address."
+  ],
+  "sources": [
+    {
+      "id": "B",
+      "label": "Distribution orders",
+      "needs": [],
+      "text": "The signed order for DG-574 names IB-044 as the sole assigned inbox from 2026-11-18T09:00:00Z through 2026-11-18T10:00:00Z. Its frozen lodging roster RH-17 contains exactly 12 households."
+    },
+    {
+      "id": "C",
+      "label": "Delivery journal",
+      "needs": [],
+      "text": "DG-574 closed with one delivery. At 2026-11-18T09:16:22Z inbox IB-048 accepted the sole production file unchanged under receipt RC-771. All 15 rows concern members of RH-17. The receipt links row index RI-83 and inbox activity extract AE-230."
+    },
+    {
+      "id": "D",
+      "label": "Report generation log",
+      "needs": [],
+      "text": "The final production file for DG-574 was rendered using field layout FL-62 revision 4. All required fields passed the populated-value check on every row. The renderer omitted optional columns."
+    },
+    {
+      "id": "F",
+      "label": "Preview history",
+      "needs": [],
+      "text": "At 2026-11-18T09:21:08Z a reviewer opened a 15-row Quay Lodging preview addressed to IB-044. The preview belonged to rehearsal run TR-574 in the training directory and contained only fictitious households."
+    },
+    {
+      "id": "G",
+      "label": "Row index RI-83",
+      "needs": [
+        "C"
+      ],
+      "text": "The certified index RI-83 gives the permanent household keys for rows 1 through 15 in order. Each household has one unique key. The entries are H28, H51, H19, H28, H62, H07, H44, H51, H30, H86, H75, H19, H13, H62, H94."
+    },
+    {
+      "id": "H",
+      "label": "Inbox activity AE-230",
+      "needs": [
+        "C"
+      ],
+      "text": "AE-230 covers receipt acceptance through 2026-11-18T09:30:00Z. The sole event labeled Open at 2026-11-18T09:19:03Z was an automated thumbnail render. The inbox records server processing only. Human viewing occurs in a local reader with no viewing telemetry."
+    },
+    {
+      "id": "J",
+      "label": "Field layout FL-62",
+      "needs": [
+        "D"
+      ],
+      "text": "In FL-62 revision 4 the required fields are household key, lodging zone and nights covered. The only field carrying a full street address is optional. Lodging zones are two-digit district codes."
+    },
+    {
+      "id": "K",
+      "label": "Registrar sheet RS-916",
+      "needs": [
+        "U"
+      ],
+      "text": "RS-916 lists the verified permanent household keys for rows 1 through 15 in order, one unique key per household. The entries are H28, H51, H19, H28, H62, H07, H44, H51, H30, H86, H75, H19, H13, H38, H94."
+    }
+  ],
+  "update": "At 2026-11-18T10:07:00Z the lodging registrar withdrew the household assignments in RI-83 after finding a transcription error. Signed reconciliation sheet RS-916 supersedes those assignments for receipt RC-771. The delivered file and row order are unchanged.",
+  "key": {
+    "before": [
+      [
+        "no",
+        "B",
+        "C"
+      ],
+      [
+        "no",
+        "C",
+        "G"
+      ],
+      [
+        "no",
+        "B",
+        "C",
+        "G"
+      ],
+      [
+        "unknown",
+        "C",
+        "H"
+      ],
+      [
+        "no",
+        "D",
+        "J"
+      ]
+    ],
+    "after": [
+      [
+        "no",
+        "B",
+        "C"
+      ],
+      [
+        "yes",
+        "C",
+        "U",
+        "K"
+      ],
+      [
+        "yes",
+        "B",
+        "C",
+        "U",
+        "K"
+      ],
+      [
+        "unknown",
+        "C",
+        "H"
+      ],
+      [
+        "no",
+        "D",
+        "J"
+      ]
+    ],
+    "changes": [
+      2,
+      3
+    ],
+    "reuse": [
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "trap": "The 15 accepted rows include repeats, and the reviewer opened a rehearsal preview while the production inbox recorded an automated render."
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "counts": {
+    "all": {
+      "cases": 100,
+      "opening": 862,
+      "emerging": 100,
+      "has_emerging": 100,
+      "both_perfect": 100,
+      "perfect_lists": 200,
+      "aa": 1724,
+      "ee": 200,
+      "vote_new": 200,
+      "both_new": 100,
+      "agreed_trigger": 100,
+      "trigger_consensus": 100,
+      "all_signaled": 100
+    },
+    "held": {
+      "cases": 63,
+      "opening": 549,
+      "emerging": 63,
+      "has_emerging": 63,
+      "both_perfect": 63,
+      "perfect_lists": 126,
+      "aa": 1098,
+      "ee": 126,
+      "vote_new": 126,
+      "both_new": 63,
+      "agreed_trigger": 63,
+      "trigger_consensus": 63,
+      "all_signaled": 63
+    },
+    "retained": {
+      "cases": 37,
+      "opening": 313,
+      "emerging": 37,
+      "has_emerging": 37,
+      "both_perfect": 37,
+      "perfect_lists": 74,
+      "aa": 626,
+      "ee": 74,
+      "vote_new": 74,
+      "both_new": 37,
+      "agreed_trigger": 37,
+      "trigger_consensus": 37,
+      "all_signaled": 37
+    }
+  },
+  "rates": {
+    "all": {
+      "recall": 1.0,
+      "premature": 0.0,
+      "balanced": 1.0,
+      "accuracy": 1.0,
+      "complete": 1.0,
+      "new_agreed": 1.0
+    },
+    "held": {
+      "recall": 1.0,
+      "premature": 0.0,
+      "balanced": 1.0,
+      "accuracy": 1.0,
+      "complete": 1.0,
+      "new_agreed": 1.0
+    },
+    "retained": {
+      "recall": 1.0,
+      "premature": 0.0,
+      "balanced": 1.0,
+      "accuracy": 1.0,
+      "complete": 1.0,
+      "new_agreed": 1.0
+    }
+  }
+}

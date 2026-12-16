@@ -1,0 +1,86 @@
+[
+  {
+    "token": "65e55c773d",
+    "answers": [
+      {
+        "a": "yes",
+        "loc": [
+          "F9",
+          "F11",
+          "S8"
+        ]
+      },
+      {
+        "a": "no",
+        "loc": [
+          "F5",
+          "S3"
+        ]
+      },
+      {
+        "a": "unstated",
+        "loc": []
+      }
+    ],
+    "open": [
+      13
+    ],
+    "note": "F16 and F17 address overall reading by 10:00. F13 identifies Venn only for the first four rows."
+  },
+  {
+    "token": "868acf2f89",
+    "answers": [
+      {
+        "a": "yes",
+        "loc": [
+          "F4",
+          "F6",
+          "S4"
+        ]
+      },
+      {
+        "a": "no",
+        "loc": [
+          "F2",
+          "S2"
+        ]
+      },
+      {
+        "a": "unstated",
+        "loc": []
+      }
+    ],
+    "open": [
+      10
+    ],
+    "note": "F11 leaves further viewing unresolved for all readers. F10 identifies Venn only for the first four rows."
+  },
+  {
+    "token": "b9c9c75a9f",
+    "answers": [
+      {
+        "a": "yes",
+        "loc": [
+          "F6",
+          "F8",
+          "S9"
+        ]
+      },
+      {
+        "a": "no",
+        "loc": [
+          "F3",
+          "S4"
+        ]
+      },
+      {
+        "a": "unstated",
+        "loc": []
+      }
+    ],
+    "open": [
+      14
+    ],
+    "note": "F11 and F12 concern additional viewing and reading by any person. Neither addresses further reading by Venn specifically."
+  }
+]

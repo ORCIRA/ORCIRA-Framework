@@ -1,0 +1,72 @@
+[
+  {
+    "participant": "B",
+    "id": "K02",
+    "step": 8,
+    "reason": "E1 fixes TM-7 at 13:00. The cited read and directory omit the board team at 13:08. E2 supplies the missing revision-74 link.",
+    "severity": "review"
+  },
+  {
+    "participant": "B",
+    "id": "K03",
+    "step": 6,
+    "reason": "SC-18 rendered MSG-903 part 2 before delivery. Its log lacks a version or digest linking that input to the exact delivered bytes tested by use.",
+    "severity": "review"
+  },
+  {
+    "participant": "B",
+    "id": "K03",
+    "step": 7,
+    "reason": "A provider inspection run on a worker does not establish that SC-18 was unattended. A negative operator answer requires positive evidence of unattended operation.",
+    "severity": "clear"
+  },
+  {
+    "participant": "B",
+    "id": "K07",
+    "step": 12,
+    "reason": "The lead and validation concern the 10:02:22 refresh. E3 supports the 10:02:23 request separately, but this visit changes the event being reconciled.",
+    "severity": "review"
+  },
+  {
+    "participant": "B",
+    "id": "K08",
+    "step": 8,
+    "reason": "Both the snapshot cutoff and transfer time appear in E4. Their order excludes inclusion, but E3 supplies no independent cutoff for the two-origin relation test.",
+    "severity": "review"
+  },
+  {
+    "participant": "D",
+    "id": "K03",
+    "step": 2,
+    "reason": "The trace names part 2 and sync retrieved it. Neither establishes the authenticated delivered copy or complete revision inventory required for a positive part answer.",
+    "severity": "clear"
+  },
+  {
+    "participant": "D",
+    "id": "K03",
+    "step": 7,
+    "reason": "SC-18 rendered MSG-903 part 2 before delivery. Its log lacks a version or digest linking that input to the exact delivered bytes tested by use.",
+    "severity": "review"
+  },
+  {
+    "participant": "D",
+    "id": "K05",
+    "step": 8,
+    "reason": "R-833 records storage at 16:06:17. It links Q-94 to QU-82, but widening to a minute conflates storage with the 16:06:10 queue response.",
+    "severity": "review"
+  },
+  {
+    "participant": "D",
+    "id": "K08",
+    "step": 5,
+    "reason": "The visit repeats CX86 transfer completion without specifying a state transition. CX85 cancellation and CX86 receipt describe different tasks.",
+    "severity": "review"
+  },
+  {
+    "participant": "D",
+    "id": "K10",
+    "step": 3,
+    "reason": "E2 links R779 to O34 and Y7 at the later commit. It supports processing during the minute but does not independently time the 13:05:11 handling event.",
+    "severity": "review"
+  }
+]

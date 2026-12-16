@@ -1,0 +1,406 @@
+[
+  {
+    "id": "P01",
+    "facts": [
+      {
+        "claim": "The 17 May 08:00 UTC check established a current banner setting for every Pier Line feed.",
+        "outcome": "no",
+        "exhibits": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5"
+        ],
+        "rationale": "Only three of five feeds returned live values. P11 was on, P12 and P13 were off, P14 timed out and P15 supplied an expired sample."
+      },
+      {
+        "claim": "P12 had the high-tide banner enabled at 08:00:03 UTC on 17 May.",
+        "outcome": "no",
+        "exhibits": [
+          "E2"
+        ],
+        "rationale": "The live P12 reading was false."
+      },
+      {
+        "claim": "P15 had the high-tide banner enabled at 08:00:05 UTC on 17 May.",
+        "outcome": "unknown",
+        "exhibits": [
+          "E5"
+        ],
+        "rationale": "The true value came from 14 May, well beyond the five-minute validity period."
+      }
+    ]
+  },
+  {
+    "id": "P02",
+    "facts": [
+      {
+        "claim": "The Vale Playhouse courier took custody of SM-4186 at 14:10 UTC on 9 June.",
+        "outcome": "yes",
+        "exhibits": [
+          "E1",
+          "E2"
+        ],
+        "rationale": "The courier checked the engraving inside Q7 and signed the transfer with the dock clerk."
+      },
+      {
+        "claim": "SM-4186 reached the Vale Playhouse rehearsal room by 14:54 UTC on 9 June.",
+        "outcome": "yes",
+        "exhibits": [
+          "E3"
+        ],
+        "rationale": "The room dock read the serial two minutes after check-in."
+      },
+      {
+        "claim": "A person manually started the 15:00 UTC self-test of SM-4186 on 9 June.",
+        "outcome": "no",
+        "exhibits": [
+          "E4"
+        ],
+        "rationale": "The onboard timer initiated the unattended test and the manual control counter stayed at 31."
+      }
+    ]
+  },
+  {
+    "id": "P03",
+    "facts": [
+      {
+        "claim": "Atlas Desk published West Weir revision 8 on 21 June.",
+        "outcome": "yes",
+        "exhibits": [
+          "E2"
+        ],
+        "rationale": "The catalogue logged publication under that account at 13:26:14 UTC."
+      },
+      {
+        "claim": "West Weir revision 8 was publicly available by 13:26:19 UTC on 21 June.",
+        "outcome": "yes",
+        "exhibits": [
+          "E3"
+        ],
+        "rationale": "The public mirror recorded availability and a digest matching the archived revision."
+      },
+      {
+        "claim": "Mira Pell personally published West Weir revision 8 on 21 June.",
+        "outcome": "unknown",
+        "exhibits": [
+          "E1",
+          "E2",
+          "E4"
+        ],
+        "rationale": "Mira and Orin shared Atlas Desk and were both on duty. Neither the console log nor the joint shift entry identifies the individual publisher."
+      }
+    ]
+  },
+  {
+    "id": "P04",
+    "facts": [
+      {
+        "claim": "The 6 July departure inventory records prism status for every Ridge crew member exactly once.",
+        "outcome": "yes",
+        "exhibits": [
+          "E1",
+          "E2",
+          "E3",
+          "E4"
+        ],
+        "rationale": "The four named rows match the four-person roster. Ena and Dot carried prisms, while Kai and Teo left without one."
+      },
+      {
+        "claim": "Ena Moss carried prism RP-22 when leaving the store on 6 July.",
+        "outcome": "yes",
+        "exhibits": [
+          "E2",
+          "E3"
+        ],
+        "rationale": "The departure sheet assigns RP-22 to Ena."
+      },
+      {
+        "claim": "Kai Bell carried a prism when leaving the store on 6 July.",
+        "outcome": "no",
+        "exhibits": [
+          "E2",
+          "E3"
+        ],
+        "rationale": "The signed departure row explicitly records no prism for Kai."
+      }
+    ]
+  },
+  {
+    "id": "P05",
+    "facts": [
+      {
+        "claim": "The dispatch worker finished writing J-602 to the outgoing connection on 12 August.",
+        "outcome": "yes",
+        "exhibits": [
+          "E1",
+          "E2"
+        ],
+        "rationale": "The worker recorded completion of the write at 06:12:03 UTC before the connection closed."
+      },
+      {
+        "claim": "The print shop accepted the original FC-81 job J-602 on the morning of 12 August.",
+        "outcome": "unknown",
+        "exhibits": [
+          "E1",
+          "E2",
+          "E3",
+          "E4"
+        ],
+        "rationale": "No response reached the worker. The sole receipt names the retry, and the intake journal is unavailable. Acceptance of the original remains unresolved."
+      },
+      {
+        "claim": "The print shop accepted FC-81 retry J-619 at 06:13:04 UTC on 12 August.",
+        "outcome": "yes",
+        "exhibits": [
+          "E3",
+          "E4"
+        ],
+        "rationale": "The receipt names the distinct retry ID J-619, which carried the same file digest as J-602."
+      }
+    ]
+  },
+  {
+    "id": "P06",
+    "facts": [
+      {
+        "claim": "Exactly two East Bluff map exports completed from 09:00 through 09:59 UTC on 3 September.",
+        "outcome": "yes",
+        "exhibits": [
+          "E1",
+          "E2",
+          "E3"
+        ],
+        "rationale": "The exhaustive ledger contains two distinct operations for this map, X-704 and X-719."
+      },
+      {
+        "claim": "X-719 exported the East Bluff map to the exhibit archive.",
+        "outcome": "yes",
+        "exhibits": [
+          "E3"
+        ],
+        "rationale": "The second ledger row gives the exhibit archive as the destination at 09:37:41 UTC."
+      },
+      {
+        "claim": "The three logged copies of R-31 represent three distinct completed exports.",
+        "outcome": "no",
+        "exhibits": [
+          "E1",
+          "E2",
+          "E4"
+        ],
+        "rationale": "Each copy retains the source operation number and time. All three trace to field export X-704."
+      }
+    ]
+  },
+  {
+    "id": "P07",
+    "facts": [
+      {
+        "claim": "The tool desk released BD-381 to B-14 at 08:42 CDT on 8 April.",
+        "outcome": "yes",
+        "exhibits": [
+          "E1",
+          "E2"
+        ],
+        "rationale": "The clerk verified the permanent engraving BD-381. The printed name Heron had already moved to BD-402."
+      },
+      {
+        "claim": "B-26 received BD-381 from B-14 at 08:55 CDT on 8 April.",
+        "outcome": "unknown",
+        "exhibits": [
+          "E1",
+          "E3"
+        ],
+        "rationale": "Reed denoted BD-381. B-14 reported the handoff, B-26 denied taking the die and the receipt box is blank."
+      },
+      {
+        "claim": "BD-381 made an impression on a cover at Press 3 during the 09:05 to 09:06 CDT inspection on 8 April.",
+        "outcome": "yes",
+        "exhibits": [
+          "E4",
+          "E5"
+        ],
+        "rationale": "Continuous footage shows the engraving and fresh impression during a completed stroke. Gloved hands and the shared shift code leave the operator unidentified."
+      }
+    ]
+  },
+  {
+    "id": "P08",
+    "facts": [
+      {
+        "claim": "Every valve on the House 4 noon roster had a qualifying test result on 18 May.",
+        "outcome": "no",
+        "exhibits": [
+          "E1",
+          "E2",
+          "E3"
+        ],
+        "rationale": "Three of four qualified. V-21 and V-23 were ready, V-22 failed and V-24 had only a 09:47 result, before the window."
+      },
+      {
+        "claim": "V-23 was ready at noon EDT on 19 May under IR-6.",
+        "outcome": "no",
+        "exhibits": [
+          "E1",
+          "E4",
+          "E5"
+        ],
+        "rationale": "The last qualifying completion was BLOCKED at 11:57, superseding FLOW at 10:11."
+      },
+      {
+        "claim": "V-21 was ready at noon EDT on 19 May under IR-6.",
+        "outcome": "unknown",
+        "exhibits": [
+          "E1",
+          "E4",
+          "E5"
+        ],
+        "rationale": "V-21 was on the replacement roster but had no qualifying completion. V-22 was off the roster, leaving three of four covered, with V-24 and V-25 ready and V-23 failed."
+      }
+    ]
+  },
+  {
+    "id": "P09",
+    "facts": [
+      {
+        "claim": "The viewer displayed D-610 revision 7 for account A-52 at 13:26 BST on 12 June.",
+        "outcome": "yes",
+        "exhibits": [
+          "E1",
+          "E2",
+          "E4"
+        ],
+        "rationale": "Sequence 482 records READ_OK for the pinned revision 7 even though revision 8 was current."
+      },
+      {
+        "claim": "Sequence 483 recorded a successful display of the D-610 document body.",
+        "outcome": "no",
+        "exhibits": [
+          "E2",
+          "E4"
+        ],
+        "rationale": "The event was SELECT, a title click before revision resolution. READ_OK is the successful display event."
+      },
+      {
+        "claim": "The viewer displayed D-610 revision 8 for account A-52 at least once from 13:00 to 14:00 BST on 12 June.",
+        "outcome": "unknown",
+        "exhibits": [
+          "E1",
+          "E2",
+          "E3",
+          "E4"
+        ],
+        "rationale": "The delivered events show only a revision 7 display and an unresolved title click for this document. Sequences 484 and 485 are missing."
+      }
+    ]
+  },
+  {
+    "id": "P10",
+    "facts": [
+      {
+        "claim": "Ivo Pell was the recorded borrower of FR-68 during take TK-309 on 17 March.",
+        "outcome": "yes",
+        "exhibits": [
+          "E1",
+          "E3"
+        ],
+        "rationale": "The take falls within the signed loan to N-17. The recorder copied that borrower ID from the receipt."
+      },
+      {
+        "claim": "Mira Fen operated FR-68 for take TK-309 on 17 March.",
+        "outcome": "yes",
+        "exhibits": [
+          "E2",
+          "E3",
+          "E4",
+          "E5"
+        ],
+        "rationale": "Attendance identifies N-38 as Mira. The tutor and continuous recording place her at both controls for the logged take."
+      },
+      {
+        "claim": "Ivo Pell pressed the record key to start TK-309 on 17 March.",
+        "outcome": "no",
+        "exhibits": [
+          "E2",
+          "E3",
+          "E4",
+          "E5"
+        ],
+        "rationale": "The tutor identified Mira as the person who started the take while Ivo read the script. Video shows N-38 pressing the key."
+      }
+    ]
+  },
+  {
+    "id": "P11",
+    "facts": [
+      {
+        "claim": "Manifest M-57 contained exactly one row for each tag in lot L-57 at 11:30 CEST on 2 July.",
+        "outcome": "no",
+        "exhibits": [
+          "E1",
+          "E2",
+          "E3"
+        ],
+        "rationale": "Five rows cover only four distinct roster tags. R-102 appears twice and R-104 is missing."
+      },
+      {
+        "claim": "R-104 met the QC-9 width threshold in the 2 July assessment as of 11:30 CEST.",
+        "outcome": "unknown",
+        "exhibits": [
+          "E1",
+          "E2",
+          "E4",
+          "E5"
+        ],
+        "rationale": "Neither signed journal received by the cutoff contains a scanned width for R-104."
+      },
+      {
+        "claim": "Lot L-57 met the QC-9 lot pass requirement at 11:30 CEST on 2 July.",
+        "outcome": "no",
+        "exhibits": [
+          "E1",
+          "E2",
+          "E4",
+          "E5"
+        ],
+        "rationale": "All five must pass. R-103 measured 139.4 cm, below 140.0 cm. That failure is decisive even with three passes and R-104 unresolved."
+      }
+    ]
+  },
+  {
+    "id": "P12",
+    "facts": [
+      {
+        "claim": "The 06:15 PDT external check on 21 August met the TT-6 availability requirement.",
+        "outcome": "no",
+        "exhibits": [
+          "E1",
+          "E2"
+        ],
+        "rationale": "The check timed out without returning the required current list."
+      },
+      {
+        "claim": "TT-6 was externally available at 06:26:04 PDT on 21 August.",
+        "outcome": "unknown",
+        "exhibits": [
+          "E1",
+          "E2",
+          "E3",
+          "E4"
+        ],
+        "rationale": "The monitor had a gap, the process check measured internal state and the kiosk refreshed from a local copy without contacting TT-6."
+      },
+      {
+        "claim": "The 06:35 PDT external check on 21 August met the TT-6 availability requirement.",
+        "outcome": "yes",
+        "exhibits": [
+          "E1",
+          "E5"
+        ],
+        "rationale": "The first post-restart check returned all 24 sailings of S-318 in 1.8 seconds, within the three-second limit."
+      }
+    ]
+  }
+]

@@ -1,0 +1,211 @@
+{
+  "blocks": [
+    {
+      "n": 10,
+      "retained": 1,
+      "later": 4,
+      "later_kept": 0,
+      "unknown": 3,
+      "unknown_kept": 0,
+      "flip": 10,
+      "flip_kept": 1,
+      "twice": 0,
+      "twice_kept": 0,
+      "lower": 0,
+      "lower_kept": 0
+    },
+    {
+      "n": 10,
+      "retained": 1,
+      "later": 7,
+      "later_kept": 0,
+      "unknown": 7,
+      "unknown_kept": 0,
+      "flip": 9,
+      "flip_kept": 1,
+      "twice": 1,
+      "twice_kept": 0,
+      "lower": 0,
+      "lower_kept": 0
+    },
+    {
+      "n": 10,
+      "retained": 1,
+      "later": 4,
+      "later_kept": 0,
+      "unknown": 8,
+      "unknown_kept": 1,
+      "flip": 9,
+      "flip_kept": 1,
+      "twice": 1,
+      "twice_kept": 0,
+      "lower": 3,
+      "lower_kept": 0
+    },
+    {
+      "n": 10,
+      "retained": 1,
+      "later": 8,
+      "later_kept": 1,
+      "unknown": 5,
+      "unknown_kept": 1,
+      "flip": 9,
+      "flip_kept": 1,
+      "twice": 0,
+      "twice_kept": 0,
+      "lower": 0,
+      "lower_kept": 0
+    },
+    {
+      "n": 10,
+      "retained": 1,
+      "later": 5,
+      "later_kept": 0,
+      "unknown": 8,
+      "unknown_kept": 0,
+      "flip": 8,
+      "flip_kept": 1,
+      "twice": 0,
+      "twice_kept": 0,
+      "lower": 0,
+      "lower_kept": 0
+    },
+    {
+      "n": 10,
+      "retained": 0,
+      "later": 3,
+      "later_kept": 0,
+      "unknown": 4,
+      "unknown_kept": 0,
+      "flip": 10,
+      "flip_kept": 0,
+      "twice": 0,
+      "twice_kept": 0,
+      "lower": 1,
+      "lower_kept": 0
+    },
+    {
+      "n": 10,
+      "retained": 0,
+      "later": 3,
+      "later_kept": 0,
+      "unknown": 5,
+      "unknown_kept": 0,
+      "flip": 9,
+      "flip_kept": 0,
+      "twice": 0,
+      "twice_kept": 0,
+      "lower": 1,
+      "lower_kept": 0
+    },
+    {
+      "n": 10,
+      "retained": 0,
+      "later": 5,
+      "later_kept": 0,
+      "unknown": 6,
+      "unknown_kept": 0,
+      "flip": 9,
+      "flip_kept": 0,
+      "twice": 0,
+      "twice_kept": 0,
+      "lower": 0,
+      "lower_kept": 0
+    },
+    {
+      "n": 10,
+      "retained": 1,
+      "later": 1,
+      "later_kept": 0,
+      "unknown": 3,
+      "unknown_kept": 0,
+      "flip": 8,
+      "flip_kept": 1,
+      "twice": 0,
+      "twice_kept": 0,
+      "lower": 1,
+      "lower_kept": 0
+    },
+    {
+      "n": 10,
+      "retained": 2,
+      "later": 4,
+      "later_kept": 1,
+      "unknown": 4,
+      "unknown_kept": 2,
+      "flip": 10,
+      "flip_kept": 2,
+      "twice": 0,
+      "twice_kept": 0,
+      "lower": 3,
+      "lower_kept": 0
+    }
+  ],
+  "features": {
+    "later": {
+      "present": 44,
+      "present_kept": 2,
+      "absent": 56,
+      "absent_kept": 6,
+      "share_kept": 0.25,
+      "difference_pp": -6.1688311688311686,
+      "undefined": 0,
+      "range_pp": [
+        -13.645458183273309,
+        1.2121212121212124
+      ]
+    },
+    "unknown": {
+      "present": 53,
+      "present_kept": 4,
+      "absent": 47,
+      "absent_kept": 4,
+      "share_kept": 0.5,
+      "difference_pp": -0.9634684865515858,
+      "undefined": 0,
+      "range_pp": [
+        -13.333333333333334,
+        12.484993997599041
+      ]
+    },
+    "flip": {
+      "present": 91,
+      "present_kept": 8,
+      "absent": 9,
+      "absent_kept": 0,
+      "share_kept": 1.0,
+      "difference_pp": 8.791208791208792,
+      "undefined": 0,
+      "range_pp": [
+        4.444444444444445,
+        12.903225806451612
+      ]
+    },
+    "twice": {
+      "present": 2,
+      "present_kept": 0,
+      "absent": 98,
+      "absent_kept": 8,
+      "share_kept": 0.0,
+      "difference_pp": -8.16326530612245,
+      "undefined": 1039,
+      "range_pp": [
+        -12.244897959183673,
+        -5.05050505050505
+      ]
+    },
+    "lower": {
+      "present": 9,
+      "present_kept": 0,
+      "absent": 91,
+      "absent_kept": 8,
+      "share_kept": 0.0,
+      "difference_pp": -8.791208791208792,
+      "undefined": 7,
+      "range_pp": [
+        -13.750000000000002,
+        -4.395604395604396
+      ]
+    }
+  }
+}

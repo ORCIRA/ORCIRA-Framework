@@ -1,0 +1,135 @@
+{
+  "id": "P6",
+  "title": "Alder archive handoff",
+  "alert": "At 18:40 UTC the records desk paused handoff of the Alder archive restored to vault L-2. A mismatch between statement PDFs and metadata files put the size of the usable set in doubt. The desk is considering a partial handoff of that snapshot.",
+  "sources": {
+    "B": {
+      "label": "Catalog and completeness threshold",
+      "text": "Alder lists 96 distinct statement IDs, each with at most one matching JSON sidecar in L-2. An ID qualifies if and only if it has a restored PDF and a matching JSON sidecar containing a nonempty reportingPeriod field. The completeness threshold for the snapshot is at least 95 qualifying IDs."
+    },
+    "C": {
+      "label": "PDF inventory",
+      "text": "In the 18:40 UTC snapshot, L-2 held a PDF for every catalog ID except AL-14. The inventory lists AL-14 as the sole missing PDF."
+    },
+    "D": {
+      "label": "Metadata directory",
+      "text": "At 18:40 UTC, L-2 held one matching JSON sidecar for every catalog ID. This directory lists file names only."
+    },
+    "E": {
+      "label": "Field validation",
+      "text": "The validator checked every catalog sidecar present in L-2 at 18:40 UTC. Exactly one catalog ID with a sidecar, AL-27, had no nonempty reportingPeriod value in its metadata."
+    },
+    "F": {
+      "label": "Viewing test",
+      "text": "A sample of 20 PDFs from the 18:40 UTC restore opened and rendered successfully. The remaining PDFs were untested, with no other readability results available."
+    }
+  },
+  "corrections": [
+    {
+      "id": "U",
+      "withdraws": [
+        "C"
+      ],
+      "text": "The inventory omitted a file with an uppercase extension. A fresh listing of the 18:40 UTC snapshot shows that L-2 held a PDF for every catalog ID, including AL-14."
+    },
+    {
+      "id": "V",
+      "withdraws": [
+        "E"
+      ],
+      "text": "The validator had treated a default value as if it were stored in the file. A fresh check of every catalog sidecar present in L-2 at 18:40 UTC found exactly two IDs with sidecars but no nonempty reportingPeriod value, AL-27 and AL-50."
+    }
+  ],
+  "claims": [
+    "Exactly 95 catalog IDs had both a PDF and a JSON sidecar in the 18:40 UTC snapshot.",
+    "AL-14 had both a PDF and a matching JSON sidecar with a nonempty reportingPeriod field in that snapshot.",
+    "At least two restored catalog sidecars lacked a nonempty reportingPeriod field.",
+    "The 18:40 UTC restore met the catalog completeness threshold.",
+    "Every restored PDF in the 18:40 UTC snapshot was readable."
+  ],
+  "key": [
+    [
+      [
+        "y",
+        "B",
+        "C",
+        "D"
+      ],
+      [
+        "n",
+        "C"
+      ],
+      [
+        "n",
+        "E"
+      ],
+      [
+        "n",
+        "B",
+        "C",
+        "E"
+      ],
+      [
+        "u",
+        "F"
+      ]
+    ],
+    [
+      [
+        "n",
+        "B",
+        "D",
+        "U"
+      ],
+      [
+        "y",
+        "D",
+        "E",
+        "U"
+      ],
+      [
+        "n",
+        "E"
+      ],
+      [
+        "y",
+        "B",
+        "D",
+        "E",
+        "U"
+      ],
+      [
+        "u",
+        "F"
+      ]
+    ],
+    [
+      [
+        "n",
+        "B",
+        "D",
+        "U"
+      ],
+      [
+        "y",
+        "D",
+        "U",
+        "V"
+      ],
+      [
+        "y",
+        "V"
+      ],
+      [
+        "n",
+        "B",
+        "V"
+      ],
+      [
+        "u",
+        "F"
+      ]
+    ]
+  ],
+  "notes": "The file pair counts are 95, 96 and 96. The initial PDF and metadata defects affect different IDs, so the qualifying counts are 94, 95 and 94. Two defective sidecars alone rule out handoff. The viewing test covers only a sample."
+}

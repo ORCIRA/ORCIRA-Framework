@@ -1,0 +1,61 @@
+{
+  "complete": {
+    "verdict": 19,
+    "backed": 12,
+    "readers_backed": 16,
+    "opening": 6,
+    "readers_opening": 15,
+    "no_flags": 20
+  },
+  "phrases": {
+    "cued": 2925,
+    "plain": 36,
+    "only_numbers": 79,
+    "all_shared_grams_contain_numbers": 2889,
+    "multiple_plain": 3
+  },
+  "opening_commitment": "530109bcb6d920e2fc1e0e43c715586b37c52914dcfd425db9d2f3e86d496922",
+  "curator_order": [
+    "pass",
+    "hold",
+    "reject"
+  ],
+  "curator_table": [
+    [
+      21,
+      3,
+      1
+    ],
+    [
+      2,
+      35,
+      4
+    ],
+    [
+      3,
+      9,
+      41
+    ]
+  ],
+  "curator_kappa": 0.7137546468401487,
+  "leave_one_author_out": {
+    "opening": {
+      "low": 0.7741935483870968,
+      "high": 0.8166666666666667
+    },
+    "backed": {
+      "low": 0.8888888888888888,
+      "high": 0.9408602150537635
+    },
+    "verdict": {
+      "low": 0.978494623655914,
+      "high": 0.989247311827957
+    },
+    "accepted": {
+      "low": 0.07142857142857142,
+      "high": 0.14285714285714285
+    }
+  },
+  "ordering_repaired": true,
+  "verified_citation_paths": 119
+}

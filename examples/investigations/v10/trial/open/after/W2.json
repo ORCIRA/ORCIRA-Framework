@@ -1,0 +1,172 @@
+{
+  "id": "W2",
+  "steps": [
+    {
+      "q": "overlap",
+      "a": "unknown",
+      "from": 0,
+      "deps": [],
+      "claim": "D2 and D3, the two deliveries assigned to L at R8 close, shared at least one record.",
+      "refs": [
+        "E1",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7"
+      ],
+      "why": "C5 moved D2 to L. C6 changed only D3’s destination. Their receipt counts of 12 and 7 cannot establish whether any record was delivered twice.",
+      "gap": "R8 lacks record identifiers comparable across D2 and D3.",
+      "reopen": "One verified record key in both deliveries would establish overlap. Complete lists under the same key rule could establish disjointness."
+    },
+    {
+      "q": "quantity",
+      "a": "yes",
+      "from": 0,
+      "deps": [],
+      "claim": "R8 attributed 32 delivered records to K at East at 10:09 UTC.",
+      "refs": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7"
+      ],
+      "why": "D1 and D2 contributed 20 + 12 = 32. D3 belonged to L. C5 and C6 were posted later."
+    },
+    {
+      "q": "quantity",
+      "a": "no",
+      "from": 0,
+      "deps": [],
+      "claim": "R8 attributed exactly 12 delivered records to L at East at 10:13 UTC.",
+      "refs": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7"
+      ],
+      "why": "C5 moved D2 to L at 10:11. D3 remained at East until 10:15. Together they contributed 12 + 7 = 19."
+    },
+    {
+      "q": "quantity",
+      "a": "no",
+      "from": 0,
+      "deps": [],
+      "claim": "R8 attributed 39 delivered records to East across both batches at 10:18 UTC close.",
+      "refs": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7"
+      ],
+      "why": "C5 kept D2 at East. C6 moved D3 to West. East included D1 and D2 for 20 + 12 = 32."
+    },
+    {
+      "q": "quantity",
+      "a": "yes",
+      "from": 0,
+      "deps": [],
+      "claim": "R8 attributed 19 delivered records to L across both destinations at 10:18 UTC close.",
+      "refs": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7"
+      ],
+      "why": "D1 remained in K. After C5 and C6, L included D2 at East and D3 at West for 12 + 7 = 19 delivered records."
+    }
+  ],
+  "answers": [
+    {
+      "a": "unknown",
+      "via": [
+        1
+      ],
+      "refs": [
+        "E1",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7"
+      ],
+      "gap": "R8 lacks record identifiers comparable across D2 and D3."
+    },
+    {
+      "a": "yes",
+      "via": [
+        2
+      ],
+      "refs": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7"
+      ],
+      "gap": ""
+    },
+    {
+      "a": "no",
+      "via": [
+        3
+      ],
+      "refs": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7"
+      ],
+      "gap": ""
+    },
+    {
+      "a": "no",
+      "via": [
+        4
+      ],
+      "refs": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7"
+      ],
+      "gap": ""
+    },
+    {
+      "a": "yes",
+      "via": [
+        5
+      ],
+      "refs": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6",
+        "E7"
+      ],
+      "gap": ""
+    }
+  ]
+}

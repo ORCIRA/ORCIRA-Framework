@@ -1,0 +1,18 @@
+{
+  "opening": [-2, -1, 3, 4, 0],
+  "reports": [
+    ["y3", "y4", "y10", "n13", "U7"],
+    ["y3", "y4", "n26", "y24", "U7"],
+    ["y3", "n30", "n26", "y24", "U7"]
+  ],
+  "flags": [
+    {"visit": 22, "why": "The stated key is work order, but the negative answer counts separate revision rows. The basis itself gives three work orders. Visit 26 counts the searchable entries using the appropriate revision key."}
+  ],
+  "extra": [
+    "Did every approved order have exactly one searchable entry?",
+    "Was the Oak 1 note present in the transmitted row, and did the signed terms cover that field?",
+    "Was the note visible in the records office review view?",
+    "How many searchable entries belonged to excluded orders?"
+  ],
+  "note": "Opening question 2 asks about writes without specifying distinct order identities. Question 1 seeks the approved roster without comparing it to actual exports. Question 3 seeks the searchable entry set. No opener asks who started R27. In all phases visit 7 addresses operator identification generally. Its basis explicitly leaves manual clerk initiation and scheduled execution unresolved."
+}

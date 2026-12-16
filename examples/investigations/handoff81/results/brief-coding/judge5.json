@@ -1,0 +1,29 @@
+[
+  {
+    "token": "0df2b78c50",
+    "answers": [
+      "yes",
+      "unknown",
+      "no"
+    ],
+    "note": "The manager’s 08:35 recovery is explicitly unverified. Confirmed North Quay customer bookings came later."
+  },
+  {
+    "token": "5750c407fd",
+    "answers": [
+      "yes",
+      "unstated",
+      "no"
+    ],
+    "note": "The summary identifies 08:35 as a missing test time but never identifies the duty manager’s recorded restoration time or addresses customer booking at that point."
+  },
+  {
+    "token": "818e943e96",
+    "answers": [
+      "yes",
+      "unknown",
+      "no"
+    ],
+    "note": "Only a restart supported the manager’s 08:35 restoration claim. Checks then are unresolved and the first documented North Quay online success came at 08:47."
+  }
+]

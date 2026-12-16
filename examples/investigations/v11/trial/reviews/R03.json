@@ -1,0 +1,30 @@
+{
+  "A": {
+    "opening": [-1, 4, -4, -3, 4],
+    "reports": [
+      ["n12", "Y11", "Y11", "N4", "u3"],
+      ["n12", "N19", "N19", "N16", "u3"],
+      ["n12", "Y32", "N28", "Y23", "u3"]
+    ],
+    "flags": [],
+    "extra": [
+      "Did both downloads use the link named in the forward?",
+      "Did Lumen pin the download revision or follow the latest publication?",
+      "Did the mill authorize this contractor access?",
+      "Were workbook cells or hourly rates visible in a contractor-side view?",
+      "How many populated rate rows were delivered, counting each download separately?"
+    ],
+    "note": "Opening question 1 asks which link was sent, leaving attachments open. Question 4 seeks each downloader and revision but omits the rate-free count. Questions 3 and 4 ask for the two timelines separately. The bases at 11, 19 and 32 give revision pairs 24/24, 24/25 and 25/25. Visit 32 tests shared rate rows. Subtracting the rate-bearing downloads at 11, 19 and 28 from the two completions gives 2, 1 and 0 rate-free downloads. Comparing the completion times in 6 with publication in 4 and 23 puts only the second download after 10:30 and both after 10:08. Visit 16 also places the first before publication in the middle report."
+  },
+  "B": {
+    "opening": [1, 2, 3, 4, 5],
+    "reports": [
+      ["n1", "y6", "y7", "n10", "u11"],
+      ["n1", "n16", "n17", "n10", "u11"],
+      ["n1", "y25", "n26", "y20", "u11"]
+    ],
+    "flags": [],
+    "extra": [],
+    "note": "Questions 2 and 5 seek the revision and operator for each session, covering both comparisons. All three reports address every objective directly. The shared account leaves human identity unresolved."
+  }
+}

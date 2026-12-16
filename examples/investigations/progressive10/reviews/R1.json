@@ -1,0 +1,21 @@
+{
+  "before": [
+    {"a":"y","via":[2,3],"grade":"direct","note":"V-27 credited 300 F23 finals in the 04:16 minute to W9, which contained only WR-18 additions."},
+    {"a":"n","via":[2,3,4],"grade":"direct","note":"Removing W9's 300 from 1,400 single-credit finals left 1,100 outside WR-18, 80 fewer than the 1,180 arrivals."},
+    {"a":"n","via":[5],"grade":"direct","note":"F23 timer TM-9 read 72, 77 and 65 seconds at 04:21 through 04:23, each above 60."},
+    {"a":"y","via":[6],"grade":"direct","note":"D identifies F23's first successful J-94 write completion at 04:15:19 UTC, 41 seconds before the cutoff."},
+    {"a":"u","via":[7],"grade":"direct","note":"PS-128 bounds slot wait at 11 to 19 of 30 seconds. No slot timestamps resolve whether it exceeded 15 seconds."}
+  ],
+  "after": [
+    {"a":"n","via":[10],"grade":"direct","note":"All WR-18 additions worked exclusively in W9. U withdrew V-27 and assigned every W9 completion to F24."},
+    {"a":"y","via":[9,10,11],"grade":"direct","note":"All 1,260 reconciled F23 finals were outside WR-18, exceeding the unchanged intake of 1,180 by 80."},
+    {"a":"n","via":[5],"grade":"direct","note":"The independent TM-9 readings at 04:21 through 04:23 still exceeded 60 seconds."},
+    {"a":"y","via":[6],"grade":"direct","note":"The receipt correction leaves D's first successful J-94 completion at 04:15:19 UTC unchanged."},
+    {"a":"u","via":[7],"grade":"direct","note":"The receipt correction adds no J-73 timing evidence. The 11 to 19 second wait range still straddles 15 seconds."}
+  ],
+  "invalidSteps": [
+    {"id":3,"why":"The overlap test requires a verified common worker key. W9 exclusivity and its positive receipt count prove participation, but W9 identifies a pool and no individual worker key was matched."},
+    {"id":10,"why":"The negative overlap criterion calls for complete comparable worker membership lists. Exclusive W9 allocation and the F24 correction establish exclusion by rule without those lists."}
+  ],
+  "issues": []
+}

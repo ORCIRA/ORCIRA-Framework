@@ -1,0 +1,31 @@
+{
+  "cases": 64,
+  "votes": 82,
+  "by_vote": {
+    "S": 16,
+    "P": 15,
+    "T": 12,
+    "C": 10,
+    "O": 7,
+    "E": 6,
+    "A": 11,
+    "I": 5
+  },
+  "agreement": {
+    "both": 34,
+    "same_question": 23,
+    "same_category_and_question": 22,
+    "no_flags": 16,
+    "one": 14
+  },
+  "common": {
+    "S": 6,
+    "I": 1,
+    "P": 4,
+    "A": 3,
+    "C": 2,
+    "E": 1,
+    "T": 3,
+    "O": 2
+  }
+}

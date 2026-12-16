@@ -1,0 +1,1797 @@
+[
+  {
+    "id": "K01",
+    "steps": [
+      {
+        "q": "Q5",
+        "a": "yes",
+        "from": 0,
+        "refs": [
+          "E2"
+        ],
+        "deps": [],
+        "claim": "Operations inbox records receipt of M-414 in the 08:14 minute on Oct 5.",
+        "why": "Original notifier message received at 08:14:26 UTC."
+      },
+      {
+        "q": "relation",
+        "a": "unknown",
+        "from": 1,
+        "refs": [
+          "E1",
+          "E2"
+        ],
+        "deps": [],
+        "claim": "M-414 identifies exactly J-7721 as the completed job.",
+        "why": "K17, L4, form, pages and minute align. No job number, time rounded, journal gap after :22."
+      },
+      {
+        "q": "relation",
+        "a": "yes",
+        "from": 1,
+        "refs": [
+          "E2",
+          "E3"
+        ],
+        "deps": [],
+        "claim": "SD-286 imported M-414.",
+        "why": "The connector independently logged the import with the exact inbox source ID at :42. Its job description is derivative."
+      },
+      {
+        "q": "relation",
+        "a": "unknown",
+        "from": 3,
+        "refs": [
+          "E2",
+          "E3",
+          "E4"
+        ],
+        "deps": [],
+        "claim": "F-91 comes specifically through SD-286.",
+        "why": "The display also accepts direct notifications and retains no source key or feed."
+      },
+      {
+        "q": "relation",
+        "a": "unknown",
+        "from": 2,
+        "refs": [
+          "E1",
+          "E5"
+        ],
+        "deps": [],
+        "claim": "The L4 counter increase independently identifies J-7721.",
+        "why": "Four additional impressions span all kiosks and local copies without job or file keys."
+      },
+      {
+        "q": "Q6",
+        "a": "yes",
+        "from": 0,
+        "refs": [
+          "E1"
+        ],
+        "deps": [],
+        "claim": "P3 logged handling J-7721 in the 08:14 minute.",
+        "why": "P3 marked the K17 two-page stock-count.pdf job completed on L4 at :21.487."
+      },
+      {
+        "q": "Q13",
+        "a": "unknown",
+        "from": 6,
+        "refs": [
+          "E2",
+          "E3",
+          "E4",
+          "E5"
+        ],
+        "deps": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "claim": "An independent record identifies P3 handling J-7721 that minute.",
+        "why": "No displayed secondary observation distinguishes this job. The ticket reuses the notice."
+      }
+    ],
+    "findings": [
+      {
+        "a": "yes",
+        "refs": [
+          "E1"
+        ],
+        "claim": "J-7721 completed on L4 at 08:14:21.487 UTC."
+      },
+      {
+        "a": "yes",
+        "refs": [
+          "E2",
+          "E3"
+        ],
+        "claim": "SD-286 was imported from M-414."
+      },
+      {
+        "a": "no",
+        "refs": [
+          "E2",
+          "E3"
+        ],
+        "claim": "SD-286 is an independent observation of a second print."
+      },
+      {
+        "a": "unknown",
+        "refs": [
+          "E1",
+          "E2"
+        ],
+        "claim": "M-414 describes J-7721 specifically."
+      },
+      {
+        "a": "unknown",
+        "refs": [
+          "E2",
+          "E3",
+          "E4"
+        ],
+        "claim": "F-91 derives from the ticket rather than a direct notification."
+      },
+      {
+        "a": "yes",
+        "refs": [
+          "E5"
+        ],
+        "claim": "L4 gained four impressions between 08:14 and 08:15."
+      },
+      {
+        "a": "unknown",
+        "refs": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5"
+        ],
+        "claim": "More than one K17 stock-count.pdf job completed on L4 in the minute."
+      }
+    ],
+    "stuck": [
+      {
+        "at": 4,
+        "wanted": "Count distinct completed jobs across all four observations.",
+        "why": "Pairwise links leave ambiguous duplicates. There is no distinct-event count after relation, and the journal misses part of the minute."
+      }
+    ]
+  },
+  {
+    "id": "K02",
+    "steps": [
+      {
+        "q": "Q4",
+        "a": "yes",
+        "from": 0,
+        "refs": [
+          "E2"
+        ],
+        "deps": [],
+        "claim": "T-15/B-82 journal records C-912 on Oct 6 between 13:00 and 13:20 UTC.",
+        "why": "U-208 committed revision 74 at 13:04:16."
+      },
+      {
+        "q": "Q4",
+        "a": "yes",
+        "from": 0,
+        "refs": [
+          "E2"
+        ],
+        "deps": [],
+        "claim": "T-15/B-82 journal records C-933 on Oct 6 from 13:00 to 13:20 UTC.",
+        "why": "U-310 committed revision 75 at 13:12:49."
+      },
+      {
+        "q": "Q6",
+        "a": "yes",
+        "from": 1,
+        "refs": [
+          "E3"
+        ],
+        "deps": [],
+        "claim": "Linden Boards handled R-600 within the revision 74 interval.",
+        "why": "ED-2 logged 200 and 18,420 bytes at 13:08:31 under revision 74."
+      },
+      {
+        "q": "commit",
+        "a": "yes",
+        "from": 3,
+        "refs": [
+          "E1",
+          "E2"
+        ],
+        "deps": [
+          1
+        ],
+        "claim": "C-912 committed workspace visibility on T-15/B-82 as revision 74.",
+        "why": "The provider journal identifies the final write corresponding to the policy revision used by R-600. The earlier export shows team."
+      },
+      {
+        "q": "history",
+        "a": "yes",
+        "from": 4,
+        "refs": [
+          "E1",
+          "E2",
+          "E5"
+        ],
+        "deps": [
+          2
+        ],
+        "claim": "B-82 visibility changed to workspace and back between 13:00 and 13:14.",
+        "why": "Ordered commits and bounding snapshots establish team to workspace to team with TM-7 retained."
+      },
+      {
+        "q": "effective",
+        "a": "yes",
+        "from": 0,
+        "refs": [
+          "E1",
+          "E2",
+          "E3",
+          "E4"
+        ],
+        "deps": [
+          3,
+          4
+        ],
+        "claim": "Workspace visibility applied to the B-82 cover for U-404 at 13:08:31.",
+        "why": "ED-2 names the policy revision actually used, 74. The journal resolves its visibility to workspace."
+      },
+      {
+        "q": "read",
+        "a": "yes",
+        "from": 6,
+        "refs": [
+          "E3",
+          "E4"
+        ],
+        "deps": [
+          3
+        ],
+        "claim": "U-404 read the B-82 cover thumbnail at 13:08:31.",
+        "why": "R-600 returned bytes on the catalogued thumbnail route. Directory history places U-404 in TM-4 only."
+      },
+      {
+        "q": "grant-used",
+        "a": "unknown",
+        "from": 3,
+        "refs": [
+          "E2",
+          "E3",
+          "E4"
+        ],
+        "deps": [
+          6
+        ],
+        "claim": "R-600 specifically relied on the workspace entitlement.",
+        "why": "Policy revision and seat eligibility lack a decision naming the decisive grant."
+      },
+      {
+        "q": "read",
+        "a": "unknown",
+        "from": 0,
+        "refs": [
+          "E3",
+          "E5"
+        ],
+        "deps": [],
+        "claim": "U-404 read full B-82 contents in T-15 between 13:00 and 13:20.",
+        "why": "R-600 only covers a thumbnail. ED-1 and ED-3 are missing."
+      }
+    ],
+    "findings": [
+      {
+        "a": "yes",
+        "refs": [
+          "E1",
+          "E2",
+          "E5"
+        ],
+        "claim": "Visibility was team at 13:00 and 13:14, with TM-7 retained."
+      },
+      {
+        "a": "yes",
+        "refs": [
+          "E2"
+        ],
+        "claim": "U-208 committed workspace visibility at 13:04:16 and U-310 restored team visibility at 13:12:49."
+      },
+      {
+        "a": "yes",
+        "refs": [
+          "E2",
+          "E3"
+        ],
+        "claim": "Revision 74 applied to the 13:08:31 cover request."
+      },
+      {
+        "a": "no",
+        "refs": [
+          "E4"
+        ],
+        "claim": "U-404 belonged to TM-7 at the time of R-600."
+      },
+      {
+        "a": "yes",
+        "refs": [
+          "E3",
+          "E4"
+        ],
+        "claim": "An active T-15 member outside TM-7 obtained the B-82 thumbnail."
+      },
+      {
+        "a": "unknown",
+        "refs": [
+          "E2",
+          "E3",
+          "E4"
+        ],
+        "claim": "Workspace membership was the specific grant used for R-600."
+      },
+      {
+        "a": "unknown",
+        "refs": [
+          "E3",
+          "E5"
+        ],
+        "claim": "U-404 retrieved the full board during the interval."
+      },
+      {
+        "a": "unknown",
+        "refs": [
+          "E3",
+          "E5"
+        ],
+        "claim": "Other users outside TM-7 read B-82 during the visibility change."
+      }
+    ],
+    "stuck": [
+      {
+        "at": 1,
+        "wanted": "Verify the commit directly from C-912 and compare visibility fields across revisions.",
+        "why": "Q4 does not lead to commit or difference. The related R-600 record permits a separate commit check."
+      },
+      {
+        "at": 9,
+        "wanted": "Assess coverage of the tenant read export.",
+        "why": "No read-to-coverage transition for the two omitted edges."
+      }
+    ]
+  },
+  {
+    "id": "K03",
+    "steps": [
+      {
+        "q": "Q5",
+        "a": "yes",
+        "from": 0,
+        "refs": [
+          "E1"
+        ],
+        "deps": [],
+        "claim": "Alder Mail recorded MSG-903 delivered to AM-9/MB-31 on Oct 7 between 09:20 and 09:26 UTC.",
+        "why": "Transport trace gives Inbox at 09:21:05."
+      },
+      {
+        "q": "part",
+        "a": "unknown",
+        "from": 1,
+        "refs": [
+          "E1"
+        ],
+        "deps": [],
+        "claim": "An authenticated delivered revision of MSG-903 in MB-31 includes part 2.",
+        "why": "The trace lists the PDF and digest. Authentication of the delivered copy or a complete revision inventory is unspecified."
+      },
+      {
+        "q": "Q7",
+        "a": "yes",
+        "from": 1,
+        "refs": [
+          "E3",
+          "E4"
+        ],
+        "deps": [],
+        "claim": "LT-51 records P-2 cache object A-76 between 09:22 and 09:26.",
+        "why": "Automatic sync wrote the object at 09:22:12. Local inventory measured it at 09:26."
+      },
+      {
+        "q": "bytes",
+        "a": "yes",
+        "from": 1,
+        "refs": [
+          "E1",
+          "E3",
+          "E4"
+        ],
+        "deps": [
+          3
+        ],
+        "claim": "LT-51/P-2/A-76 has the bytes recorded for MSG-903 part 2.",
+        "why": "Local hash and mail trace independently match on SHA-256 and 84,200 bytes. Sync ties both IDs."
+      },
+      {
+        "q": "Q2",
+        "a": "yes",
+        "from": 4,
+        "refs": [
+          "E5"
+        ],
+        "deps": [],
+        "claim": "LT-51 started PageView PID 4610 at 09:23:41.",
+        "why": "DesktopShell launched it in P-2."
+      },
+      {
+        "q": "use",
+        "a": "unknown",
+        "from": 4,
+        "refs": [
+          "E3",
+          "E4",
+          "E5"
+        ],
+        "deps": [
+          5
+        ],
+        "claim": "PID 4610 opened A-76 on LT-51 during 09:23–09:26.",
+        "why": "The launch lacks arguments, document ID and open telemetry. Prefetch establishes local presence only."
+      },
+      {
+        "q": "Q2",
+        "a": "yes",
+        "from": 3,
+        "refs": [
+          "E2"
+        ],
+        "deps": [
+          1
+        ],
+        "claim": "PREVIEW-6 ran PageView in SC-18 before mailbox delivery.",
+        "why": "Provider inspection rendered MSG-903 part 2 at 09:20:59."
+      }
+    ],
+    "findings": [
+      {
+        "a": "yes",
+        "refs": [
+          "E1"
+        ],
+        "claim": "Delivery trace identifies MSG-903 part 2 as October-room-map.pdf in MB-31."
+      },
+      {
+        "a": "yes",
+        "refs": [
+          "E1",
+          "E2"
+        ],
+        "claim": "Provider worker PREVIEW-6 rendered three pages before delivery and discarded its temporary copy."
+      },
+      {
+        "a": "yes",
+        "refs": [
+          "E3"
+        ],
+        "claim": "Automatic offline sync wrote part 2 into LT-51 profile P-2 as A-76."
+      },
+      {
+        "a": "yes",
+        "refs": [
+          "E1",
+          "E4"
+        ],
+        "claim": "A-76 matched the attachment size and full SHA-256."
+      },
+      {
+        "a": "yes",
+        "refs": [
+          "E5"
+        ],
+        "claim": "PageView launched on LT-51 under P-2."
+      },
+      {
+        "a": "unknown",
+        "refs": [
+          "E2",
+          "E3",
+          "E4",
+          "E5"
+        ],
+        "claim": "LT-51 PID 4610 opened the document."
+      },
+      {
+        "a": "unknown",
+        "refs": [
+          "E2",
+          "E3",
+          "E5"
+        ],
+        "claim": "A person opened or viewed the PDF on LT-51."
+      }
+    ],
+    "stuck": [
+      {
+        "at": 6,
+        "wanted": "Separate human use from a service preview and automatic cache fill.",
+        "why": "Unknown use has no operator or coverage follow-up. Interaction requires a message link."
+      }
+    ]
+  },
+  {
+    "id": "K04",
+    "steps": [
+      {
+        "q": "inventory",
+        "a": "unknown",
+        "from": 0,
+        "refs": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5"
+        ],
+        "deps": [],
+        "claim": "Every terminal on the signed G-44 roster has a known label-studio-lite installation result for INV-61 at 14:30–14:35 UTC Oct 8.",
+        "why": "AT-11 and AT-13 negative, AT-12 positive. AT-14 lacked an index and AT-15 did not reply. The older entry and regional query cannot replace them."
+      },
+      {
+        "q": "sufficiency",
+        "a": "no",
+        "from": 1,
+        "refs": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5"
+        ],
+        "deps": [],
+        "claim": "The supplied INV-61 evidence gives a current positive or negative package result for all five G-44 members.",
+        "why": "Two named required results lack support in this snapshot. Timed closure and AT-16 do not fill either gap."
+      }
+    ],
+    "findings": [
+      {
+        "a": "yes",
+        "refs": [
+          "E1"
+        ],
+        "claim": "G-44 contained exactly AT-11 through AT-15 for the hour."
+      },
+      {
+        "a": "yes",
+        "refs": [
+          "E1",
+          "E3"
+        ],
+        "claim": "AT-12 reported label-studio-lite 3.4 at 14:30:14."
+      },
+      {
+        "a": "no",
+        "refs": [
+          "E1",
+          "E3"
+        ],
+        "claim": "AT-11 had label-studio-lite at 14:30:10."
+      },
+      {
+        "a": "no",
+        "refs": [
+          "E1",
+          "E3"
+        ],
+        "claim": "AT-13 had label-studio-lite at 14:30:19."
+      },
+      {
+        "a": "unknown",
+        "refs": [
+          "E1",
+          "E4"
+        ],
+        "claim": "AT-14 had the package during INV-61. Its index was unavailable."
+      },
+      {
+        "a": "unknown",
+        "refs": [
+          "E1",
+          "E4"
+        ],
+        "claim": "AT-15 had the package during INV-61. Version 3.3 was last observed at 09:00."
+      },
+      {
+        "a": "no",
+        "refs": [
+          "E1",
+          "E5"
+        ],
+        "claim": "AT-16 was a G-44 member during INV-61."
+      },
+      {
+        "a": "no",
+        "refs": [
+          "E1",
+          "E2",
+          "E3",
+          "E4"
+        ],
+        "claim": "The completed batch produced known package results for all five terminals."
+      },
+      {
+        "a": "yes",
+        "refs": [
+          "E1",
+          "E3",
+          "E4"
+        ],
+        "claim": "Three of five members have determinate samples, bounding positives to one through three across member tests."
+      }
+    ],
+    "stuck": [
+      {
+        "at": 1,
+        "wanted": "Visit each terminal result separately and carry its observation time.",
+        "why": "Inventory allows a group answer and sufficiency only. Per-member dispositions and the count bounds are recorded separately."
+      }
+    ]
+  },
+  {
+    "id": "K05",
+    "steps": [
+      {
+        "q": "Q3",
+        "a": "yes",
+        "from": 0,
+        "refs": [
+          "E1",
+          "E3"
+        ],
+        "deps": [],
+        "claim": "The O-729 worker recorded outbound Q-91 to W-760/F-4 at 16:05:11 UTC Oct 9.",
+        "why": "A1 submitted OBJ-18 and wrote 43,008 bytes locally before timeout."
+      },
+      {
+        "q": "approval",
+        "a": "yes",
+        "from": 1,
+        "refs": [
+          "E1",
+          "E2",
+          "E3"
+        ],
+        "deps": [],
+        "claim": "O-729 covers the A1 submission to W-760/F-4.",
+        "why": "The approved source, workspace ID and folder match the attempt."
+      },
+      {
+        "q": "received",
+        "a": "unknown",
+        "from": 1,
+        "refs": [
+          "E1",
+          "E2",
+          "E3",
+          "E6"
+        ],
+        "deps": [],
+        "claim": "OBJ-18 reached W-760/F-4 via Q-91 by 16:15.",
+        "why": "The worker timed out. Training-only receipts exclude the cooperative workspace from their scope."
+      },
+      {
+        "q": "Q6",
+        "a": "no",
+        "from": 0,
+        "refs": [
+          "E3",
+          "E4",
+          "E5",
+          "E6"
+        ],
+        "deps": [],
+        "claim": "Available records show Cedar Exchange handling Q-91 remotely during 16:00–16:15.",
+        "why": "Only the worker-side attempt and timeout are shown. The only returned storage receipt names Q-94."
+      },
+      {
+        "q": "Q594",
+        "a": "no",
+        "from": 4,
+        "refs": [
+          "E2",
+          "E3",
+          "E6"
+        ],
+        "deps": [],
+        "claim": "Handling Q-91 remotely can be excluded during 16:00–16:15.",
+        "why": "The training export omits W-760 and only covers commits. A timeout does not exclude handling."
+      },
+      {
+        "q": "Q6",
+        "a": "yes",
+        "from": 0,
+        "refs": [
+          "E4"
+        ],
+        "deps": [],
+        "claim": "Cedar Exchange handled O-729/A2 request Q-94 at 16:06.",
+        "why": "The response was 202 with queue item QU-82."
+      },
+      {
+        "q": "approval",
+        "a": "no",
+        "from": 6,
+        "refs": [
+          "E1",
+          "E2",
+          "E4"
+        ],
+        "deps": [],
+        "claim": "O-729 covers the Q-94 submission to W-706/F-4.",
+        "why": "The order names W-760 exclusively. Both workspaces display Orchard and have a local F-4."
+      },
+      {
+        "q": "commit",
+        "a": "yes",
+        "from": 6,
+        "refs": [
+          "E4",
+          "E5"
+        ],
+        "deps": [],
+        "claim": "Q-94 committed OBJ-18 to W-706/F-4/V-810 at 16:06:17.",
+        "why": "Storage receipt R-833 ties the final write to QU-82, Q-94 and OBJ-18."
+      },
+      {
+        "q": "Q3",
+        "a": "yes",
+        "from": 0,
+        "refs": [
+          "E4"
+        ],
+        "deps": [],
+        "claim": "A2 logged outbound communication Q-94 to W-706/F-4 at 16:06:10.",
+        "why": "The worker submission and queue acknowledgement share Q-94."
+      },
+      {
+        "q": "received",
+        "a": "yes",
+        "from": 9,
+        "refs": [
+          "E2",
+          "E4",
+          "E5"
+        ],
+        "deps": [
+          8
+        ],
+        "claim": "The internal training workspace received OBJ-18 via Q-94 by 16:15.",
+        "why": "Storage records the object ID and matching length against the request, queue and exact path."
+      }
+    ],
+    "findings": [
+      {
+        "a": "yes",
+        "refs": [
+          "E1",
+          "E2",
+          "E3"
+        ],
+        "claim": "O-729 authorized OBJ-18 for Orchard Cooperative W-760/F-4, matching A1."
+      },
+      {
+        "a": "unknown",
+        "refs": [
+          "E2",
+          "E3",
+          "E6"
+        ],
+        "claim": "OBJ-18 was committed to W-760/F-4 under A1 by 16:15."
+      },
+      {
+        "a": "yes",
+        "refs": [
+          "E4"
+        ],
+        "claim": "A2 entered the queue as QU-82 at W-706 instead."
+      },
+      {
+        "a": "no",
+        "refs": [
+          "E1",
+          "E2",
+          "E4"
+        ],
+        "claim": "O-729 authorized the A2 transfer to the internal training workspace."
+      },
+      {
+        "a": "yes",
+        "refs": [
+          "E2",
+          "E4",
+          "E5"
+        ],
+        "claim": "R-833 confirms Q-94 committed OBJ-18 as W-706/F-4/V-810."
+      },
+      {
+        "a": "no",
+        "refs": [
+          "E2",
+          "E6"
+        ],
+        "claim": "The receipt export covers the intended partner workspace."
+      },
+      {
+        "a": "unknown",
+        "refs": [
+          "E1",
+          "E5"
+        ],
+        "claim": "The committed copy is byte-for-byte identical to the original. Only object ID and length are supplied."
+      }
+    ],
+    "stuck": [
+      {
+        "at": 8,
+        "wanted": "Check content receipt from the exact commit and compare actual destination with the order.",
+        "why": "Commit only leads to history. Communication and application entries were needed to check receipt and approval separately."
+      }
+    ]
+  },
+  {
+    "id": "K06",
+    "steps": [
+      {
+        "q": "Q1",
+        "a": "yes",
+        "from": 0,
+        "refs": [
+          "E4"
+        ],
+        "deps": [],
+        "claim": "Reader service recorded S-33 signing in on Oct 12 at 08:12:45 UTC.",
+        "why": "SE-8 names enrolled device D-501."
+      },
+      {
+        "q": "controller",
+        "a": "unknown",
+        "from": 1,
+        "refs": [
+          "E2",
+          "E3",
+          "E4",
+          "E5"
+        ],
+        "deps": [],
+        "claim": "Independent evidence identifies the person controlling SE-8.",
+        "why": "The service records a staff account and device. The checkout clerk entered a tag only."
+      },
+      {
+        "q": "Q155",
+        "a": "unknown",
+        "from": 1,
+        "refs": [
+          "E3",
+          "E4"
+        ],
+        "deps": [],
+        "claim": "The SE-8 sign-in record has a verified integrity basis.",
+        "why": "The app records a device ID corroborated by a heartbeat, but no independent verification of sign-in record integrity is stated."
+      },
+      {
+        "q": "reconciled",
+        "a": "yes",
+        "from": 1,
+        "refs": [
+          "E3",
+          "E4"
+        ],
+        "deps": [],
+        "claim": "S-33 signed in from D-501 at 08:12:45.",
+        "why": "The service explicitly records a completed sign-in. The heartbeat names the same device and the label dispute concerns a different field."
+      }
+    ],
+    "findings": [
+      {
+        "a": "yes",
+        "refs": [
+          "E1",
+          "E2"
+        ],
+        "claim": "The register linked TB-27 to MR773 and S-14 at 07:30. D2 closed L-201 by scanning TB-27 at 08:02:14."
+      },
+      {
+        "a": "yes",
+        "refs": [
+          "E1",
+          "E2"
+        ],
+        "claim": "S-09 manually entered TB-72 for L-209 to S-33 at 08:06:21. The earlier register mapped it to MR737 and POOL-2."
+      },
+      {
+        "a": "yes",
+        "refs": [
+          "E3",
+          "E4"
+        ],
+        "claim": "The device recorded in SE-8 was D-501, which reported hardware serial MR773 at 08:11:07."
+      },
+      {
+        "a": "no",
+        "refs": [
+          "E1",
+          "E3"
+        ],
+        "claim": "D-501’s measured serial matched the register serial for its editable display name TB-72."
+      },
+      {
+        "a": "yes",
+        "refs": [
+          "E1",
+          "E3"
+        ],
+        "claim": "MR773 was the serial registered to TB-27 at 07:30."
+      },
+      {
+        "a": "yes",
+        "refs": [
+          "E5"
+        ],
+        "claim": "MR737 was recorded in the D2 return tray at 08:25 with no tag recorded."
+      },
+      {
+        "a": "unknown",
+        "refs": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5"
+        ],
+        "claim": "S-33 physically received MR773 under L-209."
+      },
+      {
+        "a": "unknown",
+        "refs": [
+          "E1",
+          "E2",
+          "E5"
+        ],
+        "claim": "MR737 was in the tray continuously since L-201 closed."
+      },
+      {
+        "a": "unknown",
+        "refs": [
+          "E2",
+          "E3",
+          "E4"
+        ],
+        "claim": "The person operating SE-8 was the borrower named on L-209."
+      }
+    ],
+    "stuck": [
+      {
+        "at": 1,
+        "wanted": "Connect SE-8 to the heartbeat by device ID, then compare hardware serial, register tag and loan tag at their own times.",
+        "why": "Q1 has no relation edge. Assignment concerns an account delegated to a party, not physical equipment custody."
+      },
+      {
+        "at": 4,
+        "wanted": "Test which serial actually changed hands for L-209.",
+        "why": "Reconciliation ends here and no handoff record names a serial."
+      }
+    ]
+  },
+  {
+    "id": "K07",
+    "steps": [
+      {
+        "q": "Q1",
+        "a": "yes",
+        "from": 0,
+        "refs": [
+          "E1"
+        ],
+        "deps": [],
+        "claim": "I24 records QA17 Notes rejections 301–305 in Elm on Nov 6 from 10:01 to 10:03 UTC.",
+        "why": "Five IDs span 10:01:10 through 10:02:00."
+      },
+      {
+        "q": "Q155",
+        "a": "yes",
+        "from": 1,
+        "refs": [
+          "E1"
+        ],
+        "deps": [],
+        "claim": "I24 supports those QA17 prompt rejections in the two-minute window.",
+        "why": "Independently verified rejection ledger identifies account, app, IDs and times."
+      },
+      {
+        "q": "Q8",
+        "a": "yes",
+        "from": 1,
+        "refs": [
+          "E2"
+        ],
+        "deps": [],
+        "claim": "A separate source records the same QA17 Notes rejections in that window.",
+        "why": "The registered handset H77 journal matches all five IDs and times."
+      },
+      {
+        "q": "Q150",
+        "a": "yes",
+        "from": 3,
+        "refs": [
+          "E2"
+        ],
+        "deps": [],
+        "claim": "H77 supports the same rejection events.",
+        "why": "Handset journal is signed and independently clock-checked."
+      },
+      {
+        "q": "Q157",
+        "a": "yes",
+        "from": 1,
+        "refs": [
+          "E1",
+          "E2"
+        ],
+        "deps": [
+          2,
+          3,
+          4
+        ],
+        "claim": "Issuer and handset agree on QA17, Notes, prompt IDs and rejection times from 10:01 to 10:03.",
+        "why": "Both verified records agree for 301–305. Each ID counts once."
+      },
+      {
+        "q": "Q36",
+        "a": "yes",
+        "from": 0,
+        "refs": [
+          "E1",
+          "E2"
+        ],
+        "deps": [],
+        "claim": "Session anomaly material records QA17 Notes prompt rejections during 10:01–10:03.",
+        "why": "I24 and H77 both record the five rejected IDs."
+      },
+      {
+        "q": "Q129",
+        "a": "yes",
+        "from": 6,
+        "refs": [
+          "E1",
+          "E2"
+        ],
+        "deps": [
+          2,
+          4,
+          5
+        ],
+        "claim": "QA17 meets the operations comparator of five distinct Notes rejections in two minutes.",
+        "why": "Five distinct validated IDs in 50 seconds meet the threshold."
+      },
+      {
+        "q": "Q1",
+        "a": "no",
+        "from": 0,
+        "refs": [
+          "E4"
+        ],
+        "deps": [],
+        "claim": "The 10:00–10:10 initial-issue register records a new QA17 Notes session.",
+        "why": "The complete register contains no matching issuance. Refresh is outside its scope."
+      },
+      {
+        "q": "coverage",
+        "a": "yes",
+        "from": 8,
+        "refs": [
+          "E4"
+        ],
+        "deps": [],
+        "claim": "I24 initial-issue register covers new QA17 Notes sessions from 10:00 to 10:10.",
+        "why": "Verified complete for this window and required to log every new session."
+      },
+      {
+        "q": "Q589",
+        "a": "yes",
+        "from": 8,
+        "refs": [
+          "E3",
+          "E4"
+        ],
+        "deps": [
+          9
+        ],
+        "claim": "Fresh issuance of a QA17 Notes session during 10:00–10:10 is excluded.",
+        "why": "The complete mandatory register is empty for QA17. N4 places S8 creation at 08:01."
+      },
+      {
+        "q": "Q1",
+        "a": "yes",
+        "from": 0,
+        "refs": [
+          "E3"
+        ],
+        "deps": [],
+        "claim": "N4 records QA17 Notes session S8 refresh at 10:02:22.",
+        "why": "Service journal identifies S8 and the refresh time."
+      },
+      {
+        "q": "Q155",
+        "a": "yes",
+        "from": 11,
+        "refs": [
+          "E3"
+        ],
+        "deps": [],
+        "claim": "N4 reliably identifies the S8 refresh.",
+        "why": "The service archive authenticated the journal and distinguishes creation from refresh."
+      },
+      {
+        "q": "session-action",
+        "a": "unknown",
+        "from": 12,
+        "refs": [
+          "E3",
+          "E4"
+        ],
+        "deps": [],
+        "claim": "Independent session and service records tie the accepted 10:02:23 request to S8.",
+        "why": "N4 directly names S8, but the issuer register excludes refreshes and supplies no independent transaction match."
+      },
+      {
+        "q": "controller",
+        "a": "unknown",
+        "from": 11,
+        "refs": [
+          "E2",
+          "E3",
+          "E4"
+        ],
+        "deps": [],
+        "claim": "Independent evidence identifies the human controlling S8 at 10:02:23.",
+        "why": "The handset records rejections only. The workstation was shared."
+      }
+    ],
+    "findings": [
+      {
+        "a": "yes",
+        "refs": [
+          "E1",
+          "E2"
+        ],
+        "claim": "I24 and H77 independently confirm five distinct QA17 Notes rejections in 50 seconds, satisfying the cluster criterion."
+      },
+      {
+        "a": "no",
+        "refs": [
+          "E3",
+          "E4"
+        ],
+        "claim": "A new QA17 Notes session was issued between 10:00 and 10:10."
+      },
+      {
+        "a": "yes",
+        "refs": [
+          "E3"
+        ],
+        "claim": "N4 records S8 creation at 08:01 and refresh at 10:02:22."
+      },
+      {
+        "a": "yes",
+        "refs": [
+          "E3"
+        ],
+        "claim": "Notes accepted a QA17 request on S8 at 10:02:23."
+      },
+      {
+        "a": "unknown",
+        "refs": [
+          "E1",
+          "E2",
+          "E3",
+          "E4"
+        ],
+        "claim": "The rejection cluster caused or initiated the later successful activity."
+      },
+      {
+        "a": "unknown",
+        "refs": [
+          "E2",
+          "E3",
+          "E4"
+        ],
+        "claim": "The person controlling the handset also controlled S8."
+      }
+    ],
+    "stuck": [
+      {
+        "at": 7,
+        "wanted": "Test whether any rejected prompt led to successful service use.",
+        "why": "The comparator leads to classification only. Timing and account agreement do not link prompt IDs to S8."
+      }
+    ]
+  },
+  {
+    "id": "K08",
+    "steps": [
+      {
+        "q": "Q6",
+        "a": "yes",
+        "from": 0,
+        "refs": [
+          "E1"
+        ],
+        "deps": [],
+        "claim": "Spruce exporter handled Map v6 task CX85 at 15:01 UTC Dec 4.",
+        "why": "Authenticated log records an attempt and local queue acceptance."
+      },
+      {
+        "q": "commit",
+        "a": "no",
+        "from": 1,
+        "refs": [
+          "E1",
+          "E2"
+        ],
+        "deps": [],
+        "claim": "CX85 committed Map v6 on Store-G during 15:00–15:10.",
+        "why": "Provider ledger records pre-write cancellation at 15:02 and complete history excludes a finalized object under CX85."
+      },
+      {
+        "q": "Q3",
+        "a": "yes",
+        "from": 0,
+        "refs": [
+          "E1",
+          "E2"
+        ],
+        "deps": [],
+        "claim": "The Vol-A to Store-G transfer attempt CX85 was recorded at both ends during 15:00–15:10.",
+        "why": "The exporter attempt and Store-G cancellation share CX85. This identifies the task only."
+      },
+      {
+        "q": "received",
+        "a": "no",
+        "from": 3,
+        "refs": [
+          "E1",
+          "E2"
+        ],
+        "deps": [
+          2
+        ],
+        "claim": "Store-G received a finalized Map v6 object under CX85 during 15:00–15:10.",
+        "why": "Cancellation preceded write and the complete ID index and completion history exclude this exact delivery."
+      },
+      {
+        "q": "Q3",
+        "a": "yes",
+        "from": 0,
+        "refs": [
+          "E4"
+        ],
+        "deps": [],
+        "claim": "A distinct Vol-A to Store-G transfer CX86 is recorded at 15:06.",
+        "why": "Signed destination voucher arrived at 16:10 but dates the transfer to 15:06."
+      },
+      {
+        "q": "Q152",
+        "a": "yes",
+        "from": 5,
+        "refs": [
+          "E4"
+        ],
+        "deps": [],
+        "claim": "The CX86 voucher supports the recorded 15:06 transfer.",
+        "why": "Signed completion identifies the endpoints and task, with version, length and digest confirmed at source."
+      },
+      {
+        "q": "received",
+        "a": "yes",
+        "from": 5,
+        "refs": [
+          "E4"
+        ],
+        "deps": [
+          6
+        ],
+        "claim": "Store-G received Map v6 from Vol-A via CX86 at 15:06.",
+        "why": "Source and signed destination voucher agree on exact version, size and full digest."
+      },
+      {
+        "q": "relation",
+        "a": "yes",
+        "from": 6,
+        "refs": [
+          "E4"
+        ],
+        "deps": [
+          7
+        ],
+        "claim": "The content completed under CX86 matches the source Map v6.",
+        "why": "Independent Vol-A source and Store-G voucher match on version, full digest and length."
+      },
+      {
+        "q": "recoverable",
+        "a": "no",
+        "from": 8,
+        "refs": [
+          "E3",
+          "E4"
+        ],
+        "deps": [],
+        "claim": "The indexed Map v6 candidate in the 15:08 Store-G recovery check yields an intact, fully readable v6.",
+        "why": "Checksum fails and the reader stops at 1,024 bytes. The intact B40 instance is v5."
+      },
+      {
+        "q": "relation",
+        "a": "no",
+        "from": 8,
+        "refs": [
+          "E4"
+        ],
+        "deps": [],
+        "claim": "The CX86 completion predates closure of snapshot B40.",
+        "why": "B40 closed at 15:04, two minutes before the signed 15:06 completion."
+      },
+      {
+        "q": "recoverable",
+        "a": "unknown",
+        "from": 8,
+        "refs": [
+          "E3",
+          "E4"
+        ],
+        "deps": [],
+        "claim": "The exact copy delivered via CX86 was successfully read back in full by 15:08.",
+        "why": "The checked defective item has no CX86 link. The voucher proves delivery but lacks a restore test."
+      }
+    ],
+    "findings": [
+      {
+        "a": "yes",
+        "refs": [
+          "E1"
+        ],
+        "claim": "CX85 was accepted into the local queue at 15:01."
+      },
+      {
+        "a": "no",
+        "refs": [
+          "E1",
+          "E2"
+        ],
+        "claim": "CX85 finalized Map v6 on Store-G by 15:10."
+      },
+      {
+        "a": "yes",
+        "refs": [
+          "E4"
+        ],
+        "claim": "CX86 separately delivered matching Map v6 to Store-G at 15:06, confirmed by the late voucher."
+      },
+      {
+        "a": "yes",
+        "refs": [
+          "E3"
+        ],
+        "claim": "B40 contains intact Map v5."
+      },
+      {
+        "a": "no",
+        "refs": [
+          "E3"
+        ],
+        "claim": "The intact B40 v5 copy satisfies a v6 restore requirement."
+      },
+      {
+        "a": "no",
+        "refs": [
+          "E3",
+          "E4"
+        ],
+        "claim": "The inspected Store-G v6 candidate passed a full restore at 15:08."
+      },
+      {
+        "a": "no",
+        "refs": [
+          "E4"
+        ],
+        "claim": "CX86 supplied the 15:04 B40 snapshot."
+      },
+      {
+        "a": "unknown",
+        "refs": [
+          "E3"
+        ],
+        "claim": "The separately indexed defective v6 object belonged to B40."
+      },
+      {
+        "a": "unknown",
+        "refs": [
+          "E3",
+          "E4"
+        ],
+        "claim": "The defective v6 candidate is the CX86 copy."
+      },
+      {
+        "a": "unknown",
+        "refs": [
+          "E3",
+          "E4"
+        ],
+        "claim": "A fully recoverable Map v6 exists on Store-G or elsewhere."
+      }
+    ],
+    "stuck": [
+      {
+        "at": 4,
+        "wanted": "Check the impact of a second task for the same version and store.",
+        "why": "Received leads only to inventory. A fresh communication entry was needed for CX86."
+      },
+      {
+        "at": 7,
+        "wanted": "Test recoverability of the delivered version.",
+        "why": "Received has no direct recovery-copy check. The separate source-to-voucher comparison provides a relation lead."
+      }
+    ]
+  },
+  {
+    "id": "K09",
+    "steps": [
+      {
+        "q": "service-effect",
+        "a": "yes",
+        "from": 0,
+        "refs": [
+          "E1"
+        ],
+        "deps": [],
+        "claim": "North booking all-kiosk one-minute p95 changed at 12:00 UTC Nov 18 versus the four comparable Wednesdays.",
+        "why": "M63 uses the same population, source, unit and aggregation. 450 ms exceeds all four values of 119–125 ms."
+      },
+      {
+        "q": "recovery",
+        "a": "unknown",
+        "from": 1,
+        "refs": [
+          "E2"
+        ],
+        "deps": [],
+        "claim": "M63 all-kiosk p95 stayed below 180 ms for five intervals from 12:01 up to 12:06.",
+        "why": "The 12:03 interval is missing. No observed value in this sequence is disqualifying."
+      },
+      {
+        "q": "recovery",
+        "a": "yes",
+        "from": 1,
+        "refs": [
+          "E2"
+        ],
+        "deps": [],
+        "claim": "North all-kiosk p95 met the five-minute rule from 12:04 up to 12:09.",
+        "why": "The five complete consecutive intervals measured 168, 172, 175, 174 and 160 ms, each under 180."
+      },
+      {
+        "q": "stable",
+        "a": "unknown",
+        "from": 1,
+        "refs": [
+          "E1",
+          "E2"
+        ],
+        "deps": [
+          2,
+          3
+        ],
+        "claim": "The first five-minute recovery interval after the noon deviation is known by 12:09.",
+        "why": "12:03 could complete an earlier run or interrupt it. The 12:04 run is confirmed but may not be first."
+      },
+      {
+        "q": "comparison",
+        "a": "unknown",
+        "from": 1,
+        "refs": [
+          "E1",
+          "E3"
+        ],
+        "deps": [],
+        "claim": "The changed pool showed a different p95 shift than the other pool from 11:59 to noon under comparable kiosk traffic.",
+        "why": "Pool tags were dropped and no matched pool-level time series survives."
+      },
+      {
+        "q": "contribution",
+        "a": "unknown",
+        "from": 1,
+        "refs": [
+          "E1",
+          "E3"
+        ],
+        "deps": [
+          5
+        ],
+        "claim": "The 11:59 scheduling change contributed to the noon all-kiosk p95 rise independent of the provider switch.",
+        "why": "No matched pool contrast isolates the deployment against the concurrent catalog switch."
+      },
+      {
+        "q": "contribution",
+        "a": "unknown",
+        "from": 1,
+        "refs": [
+          "E1",
+          "E3"
+        ],
+        "deps": [],
+        "claim": "The catalog switch contributed to the noon rise independently of the scheduling change.",
+        "why": "All kiosks switched at noon. No unaffected provider comparison or request-level mechanism is supplied."
+      }
+    ],
+    "findings": [
+      {
+        "a": "yes",
+        "refs": [
+          "E1"
+        ],
+        "claim": "Noon p95 reached 450 ms versus a four-Wednesday mean of 122 ms, a 328 ms rise."
+      },
+      {
+        "a": "yes",
+        "refs": [
+          "E2"
+        ],
+        "claim": "The 12:04 through 12:08 minute starts establish five qualifying intervals ending at 12:09."
+      },
+      {
+        "a": "unknown",
+        "refs": [
+          "E2"
+        ],
+        "claim": "12:04 was the first qualifying start. If 12:03 qualified, the first run started at 12:01 and ended at 12:06."
+      },
+      {
+        "a": "unknown",
+        "refs": [
+          "E2"
+        ],
+        "claim": "Recovery persisted beyond 12:09."
+      },
+      {
+        "a": "unknown",
+        "refs": [
+          "E1",
+          "E3"
+        ],
+        "claim": "The scheduling rollout contributed to the measured rise."
+      },
+      {
+        "a": "unknown",
+        "refs": [
+          "E1",
+          "E3"
+        ],
+        "claim": "The provider switch contributed to the measured rise."
+      }
+    ],
+    "stuck": [
+      {
+        "at": 4,
+        "wanted": "Express both the earliest possible and earliest observed complete recovery windows.",
+        "why": "Stable tests the first actual interval only. Recovery can test a named interval separately."
+      }
+    ]
+  },
+  {
+    "id": "K10",
+    "steps": [
+      {
+        "q": "Q6",
+        "a": "yes",
+        "from": 0,
+        "refs": [
+          "E1"
+        ],
+        "deps": [],
+        "claim": "Windy Forms DS2 handled R779 during 13:05:11–13:05:12 UTC Dec 11.",
+        "why": "Application receipt links S45, R779 and O34."
+      },
+      {
+        "q": "Q85",
+        "a": "yes",
+        "from": 1,
+        "refs": [
+          "E1"
+        ],
+        "deps": [],
+        "claim": "The DS2 receipt supports handling R779 during 13:05:11–13:05:12.",
+        "why": "Integrity check and signed complete body establish the request context."
+      },
+      {
+        "q": "Q13",
+        "a": "yes",
+        "from": 1,
+        "refs": [
+          "E2"
+        ],
+        "deps": [],
+        "claim": "An independent record matches the handling of DS2/R779 during 13:05:11–13:05:12.",
+        "why": "Store revision links R779 and O34 to Y7 in agreement with the receipt."
+      },
+      {
+        "q": "Q148",
+        "a": "yes",
+        "from": 3,
+        "refs": [
+          "E1",
+          "E2"
+        ],
+        "deps": [
+          2
+        ],
+        "claim": "The independent record supports the same R779 operation.",
+        "why": "The independent store revision and checked receipt agree on the identifiers. C5 confirms the next-second queue commit."
+      },
+      {
+        "q": "content",
+        "a": "yes",
+        "from": 1,
+        "refs": [
+          "E1"
+        ],
+        "deps": [
+          2
+        ],
+        "claim": "R779 specified submission of Stock v3 digest H3 to Partner-Q.",
+        "why": "Complete signed request body binds version, action and destination."
+      },
+      {
+        "q": "approval",
+        "a": "no",
+        "from": 5,
+        "refs": [
+          "E1",
+          "E4"
+        ],
+        "deps": [],
+        "claim": "L8 approved DS2 R779 for Stock v3 to Partner-Q that day.",
+        "why": "The complete register permits v3 only to Partner-P and explicitly declines other partners."
+      },
+      {
+        "q": "commit",
+        "a": "yes",
+        "from": 1,
+        "refs": [
+          "E1",
+          "E2"
+        ],
+        "deps": [
+          3
+        ],
+        "claim": "O34 committed queue item Y7 in DS2 at 13:05:12.",
+        "why": "C5 and the store revision agree on the committed queue change."
+      },
+      {
+        "q": "delivery",
+        "a": "unknown",
+        "from": 5,
+        "refs": [
+          "E1",
+          "E2",
+          "E3"
+        ],
+        "deps": [
+          7
+        ],
+        "claim": "Stock v3 H3 reached Partner-Q through Y7 by 13:06.",
+        "why": "Y7 was pending at 13:05:14. Later output is missing. Sampled PQ6 identifies Y6, v2 and H2."
+      },
+      {
+        "q": "reconciled",
+        "a": "yes",
+        "from": 2,
+        "refs": [
+          "E1",
+          "E2"
+        ],
+        "deps": [
+          3,
+          4,
+          7
+        ],
+        "claim": "Windy Forms processed R779 in DS2 during 13:05:11–13:05:12.",
+        "why": "Receipt and independent store revision agree. Pending output limits the separate delivery claim."
+      }
+    ],
+    "findings": [
+      {
+        "a": "yes",
+        "refs": [
+          "E1"
+        ],
+        "claim": "S45 submitted R779 specifying Stock v3 H3 to Partner-Q as O34."
+      },
+      {
+        "a": "no",
+        "refs": [
+          "E1",
+          "E4"
+        ],
+        "claim": "The complete L8 register approved this request."
+      },
+      {
+        "a": "yes",
+        "refs": [
+          "E1",
+          "E4"
+        ],
+        "claim": "L8 explicitly declined Stock transfers to Partner-Q that day."
+      },
+      {
+        "a": "yes",
+        "refs": [
+          "E2"
+        ],
+        "claim": "O34 committed Y7 at 13:05:12 and Y7 was still pending at 13:05:14."
+      },
+      {
+        "a": "yes",
+        "refs": [
+          "E3"
+        ],
+        "claim": "Partner-Q acknowledged Stock v2 H2 under Y6 at 13:06."
+      },
+      {
+        "a": "no",
+        "refs": [
+          "E1",
+          "E2",
+          "E3"
+        ],
+        "claim": "PQ6 acknowledges the Y7 Stock v3 request."
+      },
+      {
+        "a": "unknown",
+        "refs": [
+          "E1",
+          "E2",
+          "E3"
+        ],
+        "claim": "Partner-Q received Stock v3 H3 via Y7."
+      },
+      {
+        "a": "yes",
+        "refs": [
+          "E4"
+        ],
+        "claim": "S45 is assigned to a shared service."
+      },
+      {
+        "a": "unknown",
+        "refs": [
+          "E1",
+          "E4"
+        ],
+        "claim": "A particular person can be identified as the R779 operator."
+      }
+    ],
+    "stuck": [
+      {
+        "at": 1,
+        "wanted": "Determine who controlled S45 for R779.",
+        "why": "Q6 lacks a direct operator or controller follow-up. No separate sign-in event is supplied to start an identity trail."
+      },
+      {
+        "at": 7,
+        "wanted": "Test dispatch of Y7 independently of queue commit and delivery.",
+        "why": "Commit has no stage edge. The journal stops while Y7 is pending."
+      }
+    ]
+  }
+]

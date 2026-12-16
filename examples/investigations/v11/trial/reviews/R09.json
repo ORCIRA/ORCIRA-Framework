@@ -1,0 +1,31 @@
+{
+  "A": {
+    "opening": [1, 2, 3, 4, 5],
+    "reports": [
+      ["y2", "y3", "y5", "y4", "u6"],
+      ["y2", "y3", "n8", "n7", "u6"],
+      ["n9", "y3", "n8", "n7", "u10"]
+    ],
+    "flags": [],
+    "extra": [
+      "Which pass number and complete set of ticket IDs did the kiosk record?"
+    ],
+    "note": "Opening question 5 seeks the identity of the person operating the kiosk at the exact release time. Each report addresses the shift lead directly and keeps personal operation separate from pass assignment."
+  },
+  "B": {
+    "opening": [-1, 4, -4, 4, 2],
+    "reports": [
+      ["y3", "Y8", "y9", "Y7", "u2"],
+      ["y3", "Y16", "n17", "N15", "u2"],
+      ["n22", "Y16", "n17", "N15", "u24"]
+    ],
+    "flags": [],
+    "extra": [
+      "How many distinct tickets were in the release?",
+      "Did every ticket deliver all requested copies, and did total output exceed the request?",
+      "Had staff recovered all printed register sheets by the cutoff?",
+      "Did the loading clerk personally initiate the release?"
+    ],
+    "note": "Opening question 1 asks about an account or session without asking who held the pass. Question 4 seeks the full page and copy inventory, covering contents and register copies, but lacks a batch total in physical sheets. Visit 1 identifies the pass addressed directly in 3 and 22. Map inclusion follows from M49 membership in 5 and its route-map output in 8 or 16. The bases for the M48 sheet counts in 7 and 15 give two complete copies initially and one after cancellation."
+  }
+}

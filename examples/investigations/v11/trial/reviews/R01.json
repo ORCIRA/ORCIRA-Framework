@@ -1,0 +1,29 @@
+{
+  "A": {
+    "opening": [3, -1, -2, -5, -4],
+    "reports": [
+      ["Y12", "y6", "y7", "n11", "u5"],
+      ["Y17", "y6", "n14", "y16", "u5"],
+      ["Y25", "n20", "y22", "n24", "u5"]
+    ],
+    "flags": [],
+    "extra": [
+      "Did Claims receive the unaltered S5 scan in M63?",
+      "Could the investigator account for the recipient and approval status of every WD7 message?",
+      "Who chose the destination on the shared copier and why?",
+      "Were misdelivered copies shared further or contained?"
+    ],
+    "note": "Opening question 3 pairs actual destinations with Practice authorization. Questions 1 and 2 concern transmissions and their contents across the batch, without counting Practice acceptances or unique scans there. Question 5 asks about numbers in transmitted material generally. Question 4 asks about subsequent access broadly. Visits 12, 17 and 25 establish inventory completeness. Their supporting details identify deliveries to unapproved Practice, including M61 throughout. Attribution and containment appear only in the opening."
+  },
+  "B": {
+    "opening": [1, 2, 3, 4, 5],
+    "reports": [
+      ["y2", "y1", "y3", "n5", "u7"],
+      ["y2", "y1", "n8", "y9", "u7"],
+      ["y11", "n10", "y12", "n13", "u14"]
+    ],
+    "flags": [],
+    "extra": [],
+    "note": "Question 3 seeks the set of distinct scans among accepted Practice messages. Each report directly addresses all five objectives. Missing attachment history leaves human opening unresolved throughout."
+  }
+}

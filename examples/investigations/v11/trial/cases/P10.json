@@ -1,0 +1,131 @@
+{
+  "id": "P10",
+  "title": "Breakwater bulletin",
+  "alert": "During the 07:10 to 07:20 UTC tide bulletin run BR-91 on 18 April, the harbor relay's outbound counter passed the limit approved for bulletin content. The duty editor also flagged an unfamiliar distributor name on a delivery notice and could not confirm what appeared on the public sign.",
+  "sources": {
+    "B": {
+      "label": "Dispatch permit",
+      "text": "The harbor office authorized up to 18 MiB of distinct bulletin content for BR-91. Lantern was the only approved distributor."
+    },
+    "C": {
+      "label": "Relay ledger",
+      "text": "The closed BR-91 ledger shows 25 MiB of gross outbound traffic. This includes 4 MiB of control traffic and 3 MiB of retry traffic."
+    },
+    "D": {
+      "label": "Meter specification",
+      "text": "The relay counts each outgoing byte in exactly one of three categories. The gross count comprises control traffic, retry traffic repeating previously sent content, and the first transmission of each distinct bulletin block."
+    },
+    "E": {
+      "label": "Carrier handoff",
+      "text": "The carrier identified Lantern as the sole distributor to which it routed BR-91. The distributor confirmed receipt at 07:18 UTC on 18 April."
+    },
+    "F": {
+      "label": "Sign history",
+      "text": "The sign's display log is unreadable from 07:00 to 08:00 UTC on 18 April. There were no observations of the sign during that hour."
+    }
+  },
+  "corrections": [
+    {
+      "id": "U",
+      "withdraws": [
+        "C"
+      ],
+      "text": "The first export omitted the final segment from a parallel sender. The complete closed BR-91 ledger shows 28 MiB of gross outbound traffic, including 4 MiB of control traffic and 4 MiB of retry traffic."
+    },
+    {
+      "id": "V",
+      "withdraws": [
+        "E"
+      ],
+      "text": "The carrier had reported its billing contact in place of the destination. The sole distributor to which it routed BR-91 was Mastlight, which confirmed receipt at 07:18 UTC on 18 April."
+    }
+  ],
+  "claims": [
+    "The relay sent exactly 18 MiB of distinct bulletin content in BR-91.",
+    "The distinct content sent in BR-91 exceeded the dispatch permit's size limit.",
+    "The distributor received BR-91 before 07:20 UTC on 18 April.",
+    "The public sign displayed BR-91 during the 07:10 to 07:20 UTC run.",
+    "The distributor that received BR-91 was authorized by the permit."
+  ],
+  "key": [
+    [
+      [
+        "y",
+        "C",
+        "D"
+      ],
+      [
+        "n",
+        "B",
+        "C",
+        "D"
+      ],
+      [
+        "y",
+        "E"
+      ],
+      [
+        "u",
+        "F"
+      ],
+      [
+        "y",
+        "B",
+        "E"
+      ]
+    ],
+    [
+      [
+        "n",
+        "D",
+        "U"
+      ],
+      [
+        "y",
+        "B",
+        "D",
+        "U"
+      ],
+      [
+        "y",
+        "E"
+      ],
+      [
+        "u",
+        "F"
+      ],
+      [
+        "y",
+        "B",
+        "E"
+      ]
+    ],
+    [
+      [
+        "n",
+        "D",
+        "U"
+      ],
+      [
+        "y",
+        "B",
+        "D",
+        "U"
+      ],
+      [
+        "y",
+        "V"
+      ],
+      [
+        "u",
+        "F"
+      ],
+      [
+        "n",
+        "B",
+        "V"
+      ]
+    ]
+  ],
+  "notes": "Distinct content rises from 25 minus 4 minus 3, or 18 MiB, to 28 minus 4 minus 4, or 20 MiB. Mastlight received the bulletin at the same reported time. The sign history cannot establish display."
+}

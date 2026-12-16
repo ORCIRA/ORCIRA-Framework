@@ -1,0 +1,140 @@
+[
+  {
+    "id": "T01",
+    "facts": [
+      {
+        "claim": "Maple and Elm both passed the June 11 noon check.",
+        "outcome": "yes",
+        "exhibits": ["E1", "E2", "E3", "E4"],
+        "rationale": "Maple measured 3.4 °C at 11:49 and Elm measured 4.0 °C at 11:59. Both readings fall within the window and only temperatures above 4.0 °C fail."
+      },
+      {
+        "claim": "Alder met the temperature limit at its noon check.",
+        "outcome": "no",
+        "exhibits": ["E2", "E3"],
+        "rationale": "Alder measured 5.7 °C at 11:54, above the 4.0 °C limit."
+      },
+      {
+        "claim": "Birch was at or below 4.0 °C at noon.",
+        "outcome": "unknown",
+        "exhibits": ["E1", "E2", "E3", "E4"],
+        "rationale": "Birch was active, but its only recorded reading was 3.1 °C at 11:39, before the 11:45 start. The missing check leaves its noon temperature unresolved."
+      }
+    ]
+  },
+  {
+    "id": "T02",
+    "facts": [
+      {
+        "claim": "Theo Bell personally received FR-28 from the attendant at checkout.",
+        "outcome": "yes",
+        "exhibits": ["E1"],
+        "rationale": "Ada Kim signed the loan ticket confirming a direct handoff to Theo at 13:00."
+      },
+      {
+        "claim": "A manual button press started the 93-second interview recorded as A17 on FR-28.",
+        "outcome": "yes",
+        "exhibits": ["E2", "E3"],
+        "rationale": "The recorder logged a manual start at 13:42 and the camera captured the button press as the display changed to A17."
+      },
+      {
+        "claim": "Mira Lane started take A17.",
+        "outcome": "yes",
+        "exhibits": ["E1", "E2", "E3", "E4"],
+        "rationale": "The continuous shot identifies Mira pressing the button and Jo independently recorded seeing her start A17. Theo's earlier checkout establishes who borrowed the recorder."
+      }
+    ]
+  },
+  {
+    "id": "T03",
+    "facts": [
+      {
+        "claim": "The public departures page served the current sailing list on every M1 request from 09:01 through 09:19 UTC.",
+        "outcome": "no",
+        "exhibits": ["E1", "E2"],
+        "rationale": "M1 retrieved the list at 09:01 and 09:19, but received HTTP 503 at 09:04 and 09:07."
+      },
+      {
+        "claim": "The public page remained continuously unavailable from 09:07 until the successful 09:19 UTC check.",
+        "outcome": "unknown",
+        "exhibits": ["E1", "E2", "E3", "E4"],
+        "rationale": "M1 made no intervening requests. The page could have recovered earlier, and K6 used a separate local feed."
+      },
+      {
+        "claim": "The terminal display showed the new berth for sailing F32 at 09:11 UTC.",
+        "outcome": "yes",
+        "exhibits": ["E1", "E4"],
+        "rationale": "The attendant saw the change on K6 at 09:11. The terminal logged successful local reads every minute from 09:00 through 09:20."
+      }
+    ]
+  },
+  {
+    "id": "T04",
+    "facts": [
+      {
+        "claim": "The four PDFs in D4 represent four distinct completed weighings.",
+        "outcome": "no",
+        "exhibits": ["E1", "E2", "E3"],
+        "rationale": "The journal contains three distinct slip IDs. Two PDFs are copies of the same S71 weighing."
+      },
+      {
+        "claim": "The completed weighings from 08:00 through 08:15 UTC totaled 1,285 kg.",
+        "outcome": "yes",
+        "exhibits": ["E1", "E2"],
+        "rationale": "S71 and S72 are separate 480 kg weighings despite their equal weights. S73 adds 325 kg."
+      },
+      {
+        "claim": "The receiving ledger acknowledged all three distinct slips by 08:15 UTC.",
+        "outcome": "yes",
+        "exhibits": ["E1", "E2", "E4"],
+        "rationale": "R1 and R2 acknowledged S71 and S72. After R3 timed out, retry R4 acknowledged S73 at 08:15."
+      }
+    ]
+  },
+  {
+    "id": "T05",
+    "facts": [
+      {
+        "claim": "P11 and P18 were the only active projectors with documented calibration passes at 14:00 MDT.",
+        "outcome": "yes",
+        "exhibits": ["E2", "E3", "E4", "E5"],
+        "rationale": "P11's morning pass remained valid. P18 replaced P12 and earned its own pass at 13:15. P12's pass belonged to the removed unit."
+      },
+      {
+        "claim": "P13 passed its morning calibration.",
+        "outcome": "no",
+        "exhibits": ["E3", "E4", "E5"],
+        "rationale": "P13 failed at 07:55 and remained active at 14:00. The afternoon sheet records a pass only for P18."
+      },
+      {
+        "claim": "P14 met the calibration standard at 14:00 MDT.",
+        "outcome": "unknown",
+        "exhibits": ["E1", "E3", "E4", "E5"],
+        "rationale": "P14 appears on both rosters and neither calibration sheet records a result for it. Its actual performance remains unknown."
+      }
+    ]
+  },
+  {
+    "id": "T06",
+    "facts": [
+      {
+        "claim": "Lena Ortiz personally received MC-54 from the courier.",
+        "outcome": "unknown",
+        "exhibits": ["E1", "E2", "E3", "E4"],
+        "rationale": "The courier's typed entry conflicts with Lena's signed denial. The manifest names the intended recipient, the receipt lacks her signature and the bench log identifies no installer."
+      },
+      {
+        "claim": "MC-54 was physically connected to bench B3 inside Fern House by 15:51 PDT.",
+        "outcome": "yes",
+        "exhibits": ["E4", "E5"],
+        "rationale": "B3 recorded the physical connection at 15:51 and MC-54 completed a mist cycle there at 16:00."
+      },
+      {
+        "claim": "A person manually started the 16:00 PDT mist cycle on B3.",
+        "outcome": "no",
+        "exhibits": ["E5"],
+        "rationale": "The controller identified its automatic factory timer as the trigger for the 45-second cycle and recorded no manual input."
+      }
+    ]
+  }
+]

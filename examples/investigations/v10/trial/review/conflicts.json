@@ -1,0 +1,27 @@
+{
+  "Q444-unknown-Q488": {
+    "status": "Source Unknown supported, follow-up unbound",
+    "basis": "Only one update retained its status. That leaves the second commit unresolved. Two branches used F336, so the delay figures cannot yet be tied to this flow.",
+    "remedy": "Keep Q444 Unknown. Pause before Q488 until the collector and both intervals match the same endpoints and flow."
+  },
+  "delivery-yes-relation": {
+    "status": "Source Yes supported, two valid follow-ups",
+    "basis": "The final ledger confirms delivery. The stamp and digest support comparing R795 to that delivery. Received is also eligible, but no receipt authentication or complete transfer trace is stated.",
+    "remedy": "Ask whether R795 links to this ledger entry for relation. For received, verify the transfer and receipt before awarding Yes."
+  },
+  "Q169-yes-Q279": {
+    "status": "Source ambiguous, use Unknown",
+    "basis": "The note proposes a background worker. No test says whether the batch renderer qualifies or rules it out. Neither Yes nor No follows. The independent trace supports Q279 separately.",
+    "remedy": "Use Q169 Unknown to Q279 here. Retest the Yes link with a stated parent criterion and an assessed alternative."
+  },
+  "Q5-yes-Q12": {
+    "status": "Source Yes supported, Q12 key incorrect",
+    "basis": "The mailbox logged delivery. The only other item is a copy, so Q12 is Unknown. No requires searching available independent evidence. Lineage is a valid separate question about copying.",
+    "remedy": "Correct Q12 to Unknown. Keep the Q5 link. For lineage Yes, document how the second record derived the assertion from the first."
+  },
+  "Q200-unknown-Q268": {
+    "status": "Source Unknown supported",
+    "basis": "The manifest omits the component. No rule says every official build must list it, and no alternative was assessed. The boot journal independently supports Q268.",
+    "remedy": "Keep Q200 Unknown to Q268. For No, establish an exhaustive manifest for that exact build and test the competing explanation."
+  }
+}

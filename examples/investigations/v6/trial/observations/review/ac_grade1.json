@@ -1,0 +1,302 @@
+[
+  {
+    "id": "K01",
+    "participant": "A",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "locations": [
+      "S4",
+      "F6",
+      "F1 F7"
+    ],
+    "note": "3 One confirmed job and explicit uncertainty about another matching job answer the exact count."
+  },
+  {
+    "id": "K02",
+    "participant": "A",
+    "grades": [
+      "supported",
+      "supported",
+      "partial"
+    ],
+    "locations": [
+      "F1 F2",
+      "F3",
+      "F5 F6 S10"
+    ],
+    "note": "3 Full-board uncertainty is limited to U-404. The wider group finding concerns any read, without specifying full contents."
+  },
+  {
+    "id": "K03",
+    "participant": "A",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "locations": [
+      "S7 S8 F2 F4",
+      "F3",
+      "S6 F5"
+    ],
+    "note": "1 The render is explicitly placed on provider worker PREVIEW-6, with a separate laptop launch."
+  },
+  {
+    "id": "K04",
+    "participant": "A",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "locations": [
+      "S1 S2 F8 F9",
+      "F2",
+      "F2 F8"
+    ],
+    "note": "1 S1 labels coverage unknown, but S2 and F9 explicitly reject complete coverage, citing both missing results. 3 The one-to-three range expressly leaves uniqueness unresolved."
+  },
+  {
+    "id": "K05",
+    "participant": "A",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "locations": [
+      "S6",
+      "S7 S8 F6",
+      "S4 F3"
+    ],
+    "note": ""
+  },
+  {
+    "id": "K06",
+    "participant": "A",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "locations": [
+      "F3",
+      "F4",
+      "F6"
+    ],
+    "note": ""
+  },
+  {
+    "id": "K07",
+    "participant": "A",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "locations": [
+      "F1",
+      "F3",
+      "S14 S15 F5"
+    ],
+    "note": "3 S15 directly addresses the operator of the accepted session at the precise request time."
+  },
+  {
+    "id": "K08",
+    "participant": "A",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "locations": [
+      "S2",
+      "S4 F3",
+      "S13 F8"
+    ],
+    "note": "3 The explanation explicitly says no restore read is tied to CX86."
+  },
+  {
+    "id": "K09",
+    "participant": "A",
+    "grades": [
+      "supported",
+      "partial",
+      "supported"
+    ],
+    "locations": [
+      "F1",
+      "S3 S4 S5 F2 F3",
+      "S6 F5"
+    ],
+    "note": "2 Confirms the window ending at 12:09 and distinguishes actual onset, but never explicitly identifies that window as the earliest verifiable one."
+  },
+  {
+    "id": "K10",
+    "participant": "A",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "locations": [
+      "S2 S3 S5 F3",
+      "S4",
+      "F6"
+    ],
+    "note": ""
+  },
+  {
+    "id": "K01",
+    "participant": "C",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "locations": [
+      "S3 F2",
+      "F6",
+      "S2 S6 F7"
+    ],
+    "note": "3 F7 asks about additional matching jobs. S2 and S6 specify the matching page count and the confirmed two-page job."
+  },
+  {
+    "id": "K02",
+    "participant": "C",
+    "grades": [
+      "supported",
+      "supported",
+      "partial"
+    ],
+    "locations": [
+      "S1 S2 S5 F2",
+      "F3 F5 S7",
+      "S9 F7 F8"
+    ],
+    "note": "3 Only U-404 is explicitly assessed for full contents, across a wider time span in S9. F8 leaves the kind of access by other outsiders unspecified."
+  },
+  {
+    "id": "K03",
+    "participant": "C",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "locations": [
+      "S7 F2 F5",
+      "F1 F3 F4",
+      "F6"
+    ],
+    "note": "1 The render is explicitly placed on PREVIEW-6, a provider worker distinct from the recorded laptop launch. 2 S2 questions independent authentication, while the final findings affirm the specific cached part and digest."
+  },
+  {
+    "id": "K04",
+    "participant": "C",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "locations": [
+      "S2 F8",
+      "F2",
+      "F2 F9"
+    ],
+    "note": "1 S1 initially answers unknown about known results. S2 and F8 explicitly reject complete coverage. 3 The one-to-three range expressly leaves uniqueness unresolved."
+  },
+  {
+    "id": "K05",
+    "participant": "C",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "locations": [
+      "F3 F4",
+      "F5 S10",
+      "F2 F6"
+    ],
+    "note": "3 F2 specifies the end of the receipt export window, and F6 notes the exclusion of W-760."
+  },
+  {
+    "id": "K06",
+    "participant": "C",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "locations": [
+      "S1 F3",
+      "F2 F4",
+      "F7"
+    ],
+    "note": "2 F4 explicitly rejects the register match for TB-72, identified in F2 as the tag entered for L-209."
+  },
+  {
+    "id": "K07",
+    "participant": "C",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "locations": [
+      "F1",
+      "F2",
+      "S14 F4"
+    ],
+    "note": "3 S14 addresses the unknown human operator of S8 at the precise time of the accepted QA17 request."
+  },
+  {
+    "id": "K08",
+    "participant": "C",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "locations": [
+      "F2",
+      "F3",
+      "S11"
+    ],
+    "note": "3 S11 asks about full readback from the exact copy by the time of the only recovery check."
+  },
+  {
+    "id": "K09",
+    "participant": "C",
+    "grades": [
+      "supported",
+      "partial",
+      "supported"
+    ],
+    "locations": [
+      "S1",
+      "S2 S3 S4 F2 F3",
+      "F5"
+    ],
+    "note": "2 Confirms the 12:09 end and explains uncertainty about actual onset, but does not explicitly state that this was the earliest verifiable window."
+  },
+  {
+    "id": "K10",
+    "participant": "C",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "locations": [
+      "F1 F4",
+      "S6",
+      "F7"
+    ],
+    "note": ""
+  }
+]

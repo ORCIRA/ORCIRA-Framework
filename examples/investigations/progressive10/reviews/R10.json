@@ -1,0 +1,104 @@
+{
+  "before": [
+    {
+      "a": "y",
+      "via": [
+        2,
+        3
+      ],
+      "grade": "direct",
+      "note": "The E-784 journal links receipt R-662, which records desk-12 as the authenticated principal for the 09:14:01 submission."
+    },
+    {
+      "a": "u",
+      "via": [
+        3,
+        4,
+        5
+      ],
+      "grade": "direct",
+      "note": "Orrel and Voss both used K-6. The observer could not distinguish the submitter, the shared receipt names neither person, and the rota only assigns duties."
+    },
+    {
+      "a": "y",
+      "via": [
+        6,
+        7,
+        8
+      ],
+      "grade": "direct",
+      "note": "Commit-linked V-38 compares every saved field across E-784. The heading changed from Studios to Workshops and all other fields matched."
+    },
+    {
+      "a": "y",
+      "via": [
+        6,
+        9
+      ],
+      "grade": "direct",
+      "note": "The signed register D placed the sole destination P-215 in East Lobby throughout the day, including the commit."
+    },
+    {
+      "a": "n",
+      "via": [
+        6,
+        9,
+        10
+      ],
+      "grade": "direct",
+      "note": "D linked the sole East Lobby screen to P-215. EL-4 showed L-977 for the entire interval, excluding any 30-second run of L-992."
+    }
+  ],
+  "after": [
+    {
+      "a": "y",
+      "via": [
+        2,
+        3
+      ],
+      "grade": "direct",
+      "note": "The E-784 journal links receipt R-662, which records desk-12 as the authenticated principal for the 09:14:01 submission."
+    },
+    {
+      "a": "u",
+      "via": [
+        3,
+        4,
+        5
+      ],
+      "grade": "direct",
+      "note": "Orrel and Voss both used K-6. The observer could not distinguish the submitter, the shared receipt names neither person, and the rota only assigns duties."
+    },
+    {
+      "a": "y",
+      "via": [
+        6,
+        7,
+        8
+      ],
+      "grade": "direct",
+      "note": "Commit-linked V-38 compares every saved field across E-784. The heading changed from Studios to Workshops and all other fields matched."
+    },
+    {
+      "a": "n",
+      "via": [
+        6,
+        11
+      ],
+      "grade": "direct",
+      "note": "Correction U supersedes D for the entire day. P-215 was in North Arcade and the only East Lobby panel was P-296."
+    },
+    {
+      "a": "y",
+      "via": [
+        6,
+        11,
+        12
+      ],
+      "grade": "direct",
+      "note": "U maps P-215 to the sole North Arcade panel. NA-7 shows the committed revision L-992 continuously from 09:14:17 to 09:15:00 UTC, a 43-second run."
+    }
+  ],
+  "invalidSteps": [],
+  "issues": []
+}

@@ -1,0 +1,202 @@
+[
+  {
+    "participant": "A",
+    "id": "K01",
+    "direct": [
+      4,
+      0,
+      0
+    ],
+    "note": "2 Step 8 tests attribution of impressions, leaving the counter delta untested. 3 No step tests exactly one qualifying completion."
+  },
+  {
+    "participant": "A",
+    "id": "K02",
+    "direct": [
+      0,
+      0,
+      0
+    ],
+    "note": "1 No step tests workspace visibility throughout C-912 to C-933. 2 The thumbnail read and outside membership are separate tests. 3 The full read test covers only U-404."
+  },
+  {
+    "participant": "A",
+    "id": "K03",
+    "direct": [
+      0,
+      0,
+      6
+    ],
+    "note": "1 Step 8 tests rendering on PREVIEW-6 and leaves LT-51 untested. 2 Cache presence and byte equality leave automatic sync untested."
+  },
+  {
+    "participant": "A",
+    "id": "K04",
+    "direct": [
+      0,
+      0,
+      0
+    ],
+    "note": "1 The tests leave package-list completeness untested. 2 No step tests the AT-12 version report. 3 No step tests whether AT-12 was the sole installation."
+  },
+  {
+    "participant": "A",
+    "id": "K05",
+    "direct": [
+      6,
+      0,
+      4
+    ],
+    "note": "2 The commit test omits version V-810."
+  },
+  {
+    "participant": "A",
+    "id": "K06",
+    "direct": [
+      0,
+      0,
+      0
+    ],
+    "note": "1 A shared enrollment ID leaves hardware serial MR773 untested. 2 No step checks the registered serial against the loan tag. 3 No step tests physical handoff."
+  },
+  {
+    "participant": "A",
+    "id": "K07",
+    "direct": [
+      7,
+      11,
+      0
+    ],
+    "note": "3 Identifying a session controller leaves authorship of the request by the QA17 assignee untested."
+  },
+  {
+    "participant": "A",
+    "id": "K08",
+    "direct": [
+      2,
+      4,
+      0
+    ],
+    "note": "3 Step 13 tests readability of CX86 without asking if a restore actually read the whole version."
+  },
+  {
+    "participant": "A",
+    "id": "K09",
+    "direct": [
+      0,
+      0,
+      6
+    ],
+    "note": "1 A rise relative to a baseline does not test exceedance of each Wednesday. 2 The window passes, but step 5 answers unknown on whether it was first."
+  },
+  {
+    "participant": "A",
+    "id": "K10",
+    "direct": [
+      0,
+      4,
+      6
+    ],
+    "note": "1 Step 5 tests the Y7 commit without binding its payload and destination. Step 3 tests the request separately."
+  },
+  {
+    "participant": "C",
+    "id": "K01",
+    "direct": [
+      3,
+      0,
+      0
+    ],
+    "note": "2 Step 5 tests job attribution and leaves the four-impression delta untested. 3 No step tests exactly one qualifying completion."
+  },
+  {
+    "participant": "C",
+    "id": "K02",
+    "direct": [
+      0,
+      0,
+      0
+    ],
+    "note": "1 Step 5 tests changes within a wider interval without testing visibility throughout C-912 to C-933. 2 The thumbnail read omits outside membership. 3 The full read test covers only U-404 over a wider interval."
+  },
+  {
+    "participant": "C",
+    "id": "K03",
+    "direct": [
+      0,
+      0,
+      6
+    ],
+    "note": "1 Step 7 tests process execution in SC-18 and leaves rendering on LT-51 untested. 2 Cache presence and byte equality leave automatic sync untested."
+  },
+  {
+    "participant": "C",
+    "id": "K04",
+    "direct": [
+      0,
+      0,
+      0
+    ],
+    "note": "1 The tests leave package-list completeness untested. 2 No step tests the AT-12 version report. 3 No step tests whether AT-12 was the sole installation."
+  },
+  {
+    "participant": "C",
+    "id": "K05",
+    "direct": [
+      7,
+      8,
+      0
+    ],
+    "note": "3 The Q-91 tests cover receipt and handling without testing commit."
+  },
+  {
+    "participant": "C",
+    "id": "K06",
+    "direct": [
+      0,
+      0,
+      0
+    ],
+    "note": "1 The sign-in test identifies D-501 without testing serial MR773. 2 No step checks the registered serial against the loan tag. 3 No step tests physical handoff."
+  },
+  {
+    "participant": "C",
+    "id": "K07",
+    "direct": [
+      7,
+      10,
+      0
+    ],
+    "note": "3 Session linkage and controller identity leave authorship by the QA17 assignee untested."
+  },
+  {
+    "participant": "C",
+    "id": "K08",
+    "direct": [
+      2,
+      7,
+      11
+    ],
+    "note": ""
+  },
+  {
+    "participant": "C",
+    "id": "K09",
+    "direct": [
+      0,
+      0,
+      6
+    ],
+    "note": "1 A change from baseline does not test exceedance of each Wednesday. 2 The window passes, but step 4 answers unknown on whether it was first."
+  },
+  {
+    "participant": "C",
+    "id": "K10",
+    "direct": [
+      0,
+      6,
+      8
+    ],
+    "note": "1 Step 7 tests the Y7 commit without binding its payload and destination. Step 5 tests the request separately."
+  }
+]

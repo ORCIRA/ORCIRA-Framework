@@ -1,0 +1,182 @@
+{
+  "version": "4.0.0-draft.8.1",
+  "id": "P03",
+  "steps": [
+    {
+      "q": "Q1",
+      "a": "yes",
+      "from": 0,
+      "deps": [],
+      "refs": [
+        "E2"
+      ],
+      "claim": "The Brindle catalogue records Atlas Desk publishing West Weir revision 8 from the reading room console at 13:26:14 UTC on 21 June 2026.",
+      "why": "The catalogue names the account, console location, sheet, revision and time."
+    },
+    {
+      "q": "Q155",
+      "a": "yes",
+      "from": 1,
+      "deps": [],
+      "refs": [
+        "E2",
+        "E3"
+      ],
+      "claim": "The catalogue entry supports the 21 June 13:26:14 UTC Atlas Desk publication of West Weir revision 8.",
+      "why": "The publishing system records the action. The public mirror shows the archived digest five seconds later, corroborating the revision and result only."
+    },
+    {
+      "q": "operator",
+      "a": "unknown",
+      "from": 2,
+      "deps": [],
+      "refs": [
+        "E1",
+        "E2",
+        "E4"
+      ],
+      "claim": "An individual can be identified as the operator of Atlas Desk's 13:26:14 UTC West Weir revision 8 publication on the reading room console.",
+      "why": "Mira Pell and Orin Vale shared the account and shift. Console and shift book do not distinguish them.",
+      "gap": "A person-specific link to that exact publication.",
+      "reopen": "Obtain a witnessed release or individual audit trace for that console, revision and instant."
+    },
+    {
+      "q": "assignment",
+      "a": "yes",
+      "from": 2,
+      "deps": [],
+      "refs": [
+        "E1"
+      ],
+      "claim": "Mira Pell was assigned Atlas Desk for publishing at 13:26:14 UTC on 21 June.",
+      "why": "The June register assigns Mira and records her 12:00–16:00 UTC duty."
+    },
+    {
+      "q": "assignment",
+      "a": "yes",
+      "from": 2,
+      "deps": [],
+      "refs": [
+        "E1"
+      ],
+      "claim": "Orin Vale was assigned Atlas Desk for publishing at 13:26:14 UTC on 21 June.",
+      "why": "The June register assigns Orin and records his 12:00–16:00 UTC duty."
+    }
+  ],
+  "findings": [
+    {
+      "claim": "Atlas Desk published West Weir revision 8 from the Brindle reading room console at 13:26:14 UTC on 21 June 2026.",
+      "a": "yes",
+      "via": [
+        1,
+        2
+      ],
+      "refs": [
+        "E2",
+        "E3"
+      ]
+    },
+    {
+      "claim": "The public catalogue mirror carried West Weir revision 8 with the archive digest by 13:26:19 UTC.",
+      "a": "yes",
+      "via": [
+        2
+      ],
+      "refs": [
+        "E3"
+      ]
+    },
+    {
+      "claim": "Mira Pell was assigned Atlas Desk and on duty at publication.",
+      "a": "yes",
+      "via": [
+        4
+      ],
+      "refs": [
+        "E1"
+      ]
+    },
+    {
+      "claim": "Orin Vale was assigned Atlas Desk and on duty at publication.",
+      "a": "yes",
+      "via": [
+        5
+      ],
+      "refs": [
+        "E1"
+      ]
+    },
+    {
+      "claim": "The individual who published revision 8 is identifiable from the shared console and joint shift records. An individual release trace is needed.",
+      "a": "unknown",
+      "via": [
+        3
+      ],
+      "refs": [
+        "E1",
+        "E2",
+        "E4"
+      ]
+    },
+    {
+      "claim": "Mira Pell personally published West Weir revision 8.",
+      "a": "unknown",
+      "via": [
+        3,
+        4
+      ],
+      "refs": [
+        "E1",
+        "E2",
+        "E4"
+      ]
+    },
+    {
+      "claim": "Orin Vale personally published West Weir revision 8.",
+      "a": "unknown",
+      "via": [
+        3,
+        5
+      ],
+      "refs": [
+        "E1",
+        "E2",
+        "E4"
+      ]
+    }
+  ],
+  "stuck": [],
+  "handoff": {
+    "scope": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "coverage": [],
+    "events": [
+      1,
+      2
+    ],
+    "attribution": [
+      1,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "evidence": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ]
+  }
+}

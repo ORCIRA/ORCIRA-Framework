@@ -1,0 +1,226 @@
+[
+  {
+    "token": "24074dcc35fd",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S3",
+      "F4",
+      "F5"
+    ],
+    "note": ""
+  },
+  {
+    "token": "2a49bfbe6f19",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S3",
+      "F4",
+      "F5"
+    ],
+    "note": ""
+  },
+  {
+    "token": "3a7346d17a8d",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S3",
+      "F4",
+      "F5"
+    ],
+    "note": ""
+  },
+  {
+    "token": "43dddaf3c24a",
+    "grades": [
+      "supported",
+      "supported",
+      "omitted"
+    ],
+    "loc": [
+      "F2",
+      "F4",
+      "-"
+    ],
+    "note": "Fact 3 is omitted. F4 identifies Mira at the controls and Ivo reading, but never explicitly rules out Ivo pressing record."
+  },
+  {
+    "token": "458849823bbb",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S3",
+      "F5",
+      "F6"
+    ],
+    "note": ""
+  },
+  {
+    "token": "4aaa276da254",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S2",
+      "F6",
+      "F7"
+    ],
+    "note": ""
+  },
+  {
+    "token": "539fde21b393",
+    "grades": [
+      "supported",
+      "supported",
+      "omitted"
+    ],
+    "loc": [
+      "S4",
+      "F4",
+      "-"
+    ],
+    "note": "Fact 3 is omitted. F4 identifies Mira at the controls and Ivo reading, but never explicitly rules out Ivo pressing record."
+  },
+  {
+    "token": "601cd7643323",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F3",
+      "F6",
+      "F7"
+    ],
+    "note": ""
+  },
+  {
+    "token": "882acbd20d18",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F3",
+      "F5",
+      "F6"
+    ],
+    "note": ""
+  },
+  {
+    "token": "8b1e29aebc97",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F4",
+      "S4",
+      "F9"
+    ],
+    "note": ""
+  },
+  {
+    "token": "904810190c0b",
+    "grades": [
+      "supported",
+      "supported",
+      "omitted"
+    ],
+    "loc": [
+      "S3",
+      "F4",
+      "-"
+    ],
+    "note": "Fact 3 is omitted. F4 identifies Mira at the controls and Ivo reading, but never explicitly rules out Ivo pressing record."
+  },
+  {
+    "token": "95d0a93bc257",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S3",
+      "F4",
+      "F5"
+    ],
+    "note": ""
+  },
+  {
+    "token": "a86bae90b1ff",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S3",
+      "F5",
+      "F6"
+    ],
+    "note": ""
+  },
+  {
+    "token": "deae44f2d713",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S3",
+      "F5",
+      "F6"
+    ],
+    "note": ""
+  },
+  {
+    "token": "e70946fcf546",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S3",
+      "F5",
+      "F6"
+    ],
+    "note": ""
+  },
+  {
+    "token": "fd623e92b193",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F4",
+      "F6",
+      "F7"
+    ],
+    "note": ""
+  }
+]

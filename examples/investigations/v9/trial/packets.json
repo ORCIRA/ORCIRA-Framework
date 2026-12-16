@@ -1,0 +1,25 @@
+[
+ {"id":"T1","exhibits":[
+ "E1 The transport archive for 09:00–10:00 UTC on 11 December is searchable but contains no delivery record for M17 to Bay. The provider acknowledges dropped events at 09:10.",
+ "E2 A separate signed mailbox journal records M17 delivered to Bay at 09:10. The journal schema confirms the row is final mailbox deposit. The full r3 part list includes A8. The delivered copy and manifest agree.",
+ "E3 Independent acquisition receipts match every byte of A8 to local copy X4 on client C9. Its unique device history records creation at 07:00 the same day. X4 was unchanged through 10:00. No correlation to any later extraction exists.",
+ "E4 A client presentation record identifies the exact r3 part A8 and shows its first page visible on C9 at 09:17. The record specifies an in-client preview, with no local copy identifier. Detached file-use records are absent for 09:05–09:45.",
+ "E5 Two separately originating, reproducible analyses of the exact part agree that the specified harmful capability criterion H2 is met. Both independently rule out the named benign conversion alternative. No endpoint behavior observation is available."],
+ "tests":["The delivered M17 r3 in Bay included A8.","The exact A8 meets H2.","The delivery produced the local file instance X4.","The first page of A8 appeared on C9.","Process P40 opened X4 on C9 between 09:05 and 09:45."]},
+ {"id":"T2","exhibits":[
+ "E1 Identity archive IA records account Team performing release operation D31 on service host H7 at 16:01 UTC. The authenticated control log, validated against the release event schema, confirms D31 committed revision V5.",
+ "E2 A signed console witness record and independent individual release receipt each identify Toni as the sole manual initiator of D31 on H7. The complete control history rules out delegation, co-initiation and unattended execution. Casey also held the account's duty assignment.",
+ "E3 The release register expressly covers D31 on H7 and V5 in this interval. Separate policy history confirms a viewer permission granted to account Team for V5 was in effect at 16:03. An access request K8 by Team at 16:03 was served, but the record of which of two valid grants authorized K8 is unavailable."],
+ "tests":["D31 committed V5.","Casey initiated D31.","Toni initiated D31.","The Team viewer permission for V5 was in effect at 16:03.","Grant G6 specifically authorized K8."]},
+ {"id":"T3","exhibits":[
+ "E1 At 11:02 UTC on 9 December a signed storage receipt records complete object V8, revision B, on reader station R6. The immutable manifest lists 28 distinct pages.",
+ "E2 The page display service reports pages 1, 2, 3, 4 and 5 visible before 11:06. Each presented page generated two records. Stable page and display IDs show the second record is a forwarded copy. The signed report and local presentation trace agree.",
+ "E3 Priya's signed statement and an independently attributable, contemporaneous page review record confirm she personally read pages 1, 2, 4 and 5 of V8 revision B. Page 4 was read twice. Her review of page 3 is unconfirmed. From 11:06 until noon no per-page records survived. No one else can confirm what she read then."],
+ "tests":["Station R6 received complete revision B.","Page 3 appeared on R6.","Priya personally read at least four distinct pages of B by noon.","Priya personally read at least five distinct pages of B by noon.","Priya personally read page 3."]},
+ {"id":"T4","exhibits":[
+ "E1 On 3 November a validated process journal identifies completed export process P9 on host Cedar. Its event time is bounded to 10:02:01–10:02:05 UTC inclusive after clock correction.",
+ "E2 A distinct gateway record establishes transfer attempt T9, with initiation bounded to 10:02:04–10:02:07 UTC inclusive after clock correction. No ordering token or other clock is available. The gateway cannot identify the originating process. Cedar was one of six devices sharing this gateway.",
+ "E3 The independent transfer service confirms the same T9 reached its acceptance gate at 10:02:10–10:02:11 UTC. A complete destination ledger shows zero payload bytes and a rejected transfer for T9. The record schema establishes these are final states.",
+ "E4 Validated service measurements on the same bounded population show a rise from zero to six failed deliveries in matched five-minute windows. Neither the samples nor the gateway retain any linkage between P9 and the six failures."],
+ "tests":["P9 completed before T9 started.","P9 completed before T9 reached its acceptance gate.","P9 initiated T9.","T9 delivered payload bytes.","The measured failed delivery count increased."]}
+]

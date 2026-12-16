@@ -1,0 +1,23 @@
+{
+  "provisional": {
+    "edited_retained": 0,
+    "all_held": 53,
+    "with_unknown": 8,
+    "questions_by_state": 165,
+    "joined": 105,
+    "changed": 23,
+    "renewed": 18
+  },
+  "repetitions": {
+    "same_alert": 0,
+    "same_record": 0,
+    "same_org": 0,
+    "same_shape": 1,
+    "same_cause": 0
+  },
+  "hold_multiplicity": {
+    "2": 23,
+    "1": 28,
+    "3": 2
+  }
+}

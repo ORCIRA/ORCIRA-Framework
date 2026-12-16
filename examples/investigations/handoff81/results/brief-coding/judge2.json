@@ -1,0 +1,29 @@
+[
+  {
+    "token": "2d466296e1",
+    "answers": [
+      "unstated",
+      "yes",
+      "no"
+    ],
+    "note": "The summary leaves scrolling, V-39 display and whether anyone saw 16:00 open. It does not specify whether the hours table entered the viewport on either load."
+  },
+  {
+    "token": "4a8b8f9b5f",
+    "answers": [
+      "unknown",
+      "yes",
+      "no"
+    ],
+    "note": "The hours were initially offscreen on V-36. Later visibility and V-39 display are explicitly unresolved."
+  },
+  {
+    "token": "e14f7cfe7b",
+    "answers": [
+      "unknown",
+      "yes",
+      "no"
+    ],
+    "note": "The hours began below view on V-36. Later scrolling and V-39 visibility remain unknown."
+  }
+]

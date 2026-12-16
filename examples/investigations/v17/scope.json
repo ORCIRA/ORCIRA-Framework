@@ -1,0 +1,44 @@
+{
+  "pin": "48b3727f506ddb65cec735f13855cb3b2a91fdc933a8744863e3388d1189ecfe",
+  "assessments": 1599,
+  "connections": 1410,
+  "totals": {
+    "intact route": {
+      "tests": 3009,
+      "passed": 3009
+    },
+    "subject substitution": {
+      "tests": 3009,
+      "passed": 3009
+    },
+    "changed interval": {
+      "tests": 3009,
+      "passed": 3009
+    },
+    "removed binding": {
+      "tests": 10571,
+      "passed": 10571
+    },
+    "withdrawal reaches direct finding": {
+      "tests": 3009,
+      "passed": 3009
+    },
+    "self-dependent proof rejected": {
+      "tests": 3009,
+      "passed": 3009
+    },
+    "missing evidence rejected": {
+      "tests": 3009,
+      "passed": 3009
+    },
+    "unknown evidence rejected": {
+      "tests": 3009,
+      "passed": 3009
+    },
+    "changed units": {
+      "tests": 35,
+      "passed": 35
+    }
+  },
+  "misses": 0
+}

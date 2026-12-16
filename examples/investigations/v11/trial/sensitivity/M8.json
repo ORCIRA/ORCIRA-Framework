@@ -1,0 +1,19 @@
+{
+  "opening": [-4, -4, -2, -3, -5],
+  "reports": [
+    ["y7", "y11", "n9", "N12", "U14"],
+    ["n25", "N29", "y27", "N28", "U14"],
+    ["y38", "y42", "n40", "y47", "U14"]
+  ],
+  "flags": [
+    {"visit": 31, "why": "The overlap test requires complete comparable lists for a No. The opener has no account key. The empty vendor subset logically proves disjointness, but the stated test lacks that exception."},
+    {"visit": 34, "why": "Adding a direct grant to plum alone cannot disprove the audience union without resolving whether plum already belonged to the group. Visit 48 corrects this before reporting."}
+  ],
+  "extra": [
+    "Was every reader eligible under the host's participant-or-Proofreader rule?",
+    "Did every meeting participant have access?",
+    "Was the transcript listing visible to the reporting vendor?",
+    "Did plum or any vendor account actually open the transcript?"
+  ],
+  "note": "Opening question 4 names the vendor but restricts its inquiry to people outside the expected audience, missing vendor group members and the full account count. Question 2 combines attendees with Proofreaders, question 3 asks about access changes generally, and question 5 never names elm. Visits 11 and 42 affirm exactly one vendor. Visit 29's negative alone does not imply none, but its basis states zero. Visit 12 excludes a direct grant to the only vendor identified in 11. Visit 28 rules out vendors across the complete audience, including direct grants. Visit 14 explicitly says the sole opener's name is unavailable, leaving elm unresolved throughout."
+}

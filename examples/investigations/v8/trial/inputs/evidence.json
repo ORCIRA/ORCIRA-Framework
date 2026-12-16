@@ -1,0 +1,278 @@
+[
+  {
+    "id": "P01",
+    "exhibits": [
+      {
+        "id": "E1",
+        "text": "The Gannet Tramway display registry lists the entire Pier Line fleet at 08:00 UTC on 17 May 2026 as feeds P11, P12, P13, P14 and P15. Each feed stores its own setting for the high-tide banner."
+      },
+      {
+        "id": "E2",
+        "text": "At 08:00:03 UTC on 17 May, the display monitor read the live settings for P11 and P12. P11 returned high_tide_banner=true and P12 returned high_tide_banner=false."
+      },
+      {
+        "id": "E3",
+        "text": "The monitor's 08:00:04 UTC read of P13 on 17 May returned high_tide_banner=false from the live feed."
+      },
+      {
+        "id": "E4",
+        "text": "The P14 request sent at 08:00:04 UTC on 17 May closed after ten seconds without a reply. The monitor left the value blank."
+      },
+      {
+        "id": "E5",
+        "text": "At 08:00:05 UTC on 17 May, the P15 adapter returned a cached high_tide_banner=true sample collected at 19:20 UTC on 14 May. The adapter marks samples older than five minutes as expired."
+      }
+    ]
+  },
+  {
+    "id": "P02",
+    "exhibits": [
+      {
+        "id": "E1",
+        "text": "The North Quay Theatre equipment register pairs case Q7 with portable sound meter serial SM-4186. The serial is engraved beneath the meter's display."
+      },
+      {
+        "id": "E2",
+        "text": "On 9 June 2026 at 14:10 UTC, North Quay's dock clerk and the Vale Playhouse courier signed a transfer slip for SM-4186. The courier recorded the engraving after opening Q7."
+      },
+      {
+        "id": "E3",
+        "text": "The Vale Playhouse receiving log records SM-4186 checked into its empty rehearsal room at 14:52 UTC on 9 June. The room's equipment dock read the meter's serial at 14:54 UTC."
+      },
+      {
+        "id": "E4",
+        "text": "The internal event journal for SM-4186 records a scheduled self-test at 15:00 UTC on 9 June. The onboard timer started and completed the test in unattended mode. The operator field is empty and the manual control counter stayed at 31."
+      }
+    ]
+  },
+  {
+    "id": "P03",
+    "exhibits": [
+      {
+        "id": "E1",
+        "text": "The Brindle Map Room's June 2026 duty register assigns the shared publishing account Atlas Desk to two editors, Mira Pell and Orin Vale. Both were on duty in the reading room from 12:00 to 16:00 UTC on 21 June."
+      },
+      {
+        "id": "E2",
+        "text": "At 13:26:14 UTC on 21 June 2026, the map catalogue recorded Atlas Desk publishing revision 8 of the West Weir sheet from the reading room console."
+      },
+      {
+        "id": "E3",
+        "text": "At 13:26:19 UTC the public catalogue mirror recorded revision 8 of West Weir as available. Its file digest matches the revision stored in the publishing archive."
+      },
+      {
+        "id": "E4",
+        "text": "The reading room console log for that shift records only the shared account and console number. The shift book has a joint entry for the two editors and no individual entries for sheet releases."
+      }
+    ]
+  },
+  {
+    "id": "P04",
+    "exhibits": [
+      {
+        "id": "E1",
+        "text": "The Tern Moor survey office's signed roster for the Ridge crew on 6 July 2026 lists Ena Moss, Kai Bell, Teo Lake and Dot Wynn. There were no substitutes that day."
+      },
+      {
+        "id": "E2",
+        "text": "At 07:30 UTC on 6 July, the storekeeper completed the Ridge crew's departure inventory. Each row records whether the named person carried a survey prism when leaving the store. The signed sheet contains four rows."
+      },
+      {
+        "id": "E3",
+        "text": "The first two rows of the 6 July departure sheet list Ena Moss with a prism, serial RP-22, and Kai Bell with no prism."
+      },
+      {
+        "id": "E4",
+        "text": "The remaining rows of the same sheet list Teo Lake with no prism and Dot Wynn with a prism, serial RP-29."
+      }
+    ]
+  },
+  {
+    "id": "P05",
+    "exhibits": [
+      {
+        "id": "E1",
+        "text": "On 12 August 2026 at 06:12:00 UTC, the Cinder Ridge kiln office queued firing chart FC-81 for the tile museum's print shop. The queue assigned immutable job ID J-602. The shop issues a receipt for each job it accepts."
+      },
+      {
+        "id": "E2",
+        "text": "At 06:12:03 UTC the dispatch worker finished writing J-602 to the outgoing connection. The connection closed before the worker received a response. The job journal contains no later entry for J-602."
+      },
+      {
+        "id": "E3",
+        "text": "At 06:13:00 UTC the queue created a retry of J-602 with immutable job ID J-619 and the same FC-81 file digest. The worker sent J-619 at 06:13:02 UTC."
+      },
+      {
+        "id": "E4",
+        "text": "The office's receipt folder through 09:00 UTC on 12 August holds one receipt for FC-81. It records the print shop accepting J-619 at 06:13:04 UTC. The shop's intake journal for that morning is unavailable."
+      }
+    ]
+  },
+  {
+    "id": "P06",
+    "exhibits": [
+      {
+        "id": "E1",
+        "text": "The Aster Dunes conservation archive's sealed ledger covers every completed map export from 09:00 through 09:59 UTC on 3 September 2026. It contains two rows. The exporter assigns a new operation number on each completed export and prints it on the receipt."
+      },
+      {
+        "id": "E2",
+        "text": "The first ledger row records operation X-704 at 09:08:23 UTC, exporting the East Bluff contour map to the field archive. The attached receipt bears number R-31."
+      },
+      {
+        "id": "E3",
+        "text": "The second row records operation X-719 at 09:37:41 UTC, exporting the East Bluff contour map to the exhibit archive. The attached receipt bears number R-46."
+      },
+      {
+        "id": "E4",
+        "text": "At 10:05 UTC the filing clerk's copy log records two copies of R-31 for the field binder and one copy each of R-31 and R-46 for the monthly folder. Each copy retains the operation number and timestamp of its source receipt."
+      }
+    ]
+  },
+  {
+    "id": "P07",
+    "exhibits": [
+      {
+        "id": "E1",
+        "text": "Birchfold Bindery, brass die register, 2026-04-08 08:30 CDT. Die BD-381 carries a permanent edge engraving BD-381. Its rack name changed from Heron to Reed at 08:15. The rack name Heron moved to BD-402 at 08:20."
+      },
+      {
+        "id": "E2",
+        "text": "Tool desk slip TS-71, 2026-04-08 08:42 CDT. Clerk T-09 recorded a visual check of the engraving BD-381 and released the die to binder B-14. The printed slip still says Heron."
+      },
+      {
+        "id": "E3",
+        "text": "Shift book SB-12, 2026-04-08 CDT. At 09:03 B-14 wrote, “Passed Reed to B-26 at the foil bench at 08:55.” At 09:11 B-26 wrote, “I took the foil roll only. I never took the die.” The receipt box is blank."
+      },
+      {
+        "id": "E4",
+        "text": "Press 3 inspection video V-520, 2026-04-08 09:05:10 to 09:06:02 CDT. Continuous close-up shows the edge engraving BD-381 as the die is clamped, pressed into a blank cover and lifted, leaving a fresh impression. The frame covers the platen and gloved hands."
+      },
+      {
+        "id": "E5",
+        "text": "Press 3 cycle register C-983, 2026-04-08 09:05:44 CDT. Stroke complete, load 8.2 kN. The press records all morning strokes under the shared shift code AM-2."
+      }
+    ]
+  },
+  {
+    "id": "P08",
+    "exhibits": [
+      {
+        "id": "E1",
+        "text": "Fernloop Conservatory, irrigation desk rule IR-6, effective 2026-05-01 00:00 through 2026-05-31 23:59 EDT. Each noon roster fully replaces the previous list. Count each listed valve ID once. At noon use its last completed test from 10:00 through 12:00 that day, inclusive. FLOW means ready, BLOCKED means failed. Without a qualifying completion the status is unknown."
+      },
+      {
+        "id": "E2",
+        "text": "Signed controller roster R-18, 2026-05-18 12:00 EDT. House 4 valves V-21, V-22, V-23, V-24."
+      },
+      {
+        "id": "E3",
+        "text": "Controller completion ledger L-18, complete for 2026-05-18 09:00 to 12:00 EDT. 09:47 V-24 FLOW, 10:12 V-21 FLOW, 10:20 V-22 BLOCKED, 10:33 V-23 BLOCKED, 11:41 V-23 FLOW."
+      },
+      {
+        "id": "E4",
+        "text": "Signed controller roster R-19, 2026-05-19 12:00 EDT. House 4 valves V-21, V-23, V-24, V-25."
+      },
+      {
+        "id": "E5",
+        "text": "Controller completion ledger L-19, complete for 2026-05-19 09:00 to 12:00 EDT. 10:02 V-22 FLOW, 10:11 V-23 FLOW, 10:16 V-24 FLOW, 10:31 V-25 FLOW, 11:57 V-23 BLOCKED."
+      }
+    ]
+  },
+  {
+    "id": "P09",
+    "exhibits": [
+      {
+        "id": "E1",
+        "text": "Amberstrand Theatre, publication register PUB-93, 2026-06-12 13:00 to 14:00 BST. Document D-610, “Stage plan,” had two immutable versions. Revision 7 was current at 13:00. Revision 8 became current at 13:20. Saved revision links continue to open the pinned revision."
+      },
+      {
+        "id": "E2",
+        "text": "Viewer event dictionary VD-4, effective 2026-06-12 00:00 to 23:59 BST. READ_OK records successful display of the document body and identifies the revision. SELECT records a title click before the viewer resolves the revision. Each event has a separate sequence number."
+      },
+      {
+        "id": "E3",
+        "text": "Archive export receipt AX-208, 2026-06-12 14:04 BST. Viewer events for account A-52 in the 13:00 to 14:00 BST window span sequences 481 through 487. Delivered 481 through 483 and 486 through 487. The middle segment timed out."
+      },
+      {
+        "id": "E4",
+        "text": "Viewer export AX-208, account A-52, 2026-06-12 BST. 481 at 13:09 SIGN_IN. 482 at 13:26 READ_OK D-610 revision 7 via pinned link. 483 at 13:33 SELECT D-610 “Stage plan.” 486 at 13:45 CLOSE_LIST. 487 at 13:51 SIGN_OUT."
+      }
+    ]
+  },
+  {
+    "id": "P10",
+    "exhibits": [
+      {
+        "id": "E1",
+        "text": "Slatewater Sound School, equipment counter receipt LN-812, 2026-03-17 15:05 MDT. Student N-17, Ivo Pell, signed out field recorder FR-68 for Studio B. Counter staff checked the serial plate at checkout and at return by N-17 at 16:02."
+      },
+      {
+        "id": "E2",
+        "text": "Studio B attendance sheet AT-44, 2026-03-17 15:15 to 15:55 MDT. Tutor N-04 checked in Ivo Pell N-17, Mira Fen N-38 and Sol Venn N-42 in person. All three attended the recording exercise."
+      },
+      {
+        "id": "E3",
+        "text": "Recorder FR-68 internal take log TL-68, 2026-03-17 MDT. Take TK-309 began at 15:31:08 with the front-panel record key and ended at 15:33:21 with the front-panel stop key. The borrower field N-17 was copied from LN-812 at checkout."
+      },
+      {
+        "id": "E4",
+        "text": "Tutor N-04 signed observation card OC-309 at 15:37 MDT on 2026-03-17. “I checked the FR-68 plate, then watched Mira Fen, N-38, hold that recorder and start and stop TK-309 herself. Ivo read the script.”"
+      },
+      {
+        "id": "E5",
+        "text": "Studio B single-camera recording CAM-44, 2026-03-17 15:30:58 to 15:33:30 MDT. The continuous shot shows the participant wearing N-38 operate both keys on the recorder labeled FR-68. The slate at the start of the take reads TK-309."
+      }
+    ]
+  },
+  {
+    "id": "P11",
+    "exhibits": [
+      {
+        "id": "E1",
+        "text": "Copperwick Textile Cooperative, sealed lot roster LR-57, 2026-07-02 07:45 CEST. Lot L-57 comprises five rolls, R-101, R-102, R-103, R-104 and R-105. Each roll has a permanent unique tag."
+      },
+      {
+        "id": "E2",
+        "text": "Quality office procedure QC-9, active 2026-07-02 08:00 to 12:00 CEST. The lot manifest must contain exactly one row per roster tag. A signed bench reading tied to a scanned tag is the final result for that roll. Widths of at least 140.0 cm pass. The lot passes only if all five rolls pass."
+      },
+      {
+        "id": "E3",
+        "text": "Manifest M-57, exported 2026-07-02 11:30 CEST. The five rows in file order are R-101 PASS, R-102 PASS, R-103 FAIL, R-102 PASS, R-105 PASS. Footer totals are four passes and one failure."
+      },
+      {
+        "id": "E4",
+        "text": "Bench 2 signed scan journal J-57A, 2026-07-02 CEST. 08:54 R-101 measured 141.2 cm, 09:07 R-102 measured 140.0 cm, 09:22 R-103 measured 139.4 cm. Each reading is signed by inspector Q-18."
+      },
+      {
+        "id": "E5",
+        "text": "Bench 2 signed scan journal J-57B, 2026-07-02 09:30 to 11:25 CEST. Inspector Q-18 signed a 142.1 cm reading for R-105 at 10:16. The journal archive lists J-57A and J-57B as the only sheets received for L-57 by 11:30."
+      }
+    ]
+  },
+  {
+    "id": "P12",
+    "exhibits": [
+      {
+        "id": "E1",
+        "text": "Windrow Ferry, incident log IN-62, 2026-08-21 06:00 to 07:00 PDT. The public timetable service TT-6 is available when an external request returns the complete current sailing list within three seconds. The expected list for the full hour is edition S-318, 24 sailings."
+      },
+      {
+        "id": "E2",
+        "text": "External monitor MX-8, 2026-08-21 PDT. Checks finished at 06:05:00 with S-318, 24 sailings in 1.3 seconds, at 06:10:00 with a timeout and at 06:15:00 with a timeout. Its scheduler recorded no checks from 06:15:01 through 06:34:59 during a collector restart."
+      },
+      {
+        "id": "E3",
+        "text": "Operations console OP-24, 2026-08-21 PDT. TT-6 restarted at 06:21:12. An internal process check returned RUNNING at 06:21:20. The check reads process state only."
+      },
+      {
+        "id": "E4",
+        "text": "Harbor kiosk K-7 display journal, 2026-08-21 06:26:04 PDT. Screen refreshed with edition S-318, 24 sailings, from a local copy saved at 06:02:17. The kiosk made no network request during that refresh."
+      },
+      {
+        "id": "E5",
+        "text": "External monitor MX-8, 2026-08-21 PDT. The first check after the restart finished at 06:35:00 with S-318, 24 sailings in 1.8 seconds. The 06:40:00 and 06:45:00 checks returned the same edition and count in 1.6 and 1.7 seconds respectively."
+      }
+    ]
+  }
+]

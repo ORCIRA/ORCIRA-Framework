@@ -1,0 +1,57 @@
+1	y	Q159	y	N367 records F951 extending the prior session
+2	y	Q4	y	Manifest links R746 to confirmed T9 resize
+3	y	Q1	y	T1147 identifies clara72 with recorded sign-in
+4	y	history	y	V58 reverted then increased again at 09:52
+5	y	Q186	u	PID 940 launch mode field lost
+6	y	Q425	n	Local service exclusively issued lease T1119
+7	y	Q190	n	L376 recorded only one invocation key use
+8	y	Q456	n	Statement processing medians both 109 ms
+9	y	Q7	u	D88 allocation accounting missing after header
+10	n	Q453	y	Local endpoint median rose 7 to 13 ms
+11	y	Q1	y	DS1623 identifies acct1623 signing into pine1637
+12	y	Q430	y	Exclusive authenticated peer identifies queue worker
+13	u	Q509	u	Callback completion times missing after 09:30
+14	y	Q426	y	Kernel parent distinguishes service manager from scheduler
+15	u	order	n	Directory response precedes startup despite clock uncertainty
+16	y	Q377	u	E1633 and X553 lack issuer namespace
+17	u	Q513	n	S38 readers measured 127 ms both intervals
+18	y	Q417	u	Shared broker omitted F2218 caller
+19	u	order	n	Compliance transition preceded O2148 by at least 3s
+20	y	Q12	n	Independent hour search omitted M648
+21	y	Q6	n	Complete Editor trace lacks R3738 handler
+22	y	Q279	n	App619 also acknowledged R615
+23	y	-	-	Tenants reuse M1707 without a W3808 link
+24	u	Q245	u	Earlier journal gap obscures F453 first appearance
+25	y	Q184	u	Incomplete sleep image digest for F995
+26	y	Q5	y	A606 notice M112 deposited into B98
+27	y	order	y	Latest transfer precedes earliest attestation by one second
+28	y	Q508	y	Harbor inbound transit rose 4 to 11 seconds
+29	y	-	-	Directories reuse R1385 without a unique account link
+30	y	Q507	y	S60 median startup rose 12 to 21 seconds
+31	u	Q253	y	A602 exclusive to U602 at 09:33
+32	y	Q307	u	Missing final receipts span proposed cutoff
+33	u	Q245	u	Cloned systems share S569 and F569 identifiers
+34	y	Q506	u	Second interval lacks connection start timestamps
+35	y	Q5	y	B52 journal confirms M2337 inbox commit
+36	y	Q6	u	Handler log gap follows R1996 queue acceptance
+37	y	Q507	y	S46 commit latency rose 95 to 146 ms
+38	y	-	-	Reused catalog reference cannot link file to query
+39	u	Q258	n	R935 running three minutes past proposed cutoff
+40	y	Q151	y	Independent boot header, synchronized clock and running code
+41	n	order	y	Write precedes gateway by at least nine seconds
+42	y	relation	y	Unique tamper tag links unloading to C795
+43	u	Q248	n	Worker599 was only an alias for worker591
+44	y	approval	n	P53 covers billing only, excluding volume records
+45	y	Q356	n	X622 observed catalog, another mirror supplied all segments
+46	y	Q455	u	Second interval covers one of five checks
+47	y	Q387	y	Unique peer registration confirms internal relay
+48	y	Q581	n	F178 median open latency held at 23 ms
+49	y	Q356	u	Sites reuse task and endpoint identifiers
+50	n	Q492	u	Second sign-in sample lacks units
+51	y	Q323	u	Missing J201 attempt number leaves retry unresolved
+52	n	Q299	y	Only B556 receipt falls inside proposed minute
+53	y	Q7	y	S8 inventory matches F15 revision two digest
+54	n	Q279	n	App396 processing continues beyond 09:22 cutoff
+55	y	Q485	u	Later sample combines lookups with unrelated routes
+56	n	Q502	n	Conversion queue medians both 245 ms
+57	y	Q486	y	Same job groups fell 235 to 148 ms

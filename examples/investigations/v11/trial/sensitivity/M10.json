@@ -1,0 +1,15 @@
+{
+  "opening": [2, 2, 4, 5, -3],
+  "reports": [
+    ["y2", "n3", "y5", "u8", "y6"],
+    ["n11", "y12", "y5", "u8", "y6"],
+    ["n11", "y12", "y19", "u8", "n15"]
+  ],
+  "flags": [],
+  "extra": [
+    "How much gross outbound traffic came from control traffic and retransmissions?",
+    "Does the disputed name on the notice identify Lantern?",
+    "Did the public sign history cover the full run?"
+  ],
+  "note": "Question 2 pairs the permit limit with distinct content sent. Question 4 asks about each recipient's actual receipt in the stated run. Question 3 concerns the name on a notice, which may differ from the distributor that received the bulletin. The named receipt findings give a time before the deadline in every phase. The correction changes the recipient and permit outcome while leaving the notice identity unresolved."
+}

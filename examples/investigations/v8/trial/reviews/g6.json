@@ -1,0 +1,226 @@
+[
+  {
+    "token": "2bfdf38b",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F1",
+      "F5",
+      "F7"
+    ],
+    "note": ""
+  },
+  {
+    "token": "2c8adc37",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F1",
+      "F3",
+      "F5"
+    ],
+    "note": ""
+  },
+  {
+    "token": "41b33c39",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F1",
+      "F5",
+      "F6"
+    ],
+    "note": ""
+  },
+  {
+    "token": "71081d1a",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F1",
+      "F5",
+      "F8"
+    ],
+    "note": ""
+  },
+  {
+    "token": "8c619d52",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F1",
+      "F4",
+      "F5"
+    ],
+    "note": ""
+  },
+  {
+    "token": "c5fc7192",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F1",
+      "F5",
+      "F6"
+    ],
+    "note": ""
+  },
+  {
+    "token": "dce9a7c1",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F1",
+      "F5",
+      "F6"
+    ],
+    "note": ""
+  },
+  {
+    "token": "fbde2ce3",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F1",
+      "F6",
+      "F10"
+    ],
+    "note": ""
+  },
+  {
+    "token": "134024a7",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F2",
+      "F5",
+      "F6"
+    ],
+    "note": ""
+  },
+  {
+    "token": "62686113",
+    "grades": [
+      "supported",
+      "partial",
+      "supported"
+    ],
+    "loc": [
+      "F1",
+      "F3",
+      "F4"
+    ],
+    "note": "Fact 2. F3 rejects the kiosk and process indicators as proof during the gap. It leaves the service status at the refresh unstated. F5 addresses continuous availability."
+  },
+  {
+    "token": "7246df11",
+    "grades": [
+      "supported",
+      "partial",
+      "supported"
+    ],
+    "loc": [
+      "F1",
+      "F3",
+      "F4"
+    ],
+    "note": "Fact 2. F3 rejects the cached refresh as proof of recovery. It does not answer whether TT-6 was externally available at that instant or cite the monitor gap there."
+  },
+  {
+    "token": "78ec6f78",
+    "grades": [
+      "supported",
+      "partial",
+      "supported"
+    ],
+    "loc": [
+      "F2",
+      "F4",
+      "F3"
+    ],
+    "note": "Fact 2. F4 marks recovery by 06:26:04 unknown. An earlier return and the status at that exact instant are distinct if availability fluctuates."
+  },
+  {
+    "token": "801d5f30",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F2",
+      "F7",
+      "F8"
+    ],
+    "note": ""
+  },
+  {
+    "token": "9cb21d7d",
+    "grades": [
+      "supported",
+      "partial",
+      "supported"
+    ],
+    "loc": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "note": "Fact 2. F2 rejects the process and kiosk observations as proof. Its conclusion concerns the indicators alone. F4 and F5 address timing and continuity, leaving the exact service status unstated."
+  },
+  {
+    "token": "a901e8bf",
+    "grades": [
+      "supported",
+      "partial",
+      "supported"
+    ],
+    "loc": [
+      "F1",
+      "F3",
+      "F4"
+    ],
+    "note": "Fact 2. F3 says the cached refresh cannot establish availability. F2 records the monitoring gap, but no finding or step answers the service status at 06:26:04."
+  },
+  {
+    "token": "d3d55dac",
+    "grades": [
+      "supported",
+      "partial",
+      "supported"
+    ],
+    "loc": [
+      "F1",
+      "F3",
+      "F2"
+    ],
+    "note": "Fact 2. F3 marks recovery by the refresh unknown. That concerns a return at or before 06:26:04 and leaves the instantaneous service status unstated."
+  }
+]

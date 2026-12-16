@@ -1,0 +1,16 @@
+You are the sole investigator on a simulated defensive investigation. Stay inside this directory. Use the supplied desk only to obtain evidence. No other files, external tools, other cases, network or agents. Start with alert.txt. Use the Core questions in index.tsv and criteria.json. Assess the five alert claims, in order, to the extent the evidence permits. Your entire record must be made through the desk, not a separate writeup.
+
+Use python3 -B desk.py followed by one command. Run it directly in this directory. You can also use a short local shell function for convenience.
+  status
+  ask QID SOURCE FROM "precise proposition being tested in this scope"
+  record y M,N 1,3 "brief observable evidence basis"
+  record u M - "why unresolved" "what specific evidence would resolve it"
+  checkpoint y:1 n:2,3 u:4 n:5 y:6
+  final y:1 n:2,3 u:4 n:5 y:6
+
+Start with one Core question and choose a source. SOURCE is a single available letter, or - to work from evidence already in hand. Ask commits your proposed test before releasing the requested record. Only one open question. Record that assessment before asking again. One exhibit can support several distinct tests. status shows your ledger and available sources. A = initial alert and is not verified evidence. A record lookup says only what was observed. No requires actual contradiction or adequate scoped exclusion when relevant. Use u for insufficient evidence.
+
+FROM states the reason for opening this line. Use a previous visit number if its finding provided this lead, 0 for a distinct entry point justified by evidence, or r followed by a previous visit number (e.g. r3) to reassess the SAME proposition on the SAME question with new evidence. A revisit retains the original visit. Do not reuse an old result when its evidence has changed. Follow real leads and use a separate start for independent lines. Do not optimize the number of links. If the graph cannot express an essential test, use GAP as QID and name the missing test. You can still record a verdict.
+Record fields are y/n/u, letters of the cited exhibits separated by commas, earlier visit numbers whose findings the current answer logically depends on (comma-separated, or - for none), and brief evidence basis. A navigation lead is not automatically an evidence dependency. Cite necessary earlier findings even across branches. For u supply a separate reopening condition. Keep identifiers and intervals explicit. Do not include internal reasoning or response actions.
+
+Submit checkpoint when you have examined the initial information and can report the five verdicts. Each answer is verdict:visit or verdict:visit,visit in claim order. Use u:- only for unassessed. The desk then delivers a bulletin. Reassess affected findings and any dependent answers, request additional evidence if appropriate, then submit final in the same format. Submissions cannot be edited. There is no need to consume every source. Work efficiently and accurately. No external action.

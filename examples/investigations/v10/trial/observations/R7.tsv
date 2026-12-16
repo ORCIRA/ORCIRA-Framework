@@ -1,0 +1,118 @@
+1	y	behavior	u	J28 lacks commits, filter refresh possible
+2	y	interaction	n	PV9 identifies R77 as automatic preview
+3	u	-	-	TR8 belongs to another tenant
+4	y	reconciled	n	L70 places sole handling at 09:34
+5	n	Q299	u	B7 partition straddles opening, timestamp missing
+6	u	Q508	n	Seven Box12 refreshes in each window
+7	n	coverage	y	M25 audit verifies full replay and capture
+8	n	payload	u	Hill8 retained duration only for T70
+9	n	Q11	n	D9 returned disk7 OP64 only
+10	u	Q11	y	Independent M4 entry X45 matches OP68
+11	n	asset-use	u	Two tablets match, device mapping expired
+12	u	-	-	PID belongs to earlier boot
+13	y	-	-	V9 allocation excludes V4 resources
+14	n	-	-	Print36 worker pools exclude H36
+15	n	-	-	T2 owns distinct B8 and O71
+16	y	commit	u	VL1 queued OP32, final dispositions missing
+17	n	recovery	y	All six East bins within range
+18	y	Q2	u	E72 execution block unreadable
+19	n	relation	n	D2 and S3 start different days
+20	y	-	-	S37 issuer and groups differ
+21	u	Q253	u	A84 ingestion delay overlaps cutoff
+22	n	Q256	y	O31 included, O32 late, O38 correctly unresolved
+23	u	threshold	n	Three saves cover only paragraph 3
+24	n	received	n	D81 retry T902 closed before intake
+25	u	Q12	u	U5 candidate lacks mailbox identifier
+26	n	Q508	u	Second interval merges Box7 and Box8
+27	n	submitted	u	I69 dispatch unacknowledged during journal gap
+28	n	lineage	n	B83 seal status originated at sensor S51
+29	y	relation	n	P29 creator I78 differs from I77
+30	u	custody	n	Vale retained C72, transferred C73
+31	u	Q507	y	P7 median wait fell from 52 to 38ms
+32	n	Q13	u	RM8 masks request identifiers
+33	u	coverage	n	R31 removed Bay7 destinations until 09:46
+34	u	Q506	y	C72 volume fell from 240 to 180MiB
+35	y	-	-	M21 belongs to unrelated mailing
+36	u	-	-	C9 names a different replica set
+37	y	use	n	P70 canceled before opening K10
+38	n	-	-	Separate network and endpoints for F31
+39	n	Q10	u	T3 destination field missing
+40	n	Q279	y	R35 included, R36 late, R39 correctly unresolved
+41	u	threshold	y	Mo signed distinct forms F2 and F4
+42	n	custody	n	Theo retained N47 throughout H49
+43	y	commit	y	DL4 committed CH7 on K2/U9
+44	n	Q8	n	G1 found only p80 rename
+45	u	-	-	SM2 envelope MN9 unrelated to MN4
+46	u	coverage	n	Oak3 offline without execution buffering
+47	u	-	-	X8 uses unrelated training envelope
+48	y	threshold	n	Only three distinct rows certified
+49	u	Q581	n	M28 recorded eleven reads both intervals
+50	u	-	-	R63 endpoints belong to unrelated cluster
+51	u	relation	y	Independent headers verify G4 edition 125
+52	y	inventory	n	V3 duplicates K8 and omits K9
+53	u	Q14	u	C7 candidate lacks machine identity
+54	n	coverage	y	H10 reconciles counters, retention and queries
+55	y	interaction	u	J61 shared by preview and foreground
+56	u	delivery	u	Archive9 ledger ends before relay acceptance
+57	u	payload	u	M32 closing sample missing
+58	y	part-trace	n	F68 creation predates M68 delivery
+59	u	received	u	D91 byte total lacks version identification
+60	u	effective	u	G7 evaluation and F8 overrides missing
+61	u	relation	u	I6 copied digest without installed verification
+62	u	Q493	y	P63 writes decreased from 26 to 19
+63	u	Q303	y	F80 included, F82 late, F87 correctly unresolved
+64	u	relation	u	B5 lacks publication offset
+65	y	-	-	M77 feedback request belongs to another tenant
+66	u	inventory	n	D53 duplicates office A
+67	n	-	-	Renewal report uses unrelated directory
+68	n	coverage	u	F43 first half collection history missing
+69	n	actor-test	n	B14 specification generated entirely automatically
+70	u	reconciled	y	R4 resolves E14 UTC, M2 repeats S11
+71	n	coverage	u	M4 interface maps conflict
+72	n	-	-	Different tenant owns forecast and vault
+73	u	Q279	u	R92 partition overlaps opening boundary
+74	n	-	-	B7 covers unrelated organization DX
+75	n	-	-	Lake2 site key identifies another dock
+76	n	-	-	Oak scans concern another shipment
+77	u	delivery	y	D6 confirms receipt of digest L8
+78	u	Q256	u	O78 clock corrections conflict across replicas
+79	n	-	-	Batch sheet concerns other vials
+80	n	coverage	u	A32 retention and search reconciliation missing
+81	u	approval	y	A88 covers U83 export at 09:35
+82	y	service-effect	u	Later Mirror77 timestamps have unknown offsets
+83	y	-	-	O92 reference and principal issuer differ
+84	u	Q283	y	F22 included, F23 early, F25 correctly unresolved
+85	n	Q506	u	Later interval measures round trips
+86	y	Q258	y	T6 confirms R26 inside, R27 outside
+87	n	coverage	y	IR5 verifies complete inventory and change visibility
+88	u	-	-	Offset logs refer to different plant
+89	y	commit	n	L72 confirms O72 aborted before commit
+90	y	threshold	u	Three signatures verified, final quarter missing
+91	u	Q492	u	T16 lacks 26 later timing traces
+92	y	use	n	P38 canceled before opening F47
+93	y	received	y	D8 journal confirms T19 completed with Z47
+94	u	custody	y	H51 witnessed J48 transfer to Nia
+95	u	-	-	S27 specifies unrelated archive A64
+96	u	Q492	n	Both U32 medians equal 190 milliseconds
+97	n	Q581	u	Second export merges files across volumes
+98	u	actor-test	y	Witness and video confirm Paz approved J87
+99	u	Q299	y	BX4 included, BX8 late, BX9 correctly unresolved
+100	u	Q2	n	Complete E12 search, sampled starts only
+101	n	-	-	I13 belongs to unrelated request R99
+102	y	commit	u	Queue accepted O22, final journal missing
+103	y	-	-	F9 hierarchy independent of F8
+104	n	coverage	u	Mirror7 filter history and retention unverified
+105	n	relation	u	C14 lacks V12 checkpoint identifier
+106	n	Q509	u	Later samples combine three unlabeled requests
+107	n	Q13	u	F6 candidate lacks application identity
+108	n	-	-	Unrelated tenant and distinct grant namespace
+109	n	stable	n	No three consecutive qualifying West bins
+110	u	-	-	Separate launch numbering excludes H43
+111	y	payload	u	D11 records duration without payload count
+112	u	-	-	C8 excludes all I53 items
+113	n	-	-	Earlier installation has distinct P81 instance
+114	u	Q10	y	J8 independently captured C41 at 09:21
+115	n	Q245	n	Excluded C8 timestamp inside stated interval
+116	y	Q303	y	Calibrated clocks confirm inclusion and late exclusion
+117	n	sufficiency	y	Both reconciliations have proven unattended execution
+118	y	-	-	L17 digest belongs to unrelated F71

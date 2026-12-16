@@ -1,0 +1,410 @@
+[
+  {
+    "id": "Q310-yes-Q430",
+    "record": "Renderer accepted request R1063 at 09:38. Both its audit record and the child task ledger cite render job J1063, assigned once in this environment.",
+    "follow": "Renderer recorded the queue worker as the proposed origin of R1063. Its authenticated peer identifier belongs exclusively to that worker, distinct from the interactive client.",
+    "verdict": "y",
+    "gate": "Validate the request and obtain evidence distinguishing a proposed technical origin from a plausible alternative.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q310-yes-Q7",
+    "record": "Renderer accepted request R1070 at 09:14. The event journal and the child task ledger agree on render job J1070. Its allocation covered both records without reassignment.",
+    "follow": "The render manifest assigns J1070 output file F3171 on elm3171. Neither snapshot covers the temporary volume where the file was expected.",
+    "verdict": "u",
+    "gate": "Independent evidence must link the observed event to a file identity and destination system within the relevant window.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q311-yes-Q2",
+    "record": "Node oak1077 contained export F1077 at 09:31. Both the original receipt and the parent process audit reference writer instance W1077 in the same namespace without identifier reuse.",
+    "follow": "The writer registry assigns W1077 to PID 3178 on oak1077 during boot B17. The scheduler recorded that instance running at 09:30.",
+    "verdict": "y",
+    "gate": "Independent evidence must link the observed event to a host and process instance within a boot within the relevant window.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q312-unknown-order",
+    "record": "Identity lease issuance for worker1105 logged 09:17:24, job admission logged 09:17:29. Both show lease reference T1105. UTC offsets are zero, each clock accurate to ±1s, tolerance 5s.",
+    "follow": "The admission ledger identifies T1105 as one lease for worker1105. Issuance and admission have distinct event numbers, with issuance expected to come first.",
+    "verdict": "y",
+    "gate": "Establish two distinct events for one subject, their intended comparison direction and comparable occurrence times with bounded uncertainty.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q312-yes-Q425",
+    "record": "Identity lease issuance for worker1119 at 09:10:33 and job admission at 09:10:30 both carry lease tag T1119. Corrected UTC clocks each retain ±1s uncertainty against a 5s tolerance.",
+    "follow": "The proposed directory broker held no issuing role for lease T1119. Its issuance receipt identifies the local service as the sole issuing process.",
+    "verdict": "n",
+    "gate": "Validate the account action and obtain evidence distinguishing a proposed technical origin from a plausible alternative.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q313-yes-Q1",
+    "record": "Login agent PID 1147 start on desk1147 logged 09:37:30, federation receipt logged 09:37:33. Both show session reference T1147. UTC offsets are zero, each clock accurate to ±1s, tolerance 5s.",
+    "follow": "The federation receipt binds session T1147 to account clara72. The directory records a successful sign-in by clara72 at 09:37:32.",
+    "verdict": "y",
+    "gate": "Independent evidence must link the observed event to an account and a specific identity action within the relevant window.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q314-yes-Q4",
+    "record": "Read flow C1189 from api1189 to data1189 logged 09:16:36, object access logged 09:16:33. Both show read reference T1189. UTC offsets are zero, each clock accurate to ±1s, tolerance 5s.",
+    "follow": "A cache manifest associates read T1189 with proposed refresh W3290 on dataset D3290 in tenant sea3290. The complete hourly journal contains no such refresh.",
+    "verdict": "n",
+    "gate": "Independent evidence must link the observed event to the tenant, resource and operation within the relevant window.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q314-yes-order",
+    "record": "Read flow C1210 from api1210 to data1210 logged 09:26:18, object access logged 09:26:15. Both show read reference T1210. UTC offsets are zero, each clock accurate to ±1s, tolerance 5s.",
+    "follow": "The storage audit identifies C1210 and the object access as distinct events in one read. The proposed sequence puts flow opening before object access.",
+    "verdict": "n",
+    "gate": "Establish two distinct events for one subject, their intended comparison direction and comparable occurrence times with bounded uncertainty.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q315-no-order",
+    "record": "API write O1217 on tenant blue1217 volume V1217 at 09:43:33 and gateway invocation at 09:43:44 share local call label T1217. After offset correction each clock has ±1s error. Tolerance is 5s.",
+    "follow": "Tenant blue1217 recorded separate occurrence times for O1217 and its downstream gateway invocation under T1217. The expected sequence places the volume write first.",
+    "verdict": "y",
+    "gate": "Establish two distinct events for one subject, their intended comparison direction and comparable occurrence times with bounded uncertainty.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q315-yes-Q6",
+    "record": "API write O1238 on tenant blue1238 volume V1238 at 09:12:28 and gateway invocation at 09:12:25 share local call label T1238. After offset correction each clock has ±1s error. Tolerance is 5s.",
+    "follow": "Gateway trace T1238 routes request R3339 to Archive. The handler log for that application loses its entire 09:12 segment during a rotation.",
+    "verdict": "u",
+    "gate": "Independent evidence must link the observed event to the application and its request identifier within the relevant window.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q317-yes-Q5",
+    "record": "Planner handled invitation request R1280 at 09:32. The event journal and the shared calendar revision agree on workspace event WE1280. Its allocation covered both records without reassignment.",
+    "follow": "The calendar manifest maps event WE1280 to invitation N3381 for mailbox east3381. The destination store recorded that message arriving at 09:33.",
+    "verdict": "y",
+    "gate": "Independent evidence must link the observed event to a distinct message and destination mailbox within the relevant window.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q319-yes-Q449",
+    "record": "Courier1315 authenticated for mail submission at 09:35. Both the original receipt and the relay handoff receipt reference submission ticket SUB1315 in the same namespace without identifier reuse.",
+    "follow": "Repeated authentication requires three separate sign-ins per submission. The complete relay ledger for SUB1315 contains one sign-in and two copies of its receipt.",
+    "verdict": "n",
+    "gate": "Bind account activity to one submission before counting distinct sign-ins against the delivery criterion.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q321-yes-Q439",
+    "record": "Flow C1357 connected edge1357 to login1357 at 09:14. Both its audit record and the authentication proxy receipt cite connection nonce NC1357, assigned once in this environment.",
+    "follow": "The connection owner record for C1357 identifies a shared runtime. Both the proposed proxy and the local client used that runtime, and the process field is blank.",
+    "verdict": "u",
+    "gate": "Validate the connection and obtain evidence distinguishing a proposed technical origin from a plausible alternative.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q324-yes-Q1",
+    "record": "Portal accepted concurrent request R1385 at 09:41. Both its audit record and the overlapping browser session log cite sign-in context S1385, assigned once in this environment.",
+    "follow": "Browser context S1385 belongs to acct1385. Its sign-in predates 09:00, and the complete directory ledger shows no fresh sign-in this hour.",
+    "verdict": "n",
+    "gate": "Independent evidence must link the observed event to an account and a specific identity action within the relevant window.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q324-yes-Q430",
+    "record": "Portal accepted concurrent request R1392 at 09:17. The event journal and the overlapping browser session log agree on sign-in context S1392. Its allocation covered both records without reassignment.",
+    "follow": "The proposed queue worker had a separate client registration. Portal recorded the interactive browser registration as the exclusive caller for R1392.",
+    "verdict": "n",
+    "gate": "Validate the request and obtain evidence distinguishing a proposed technical origin from a plausible alternative.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q326-yes-Q7",
+    "record": "Signer1441 account authorization at 09:13:37 and artifact seal at 09:13:40 share local release label T1441. After offset correction each clock has ±1s error. Tolerance is 5s.",
+    "follow": "The release manifest for T1441 identifies signed file F3542 on build host elm3542. Its volume inventory records that file at 09:14.",
+    "verdict": "y",
+    "gate": "Independent evidence must link the observed event to a file identity and destination system within the relevant window.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q327-yes-Q5",
+    "record": "Relay process PID 1483 start on mail1483 at 09:33:29 and queue handoff at 09:33:32 share local dispatch label T1483. After offset correction each clock has ±1s error. Tolerance is 5s.",
+    "follow": "The spool ledger maps T1483 to message N3584 for mailbox east3584. The destination archive lacks delivery receipts for that partition from 09:30 through 09:45.",
+    "verdict": "u",
+    "gate": "Independent evidence must link the observed event to a distinct message and destination mailbox within the relevant window.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q328-no-order",
+    "record": "Lease flow C1497 from node1497 to broker1497 logged 09:26:24, workload registration logged 09:26:13. Both show service reference T1497. UTC offsets are zero, each clock accurate to ±1s, tolerance 5s.",
+    "follow": "Broker records tie both occurrence timestamps to one workload under T1497. The expected sequence puts connection C1497 before registration.",
+    "verdict": "n",
+    "gate": "Establish two distinct events for one subject, their intended comparison direction and comparable occurrence times with bounded uncertainty.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q328-unknown-order",
+    "record": "Lease flow C1504 from node1504 to broker1504 at 09:43:26 and workload registration at 09:43:31 share local service label T1504. After offset correction each clock has ±1s error. Tolerance is 5s.",
+    "follow": "The service registry binds C1504 and the registration to one workload under T1504. Its expected sequence begins with the lease connection.",
+    "verdict": "y",
+    "gate": "Establish two distinct events for one subject, their intended comparison direction and comparable occurrence times with bounded uncertainty.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q328-yes-order",
+    "record": "Lease flow C1532 from node1532 to broker1532 at 09:29:23 and workload registration at 09:29:26 both carry service tag T1532. Corrected UTC clocks each retain ±1s uncertainty against a 5s tolerance.",
+    "follow": "The lease ledger distinguishes connection C1532 from registration in service instance T1532. Its expected chronology places the connection first.",
+    "verdict": "y",
+    "gate": "Establish two distinct events for one subject, their intended comparison direction and comparable occurrence times with bounded uncertainty.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q330-yes-Q3",
+    "record": "Mailbox returns1588 received message M1588 at 09:42. The event journal and the inbound transport envelope agree on relay queue entry QE1588. Its allocation covered both records without reassignment.",
+    "follow": "Relay entry QE1588 identifies transport connection N3689 between east3689 and hub3689. An independent flow journal shows exchanged bytes on that connection at 09:41.",
+    "verdict": "y",
+    "gate": "Independent evidence must link the observed event to both endpoints and a distinct communication within the relevant window.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q330-yes-Q387",
+    "record": "Mailbox returns1595 received message M1595 at 09:18. Both the original receipt and the inbound transport envelope reference relay queue entry QE1595 in the same namespace without identifier reuse.",
+    "follow": "The submission receipt for M1595 names the proposed internal relay as its first hop. Its unique peer registration excludes direct submission from the desktop client.",
+    "verdict": "y",
+    "gate": "Validate the message submission and obtain evidence distinguishing a proposed technical origin from a plausible alternative.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q331-yes-Q430",
+    "record": "AdminConsole served role review R1616 at 09:28. The event journal and the privilege grant journal agree on elevation lease L1616. Its allocation covered both records without reassignment.",
+    "follow": "For R1616 the proposed console backend and an automated reviewer both used the same service pool. The origin trace ends at that pool.",
+    "verdict": "u",
+    "gate": "Validate the request and obtain evidence distinguishing a proposed technical origin from a plausible alternative.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q332-yes-Q1",
+    "record": "Kiosk pine1623 held draft F1623 at 09:45. Both the original receipt and the unexpected session resume record reference desktop session DS1623 in the same namespace without identifier reuse.",
+    "follow": "The resume record for DS1623 identifies account acct1623. Its directory entry records an interactive sign-in on pine1623 at 09:43.",
+    "verdict": "y",
+    "gate": "Independent evidence must link the observed event to an account and a specific identity action within the relevant window.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q332-yes-Q6",
+    "record": "Kiosk pine1637 held draft F1637 at 09:38. Both its audit record and the unexpected session resume record cite desktop session DS1637, assigned once in this environment.",
+    "follow": "The draft index ties F1637 to pending save request R3738 for Editor. The complete Editor trace contains no handler entry for R3738 this hour.",
+    "verdict": "n",
+    "gate": "Independent evidence must link the observed event to the application and its request identifier within the relevant window.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q334-yes-Q426",
+    "record": "Host lab1644 started importer PID 1644 at 09:14. The event journal and the artifact origin certificate agree on build job BUILD1644. Its allocation covered both records without reassignment.",
+    "follow": "For PID 1644 on lab1644 the kernel records a parent instance belonging to the proposed service manager. The scheduler ran under another parent identifier.",
+    "verdict": "y",
+    "gate": "Validate the process launch and obtain evidence distinguishing a proposed technical origin from a plausible alternative.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q337-yes-Q4",
+    "record": "Mailbox alerts1707 received notice M1707 at 09:44. Both the original receipt and the mailbox policy revision reference rule change CH1707 in the same namespace without identifier reuse.",
+    "follow": "The notice manifest for CH1707 names tenant sea3808, mailbox policy P3808 and revision W3808. The policy journal confirms that revision at 09:43.",
+    "verdict": "y",
+    "gate": "Independent evidence must link the observed event to the tenant, resource and operation within the relevant window.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q340-unknown-order",
+    "record": "Account field1763 network sign-in at 09:16:22 and gateway session change at 09:16:17 share local roaming label T1763. After offset correction each clock has ±1s error. Tolerance is 5s.",
+    "follow": "The roaming registry binds both timestamps to field1763 under T1763. The expected chronology places network sign-in before the gateway session change.",
+    "verdict": "n",
+    "gate": "Establish two distinct events for one subject, their intended comparison direction and comparable occurrence times with bounded uncertainty.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q340-yes-Q2",
+    "record": "Account field1770 network sign-in at 09:33:18 and gateway session change at 09:33:21 both carry roaming tag T1770. Corrected UTC clocks each retain ±1s uncertainty against a 5s tolerance.",
+    "follow": "The session map assigns T1770 to login helper PID 3871 on ash3871 during boot B8. Scheduler records for that boot end before 09:30.",
+    "verdict": "u",
+    "gate": "Independent evidence must link the observed event to a host and process instance within a boot within the relevant window.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q341-yes-Q426",
+    "record": "Updater PID 1812 start on elm1812 at 09:12:37 and endpoint state transition at 09:12:34 both carry update tag T1812. Corrected UTC clocks each retain ±1s uncertainty against a 5s tolerance.",
+    "follow": "The proposed maintenance scheduler was idle during T1812. The kernel on elm1812 records the interactive settings application as the direct parent of PID 1812.",
+    "verdict": "n",
+    "gate": "Validate the process launch and obtain evidence distinguishing a proposed technical origin from a plausible alternative.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q342-yes-order",
+    "record": "Build transfer C1868 from forge1868 to cache1868 at 09:25:24 and artifact attestation at 09:25:27 share local build label T1868. After offset correction each clock has ±1s error. Tolerance is 5s.",
+    "follow": "The build ledger identifies transfer C1868 and attestation as separate occurrences for one artifact under T1868. Transfer was expected to precede attestation.",
+    "verdict": "y",
+    "gate": "Establish two distinct events for one subject, their intended comparison direction and comparable occurrence times with bounded uncertainty.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q343-no-order",
+    "record": "Tenant sun1875 enqueue O1875 on topic T1875 at 09:42:35 and mail handoff at 09:42:24 both carry delivery tag T1875. Corrected UTC clocks each retain ±1s uncertainty against a 5s tolerance.",
+    "follow": "Independent topic receipts bind O1875 and the handoff to a single message in tenant sun1875. The proposed sequence places enqueue before handoff.",
+    "verdict": "n",
+    "gate": "Establish two distinct events for one subject, their intended comparison direction and comparable occurrence times with bounded uncertainty.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q343-yes-Q440",
+    "record": "Tenant sun1896 enqueue O1896 on topic T1896 at 09:11:24 and mail handoff at 09:11:21 both carry delivery tag T1896. Corrected UTC clocks each retain ±1s uncertainty against a 5s tolerance.",
+    "follow": "The proposed automation service and the console backend share a publishing identity in sun1896. The caller receipt for O1896 omits its instance discriminator.",
+    "verdict": "u",
+    "gate": "Validate the resource operation and obtain evidence distinguishing a proposed technical origin from a plausible alternative.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q343-yes-Q5",
+    "record": "Tenant sun1903 enqueue O1903 on topic T1903 logged 09:28:30, mail handoff logged 09:28:27. Both show delivery reference T1903. UTC offsets are zero, each clock accurate to ±1s, tolerance 5s.",
+    "follow": "The dispatch envelope for T1903 names message N4004 for mailbox east4004. The complete destination journal shows no delivery of that message this hour.",
+    "verdict": "n",
+    "gate": "Independent evidence must link the observed event to a distinct message and destination mailbox within the relevant window.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q344-yes-Q7",
+    "record": "Mailbox legal1924 received attachment notice M1924 at 09:38. Both the original receipt and the original document manifest reference content version CV1924 in the same namespace without identifier reuse.",
+    "follow": "The attachment catalog for CV1924 maps the document to file F4025 on elm4025. The relevant volume was absent from both inventory exports.",
+    "verdict": "u",
+    "gate": "Independent evidence must link the observed event to a file identity and destination system within the relevant window.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q353-yes-Q1",
+    "record": "Node fir2036 held settings file F2036 at 09:23. Both the original receipt and the management plane audit reference configuration revision CFG2036 in the same namespace without identifier reuse.",
+    "follow": "The audit for CFG2036 links account cfg2036 to a session renewal request. The directory archive skips the entire interval containing the expected renewal.",
+    "verdict": "u",
+    "gate": "Independent evidence must link the observed event to an account and a specific identity action within the relevant window.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q354-yes-Q4",
+    "record": "Reader2071 account authorization at 09:26:22 and dataset access at 09:26:25 share local query label T2071. After offset correction each clock has ±1s error. Tolerance is 5s.",
+    "follow": "Query T2071 lists a proposed materialization W4172 on tenant sea4172 dataset D4172. The complete resource history contains no such write during the hour.",
+    "verdict": "n",
+    "gate": "Independent evidence must link the observed event to the tenant, resource and operation within the relevant window.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q354-yes-Q7",
+    "record": "Reader2085 account authorization logged 09:19:35, dataset access logged 09:19:38. Both show query reference T2085. UTC offsets are zero, each clock accurate to ±1s, tolerance 5s.",
+    "follow": "The results manifest maps query T2085 to extract F4186 on desk4186. An inventory snapshot of desk4186 shows F4186 at 09:20.",
+    "verdict": "y",
+    "gate": "Independent evidence must link the observed event to a file identity and destination system within the relevant window.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q357-no-order",
+    "record": "Tenant hill2141 update O2141 on device D2141 at 09:32:35 and compliance transition at 09:32:24 both carry enrollment tag T2141. Corrected UTC clocks each retain ±1s uncertainty against a 5s tolerance.",
+    "follow": "Device D2141 has distinct update and compliance entries for T2141 under tenant hill2141. The expected sequence begins with update O2141.",
+    "verdict": "n",
+    "gate": "Establish two distinct events for one subject, their intended comparison direction and comparable occurrence times with bounded uncertainty.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q357-unknown-order",
+    "record": "Tenant hill2148 update O2148 on device D2148 logged 09:08:20, compliance transition logged 09:08:15. Both show enrollment reference T2148. UTC offsets are zero, each clock accurate to ±1s, tolerance 5s.",
+    "follow": "A device journal binds both occurrence times to enrollment T2148 on D2148. The proposed sequence puts update O2148 before the compliance transition.",
+    "verdict": "n",
+    "gate": "Establish two distinct events for one subject, their intended comparison direction and comparable occurrence times with bounded uncertainty.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q357-yes-Q434",
+    "record": "Tenant hill2162 update O2162 on device D2162 at 09:42:20 and compliance transition at 09:42:23 both carry enrollment tag T2162. Corrected UTC clocks each retain ±1s uncertainty against a 5s tolerance.",
+    "follow": "The caller audit for O2162 identifies the proposed policy engine by its dedicated service identity. The management console used a separate identity in hill2162.",
+    "verdict": "y",
+    "gate": "Validate the device update and obtain evidence distinguishing a proposed technical origin from a plausible alternative.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q357-yes-order",
+    "record": "Tenant hill2176 update O2176 on device D2176 at 09:35:30 and compliance transition at 09:35:27 share local enrollment label T2176. After offset correction each clock has ±1s error. Tolerance is 5s.",
+    "follow": "The enrollment ledger records two distinct events on device D2176 under T2176. The timing hypothesis puts O2176 ahead of the compliance change.",
+    "verdict": "n",
+    "gate": "Establish two distinct events for one subject, their intended comparison direction and comparable occurrence times with bounded uncertainty.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q358-yes-Q2",
+    "record": "Mailbox finance2183 received statement M2183 at 09:11. The event journal and the batch execution record agree on statement run ST2183. Its allocation covered both records without reassignment.",
+    "follow": "Statement run ST2183 reserved helper PID 4284 on ash4284 during boot B4. Continuous execution accounting shows that reserved instance never started.",
+    "verdict": "n",
+    "gate": "Independent evidence must link the observed event to a host and process instance within a boot within the relevant window.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q360-yes-Q417",
+    "record": "Tablet bay2218 held worksheet F2218 at 09:14. Both the original receipt and the source spreadsheet history reference workbook revision WB2218 in the same namespace without identifier reuse.",
+    "follow": "The proposed synchronization client and export service share a file broker on bay2218. The creation journal for F2218 identifies the broker but omits its caller.",
+    "verdict": "u",
+    "gate": "Validate the file creation and obtain evidence distinguishing a proposed technical origin from a plausible alternative.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q363-yes-Q6",
+    "record": "Flow C2246 connected proxy2246 to api2246 at 09:41. Both the original receipt and the API invocation log reference client call CALL2246 in the same namespace without identifier reuse.",
+    "follow": "API trace CALL2246 assigns request R4347 to Archive. Its application journal records that request entering the search handler at 09:41.",
+    "verdict": "y",
+    "gate": "Independent evidence must link the observed event to the application and its request identifier within the relevant window.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q368-yes-Q425",
+    "record": "Account batch2274 workload sign-in at 09:27:34 and compute allocation at 09:27:31 both carry batch tag T2274. Corrected UTC clocks each retain ±1s uncertainty against a 5s tolerance.",
+    "follow": "The sign-in receipt for batch2274 during T2274 identifies the proposed workload broker by its dedicated instance key. The local identity service used a different key.",
+    "verdict": "y",
+    "gate": "Validate the account action and obtain evidence distinguishing a proposed technical origin from a plausible alternative.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q369-unknown-order",
+    "record": "Session process PID 2295 start on lab2295 at 09:37:15 and directory response at 09:37:10 both carry authentication tag T2295. Corrected UTC clocks each retain ±1s uncertainty against a 5s tolerance.",
+    "follow": "The directory ledger ties both events to one authentication on lab2295 under T2295. The proposed chronology places process startup before the directory response.",
+    "verdict": "n",
+    "gate": "Establish two distinct events for one subject, their intended comparison direction and comparable occurrence times with bounded uncertainty.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q376-yes-Q3",
+    "record": "Tenant oak2344 publish O2344 to queue D2344 logged 09:33:37, relay acknowledgment logged 09:33:34. Both show dispatch reference T2344. UTC offsets are zero, each clock accurate to ±1s, tolerance 5s.",
+    "follow": "The dispatch plan for T2344 names connection N4445 from east4445 to hub4445. Packet accounting for those endpoints stops before the planned transmission.",
+    "verdict": "u",
+    "gate": "Independent evidence must link the observed event to both endpoints and a distinct communication within the relevant window.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q376-yes-Q5",
+    "record": "Tenant oak2358 publish O2358 to queue D2358 at 09:26:22 and relay acknowledgment at 09:26:19 both carry dispatch tag T2358. Corrected UTC clocks each retain ±1s uncertainty against a 5s tolerance.",
+    "follow": "The relay receipt binds T2358 to message N4459 addressed to east4459. The mailbox store records delivery of N4459 at 09:27.",
+    "verdict": "y",
+    "gate": "Independent evidence must link the observed event to a distinct message and destination mailbox within the relevant window.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q378-yes-Q4",
+    "record": "Host ops2400 started privileged process PID 2400 at 09:46. Its signed audit entry and the elevation audit both identify grant instance GI2400, unique within this tenant today.",
+    "follow": "Grant GI2400 accompanies a planned change W4501 to tenant sea4501 dataset D4501. The resource journal omits the partition holding that dataset.",
+    "verdict": "u",
+    "gate": "Independent evidence must link the observed event to the tenant, resource and operation within the relevant window.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q378-yes-Q412",
+    "record": "Host ops2407 started privileged process PID 2407 at 09:22. Both its audit record and the elevation audit cite grant instance GI2407, assigned once in this environment.",
+    "follow": "The proposed maintenance agent was inactive at 09:22. The launch record for PID 2407 on ops2407 identifies the interactive shell as its immediate parent.",
+    "verdict": "n",
+    "gate": "Validate the privileged process launch and obtain evidence distinguishing a proposed technical origin from a plausible alternative.",
+    "judgment": "keep"
+  }
+]

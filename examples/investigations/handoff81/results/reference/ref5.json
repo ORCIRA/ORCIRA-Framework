@@ -1,0 +1,107 @@
+[
+  {
+    "token": "dd71a92db8",
+    "answers": [
+      {
+        "a": "yes",
+        "loc": [
+          "F6",
+          "S6"
+        ]
+      },
+      {
+        "a": "unknown",
+        "loc": [
+          "F20",
+          "F15",
+          "S11",
+          "S12"
+        ]
+      },
+      {
+        "a": "no",
+        "loc": [
+          "F4",
+          "S2",
+          "S4"
+        ]
+      }
+    ],
+    "open": [
+      5,
+      7,
+      8,
+      11,
+      12,
+      13
+    ],
+    "note": "The report leaves the actual recovery time unresolved and flags the absence of a public booking check at 08:35."
+  },
+  {
+    "token": "ecc2a00691",
+    "answers": [
+      {
+        "a": "yes",
+        "loc": [
+          "F6",
+          "S4"
+        ]
+      },
+      {
+        "a": "unknown",
+        "loc": [
+          "F12"
+        ]
+      },
+      {
+        "a": "no",
+        "loc": [
+          "F2",
+          "S2"
+        ]
+      }
+    ],
+    "open": [
+      5,
+      8,
+      9,
+      10
+    ],
+    "note": "F12 combines restoration and continued success but specifically flags the missing booking test at the manager’s 08:35 entry."
+  },
+  {
+    "token": "ed0572a008",
+    "answers": [
+      {
+        "a": "yes",
+        "loc": [
+          "F8",
+          "S4"
+        ]
+      },
+      {
+        "a": "unknown",
+        "loc": [
+          "F19",
+          "F14"
+        ]
+      },
+      {
+        "a": "no",
+        "loc": [
+          "F6",
+          "F7",
+          "S2"
+        ]
+      }
+    ],
+    "open": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "note": ""
+  }
+]

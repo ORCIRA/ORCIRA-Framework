@@ -1,0 +1,146 @@
+{
+  "id": "W4",
+  "steps": [
+    {
+      "q": "member",
+      "a": "unknown",
+      "from": 0,
+      "deps": [],
+      "claim": "Among I6 read attempts, T4 completed at C8 for operation D.",
+      "refs": [
+        "E1",
+        "E2",
+        "E6"
+      ],
+      "why": "S2 requires client receipt. At 12:04:09 South recorded sending all bytes, but the C8 receipt log is missing.",
+      "gap": "C8's final receipt status for T4 is unknown.",
+      "reopen": "A client record confirming or excluding full receipt on T4."
+    },
+    {
+      "q": "all-members",
+      "a": "no",
+      "from": 0,
+      "deps": [],
+      "claim": "North's unavailability caused each of the two failures T1 and T2 during I6.",
+      "refs": [
+        "E2",
+        "E3",
+        "E4"
+      ],
+      "why": "T1 terminated on a malformed date before pool selection. T2 explicitly failed because North was unavailable. T1 refutes the universal claim."
+    },
+    {
+      "q": "member",
+      "a": "yes",
+      "from": 0,
+      "deps": [],
+      "claim": "Among I6 read operations, C4's operation B completed during North's outage.",
+      "refs": [
+        "E1",
+        "E2",
+        "E4",
+        "E5"
+      ],
+      "why": "T2 failed at 12:03:00. The South retry T3 retained C4 and operation B. C4 confirmed all bytes at 12:03:04, before North's outage ended at 12:06:00."
+    },
+    {
+      "q": "all-members",
+      "a": "unknown",
+      "from": 0,
+      "deps": [],
+      "claim": "Every client and operation pair with a failed read during I6 eventually completed that same operation.",
+      "refs": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6"
+      ],
+      "why": "C4 completed B. T1 ended in failure, but C4's later outcome for A is unreported. T4 has no confirmed failure. The packet does not establish an exhaustive failure list.",
+      "gap": "The full qualifying population and eventual outcome for C4/A are unresolved. No definitive exception is shown.",
+      "reopen": "A complete I6 failure list with subsequent same-client, same-operation outcomes, or a verified qualifying operation that permanently ended without completion."
+    },
+    {
+      "q": "overlap",
+      "a": "yes",
+      "from": 0,
+      "deps": [],
+      "claim": "For client ID C4, the sets of clients with North-caused read failures and successful reads during I6 intersect.",
+      "refs": [
+        "E1",
+        "E2",
+        "E4",
+        "E5"
+      ],
+      "why": "T2 explicitly attributes C4's failure to North at 12:03:00. C4 confirmed receipt on T3 at 12:03:04 within the same outage."
+    }
+  ],
+  "answers": [
+    {
+      "a": "unknown",
+      "via": [
+        1
+      ],
+      "refs": [
+        "E1",
+        "E2",
+        "E6"
+      ],
+      "gap": "C8's final receipt status for T4 is unknown."
+    },
+    {
+      "a": "no",
+      "via": [
+        2
+      ],
+      "refs": [
+        "E2",
+        "E3",
+        "E4"
+      ],
+      "gap": ""
+    },
+    {
+      "a": "yes",
+      "via": [
+        3
+      ],
+      "refs": [
+        "E1",
+        "E2",
+        "E4",
+        "E5"
+      ],
+      "gap": ""
+    },
+    {
+      "a": "unknown",
+      "via": [
+        4
+      ],
+      "refs": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E5",
+        "E6"
+      ],
+      "gap": "The full qualifying population and eventual outcome for C4/A are unresolved. No definitive exception is shown."
+    },
+    {
+      "a": "yes",
+      "via": [
+        5
+      ],
+      "refs": [
+        "E1",
+        "E2",
+        "E4",
+        "E5"
+      ],
+      "gap": ""
+    }
+  ]
+}

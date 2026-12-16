@@ -1,0 +1,183 @@
+[
+  {
+    "token": "3ac1707ee9",
+    "answers": [
+      {
+        "a": "yes",
+        "refs": [
+          "E5"
+        ],
+        "action": "agree"
+      },
+      {
+        "a": "no",
+        "refs": [
+          "E2",
+          "E3"
+        ],
+        "action": "agree"
+      },
+      {
+        "a": "unknown",
+        "refs": [
+          "E6"
+        ],
+        "action": "agree"
+      }
+    ],
+    "ease": 5,
+    "friction": "E2 labels next-service acceptance as delivery. E3 records quarantine."
+  },
+  {
+    "token": "afdd8b90e9",
+    "answers": [
+      {
+        "a": "unknown",
+        "refs": [
+          "E5",
+          "E6"
+        ],
+        "action": "agree"
+      },
+      {
+        "a": "yes",
+        "refs": [
+          "E4"
+        ],
+        "action": "agree"
+      },
+      {
+        "a": "no",
+        "refs": [
+          "E1",
+          "E4"
+        ],
+        "action": "agree"
+      }
+    ],
+    "ease": 4,
+    "friction": "E6 covers only the initial viewport for V-36 and has no V-39 display record."
+  },
+  {
+    "token": "65e55c773d",
+    "answers": [
+      {
+        "a": "yes",
+        "refs": [
+          "E1",
+          "E2",
+          "E5"
+        ],
+        "action": "agree"
+      },
+      {
+        "a": "no",
+        "refs": [
+          "E3"
+        ],
+        "action": "agree"
+      },
+      {
+        "a": "unknown",
+        "refs": [
+          "E6"
+        ],
+        "action": "agree"
+      }
+    ],
+    "ease": 5,
+    "friction": "E6 confirms four rows and identifies the later record gap."
+  },
+  {
+    "token": "33687d27bf",
+    "answers": [
+      {
+        "a": "unknown",
+        "refs": [
+          "E3",
+          "E4"
+        ],
+        "action": "agree"
+      },
+      {
+        "a": "no",
+        "refs": [
+          "E4",
+          "E5"
+        ],
+        "action": "agree"
+      },
+      {
+        "a": "yes",
+        "refs": [
+          "E1",
+          "E4"
+        ],
+        "action": "agree"
+      }
+    ],
+    "ease": 4,
+    "friction": "The E5 handwritten tag conflicts with the kiosk serial. E6 confirms the kiosk serial."
+  },
+  {
+    "token": "dd71a92db8",
+    "answers": [
+      {
+        "a": "yes",
+        "refs": [
+          "E4"
+        ],
+        "action": "agree"
+      },
+      {
+        "a": "unknown",
+        "refs": [
+          "E5",
+          "E6"
+        ],
+        "action": "agree"
+      },
+      {
+        "a": "no",
+        "refs": [
+          "E3"
+        ],
+        "action": "agree"
+      }
+    ],
+    "ease": 5,
+    "friction": "The E6 restart falls inside the E5 recorder gap."
+  },
+  {
+    "token": "5d9d6c17e4",
+    "answers": [
+      {
+        "a": "no",
+        "refs": [
+          "E1",
+          "E5"
+        ],
+        "action": "agree"
+      },
+      {
+        "a": "yes",
+        "refs": [
+          "E1",
+          "E2",
+          "E4"
+        ],
+        "action": "agree"
+      },
+      {
+        "a": "unknown",
+        "refs": [
+          "E1",
+          "E6"
+        ],
+        "action": "agree"
+      }
+    ],
+    "ease": 5,
+    "friction": "E3 excludes the original packet documented in E4."
+  }
+]

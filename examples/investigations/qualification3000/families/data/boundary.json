@@ -1,0 +1,48 @@
+{
+  "conditions": "969fc3e3b78f671f41a62c5ba5a16d3367fc1da4031fff6b87b44c03aa8c1eb9",
+  "inventory": "803a95c31504540aa87ba761c69621a691d93869167547bea1e876c677083b78",
+  "measures": {
+    "at_least_one": 23,
+    "attempts": 0,
+    "both_options": 23,
+    "cases": 17,
+    "checked_subset": 5,
+    "comparisons": 23,
+    "controls_agree": 23,
+    "dual_accepts": 46,
+    "eligible_after": 7,
+    "eligible_before": 7,
+    "failed": 0,
+    "future_holdout_needed": 493,
+    "locked": 0,
+    "negative_controls": 5,
+    "retained_unknown": 6,
+    "same_case_phase": 23,
+    "unknown_agree": 23
+  },
+  "shared": {
+    "new": {
+      "E": 2
+    },
+    "opening": {
+      "A": 11,
+      "B": 8,
+      "C": 5,
+      "D": 27,
+      "E": 21,
+      "F": 16,
+      "G": 8,
+      "H": 18
+    },
+    "previous": {
+      "A": 2,
+      "B": 3,
+      "D": 8,
+      "E": 46,
+      "F": 15,
+      "G": 1,
+      "H": 1
+    }
+  },
+  "subset": "78c39069e6a4bc3c18513af7b429d546332dff0f2eaf5b3b2ad1eeadce785dea"
+}

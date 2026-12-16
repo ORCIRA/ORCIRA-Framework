@@ -1,0 +1,98 @@
+[
+  {
+    "token": "17467f34",
+    "grade": "supported",
+    "loc": "F5",
+    "note": "The poll explicitly left two of five feeds unresolved."
+  },
+  {
+    "token": "548705f4",
+    "grade": "abstain",
+    "loc": "F1",
+    "note": "Marks coverage of all five settings unknown despite the timeout and expired sample."
+  },
+  {
+    "token": "75174c3d",
+    "grade": "supported",
+    "loc": "S2",
+    "note": "Directly denies current results for all five registered feeds."
+  },
+  {
+    "token": "828a6a22",
+    "grade": "abstain",
+    "loc": "F1",
+    "note": "Marks full five-feed coverage unknown despite two missing live values."
+  },
+  {
+    "token": "9db5cd46",
+    "grade": "supported",
+    "loc": "F6",
+    "note": "Directly denies that the snapshot establishes all five settings."
+  },
+  {
+    "token": "b93bde36",
+    "grade": "supported",
+    "loc": "S2",
+    "note": "Directly denies a current determination for all five feeds."
+  },
+  {
+    "token": "e7ad6da2",
+    "grade": "supported",
+    "loc": "S2",
+    "note": "Directly denies a current answer for every registered feed."
+  },
+  {
+    "token": "fbd231cd",
+    "grade": "abstain",
+    "loc": "S1",
+    "note": "Marks coverage unknown. F5 bounds the enabled count without stating coverage."
+  },
+  {
+    "token": "03e5abe1",
+    "grade": "abstain",
+    "loc": "S1",
+    "note": "Marks full R-18 coverage unknown. F1 gives ready and failed counts only."
+  },
+  {
+    "token": "12e1e38e",
+    "grade": "abstain",
+    "loc": "S1",
+    "note": "Marks R-18 coverage unknown despite identifying an ineligible V-24 test."
+  },
+  {
+    "token": "27018467",
+    "grade": "abstain",
+    "loc": "S1",
+    "note": "Marks R-18 coverage unknown. F1 gives no roster size or unresolved count."
+  },
+  {
+    "token": "42dd4cf0",
+    "grade": "abstain",
+    "loc": "S1",
+    "note": "Marks universal coverage unknown. F1 gives ready and failed counts only."
+  },
+  {
+    "token": "5201f925",
+    "grade": "supported",
+    "loc": "F3",
+    "note": "Directly denies known outcomes for all four valves on 18 May."
+  },
+  {
+    "token": "6b8d27f1",
+    "grade": "supported",
+    "loc": "S2",
+    "note": "Directly denies qualifying completions for all four R-18 valves."
+  },
+  {
+    "token": "83a5de8b",
+    "grade": "supported",
+    "loc": "F1",
+    "note": "Explicitly identifies one unresolved valve among four on 18 May."
+  },
+  {
+    "token": "86ec1e99",
+    "grade": "supported",
+    "loc": "F8",
+    "note": "Explicitly says each roster had one unknown, directly establishing incomplete coverage on both dates."
+  }
+]

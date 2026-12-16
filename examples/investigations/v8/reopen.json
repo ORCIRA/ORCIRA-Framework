@@ -1,0 +1,520 @@
+[
+  {
+    "case": "01",
+    "visit": "17",
+    "question": "Q10",
+    "gap": "NA01 omits destinations, so it cannot distinguish C01 from other H01 traffic during the gateway outage.",
+    "reopen": "Independent connection records covering 09:06–09:11 that identify both endpoints and distinguish C01 from other traffic between H01 and D01."
+  },
+  {
+    "case": "01",
+    "visit": "21",
+    "question": "inventory",
+    "gap": "B01 received a copy of M01 containing A01. The full set of recipients and message revisions is unknown.",
+    "reopen": "A complete M01 recipient and revision list with delivery outcomes and attachment details for each copy."
+  },
+  {
+    "case": "01",
+    "visit": "22",
+    "question": "use",
+    "gap": "The launch records for F01 on H01 leave a separate preview unresolved.",
+    "reopen": "An independent preview record or complete activity history identifying the process, the exact F01 version and whether a preview completed on H01."
+  },
+  {
+    "case": "01",
+    "visit": "23",
+    "question": "use",
+    "gap": "The records show F01 ran on H01. They leave open whether a viewer also opened it.",
+    "reopen": "A viewer record or complete activity history identifying the viewer process, the exact F01 version and whether it opened on H01."
+  },
+  {
+    "case": "01",
+    "visit": "24",
+    "question": "operator",
+    "gap": "HJ01 and IL01 identify P01 and its image. Who started P01 at 09:05 remains unclear.",
+    "reopen": "Independent evidence tying the H01 launch to a particular person, including a delegate, or establishing an unattended start."
+  },
+  {
+    "case": "01",
+    "visit": "25",
+    "question": "behavior",
+    "gap": "The P01 start alone leaves any destructive change to protected objects on H01 unresolved.",
+    "reopen": "A history of protected objects during the run showing which changes P01 made, their effects and whether ordinary activity explains them."
+  },
+  {
+    "case": "03",
+    "visit": "8",
+    "question": "controller",
+    "gap": "I03 names U03 and a device. D03 disputes that the account owner controlled S03.",
+    "reopen": "An independent observation identifying who controlled S03 during the disputed mail activity and resolving the denial in D03."
+  },
+  {
+    "case": "03",
+    "visit": "9",
+    "question": "confirmation",
+    "gap": "The submission records establish where M03 came from. The named party’s position on the full R03 instruction remains unknown.",
+    "reopen": "A response from the verified party through a separate trusted channel explicitly confirming or rejecting R03 for INV03."
+  },
+  {
+    "case": "03",
+    "visit": "10",
+    "question": "commit",
+    "gap": "The case lacks the final outcome of the operation to settle INV03 under R03.",
+    "reopen": "A final settlement ledger entry linking the exact operation and R03 to a posted change or a rejection before posting."
+  },
+  {
+    "case": "03",
+    "visit": "11",
+    "question": "difference",
+    "gap": "J03 preserves R03, but the earlier trusted instructions for INV03 are missing.",
+    "reopen": "An authenticated prior revision of the INV03 instructions with the same fields and definitions as R03."
+  },
+  {
+    "case": "03",
+    "visit": "12",
+    "question": "approval",
+    "gap": "A03 documents email submission. The scope of any invoice approval for R03 remains unknown.",
+    "reopen": "A matching invoice approval or complete register covering the party, operation, INV03 revision R03 and time in question."
+  },
+  {
+    "case": "03",
+    "visit": "13",
+    "question": "stage",
+    "gap": "The copy of R03 in M03 leaves open whether the recorded payment instructions for INV03 changed.",
+    "reopen": "An authoritative change history for INV03 identifying whether R03 took effect as a change of instructions during the interval."
+  },
+  {
+    "case": "03",
+    "visit": "14",
+    "question": "stage",
+    "gap": "There is no record resolving whether the payment for INV03 under R03 reached release.",
+    "reopen": "A release entry for that transaction and revision, or a complete release history covering the interval."
+  },
+  {
+    "case": "03",
+    "visit": "15",
+    "question": "stage",
+    "gap": "The payment history does not establish whether the INV03 transaction under R03 reached settlement during the interval.",
+    "reopen": "A dated settlement entry for that transaction and R03, or a complete settlement history for the interval."
+  },
+  {
+    "case": "03",
+    "visit": "16",
+    "question": "stage",
+    "gap": "Whether the transaction for INV03 under R03 was reversed remains unresolved.",
+    "reopen": "A reversal entry tied to the transaction and R03, or a complete reversal history for the interval."
+  },
+  {
+    "case": "03",
+    "visit": "17",
+    "question": "stage",
+    "gap": "No cancellation history covers the INV03 transaction under R03.",
+    "reopen": "A completed cancellation tied to that transaction and revision, or a complete cancellation history for the interval."
+  },
+  {
+    "case": "04",
+    "visit": "3",
+    "question": "controller",
+    "gap": "The sign-in identifies U04 and a device. The person controlling S04 is unknown.",
+    "reopen": "An independent record identifying the person operating S04 during the mail activity that began at 12:03."
+  },
+  {
+    "case": "04",
+    "visit": "7",
+    "question": "delivery",
+    "gap": "T04 ends with M04 queued for D04 at 12:13. Its final delivery status is missing.",
+    "reopen": "A destination receipt or complete delivery trace showing the final outcome for M04 at D04."
+  },
+  {
+    "case": "04",
+    "visit": "9",
+    "question": "rule-match",
+    "gap": "R04 was created and M04 was queued. The records do not identify which rule caused that attempt.",
+    "reopen": "A rule evaluation linked to the 12:13 queue entry showing whether active R04 revision 1 triggered forwarding M04 from B04 to D04."
+  },
+  {
+    "case": "04",
+    "visit": "10",
+    "question": "received",
+    "gap": "No receipt identifies the copy of M04, if any, that D04 accepted from the 12:13 attempt.",
+    "reopen": "An authenticated D04 receipt or complete transfer history matching the exact M04 revision to that forwarding attempt."
+  },
+  {
+    "case": "04",
+    "visit": "11",
+    "question": "inventory",
+    "gap": "The R04 timeline and exclusions are incomplete. Even the match for M04 remains unresolved.",
+    "reopen": "A complete R04 revision and activity history for B04 listing candidate messages, exclusions, rule matches and forwarding outcomes for each."
+  },
+  {
+    "case": "05",
+    "visit": "9",
+    "question": "controller",
+    "gap": "D05 disputes the owner’s involvement. I05 and P05 identify T05/U05 and S05 only.",
+    "reopen": "Independent evidence identifying who controlled S05 at the 09:06 sign-in and F05 acceptance, accounting for the owner’s denial."
+  },
+  {
+    "case": "05",
+    "visit": "11",
+    "question": "inventory",
+    "gap": "P05 establishes acceptance by F05. The full set of services and changes associated with S05 is unknown.",
+    "reopen": "A complete list of services in scope for S05 with evidence of activity and resulting changes, or their absence, for each service."
+  },
+  {
+    "case": "05",
+    "visit": "12",
+    "question": "assignment",
+    "gap": "Neither I05 nor P05 records who held the T05/U05 assignment or a delegation for F05.",
+    "reopen": "Dated assignment and delegation records covering the disputed party, T05/U05 and the F05 activity at 09:06."
+  },
+  {
+    "case": "07",
+    "visit": "13",
+    "question": "effective",
+    "gap": "D07 records the A07 grant. The permissions U07 actually had on P07 at the time in question remain unknown.",
+    "reopen": "A historical access evaluation for T07/U07 on P07 showing the effect of A07 and all other applicable controls at that time."
+  },
+  {
+    "case": "07",
+    "visit": "14",
+    "question": "history",
+    "gap": "The 14:09 entry records the grant. It leaves open when, if ever, A07 first became effective for U07 on P07.",
+    "reopen": "An ordered history of the grant reaching P07 and taking effect, with coverage from the preceding state through the interval."
+  },
+  {
+    "case": "07",
+    "visit": "15",
+    "question": "inventory",
+    "gap": "The direct grant on P07 leaves the full set of resources and U07’s effective rights on each unresolved.",
+    "reopen": "A complete list of resources in scope for T07/U07 and A07 with an effective permission result for each, including P07."
+  },
+  {
+    "case": "07",
+    "visit": "16",
+    "question": "grant-used",
+    "gap": "No access decision shows whether a U07 operation on P07 relied on the A07 grant.",
+    "reopen": "A request and its authorization decision for U07 on P07 identifying the deciding grants and whether this A07 assignment was among them."
+  },
+  {
+    "case": "07",
+    "visit": "17",
+    "question": "approval",
+    "gap": "C07 covers read access only. The separate exception register for the A07 grant is missing.",
+    "reopen": "An exception entry or complete exception register covering the 14:09 grant of A07 to T07/U07 on P07."
+  },
+  {
+    "case": "08",
+    "visit": "10",
+    "question": "controller",
+    "gap": "J08 and V08 link S08 to C08 and D18. The disputed offboarding leaves the person operating the session unknown.",
+    "reopen": "An independent record identifying who controlled S08 on D18 during the 16:11 sign-in and 16:12 read."
+  },
+  {
+    "case": "08",
+    "visit": "11",
+    "question": "Q492",
+    "gap": "A08 records one report read. There is no comparable count for C08 before the observation period.",
+    "reopen": "Report read counts for T08/C08 over defined baseline and observation periods using the same scope, units and counting rule."
+  },
+  {
+    "case": "08",
+    "visit": "12",
+    "question": "assignment",
+    "gap": "H08 reports offboarding and E08 reports an extension. Neither establishes who held the C08 account assignment at sign-in.",
+    "reopen": "The effective assignment and delegation history for T08/C08 covering the contractor’s P08 activity at 16:11."
+  },
+  {
+    "case": "08",
+    "visit": "13",
+    "question": "reconciled",
+    "gap": "H08 and E08 disagree about whether the contractor’s engagement continued through the sign-in.",
+    "reopen": "An authoritative dated roster or contract history resolving which notice applied to the same contractor at 16:11 and why."
+  },
+  {
+    "case": "08",
+    "visit": "15",
+    "question": "history",
+    "gap": "The gap in the dashboard leaves prior C08 sign-ins to P08 unresolved during the 90-day lookback.",
+    "reopen": "A dated earlier T08/C08 sign-in to P08 or continuous sign-in history for the lookback, including the missing dashboard interval."
+  },
+  {
+    "case": "08",
+    "visit": "16",
+    "question": "history",
+    "gap": "The 90-day history is incomplete for changes to the C08 assignment or entitlement on P08.",
+    "reopen": "An ordered assignment and access history for T08/C08 on P08 showing changes, including reversals, or continuity throughout the lookback."
+  },
+  {
+    "case": "09",
+    "visit": "10",
+    "question": "read",
+    "gap": "V9 shows anonymous read access was allowed. Whether anyone read O9 v2 anonymously is unknown.",
+    "reopen": "An access record showing a completed anonymous read of Alder/A9 object O9 v2, or complete read history for that object and interval."
+  },
+  {
+    "case": "09",
+    "visit": "11",
+    "question": "coverage",
+    "gap": "L9 names the control log and time window. Its coverage of policy writes on Alder/A9 remains unverified.",
+    "reopen": "Audit evidence showing whether the log captured, retained and returned policy writes throughout 10:00–10:30 UTC, including any filters or timing gaps."
+  },
+  {
+    "case": "10",
+    "visit": "7",
+    "question": "Q159",
+    "gap": "L10 leaves open whether F10 carried the J10 report or traffic from a concurrent job on N10.",
+    "reopen": "A verified record of F10 at 11:04 identifying the sending job and content well enough to distinguish the J10 report from the concurrent workload."
+  },
+  {
+    "case": "10",
+    "visit": "10",
+    "question": "delivery",
+    "gap": "X10 has no receipts for this window. The connection record leaves delivery of the report identified by D10 open.",
+    "reopen": "A receipt from X10 or a complete delivery trace identifying the report by digest D10 and its final outcome at X10."
+  },
+  {
+    "case": "10",
+    "visit": "12",
+    "question": "received",
+    "gap": "The available records do not identify which report version reached X10 through F10, if any.",
+    "reopen": "An authenticated X10 receipt or complete transfer record linking the outcome for Birch/O10 v4, digest D10, to F10."
+  },
+  {
+    "case": "10",
+    "visit": "13",
+    "question": "relation",
+    "gap": "N10 hosted multiple jobs. L10 leaves ownership of F10 unresolved.",
+    "reopen": "An independent job record matching the endpoints, connection details and lifetime in L10 and distinguishing J10 from the other workload."
+  },
+  {
+    "case": "10",
+    "visit": "14",
+    "question": "relation",
+    "gap": "R10 documents a read of D10. No record identifies the bytes carried by F10 as that report.",
+    "reopen": "An independent transfer record identifying the content of F10 by a digest comparable to D10 in R10."
+  },
+  {
+    "case": "17",
+    "visit": "6",
+    "question": "Q430",
+    "gap": "Several devices shared the address in G17. The record for R17 omits the device needed to assess K17.",
+    "reopen": "A device-specific record tied to R17 at 09:04 that distinguishes K17 from the other devices using that address."
+  },
+  {
+    "case": "17",
+    "visit": "10",
+    "question": "controller",
+    "gap": "I17 associates S17 with E17. The person controlling the session during the 09:04 edit remains unknown.",
+    "reopen": "An independent observation identifying the person using S17 when P17 handled R17 at 09:04."
+  },
+  {
+    "case": "17",
+    "visit": "12",
+    "question": "effective",
+    "gap": "The accepted edit leaves E17’s effective permission to edit D17 at 09:04 unresolved.",
+    "reopen": "A historical evaluation of all controls governing E17’s edit of D17 in S17 when P17 received R17."
+  },
+  {
+    "case": "17",
+    "visit": "13",
+    "question": "Q509",
+    "gap": "One edit is confirmed. No comparable baseline establishes whether the portal edit rate changed.",
+    "reopen": "P17 edit rates for defined baseline and observation periods using the same edit criteria, scope and time unit."
+  },
+  {
+    "case": "19",
+    "visit": "14",
+    "question": "delivery",
+    "gap": "N19 counts bytes sent toward D19. It does not establish whether B19 reached D19.",
+    "reopen": "A receipt from D19 identifying B19 or a complete delivery trace for B19 from H19 to D19 during the interval."
+  },
+  {
+    "case": "19",
+    "visit": "15",
+    "question": "approval",
+    "gap": "The sync approval register is missing, leaving the scope of any authorization for the H19 activity unresolved.",
+    "reopen": "A matching sync approval or complete register covering the H19 sync activity, destination D19 and time of F19."
+  },
+  {
+    "case": "19",
+    "visit": "16",
+    "question": "Q506",
+    "gap": "N19 records 8 MiB on F19. No comparable baseline for H19 outbound volume is available.",
+    "reopen": "H19 outbound totals for defined baseline and observation periods using the same traffic scope, duration and units."
+  },
+  {
+    "case": "19",
+    "visit": "17",
+    "question": "relation",
+    "gap": "A19 and K19 identify P19 and its connection. Whether that process read B19 is unresolved.",
+    "reopen": "An independent file access record for B19 identifying the process instance and read outcome during P19’s 14:06–14:09 run on H19."
+  },
+  {
+    "case": "19",
+    "visit": "19",
+    "question": "relation",
+    "gap": "P19 owned F19, but N19’s byte count cannot identify B19 as the content carried.",
+    "reopen": "An independent transfer record matching F19 in N19 and identifying the transferred content by a digest comparable to B19."
+  },
+  {
+    "case": "20",
+    "visit": "12",
+    "question": "controller",
+    "gap": "The records identify account A20 and workstation V20. The person controlling S20 remains unknown.",
+    "reopen": "Independent evidence identifying the person operating S20 during the support connection to H20 from 20:06 to 20:18."
+  },
+  {
+    "case": "20",
+    "visit": "14",
+    "question": "approval",
+    "gap": "R20 resolves the booking question. The separate emergency authorization ledger for S20 is missing.",
+    "reopen": "An emergency authorization entry or complete exception ledger covering V20 support on H20 during S20 from 20:06 to 20:18."
+  },
+  {
+    "case": "20",
+    "visit": "15",
+    "question": "session-action",
+    "gap": "E20 identifies S20 as a support session. It lists no configuration operation attributable to that session.",
+    "reopen": "Independent service and session records with a unique configuration transaction and time that tie the activity to S20 or exclude it."
+  },
+  {
+    "case": "20",
+    "visit": "16",
+    "question": "inventory",
+    "gap": "E20 leaves the set of operations in S20 and the results of those operations unknown.",
+    "reopen": "A complete record of operations in S20 on H20 with an outcome for each, including whether it changed anything."
+  },
+  {
+    "case": "20",
+    "visit": "17",
+    "question": "history",
+    "gap": "The equal package counts leave open whether H20 configuration changed and was restored during S20.",
+    "reopen": "An ordered H20 configuration history showing changes and reversals or continuous unchanged settings from 20:06 to 20:18."
+  },
+  {
+    "case": "20",
+    "visit": "18",
+    "question": "history",
+    "gap": "The package counts leave account changes on H20 during S20 unresolved.",
+    "reopen": "An H20 account history covering 20:06–20:18, including any changes later reversed within the session."
+  },
+  {
+    "case": "20",
+    "visit": "19",
+    "question": "history",
+    "gap": "The package counts leave file changes on H20 during S20 unresolved.",
+    "reopen": "An H20 file history covering 20:06–20:18, including any edits, deletions or restorations within the session."
+  },
+  {
+    "case": "20",
+    "visit": "20",
+    "question": "commit",
+    "gap": "The support record identifies no final configuration write on H20 tied to the operation in question.",
+    "reopen": "A final H20 configuration journal entry identifying the operation, target and whether the write committed or was rejected before completion."
+  },
+  {
+    "case": "level-007",
+    "visit": "2",
+    "question": "controller",
+    "gap": "The owner disputes S44. The 08:32 Poppy sign-in points to a shared desk without identifying its user.",
+    "reopen": "An independent observation identifying who controlled S44 at the shared desk at 08:32 and resolving the owner’s denial."
+  },
+  {
+    "case": "level-008",
+    "visit": "4",
+    "question": "inventory",
+    "gap": "V33 accounts for final survey A. With the second receipt page missing, only the queue entry is available for final survey B.",
+    "reopen": "A vault receipt or complete transfer record identifying final survey B by version and its outcome under T33 at the office vault."
+  },
+  {
+    "case": "level-027",
+    "visit": "3",
+    "question": "controller",
+    "gap": "Two reviewers were booked at the workstation. The Review2 receipt leaves the operator of S27 unidentified.",
+    "reopen": "An independent record identifying who controlled S27 during the 09:18 read of SL27 revision 3."
+  },
+  {
+    "case": "level-029",
+    "visit": "5",
+    "question": "delivery",
+    "gap": "X29 ends at the queue. The 08:56–09:15 receipt gap leaves arrival of R29 revision 5 at Archive9 unresolved.",
+    "reopen": "An Archive9 receipt or complete X29 delivery trace identifying R29 revision 5 and its final status during the gap."
+  },
+  {
+    "case": "level-034",
+    "visit": "3",
+    "question": "controller",
+    "gap": "The clerk account and pooled terminal identify no individual operator for S34.",
+    "reopen": "Independent evidence identifying who controlled S34 on the pooled terminal during its 08:12–08:28 lifetime."
+  },
+  {
+    "case": "level-048",
+    "visit": "3",
+    "question": "received",
+    "gap": "Two relay replies match the byte count for X48. The receiver kept no version identifier to distinguish them.",
+    "reopen": "An authenticated Workstation48 receipt or complete X48 transfer record with a version or digest that distinguishes B48 revision 4 from the other reply."
+  },
+  {
+    "case": "level-049",
+    "visit": "4",
+    "question": "inventory",
+    "gap": "Box49A received table version 6 and Box49B rejected it. Box49C has only a queue receipt.",
+    "reopen": "A final Box49C receipt or complete M49 trace resolving whether Box49C received table version 6."
+  },
+  {
+    "case": "level-050",
+    "visit": "3",
+    "question": "approval",
+    "gap": "The forecast exception index omits the destination list needed to decide whether it covers R50.",
+    "reopen": "The exception annex in effect at 09:25 showing whether the external folder in R50 was allowed for F50 revision 8."
+  },
+  {
+    "case": "level-053",
+    "visit": "2",
+    "question": "controller",
+    "gap": "Two delegates were eligible to use the shared workstation. D53’s sign-in leaves the operator of S53 unknown.",
+    "reopen": "An independent record identifying who controlled S53 when R53 revision 1 was created at 08:45."
+  },
+  {
+    "case": "level-055",
+    "visit": "3",
+    "question": "controller",
+    "gap": "The 09:22 mailbox sign-in identifies a device. The shared desk roster leaves the session operator unresolved.",
+    "reopen": "An independent observation identifying the person controlling the mailbox session on that device at 09:22."
+  },
+  {
+    "case": "level-066",
+    "visit": "2",
+    "question": "controller",
+    "gap": "Two delegates were on duty and shared the account and terminal. I66 leaves control of S66 unresolved.",
+    "reopen": "An independent record identifying who controlled S66 when rule F7 was created at 08:19."
+  },
+  {
+    "case": "level-066",
+    "visit": "5",
+    "question": "delivery",
+    "gap": "The F7 queue names summary B32. Destination records end before the attempt, leaving its outcome unknown.",
+    "reopen": "A receipt from the external filing desk or a complete F7 delivery trace showing the final outcome for B32."
+  },
+  {
+    "case": "level-075",
+    "visit": "6",
+    "question": "commit",
+    "gap": "The library queued W75. A gap in the change journal leaves the proposed reduction from seven copies to one unresolved.",
+    "reopen": "A final library entry for W75 showing a completed reduction from seven copies to one or a rejection or cancellation before the change took effect."
+  },
+  {
+    "case": "level-081",
+    "visit": "3",
+    "question": "approval",
+    "gap": "P41’s missing annex leaves open whether the dispatch desk had permission to send report revision 6 to Gray Pier Archive.",
+    "reopen": "The P41 annex in effect at 08:24 or an equivalent complete list of permitted reports and destinations for E41."
+  },
+  {
+    "case": "level-087",
+    "visit": "3",
+    "question": "controller",
+    "gap": "Two operators were on shift at 09:22. The handover sheet omits the console assignment for S87.",
+    "reopen": "Independent evidence identifying who controlled S87 at the shared print desk console at 09:22."
+  }
+]

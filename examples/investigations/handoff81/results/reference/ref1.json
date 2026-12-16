@@ -1,0 +1,101 @@
+[
+  {
+    "token": "3ac1707ee9",
+    "answers": [
+      {
+        "a": "yes",
+        "loc": [
+          "F12",
+          "S10"
+        ]
+      },
+      {
+        "a": "no",
+        "loc": [
+          "F6",
+          "S2"
+        ]
+      },
+      {
+        "a": "unknown",
+        "loc": [
+          "F16",
+          "S14",
+          "S15"
+        ]
+      }
+    ],
+    "open": [
+      6,
+      11,
+      14
+    ],
+    "note": "S14 explicitly leaves PDF display unresolved across the fetch and outage. S15 gives the exact outage interval."
+  },
+  {
+    "token": "d8bd18d5e0",
+    "answers": [
+      {
+        "a": "yes",
+        "loc": [
+          "F14",
+          "S10"
+        ]
+      },
+      {
+        "a": "no",
+        "loc": [
+          "F6",
+          "F7",
+          "S2"
+        ]
+      },
+      {
+        "a": "unknown",
+        "loc": [
+          "F17",
+          "S14"
+        ]
+      }
+    ],
+    "open": [
+      7,
+      11,
+      14
+    ],
+    "note": "The viewing inquiry begins five seconds earlier. S14 specifically includes A-41 rendering during the requested gap."
+  },
+  {
+    "token": "f95c35a306",
+    "answers": [
+      {
+        "a": "yes",
+        "loc": [
+          "F12",
+          "S10"
+        ]
+      },
+      {
+        "a": "no",
+        "loc": [
+          "F6",
+          "S2"
+        ]
+      },
+      {
+        "a": "unknown",
+        "loc": [
+          "F15",
+          "S14"
+        ]
+      }
+    ],
+    "open": [
+      6,
+      11,
+      14,
+      16
+    ],
+    "note": "F15 specifies the exact journal gap within the longer viewing interval. S14 explicitly identifies the unresolved render."
+  }
+]

@@ -1,0 +1,82 @@
+{
+  "mapper": {
+    "cells": {
+      "11": 568,
+      "00": 251,
+      "10": 23,
+      "01": 20
+    },
+    "n": 862,
+    "observed": 0.9501160092807425,
+    "expected": 0.567613761769155,
+    "kappa": 0.8846309472675096
+  },
+  "opening": {
+    "cells": {
+      "aa": 862,
+      "ee": 100
+    },
+    "n": 962,
+    "observed": 1.0,
+    "expected": 0.8137110403222669,
+    "kappa": 1.0
+  },
+  "answers": {
+    "cells": {
+      "yy": 1783,
+      "nn": 1012,
+      "uu": 89,
+      "uy": 2
+    },
+    "n": 2886,
+    "observed": 0.9993069993069993,
+    "expected": 0.5060511495022929,
+    "kappa": 0.9985970193223399
+  },
+  "signals": {
+    "new + new": 100
+  },
+  "support": {
+    "same_proof": 2596,
+    "same_no_proof": 278,
+    "different_proof": 9,
+    "different_no_proof": 3
+  },
+  "misses": {
+    "3": 25,
+    "2": 23,
+    "4": 19,
+    "1": 14,
+    "6": 6,
+    "0": 3,
+    "5": 8,
+    "7": 2
+  },
+  "positions": {
+    "lists": 200,
+    "later": 200,
+    "late_first": 17,
+    "late_last": 37,
+    "late_interior": 146,
+    "shared_order": 0
+  },
+  "only": {
+    "identity": 37,
+    "evidence": 9,
+    "omitted_issue": 1,
+    "revision": 1
+  },
+  "overlap": {
+    "identity + omitted_issue": 7,
+    "evidence + identity": 6,
+    "evidence + omitted_issue": 1,
+    "identity + revision": 1
+  },
+  "indicators": {
+    "credited_questions": 478,
+    "reader_flags": 14,
+    "author_y": 1789,
+    "author_n": 1013,
+    "author_u": 84
+  }
+}

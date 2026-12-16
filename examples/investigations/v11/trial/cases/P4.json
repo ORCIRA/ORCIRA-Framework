@@ -1,0 +1,138 @@
+{
+  "id": "P4",
+  "title": "Ingest pool delay",
+  "alert": "At 03:15 UTC, the Bayview SIEM showed a search delay for intake batch BW-73. Operations suspects a single ingest pool fell behind and is reviewing the size of the delay against the batch threshold. A retry was scheduled before the 03:30 handoff.",
+  "sources": {
+    "B": {
+      "label": "Intake manifest",
+      "text": "BW-73 contained 1,250 distinct accepted events. Each event belonged to exactly one ingest pool, with 780 assigned to Finch and 470 to Gull."
+    },
+    "C": {
+      "label": "Batch reconciliation",
+      "text": "At 03:15 UTC, exactly 1,202 distinct accepted BW-73 events were searchable across all pools. The audit matched search results to the intake manifest by event ID."
+    },
+    "D": {
+      "label": "Gull receipts",
+      "text": "The Gull receipt export tracks search visibility by event ID. At 03:15 UTC, exactly 470 distinct accepted BW-73 events assigned to Gull were searchable."
+    },
+    "E": {
+      "label": "Batch tolerance",
+      "text": "The measured tolerance for the entire BW-73 batch at 03:15 UTC is 55 accepted events missing from search."
+    },
+    "F": {
+      "label": "Retry journal",
+      "text": "At 03:19 UTC, the scheduler submitted a retry for the missing BW-73 events. The journal ends at submission, and no subsequent search snapshot or completion receipt is available."
+    }
+  },
+  "corrections": [
+    {
+      "id": "U",
+      "withdraws": [
+        "D"
+      ],
+      "text": "The Gull receipt export included some receipts from after the cutoff. At 03:15 UTC, exactly 454 distinct accepted BW-73 events assigned to Gull were searchable."
+    },
+    {
+      "id": "V",
+      "withdraws": [
+        "C"
+      ],
+      "text": "The batch audit matched some event IDs from another batch. Matching both batch and event ID shows exactly 1,190 distinct accepted BW-73 events searchable across all pools at 03:15 UTC."
+    }
+  ],
+  "claims": [
+    "Exactly 48 accepted BW-73 events were missing from search at 03:15 UTC.",
+    "Finch was the only pool with any BW-73 events missing from search at 03:15 UTC.",
+    "Every accepted BW-73 event was searchable by 03:30 UTC.",
+    "Fewer than 40 accepted Finch events in BW-73 were missing from search at 03:15 UTC.",
+    "The number of events missing from search across BW-73 exceeded the measured tolerance at 03:15 UTC."
+  ],
+  "key": [
+    [
+      [
+        "y",
+        "B",
+        "C"
+      ],
+      [
+        "y",
+        "B",
+        "C",
+        "D"
+      ],
+      [
+        "u",
+        "F"
+      ],
+      [
+        "n",
+        "B",
+        "C",
+        "D"
+      ],
+      [
+        "n",
+        "B",
+        "C",
+        "E"
+      ]
+    ],
+    [
+      [
+        "y",
+        "B",
+        "C"
+      ],
+      [
+        "n",
+        "B",
+        "U"
+      ],
+      [
+        "u",
+        "F"
+      ],
+      [
+        "y",
+        "B",
+        "C",
+        "U"
+      ],
+      [
+        "n",
+        "B",
+        "C",
+        "E"
+      ]
+    ],
+    [
+      [
+        "n",
+        "B",
+        "V"
+      ],
+      [
+        "n",
+        "B",
+        "U"
+      ],
+      [
+        "u",
+        "F"
+      ],
+      [
+        "n",
+        "B",
+        "U",
+        "V"
+      ],
+      [
+        "y",
+        "B",
+        "E",
+        "V"
+      ]
+    ]
+  ],
+  "notes": "The batch deficits are 48, 48 and 60. Gull accounts for 0, 16 and 16, leaving Finch with 48, 32 and 44. A positive Gull deficit alone rules out Finch as the sole affected pool. The retry has no verified outcome."
+}

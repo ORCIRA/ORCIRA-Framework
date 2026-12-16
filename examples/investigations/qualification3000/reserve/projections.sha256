@@ -1,0 +1,9 @@
+08b02b61fa09c990909a8e52deea663323223b2e147dd2d49ced1ac63e95cdce  projections.py
+201c358142103420a7826ea9364abe7000367f7055b811d72615da2bb60f6ed8  ../enrollment/intake.py
+c766d5c06491b1f1b8b05090ed341ab62f8c1c4b0287cd926fb90048fac86f70  ../enrollment/comparison.py
+7aa53afc67f8cc967117e74467f14f47a2f3c9918fd67edc0c1994c051623f73  ../enrollment/reader.py
+2c249190c8d351e5c5b1f79c0a445461d95d25cde6f700ad8ac03437e9dbb019  ../enrollment/lineage.py
+cc94c59a1ca50c926d04c458ac2ab143e8964efbbac755d650d7696f982452ab  ../enrollment/lineage_reader.py
+4d29269a9799fe72401327f00ec9586bacead9ff472f48d7bda1d9ec12257348  ../enrollment/CHECKER.md
+d52208f8ad1ead7cef0d6df91c0ad25fde676710450fcfc0129e8a7155e0b35c  ../enrollment/READER.md
+6b64d4733332ab625e00f70bf6a987f29eeca40d8d37518d5f6c8c8fb80ea67f  ../enrollment/LINEAGE.md

@@ -1,0 +1,1323 @@
+[
+  {
+    "id": "T01",
+    "steps": [
+      {
+        "q": "inventory",
+        "a": "unknown",
+        "from": 0,
+        "deps": [],
+        "refs": [
+          "E1",
+          "E2",
+          "E3",
+          "E4"
+        ],
+        "claim": "West Pier CR-7 at noon 2026-06-11 CDT is intact with a known IC-6 result for every active cabinet. Test each reading at or below 4.0 °C during 11:45–12:00 inclusive.",
+        "why": "Four unique cabinets, three timely readings. Birch has only an early sample.",
+        "gap": "C2's in-window temperature is unknown.",
+        "reopen": "A traceable C2 reading dated within the IC-6 window.",
+        "rows": [
+          {
+            "member": "C1",
+            "time": "2026-06-11 11:49 CDT",
+            "a": "yes",
+            "refs": [
+              "E1",
+              "E2",
+              "E3"
+            ],
+            "basis": "Maple, P8 measured 3.4 °C."
+          },
+          {
+            "member": "C2",
+            "time": "2026-06-11 11:39 CDT, checked 11:45–12:00 CDT",
+            "a": "unknown",
+            "refs": [
+              "E1",
+              "E2",
+              "E3",
+              "E4"
+            ],
+            "basis": "Birch, P9 measured 3.1 °C six minutes early. No timely entry."
+          },
+          {
+            "member": "C3",
+            "time": "2026-06-11 11:54 CDT",
+            "a": "no",
+            "refs": [
+              "E1",
+              "E2",
+              "E3"
+            ],
+            "basis": "Alder, P8 measured 5.7 °C, above the limit."
+          },
+          {
+            "member": "C4",
+            "time": "2026-06-11 11:59 CDT",
+            "a": "yes",
+            "refs": [
+              "E1",
+              "E2",
+              "E4"
+            ],
+            "basis": "Elm, P9 measured exactly 4.0 °C. Only higher readings fail."
+          }
+        ]
+      },
+      {
+        "q": "sufficiency",
+        "a": "no",
+        "from": 1,
+        "deps": [],
+        "refs": [
+          "E1",
+          "E2",
+          "E3",
+          "E4"
+        ],
+        "claim": "The signed 2026-06-11 noon CR-7 satisfies IC-6's 11:45–12:00 CDT reading requirement for all West Pier cabinets.",
+        "why": "C2 lacks a qualifying entry in the closed set. C3 has a usable failing observation."
+      }
+    ],
+    "findings": [
+      {
+        "claim": "West Pier's 2026-06-11 noon CDT active roster is exactly C1 Maple, C2 Birch, C3 Alder and C4 Elm, with no duplicates or omissions.",
+        "a": "yes",
+        "via": [
+          1
+        ],
+        "refs": [
+          "E1"
+        ]
+      },
+      {
+        "claim": "C1 Maple passed IC-6 at 11:49 CDT with 3.4 °C.",
+        "a": "yes",
+        "via": [
+          1
+        ],
+        "refs": [
+          "E1",
+          "E2",
+          "E3"
+        ]
+      },
+      {
+        "claim": "C2 Birch met the noon limit in the required window. Its only recorded 3.1 °C reading was at 11:39 CDT.",
+        "a": "unknown",
+        "via": [
+          1
+        ],
+        "refs": [
+          "E1",
+          "E2",
+          "E3",
+          "E4"
+        ]
+      },
+      {
+        "claim": "C3 Alder passed IC-6 at 11:54 CDT. Its 5.7 °C reading was 1.7 °C above the limit.",
+        "a": "no",
+        "via": [
+          1
+        ],
+        "refs": [
+          "E1",
+          "E2",
+          "E3"
+        ]
+      },
+      {
+        "claim": "C4 Elm passed IC-6 at 11:59 CDT with exactly 4.0 °C.",
+        "a": "yes",
+        "via": [
+          1
+        ],
+        "refs": [
+          "E1",
+          "E2",
+          "E4"
+        ]
+      },
+      {
+        "claim": "Every cabinet had a timely CR-7 reading. Coverage was 3/4 with two passes, one failure and C2 unresolved.",
+        "a": "no",
+        "via": [
+          1,
+          2
+        ],
+        "refs": [
+          "E1",
+          "E2",
+          "E3",
+          "E4"
+        ]
+      },
+      {
+        "claim": "All West Pier cabinets passed the noon check. C3 alone rules this out.",
+        "a": "no",
+        "via": [
+          1
+        ],
+        "refs": [
+          "E1",
+          "E2",
+          "E3"
+        ]
+      }
+    ],
+    "stuck": []
+  },
+  {
+    "id": "T02",
+    "steps": [
+      {
+        "q": "custody",
+        "a": "yes",
+        "from": 0,
+        "deps": [],
+        "refs": [
+          "E1"
+        ],
+        "claim": "Ada Kim handed field recorder FR-28 directly to Theo Bell on 2026-04-09 at 13:00 EDT.",
+        "why": "LT-81 names Theo as borrower and includes Ada's signed statement of physical transfer."
+      },
+      {
+        "q": "asset-use",
+        "a": "yes",
+        "from": 1,
+        "deps": [],
+        "refs": [
+          "E2",
+          "E3"
+        ],
+        "claim": "FR-28 recorded interview take A17 by manual start at 13:42 EDT on 2026-04-09.",
+        "why": "FR-28 wrote a 93-second take after a red-button press. Stage camera SC-4 shows that press and the A17 display change."
+      },
+      {
+        "q": "lineage",
+        "a": "no",
+        "from": 0,
+        "deps": [],
+        "refs": [
+          "E3",
+          "E4"
+        ],
+        "claim": "Jo Park copied the 13:42 EDT FR-28 A17 operator identification in TL-9 from SC-4 on 2026-04-09.",
+        "why": "Jo recorded her own eyewitness account at 13:45 and signed before any footage review."
+      },
+      {
+        "q": "operator",
+        "a": "yes",
+        "from": 2,
+        "deps": [
+          3
+        ],
+        "refs": [
+          "E2",
+          "E3",
+          "E4"
+        ],
+        "claim": "Independent evidence identifies Mira Lane as the person who started FR-28 take A17 at 13:42 EDT on 2026-04-09.",
+        "why": "The continuous SC-4 shot identifies Mira by badge during the press and A17 display change. Jo independently witnessed the same start."
+      }
+    ],
+    "findings": [
+      {
+        "claim": "Ada Kim transferred FR-28 to borrower Theo Bell at 13:00 EDT on 2026-04-09.",
+        "a": "yes",
+        "via": [
+          1
+        ],
+        "refs": [
+          "E1"
+        ]
+      },
+      {
+        "claim": "FR-28 recorded a 93-second interview, A17, after a manual red-button press at 13:42 EDT.",
+        "a": "yes",
+        "via": [
+          2
+        ],
+        "refs": [
+          "E2",
+          "E3"
+        ]
+      },
+      {
+        "claim": "TL-9 and SC-4 independently describe the same 13:42 A17 start. Jo signed at 13:45 before footage review.",
+        "a": "yes",
+        "via": [
+          3
+        ],
+        "refs": [
+          "E3",
+          "E4"
+        ]
+      },
+      {
+        "claim": "Mira Lane started A17 on FR-28 at 13:42 EDT.",
+        "a": "yes",
+        "via": [
+          2,
+          3,
+          4
+        ],
+        "refs": [
+          "E2",
+          "E3",
+          "E4"
+        ]
+      },
+      {
+        "claim": "Borrower Theo Bell performed the A17 start observed on SC-4.",
+        "a": "no",
+        "via": [
+          1,
+          4
+        ],
+        "refs": [
+          "E1",
+          "E3",
+          "E4"
+        ]
+      },
+      {
+        "claim": "A17 began automatically without a human press.",
+        "a": "no",
+        "via": [
+          2
+        ],
+        "refs": [
+          "E2",
+          "E3"
+        ]
+      },
+      {
+        "claim": "Theo personally handed FR-28 to Mira between 13:00 and 13:42 EDT. No intervening transfer is documented.",
+        "a": "unknown",
+        "via": [
+          1,
+          4
+        ],
+        "refs": [
+          "E1",
+          "E3",
+          "E4"
+        ]
+      },
+      {
+        "claim": "Theo retained uninterrupted custody from the 13:00 EDT handoff until the 13:42 start. No chain between these observations is supplied.",
+        "a": "unknown",
+        "via": [
+          1,
+          4
+        ],
+        "refs": [
+          "E1",
+          "E3",
+          "E4"
+        ]
+      }
+    ],
+    "stuck": []
+  },
+  {
+    "id": "T03",
+    "steps": [
+      {
+        "q": "Q6",
+        "a": "yes",
+        "from": 0,
+        "deps": [],
+        "refs": [
+          "E1",
+          "E2"
+        ],
+        "claim": "M1 records a current sailing list in response to its 2026-07-02 09:01 UTC request to https://ferry.example/departures.",
+        "why": "TS-3 maps the public endpoint. M1 retrieved the list."
+      },
+      {
+        "q": "Q6",
+        "a": "yes",
+        "from": 0,
+        "deps": [],
+        "refs": [
+          "E1",
+          "E2"
+        ],
+        "claim": "M1 records an HTTP 503 response to its 2026-07-02 09:04 UTC request to https://ferry.example/departures.",
+        "why": "M1 reports a failed public retrieval at this time."
+      },
+      {
+        "q": "Q6",
+        "a": "yes",
+        "from": 0,
+        "deps": [],
+        "refs": [
+          "E1",
+          "E2"
+        ],
+        "claim": "M1 records an HTTP 503 response to its separate 2026-07-02 09:07 UTC request to https://ferry.example/departures.",
+        "why": "M1 reports a second public retrieval failure."
+      },
+      {
+        "q": "Q6",
+        "a": "yes",
+        "from": 0,
+        "deps": [],
+        "refs": [
+          "E1",
+          "E2"
+        ],
+        "claim": "M1 records a current sailing list in response to its 2026-07-02 09:19 UTC request to https://ferry.example/departures.",
+        "why": "The later M1 check succeeded."
+      },
+      {
+        "q": "distinct",
+        "a": "yes",
+        "from": 0,
+        "deps": [],
+        "refs": [
+          "E2",
+          "E3"
+        ],
+        "claim": "M1 ran exactly zero public departures checks strictly between 09:07 and 09:19 UTC on 2026-07-02.",
+        "why": "MW-2 explicitly covers the open interval and excludes intervening probes. M1's two endpoint requests are separate."
+      },
+      {
+        "q": "coverage",
+        "a": "no",
+        "from": 5,
+        "deps": [],
+        "refs": [
+          "E1",
+          "E2",
+          "E3"
+        ],
+        "claim": "M1 continuously covered the public departures page's retrieval status from 09:07 to 09:19 UTC on 2026-07-02.",
+        "why": "MW-2 confirms a blind interval between the failure and success."
+      },
+      {
+        "q": "service-effect",
+        "a": "unknown",
+        "from": 2,
+        "deps": [
+          1,
+          3,
+          4,
+          6
+        ],
+        "refs": [
+          "E1",
+          "E2",
+          "E3"
+        ],
+        "claim": "The successful current-list retrieval rate for all public departures requests fell during 09:04–09:07 UTC versus 09:01 UTC on 2026-07-02.",
+        "why": "M1 changed from success to two failures, then succeeded at 09:19. The baseline is a single probe and the public request totals are absent.",
+        "gap": "Comparable public success counts and request denominators for both windows.",
+        "reopen": "Time-bounded public endpoint totals and retrieval outcomes for both periods."
+      },
+      {
+        "q": "recovery",
+        "a": "unknown",
+        "from": 7,
+        "deps": [
+          3,
+          4,
+          6
+        ],
+        "refs": [
+          "E1",
+          "E2",
+          "E3"
+        ],
+        "claim": "Public departures retrievals returned to the 09:01 success condition and stayed successful throughout the period after 09:07 through 09:19 UTC on 2026-07-02.",
+        "why": "09:19 is the first documented subsequent success. Earlier restoration, intermittent failure and sustained recovery cannot be distinguished.",
+        "gap": "Availability between checks and follow-up beyond the success.",
+        "reopen": "Time-resolved public retrieval logs spanning the gap and subsequent follow-up."
+      },
+      {
+        "q": "asset-use",
+        "a": "yes",
+        "from": 0,
+        "deps": [],
+        "refs": [
+          "E1",
+          "E4"
+        ],
+        "claim": "Station K6 read the local ferry feed successfully at each minute from 09:00 through 09:20 UTC on 2026-07-02.",
+        "why": "K6 logs cover all 21 minute marks. TS-3 identifies a distinct local feed capable of independent operation."
+      },
+      {
+        "q": "asset-use",
+        "a": "yes",
+        "from": 0,
+        "deps": [],
+        "refs": [
+          "E1",
+          "E4"
+        ],
+        "claim": "The K6 terminal displayed the newly announced F32 berth change at 09:11 UTC on 2026-07-02.",
+        "why": "The attendant directly saw the change on K6."
+      }
+    ],
+    "findings": [
+      {
+        "claim": "On 2026-07-02 M1 retrieved the current sailing list from https://ferry.example/departures at 09:01 UTC.",
+        "a": "yes",
+        "via": [
+          1
+        ],
+        "refs": [
+          "E1",
+          "E2"
+        ]
+      },
+      {
+        "claim": "Public departures retrieval by M1 failed twice with HTTP 503, on separate requests at 09:04 and 09:07 UTC.",
+        "a": "yes",
+        "via": [
+          2,
+          3
+        ],
+        "refs": [
+          "E1",
+          "E2"
+        ]
+      },
+      {
+        "claim": "M1 made a public check strictly between 09:07 and 09:19 UTC.",
+        "a": "no",
+        "via": [
+          5
+        ],
+        "refs": [
+          "E3"
+        ]
+      },
+      {
+        "claim": "The first documented public success after the two failures was M1's current-list retrieval at 09:19 UTC.",
+        "a": "yes",
+        "via": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "refs": [
+          "E1",
+          "E2",
+          "E3"
+        ]
+      },
+      {
+        "claim": "The aggregate success rate for public requests fell at 09:04–09:07 UTC compared with 09:01 UTC.",
+        "a": "unknown",
+        "via": [
+          7
+        ],
+        "refs": [
+          "E1",
+          "E2",
+          "E3"
+        ]
+      },
+      {
+        "claim": "The public page failed continuously from 09:04 until 09:19 UTC. Two failed samples do not establish a 15-minute outage.",
+        "a": "unknown",
+        "via": [
+          2,
+          3,
+          4,
+          6,
+          8
+        ],
+        "refs": [
+          "E1",
+          "E2",
+          "E3"
+        ]
+      },
+      {
+        "claim": "The public page had recovered at 09:11 UTC.",
+        "a": "unknown",
+        "via": [
+          6,
+          8,
+          9,
+          10
+        ],
+        "refs": [
+          "E1",
+          "E2",
+          "E3",
+          "E4"
+        ]
+      },
+      {
+        "claim": "09:19 UTC was the actual first recovery time.",
+        "a": "unknown",
+        "via": [
+          4,
+          6,
+          8
+        ],
+        "refs": [
+          "E2",
+          "E3"
+        ]
+      },
+      {
+        "claim": "K6 local reads succeeded at all 21 minute marks from 09:00 through 09:20 UTC, including both public failures.",
+        "a": "yes",
+        "via": [
+          2,
+          3,
+          9
+        ],
+        "refs": [
+          "E1",
+          "E2",
+          "E4"
+        ]
+      },
+      {
+        "claim": "K6 showed the new F32 berth change at 09:11 UTC.",
+        "a": "yes",
+        "via": [
+          10
+        ],
+        "refs": [
+          "E4"
+        ]
+      },
+      {
+        "claim": "K6's local feed required the public page to function, so its status could substitute for missing M1 checks.",
+        "a": "no",
+        "via": [
+          6,
+          9
+        ],
+        "refs": [
+          "E1",
+          "E3",
+          "E4"
+        ]
+      },
+      {
+        "claim": "The K6 screen continuously displayed correct information between 09:00 and 09:20 UTC. The direct display observation covers only 09:11.",
+        "a": "unknown",
+        "via": [
+          9,
+          10
+        ],
+        "refs": [
+          "E1",
+          "E4"
+        ]
+      },
+      {
+        "claim": "Public service remained restored after 09:19 UTC. No later public observations are supplied.",
+        "a": "unknown",
+        "via": [
+          4,
+          8
+        ],
+        "refs": [
+          "E1",
+          "E2",
+          "E3"
+        ]
+      },
+      {
+        "claim": "All ferry timetable channels failed at 09:04 and 09:07 UTC. K6 read its local feed successfully at both times.",
+        "a": "no",
+        "via": [
+          2,
+          3,
+          9
+        ],
+        "refs": [
+          "E1",
+          "E2",
+          "E4"
+        ]
+      }
+    ],
+    "stuck": []
+  },
+  {
+    "id": "T04",
+    "steps": [
+      {
+        "q": "lineage",
+        "a": "unknown",
+        "from": 0,
+        "deps": [],
+        "refs": [
+          "E1",
+          "E3"
+        ],
+        "claim": "Orchard D4's S71-copy.pdf took its S71 assertion directly from S71.pdf by 08:14 UTC on 2026-03-14.",
+        "why": "The files have identical contents and ID. WB-2 also allows two exports of one slip.",
+        "gap": "The direct file-to-file derivation is unrecorded.",
+        "reopen": "Export or copy history linking the source and destination files."
+      },
+      {
+        "q": "distinct",
+        "a": "yes",
+        "from": 1,
+        "deps": [],
+        "refs": [
+          "E1",
+          "E2",
+          "E3"
+        ],
+        "claim": "Exactly three completed Orchard weighings occurred from 08:00 through 08:15 UTC on 2026-03-14, keyed by WB-2 slip ID.",
+        "why": "Complete J6 records S71 at 08:02, S72 at 08:05 and S73 at 08:12. D4's two S71 files represent one slip. The two 480 kg entries have separate IDs."
+      },
+      {
+        "q": "distinct",
+        "a": "yes",
+        "from": 0,
+        "deps": [],
+        "refs": [
+          "E1",
+          "E4"
+        ],
+        "claim": "The supplied Orchard L2 entries for 2026-03-14 08:00–08:15 UTC describe four distinct transmission attempts by WB-2 run number.",
+        "why": "R1 for S71, R2 for S72 and R3 and R4 for S73. R4 retries R3. This count is limited to the entries supplied."
+      },
+      {
+        "q": "distinct",
+        "a": "yes",
+        "from": 0,
+        "deps": [],
+        "refs": [
+          "E1",
+          "E4"
+        ],
+        "claim": "Exactly three distinct Orchard slip IDs have acknowledgments in the supplied L2 entries by 08:15 UTC on 2026-03-14.",
+        "why": "L2 acknowledges S71 on R1 at 08:03, S72 on R2 at 08:06 and S73 on R4 at 08:15. R3 timed out at 08:13."
+      },
+      {
+        "q": "distinct",
+        "a": "unknown",
+        "from": 0,
+        "deps": [],
+        "refs": [
+          "E1",
+          "E4"
+        ],
+        "claim": "Exactly one actual receipt of Orchard slip S73 occurred across R3 and R4 by 08:15 UTC on 2026-03-14.",
+        "why": "R4 confirms at least one. The earlier timeout gives no definitive destination outcome for R3.",
+        "gap": "Whether S73 reached the receiver on R3.",
+        "reopen": "Destination records of receipt and duplicate handling keyed to R3 and R4."
+      }
+    ],
+    "findings": [
+      {
+        "claim": "Orchard J6 contains exactly three completed weighings on 2026-03-14 from 08:00–08:15 UTC, S71 at 08:02 for 480 kg, S72 at 08:05 for 480 kg and S73 at 08:12 for 325 kg, totaling 1,285 kg.",
+        "a": "yes",
+        "via": [
+          2
+        ],
+        "refs": [
+          "E1",
+          "E2"
+        ]
+      },
+      {
+        "claim": "S71 and S72 were the same weighing because both weigh 480 kg.",
+        "a": "no",
+        "via": [
+          2
+        ],
+        "refs": [
+          "E1",
+          "E2"
+        ]
+      },
+      {
+        "claim": "D4 at 08:14 contains four files covering all three journal IDs. S71.pdf and S71-copy.pdf duplicate one slip alongside S72.pdf and S73.pdf.",
+        "a": "yes",
+        "via": [
+          2
+        ],
+        "refs": [
+          "E1",
+          "E2",
+          "E3"
+        ]
+      },
+      {
+        "claim": "S71-copy.pdf was generated directly from S71.pdf.",
+        "a": "unknown",
+        "via": [
+          1
+        ],
+        "refs": [
+          "E1",
+          "E3"
+        ]
+      },
+      {
+        "claim": "L2 describes four separate attempts, R1 for S71, R2 for S72 and two for S73, R3 followed by retry R4.",
+        "a": "yes",
+        "via": [
+          3
+        ],
+        "refs": [
+          "E1",
+          "E4"
+        ]
+      },
+      {
+        "claim": "All three journal slips were acknowledged by 08:15 UTC, S71 on R1 at 08:03, S72 on R2 at 08:06 and S73 on R4 at 08:15.",
+        "a": "yes",
+        "via": [
+          2,
+          4
+        ],
+        "refs": [
+          "E1",
+          "E2",
+          "E4"
+        ]
+      },
+      {
+        "claim": "L2 records an acknowledgment on R3 at 08:13. It records a timeout instead.",
+        "a": "no",
+        "via": [
+          4
+        ],
+        "refs": [
+          "E4"
+        ]
+      },
+      {
+        "claim": "R3 delivered S73 despite the timeout, making R4 a second receipt.",
+        "a": "unknown",
+        "via": [
+          5
+        ],
+        "refs": [
+          "E4"
+        ]
+      },
+      {
+        "claim": "R4 represents an additional completed weighing.",
+        "a": "no",
+        "via": [
+          2,
+          3
+        ],
+        "refs": [
+          "E1",
+          "E2",
+          "E4"
+        ]
+      }
+    ],
+    "stuck": []
+  },
+  {
+    "id": "T05",
+    "steps": [
+      {
+        "q": "inventory",
+        "a": "unknown",
+        "from": 0,
+        "deps": [],
+        "refs": [
+          "E1",
+          "E2",
+          "E4",
+          "E5"
+        ],
+        "claim": "Planetarium PR-8 snapshot A at 08:00 MDT on 2026-05-23 is intact and every active serial has a known same-day calibration outcome by then. Test each for a pass.",
+        "why": "Four unique serials. CS-1 has three results, CS-2 only a later P18 result.",
+        "gap": "P14's calibration outcome by 08:00.",
+        "reopen": "A verified P14 result dated 2026-05-23 no later than 08:00 MDT.",
+        "rows": [
+          {
+            "member": "P11",
+            "time": "2026-05-23 07:42 MDT",
+            "a": "yes",
+            "refs": [
+              "E1",
+              "E4"
+            ],
+            "basis": "CS-1 pass."
+          },
+          {
+            "member": "P12",
+            "time": "2026-05-23 07:48 MDT",
+            "a": "yes",
+            "refs": [
+              "E1",
+              "E4"
+            ],
+            "basis": "CS-1 pass, active in A."
+          },
+          {
+            "member": "P13",
+            "time": "2026-05-23 07:55 MDT",
+            "a": "no",
+            "refs": [
+              "E1",
+              "E4"
+            ],
+            "basis": "CS-1 failure."
+          },
+          {
+            "member": "P14",
+            "time": "2026-05-23 through 08:00 MDT",
+            "a": "unknown",
+            "refs": [
+              "E1",
+              "E4",
+              "E5"
+            ],
+            "basis": "Active but absent from the day's sheets."
+          }
+        ]
+      },
+      {
+        "q": "sufficiency",
+        "a": "no",
+        "from": 1,
+        "deps": [],
+        "refs": [
+          "E1",
+          "E4",
+          "E5"
+        ],
+        "claim": "The calibration file documents a result for every active PR-8 A serial by 08:00 MDT on 2026-05-23.",
+        "why": "Three of four covered, including P13's failure. P14 lacks a result."
+      },
+      {
+        "q": "inventory",
+        "a": "unknown",
+        "from": 0,
+        "deps": [],
+        "refs": [
+          "E2",
+          "E3",
+          "E4",
+          "E5"
+        ],
+        "claim": "Planetarium PR-8 snapshot B at 14:00 MDT on 2026-05-23 is intact and every active serial has a known same-day calibration outcome by then. Test each for a pass.",
+        "why": "WO-31 replaced P12 with P18 at 10:30. Outcomes remain valid by serial through the day. P14 still has no result.",
+        "gap": "P14's calibration outcome by 14:00.",
+        "reopen": "A verified P14 result dated 2026-05-23 no later than 14:00 MDT.",
+        "rows": [
+          {
+            "member": "P11",
+            "time": "2026-05-23 07:42 MDT",
+            "a": "yes",
+            "refs": [
+              "E2",
+              "E3",
+              "E4"
+            ],
+            "basis": "CS-1 pass valid all day for P11."
+          },
+          {
+            "member": "P13",
+            "time": "2026-05-23 07:55 MDT",
+            "a": "no",
+            "refs": [
+              "E2",
+              "E3",
+              "E4"
+            ],
+            "basis": "CS-1 failure remains valid for P13."
+          },
+          {
+            "member": "P14",
+            "time": "2026-05-23 through 14:00 MDT",
+            "a": "unknown",
+            "refs": [
+              "E3",
+              "E4",
+              "E5"
+            ],
+            "basis": "Absent from CS-1 and CS-2 at file closure."
+          },
+          {
+            "member": "P18",
+            "time": "2026-05-23 13:15 MDT",
+            "a": "yes",
+            "refs": [
+              "E2",
+              "E3",
+              "E5"
+            ],
+            "basis": "CS-2 records its own pass after installation."
+          }
+        ]
+      },
+      {
+        "q": "sufficiency",
+        "a": "no",
+        "from": 3,
+        "deps": [],
+        "refs": [
+          "E2",
+          "E3",
+          "E4",
+          "E5"
+        ],
+        "claim": "The closed calibration file documents a result for every active PR-8 B serial at 14:00 MDT on 2026-05-23.",
+        "why": "Only P11, P13 and P18 have results. P12's morning pass cannot fill P14's gap."
+      }
+    ],
+    "findings": [
+      {
+        "claim": "Planetarium PR-8 A at 08:00 MDT on 2026-05-23 includes exactly P11, P12, P13 and P14 with no duplicates or omissions.",
+        "a": "yes",
+        "via": [
+          1
+        ],
+        "refs": [
+          "E1"
+        ]
+      },
+      {
+        "claim": "P11 passed at 07:42 MDT and its result remained valid at both snapshots.",
+        "a": "yes",
+        "via": [
+          1,
+          3
+        ],
+        "refs": [
+          "E1",
+          "E2",
+          "E3",
+          "E4"
+        ]
+      },
+      {
+        "claim": "P12 passed at 07:48 MDT and counted in A.",
+        "a": "yes",
+        "via": [
+          1
+        ],
+        "refs": [
+          "E1",
+          "E4"
+        ]
+      },
+      {
+        "claim": "P13 passed at either snapshot. Its 07:55 MDT failure was valid throughout the day.",
+        "a": "no",
+        "via": [
+          1,
+          3
+        ],
+        "refs": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5"
+        ]
+      },
+      {
+        "claim": "P14 passed by 08:00 MDT.",
+        "a": "unknown",
+        "via": [
+          1
+        ],
+        "refs": [
+          "E1",
+          "E4",
+          "E5"
+        ]
+      },
+      {
+        "claim": "Every A member had a result at 08:00 MDT. Only 3/4 did, two passes and one failure.",
+        "a": "no",
+        "via": [
+          1,
+          2
+        ],
+        "refs": [
+          "E1",
+          "E4",
+          "E5"
+        ]
+      },
+      {
+        "claim": "WO-31 replaced P12 with P18 at 10:30 MDT. PR-8 B at 14:00 contains exactly P11, P13, P14 and P18 without duplicates or omissions.",
+        "a": "yes",
+        "via": [
+          1,
+          3
+        ],
+        "refs": [
+          "E1",
+          "E2",
+          "E3"
+        ]
+      },
+      {
+        "claim": "P12's morning pass transferred to P18 or counted in B.",
+        "a": "no",
+        "via": [
+          1,
+          3
+        ],
+        "refs": [
+          "E1",
+          "E2",
+          "E3",
+          "E4"
+        ]
+      },
+      {
+        "claim": "P18 earned its own CS-2 pass at 13:15 MDT.",
+        "a": "yes",
+        "via": [
+          3
+        ],
+        "refs": [
+          "E2",
+          "E3",
+          "E5"
+        ]
+      },
+      {
+        "claim": "P14 passed by 14:00 MDT. Neither sheet contains its result.",
+        "a": "unknown",
+        "via": [
+          3
+        ],
+        "refs": [
+          "E3",
+          "E4",
+          "E5"
+        ]
+      },
+      {
+        "claim": "Every B member had a result at 14:00 MDT. Only 3/4 did, two passes and one failure.",
+        "a": "no",
+        "via": [
+          3,
+          4
+        ],
+        "refs": [
+          "E2",
+          "E3",
+          "E4",
+          "E5"
+        ]
+      },
+      {
+        "claim": "Every active projector passed at either snapshot. P13 failed in both.",
+        "a": "no",
+        "via": [
+          1,
+          3
+        ],
+        "refs": [
+          "E1",
+          "E2",
+          "E3",
+          "E4"
+        ]
+      }
+    ],
+    "stuck": []
+  },
+  {
+    "id": "T06",
+    "steps": [
+      {
+        "q": "custody",
+        "a": "unknown",
+        "from": 0,
+        "deps": [],
+        "refs": [
+          "E1",
+          "E2",
+          "E3"
+        ],
+        "claim": "The courier handed misting controller MC-54 directly to Lena Ortiz at Fern House at 15:34 PDT on 2026-08-06.",
+        "why": "MN-6 names the intended recipient. The courier typed Lena's name on RC-8 without her signature. In signed RN-5 at 16:05 Lena denied meeting the courier or receiving MC-54 and reported finding the empty carton at 15:58.",
+        "gap": "The conflicting accounts leave actual receipt and recipient unresolved.",
+        "reopen": "An authenticated witness account or recording identifying the MC-54 handoff and recipient."
+      },
+      {
+        "q": "asset-use",
+        "a": "yes",
+        "from": 1,
+        "deps": [],
+        "refs": [
+          "E4"
+        ],
+        "claim": "The physical connection of MC-54 to Fern House bench B3 occurred at 15:51 PDT on 2026-08-06.",
+        "why": "B3 directly logged the controller's connection. This establishes connection only."
+      },
+      {
+        "q": "operator",
+        "a": "unknown",
+        "from": 2,
+        "deps": [],
+        "refs": [
+          "E4"
+        ],
+        "claim": "Independent evidence identifies who connected MC-54 to Fern House B3 at 15:51 PDT on 2026-08-06.",
+        "why": "B3 has no installer field. A connection does not identify the installer.",
+        "gap": "No named person is linked to this connection.",
+        "reopen": "A witnessed installation record or camera evidence identifying the person connecting MC-54 at B3."
+      },
+      {
+        "q": "asset-use",
+        "a": "yes",
+        "from": 1,
+        "deps": [],
+        "refs": [
+          "E5"
+        ],
+        "claim": "MC-54 completed a 45-second mist cycle on Fern House B3 at 16:00 PDT on 2026-08-06.",
+        "why": "MC-54 directly recorded completion, duration and bench."
+      },
+      {
+        "q": "operator",
+        "a": "no",
+        "from": 4,
+        "deps": [],
+        "refs": [
+          "E5"
+        ],
+        "claim": "A human operated MC-54 for the 16:00 PDT mist cycle on Fern House B3 on 2026-08-06.",
+        "why": "MC-54 identifies the factory timer as the automatic hourly trigger while connected and explicitly excludes manual controls during this cycle."
+      }
+    ],
+    "findings": [
+      {
+        "claim": "MN-6 at 15:10 PDT on 2026-08-06 names Lena Ortiz as intended recipient of MC-54 at Fern House.",
+        "a": "yes",
+        "via": [
+          1
+        ],
+        "refs": [
+          "E1"
+        ]
+      },
+      {
+        "claim": "Lena signed RC-8 at 15:34 PDT. The courier typed her name and the signature field is blank.",
+        "a": "no",
+        "via": [
+          1
+        ],
+        "refs": [
+          "E2"
+        ]
+      },
+      {
+        "claim": "The courier actually handed MC-54 to Lena at 15:34 PDT. RC-8 conflicts with her signed denial in RN-5.",
+        "a": "unknown",
+        "via": [
+          1
+        ],
+        "refs": [
+          "E1",
+          "E2",
+          "E3"
+        ]
+      },
+      {
+        "claim": "At 16:05 PDT Lena reported finding the empty MC-54 carton inside Fern House at 15:58.",
+        "a": "yes",
+        "via": [
+          1
+        ],
+        "refs": [
+          "E3"
+        ]
+      },
+      {
+        "claim": "MC-54 was physically connected at Fern House B3 at 15:51 PDT, before the reported carton discovery.",
+        "a": "yes",
+        "via": [
+          1,
+          2
+        ],
+        "refs": [
+          "E3",
+          "E4"
+        ]
+      },
+      {
+        "claim": "Lena installed MC-54 on B3 at 15:51 PDT. The installer remains unidentified.",
+        "a": "unknown",
+        "via": [
+          1,
+          2,
+          3
+        ],
+        "refs": [
+          "E1",
+          "E2",
+          "E3",
+          "E4"
+        ]
+      },
+      {
+        "claim": "MC-54 completed the 45-second mist cycle at 16:00 PDT on B3.",
+        "a": "yes",
+        "via": [
+          4
+        ],
+        "refs": [
+          "E5"
+        ]
+      },
+      {
+        "claim": "The factory timer automatically triggered MC-54's 16:00 PDT cycle.",
+        "a": "yes",
+        "via": [
+          4,
+          5
+        ],
+        "refs": [
+          "E5"
+        ]
+      },
+      {
+        "claim": "Lena or another person manually initiated or controlled the 16:00 PDT cycle.",
+        "a": "no",
+        "via": [
+          5
+        ],
+        "refs": [
+          "E5"
+        ]
+      },
+      {
+        "claim": "The bench connection or automatic cycle resolves who took delivery.",
+        "a": "no",
+        "via": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "refs": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5"
+        ]
+      }
+    ],
+    "stuck": []
+  }
+]

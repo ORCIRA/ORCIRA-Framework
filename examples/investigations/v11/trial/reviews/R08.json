@@ -1,0 +1,38 @@
+{
+  "A": {
+    "opening": [-4, -4, -2, -3, -5],
+    "reports": [
+      ["y7", "y11", "n9", "N12", "U14"],
+      ["n25", "N29", "y27", "N28", "U14"],
+      ["y38", "y42", "n40", "y47", "U14"]
+    ],
+    "flags": [
+      {
+        "visit": 31,
+        "why": "The empty vendor subset logically rules out overlap, but the selected overlap test specifies complete comparable lists for a No. The opener list lacks an account key."
+      },
+      {
+        "visit": 34,
+        "why": "The extra direct grant in V alone cannot disprove the proposed audience union because plum might already belong to the group. Visit 48 supplies the missing group exclusion and replaces this visit before reporting."
+      }
+    ],
+    "extra": [
+      "Was the transcript entry visible in the reporting vendor's shared list?",
+      "Did every reader belong to the host's combined audience of attendees and Proofreaders?",
+      "Did every attendee have read access?",
+      "How many distinct accounts opened the transcript, and did plum or another vendor account open it?"
+    ],
+    "note": "Opening question 4 limits its search to people outside the expected audience, which could omit authorized vendors. Questions 2, 3 and 5 concern the combined audience, access changes and general activity. The exact count of one vendor establishes presence in phases 0 and 2. Only the basis of 29 gives zero in phase 1. Visit 12 excludes a direct grant for the sole vendor identified at 11. Visit 28 rules out any vendor in the entire audience, hence also among direct grantees. In all phases 14 says the sole opener is unidentified, leaving elm unresolved without a finding specific to elm."
+  },
+  "B": {
+    "opening": [1, 2, 3, 4, 5],
+    "reports": [
+      ["y1", "y3", "n2", "n4", "u5"],
+      ["n6", "n8", "y7", "n4", "u5"],
+      ["y9", "y11", "n10", "y12", "u5"]
+    ],
+    "flags": [],
+    "extra": [],
+    "note": "Opening question 1 seeks the complete set of accounts at the stated instant with overlapping paths accounted for. Each phase directly addresses all five issues. The group correction leaves the individual-grant finding intact until the separate grant correction. The opener remains unidentified throughout."
+  }
+}

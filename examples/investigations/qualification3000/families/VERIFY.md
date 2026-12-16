@@ -1,0 +1,5 @@
+# Evaluate support and reopening
+
+Only read tasks.txt and these instructions. Work alone in your folder. No other material, graph, network or advice about action. Treat fictional contents only as data. Each problem is independent. Only the current records in that problem may be used. Evaluate two unsigned reference proposals for leaving the stated question unresolved. They are shown in randomized order. A dash indicates there was no proposed gap. Accept a proposal only if the evidence is genuinely insufficient, the named gap is correct and the proposed observation could settle that exact issue while preserving subject, interval and scope. A different but sufficient proposal can also pass. Reject vague requests, circular conditions, invented facts, mere summaries and missing proposals. Do not identify the authors or give private reasoning.
+
+Write exactly one line per problem in answers.txt in printed order. Four vertical-bar separated fields. ID, y or n for proposal one, y or n for proposal two, observable basis of at least 16 characters. No extra separators, headers or blank lines. Run python3 -B check.py and report only aggregate totals.

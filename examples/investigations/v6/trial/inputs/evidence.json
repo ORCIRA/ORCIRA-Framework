@@ -1,0 +1,236 @@
+[
+  {
+    "id": "K01",
+    "exhibits": [
+      {
+        "id": "E1",
+        "text": "Birch Print spooler P3, retained job journal, 2026-10-05 08:14:21.487Z. Job J-7721 from kiosk K17, form stock-count.pdf, 2 pages, completed on printer L4. Journal segment ends at 08:14:22Z during rotation. Next retained segment begins at 08:15:00Z."
+      },
+      {
+        "id": "E2",
+        "text": "Operations inbox, original message M-414 received 2026-10-05 08:14:26Z from the print notifier. Body reads ‘K17 • L4 • stock-count.pdf • 2 pages • completed 08:14 UTC’. Template v3 omits job numbers and truncates times to the minute."
+      },
+      {
+        "id": "E3",
+        "text": "Service desk ticket SD-286 created 2026-10-05 08:14:42Z by the inbox connector. Import metadata lists source message M-414, printer L4 and category ‘completed job’."
+      },
+      {
+        "id": "E4",
+        "text": "Floor dashboard export, 2026-10-05 08:14:53Z. Row F-91 lists K17, L4, stock-count.pdf, 2 pages, completion minute 08:14 UTC. The display merges spooler notifications and service desk imports. The export drops upstream IDs and feed names."
+      },
+      {
+        "id": "E5",
+        "text": "Printer L4 onboard impressions counter, direct polls on 2026-10-05. Reading 51,330 at 08:14:00Z and 51,334 at 08:15:00Z. The counter includes local copies and network jobs from all kiosks. It records no filenames."
+      }
+    ]
+  },
+  {
+    "id": "K02",
+    "exhibits": [
+      {
+        "id": "E1",
+        "text": "Linden Boards tenant T-15, board B-82 configuration export taken 2026-10-06 13:00:00Z. Revision 73 shows visibility ‘team’, team ID TM-7. Export includes archived boards and is keyed by board ID."
+      },
+      {
+        "id": "E2",
+        "text": "Provider configuration journal for T-15/B-82 on 2026-10-06. At 13:04:16Z transaction C-912 committed revision 74, visibility ‘team’ to ‘workspace’, principal U-208. At 13:12:49Z C-933 committed revision 75, ‘workspace’ to ‘team’, principal U-310. Both entries retain TM-7."
+      },
+      {
+        "id": "E3",
+        "text": "Linden Boards edge node ED-2, request R-600 on 2026-10-06 at 13:08:31Z. GET /boards/B-82/cover in T-15 by U-404 returned 200, 18,420 bytes, policy revision 74. Route catalog v6 identifies the response as a thumbnail."
+      },
+      {
+        "id": "E4",
+        "text": "Tenant directory membership history, 2026-10-06 13:00–13:20Z. U-404 held an active T-15 workspace seat and belonged only to TM-4 throughout this interval. History includes inherited memberships."
+      },
+      {
+        "id": "E5",
+        "text": "Board administration API read at 2026-10-06 13:14:00Z returned T-15/B-82, revision 75, visibility ‘team’, TM-7. The provider’s request-log export for 13:00–13:20Z contains ED-2 only. T-15 also uses ED-1 and ED-3."
+      }
+    ]
+  },
+  {
+    "id": "K03",
+    "exhibits": [
+      {
+        "id": "E1",
+        "text": "Alder Mail tenant AM-9, transport trace 2026-10-07 09:21:05Z. Message MSG-903 was delivered to mailbox MB-31, folder Inbox. MIME part 2, October-room-map.pdf, 84,200 bytes, SHA-256 9018f0d4a104b33e0629b204394ac7e1a39b131135cdce3d08f09f23542b1221."
+      },
+      {
+        "id": "E2",
+        "text": "Mail inspection service, run SC-18 at 2026-10-07 09:20:59Z. Host PREVIEW-6 launched PageView with input MSG-903/part-2, rendered three pages and discarded its temporary copy. Host inventory classifies PREVIEW-6 as a provider worker."
+      },
+      {
+        "id": "E3",
+        "text": "Managed laptop LT-51, mail client sync journal at 2026-10-07 09:22:12Z. Background prefetch for MB-31 wrote MSG-903/part-2 to cache object A-76 in profile P-2. Client records the trigger as ‘automatic offline sync’."
+      },
+      {
+        "id": "E4",
+        "text": "LT-51 endpoint inventory collected 2026-10-07 09:26:00Z. Profile P-2 cache object A-76 measured 84,200 bytes, SHA-256 9018f0d4a104b33e0629b204394ac7e1a39b131135cdce3d08f09f23542b1221. Inventory hashes local bytes."
+      },
+      {
+        "id": "E5",
+        "text": "LT-51 process log, 2026-10-07 09:23:41Z. Profile P-2 started PageView, PID 4610, parent DesktopShell. The endpoint policy omits command arguments and document-open events. No document identifier appears in the process record."
+      }
+    ]
+  },
+  {
+    "id": "K04",
+    "exhibits": [
+      {
+        "id": "E1",
+        "text": "Juniper Fleet assignment ledger, signed snapshot for 2026-10-08 14:00–15:00Z. Group G-44 contains exactly five terminals, AT-11, AT-12, AT-13, AT-14 and AT-15. Membership journal shows no changes in that hour."
+      },
+      {
+        "id": "E2",
+        "text": "Central inventory job INV-61 targeted G-44 at 2026-10-08 14:30:00Z. The scheduler marked the job ‘finished’ at 14:35:00Z. Its completion rule closes a batch after 300 seconds regardless of response count."
+      },
+      {
+        "id": "E3",
+        "text": "INV-61 signed replies from AT-11, AT-12 and AT-13, sampled respectively at 14:30:10Z, 14:30:14Z and 14:30:19Z on 2026-10-08. Each reports a complete installed-package list. Package label-studio-lite appears on AT-12 only, version 3.4."
+      },
+      {
+        "id": "E4",
+        "text": "INV-61 dispatch log closed 2026-10-08 14:35:00Z. AT-14 returned ‘index unavailable’ with zero package rows. AT-15 did not acknowledge dispatch. The last successful AT-15 inventory at 09:00Z lists label-studio-lite 3.3."
+      },
+      {
+        "id": "E5",
+        "text": "Regional package dashboard, query at 2026-10-08 14:36:00Z for label-studio-lite, zone North. Rows show AT-12 and AT-16 on version 3.4, both sampled after 14:30Z. The dashboard selects successful inventories under 30 minutes old by zone."
+      }
+    ]
+  },
+  {
+    "id": "K05",
+    "exhibits": [
+      {
+        "id": "E1",
+        "text": "Cedar Exchange transfer order O-729 approved 2026-10-09 16:02:00Z. Source object OBJ-18, orchard-counts.csv, 43,008 bytes, target partner workspace W-760, folder F-4. The order retains the immutable workspace ID."
+      },
+      {
+        "id": "E2",
+        "text": "Exchange directory snapshot at 2026-10-09 16:00:00Z. W-760 belongs to Orchard Cooperative and W-706 to the internal training team. Both display as ‘Orchard’ and each has a local folder F-4. Directory change log is empty through 17:00Z."
+      },
+      {
+        "id": "E3",
+        "text": "Transfer worker log, 2026-10-09 16:05:11Z. O-729 attempt A1 submitted OBJ-18 to W-760/F-4, request Q-91. Client timed out awaiting a response at 16:05:41Z. The log records 43,008 bytes written to the client stream."
+      },
+      {
+        "id": "E4",
+        "text": "Transfer worker log, 2026-10-09 16:06:10Z. O-729 attempt A2 submitted OBJ-18 to W-706/F-4, request Q-94. Response 202 returned queue item QU-82. Activity summary groups attempts by order and displays destination name ‘Orchard’."
+      },
+      {
+        "id": "E5",
+        "text": "Exchange storage service receipt R-833, issued 2026-10-09 16:06:17Z. Queue item QU-82, request Q-94, source OBJ-18, stored as W-706/F-4/V-810, 43,008 bytes. Receipt is generated on object commit."
+      },
+      {
+        "id": "E6",
+        "text": "Receipt export manifest produced 2026-10-09 16:20:00Z for commits from 16:00Z through 16:15Z. Export scope is workspaces owned by the internal training team. Export contains one receipt, R-833."
+      }
+    ]
+  },
+  {
+    "id": "K06",
+    "exhibits": [
+      {
+        "id": "E1",
+        "text": "Marsh Library asset register, 2026-10-12 07:30:00Z. Tablet tag TB-27 maps to hardware serial MR773 and assigned staff account S-14. Tag TB-72 maps to serial MR737 and pool account POOL-2. Assignments refresh nightly from checkout records."
+      },
+      {
+        "id": "E2",
+        "text": "Desk D2 checkout system, 2026-10-12 08:02:14Z. Operator S-09 scanned return tag TB-27 and closed loan L-201 for S-14. At 08:06:21Z S-09 manually entered tag TB-72 for new loan L-209 to S-33. This desk records tags only."
+      },
+      {
+        "id": "E3",
+        "text": "Tablet management service heartbeat, 2026-10-12 08:11:07Z. Enrolled device D-501 reported hardware serial MR773, display name ‘TB-72’, access point AP-East. The service reads serials from hardware. Display names are editable on the tablet."
+      },
+      {
+        "id": "E4",
+        "text": "Library reader service, 2026-10-12 08:12:45Z. Staff account S-33 completed sign-in from enrolled device D-501 in session SE-8. Device ID was recorded by the managed reader app. Session logs contain no checkout tag."
+      },
+      {
+        "id": "E5",
+        "text": "Equipment desk count sheet signed by S-09 at 2026-10-12 08:25:00Z. One tablet in the D2 return tray, serial MR737 copied from its settings screen. The tag column is blank. Count sheet covers only the return tray."
+      }
+    ]
+  },
+  {
+    "id": "K07",
+    "exhibits": [
+      {
+        "id": "E1",
+        "text": "Tenant Elm, 6 November 2026, UTC. Issuer ledger I24 for principal QA17 shows rejected prompts 301 through 305 at 10:01:10, 10:01:19, 10:01:28, 10:01:51 and 10:02:00 for Notes. The independently verified export covers rejections only."
+      },
+      {
+        "id": "E2",
+        "text": "QA17’s registered handset journal H77, signed and clock-checked independently of the issuer, records the five rejection IDs, times, Notes and account. Operations measures clusters of at least five distinct rejections in two minutes."
+      },
+      {
+        "id": "E3",
+        "text": "Notes service journal N4, authenticated against its own archive. At 10:02:23 the service accepted a request for QA17 using session S8. The journal lists S8 creation at 08:01 and a refresh at 10:02:22."
+      },
+      {
+        "id": "E4",
+        "text": "I24 records no fresh issuance for QA17 in a separately verified complete initial-issue register for 10:00–10:10. Its documentation requires one row for every new Notes session. Refresh activity is excluded. The workstation assigned to QA17 was shared."
+      }
+    ]
+  },
+  {
+    "id": "K08",
+    "exhibits": [
+      {
+        "id": "E1",
+        "text": "Spruce file service, 4 December 2026 UTC. The authenticated exporter logged an attempted copy of object Map v6 from Vol-A to Store-G as task CX85 at 15:01. Client output says accepted, which the protocol defines as placed in the local queue."
+      },
+      {
+        "id": "E2",
+        "text": "Store-G ledger, verified against the storage provider. Entry CX85 at 15:02 records a cancellation before write. The original ID index and the append-only completion history are complete for 15:00–15:10 and show no finalized object under CX85."
+      },
+      {
+        "id": "E3",
+        "text": "Store-G recovery check 15:08. Snapshot B40 contains an intact copy of Map v5. A separately indexed object named Map v6 has a checksum mismatch and the restore reader stops after 1,024 bytes. No other stores were examined."
+      },
+      {
+        "id": "E4",
+        "text": "At 16:10 a delayed signed completion voucher arrives from Store-G for task CX86. It records a separate transfer of Map v6 from Vol-A to Store-G at 15:06. The voucher and the Vol-A source agree on version, size and full digest. Snapshot B40 closed at 15:04."
+      }
+    ]
+  },
+  {
+    "id": "K09",
+    "exhibits": [
+      {
+        "id": "E1",
+        "text": "Health monitor M63, North booking service, 18 November UTC. Verified one-minute p95 latency in milliseconds for all kiosk requests. The preceding four comparable Wednesdays at 12:00 give 120, 125, 119 and 124. The incident Wednesday at 12:00 gives 450. Identical event source, unit, aggregation and kiosk list."
+      },
+      {
+        "id": "E2",
+        "text": "North operations policy defines recovery as five consecutive complete one-minute intervals with p95 under 180 ms. Minutes label interval starts. M63 has 12:01 170, 12:02 165, 12:03 missing, 12:04 168, 12:05 172, 12:06 175, 12:07 174, 12:08 160. At 12:09 measurement stops."
+      },
+      {
+        "id": "E3",
+        "text": "Rollout journal R30 says one of two scheduling pools received a configuration change at 11:59. Request-level pool tags were dropped by the export. A separate maintenance record says all kiosks switched catalog provider at 12:00. No matched per-pool time series is available."
+      }
+    ]
+  },
+  {
+    "id": "K10",
+    "exhibits": [
+      {
+        "id": "E1",
+        "text": "Windy Forms, tenant DS2, 11 December UTC. An integrity-checked application receipt ties request R779, session S45, to operation O34 at 13:05:11. Its signed, complete request body specifies report Stock v3, digest H3, action submit, recipient Partner-Q."
+      },
+      {
+        "id": "E2",
+        "text": "Change log C5 shows O34 in tenant DS2 committed queue item Y7 at 13:05:12. Independent store revision and request receipt agree on R779, O34 and Y7. The queue output journal ends at 13:05:14 with Y7 pending. The next page is unavailable."
+      },
+      {
+        "id": "E3",
+        "text": "Partner-Q's authenticated receipt PQ6 at 13:06 is for Stock v2, digest H2, queue item Y6. Its export is a sample. The recipient did not supply a complete destination index."
+      },
+      {
+        "id": "E4",
+        "text": "Approval register L8 is complete for outbound Stock requests. It permits version 3 to Partner-P only, with all versions to other partners explicitly declined that day. Session S45 is assigned to a shared service. The assignment list gives no operator."
+      }
+    ]
+  }
+]

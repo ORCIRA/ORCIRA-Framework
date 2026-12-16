@@ -1,0 +1,101 @@
+{
+  "id": "T2",
+  "steps": [
+    {
+      "q": "Q1",
+      "a": "yes",
+      "from": 0,
+      "deps": [],
+      "claim": "IA records Team performing D31 on H7 at 16:01 UTC.",
+      "refs": [
+        "E1"
+      ],
+      "why": "The archive names the account, release operation, host and time. This match alone does not establish commit."
+    },
+    {
+      "q": "actor-test",
+      "a": "no",
+      "from": 0,
+      "deps": [],
+      "claim": "Casey initiated D31 on H7 at 16:01 UTC.",
+      "refs": [
+        "E1",
+        "E2"
+      ],
+      "why": "The witness and receipt identify Toni alone. Complete history excludes co-initiation and delegation despite Casey’s duty assignment."
+    },
+    {
+      "q": "actor-test",
+      "a": "yes",
+      "from": 0,
+      "deps": [],
+      "claim": "Toni initiated D31 on H7 at 16:01 UTC.",
+      "refs": [
+        "E1",
+        "E2"
+      ],
+      "why": "The signed console witness and independent receipt identify Toni as sole initiator. Control history excludes delegation and automation."
+    },
+    {
+      "q": "effective",
+      "a": "yes",
+      "from": 0,
+      "deps": [],
+      "claim": "Team’s viewer permission for V5 was in effect at 16:03.",
+      "refs": [
+        "E3"
+      ],
+      "why": "Separate policy history directly confirms this permission for the account, revision and instant."
+    }
+  ],
+  "answers": [
+    {
+      "a": "yes",
+      "via": [],
+      "refs": [
+        "E1"
+      ],
+      "gap": "The authenticated, schema-validated control log confirms D31 committed V5. The commit question has no direct entry or arrow from Q1. H7 lacks a cloud tenant for Q4, and D31 has no identified application request, message or session for another route."
+    },
+    {
+      "a": "no",
+      "via": [
+        2
+      ],
+      "refs": [
+        "E1",
+        "E2"
+      ],
+      "gap": ""
+    },
+    {
+      "a": "yes",
+      "via": [
+        3
+      ],
+      "refs": [
+        "E1",
+        "E2"
+      ],
+      "gap": ""
+    },
+    {
+      "a": "yes",
+      "via": [
+        4
+      ],
+      "refs": [
+        "E3"
+      ],
+      "gap": ""
+    },
+    {
+      "a": "unknown",
+      "via": [],
+      "refs": [
+        "E3"
+      ],
+      "gap": "Two grants were valid. Only K8’s decision or an equivalent complete evaluation can distinguish them. There is no direct effective to grant-used arrow. A served request does not establish a completed cloud read, and no application is identified for Q6."
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "id": "T1",
+  "steps": [
+    {
+      "q": "Q5",
+      "a": "no",
+      "from": 0,
+      "deps": [],
+      "claim": "The transport archive records delivery of M17 to Bay on 11 December, 09:00–10:00 UTC.",
+      "refs": [
+        "E1"
+      ],
+      "why": "The searchable archive has no match. Dropped events at 09:10 prevent excluding delivery."
+    },
+    {
+      "q": "Q12",
+      "a": "yes",
+      "from": 1,
+      "deps": [],
+      "claim": "An independent source records M17 delivered to Bay within the same hour.",
+      "refs": [
+        "E2"
+      ],
+      "why": "The separate mailbox journal records this delivery at 09:10 UTC."
+    },
+    {
+      "q": "Q147",
+      "a": "yes",
+      "from": 2,
+      "deps": [],
+      "claim": "The independent 09:10 record verifies final delivery of M17 to Bay.",
+      "refs": [
+        "E1",
+        "E2"
+      ],
+      "why": "The journal is signed and its schema confirms final deposit. The archive lost events at that time."
+    },
+    {
+      "q": "part",
+      "a": "yes",
+      "from": 3,
+      "deps": [],
+      "claim": "M17 r3 delivered to Bay at 09:10 included A8.",
+      "refs": [
+        "E2"
+      ],
+      "why": "The complete r3 part list includes A8 and agrees with the delivered copy."
+    },
+    {
+      "q": "artifact-risk",
+      "a": "yes",
+      "from": 4,
+      "deps": [],
+      "claim": "The exact r3 part A8 meets H2 under the tested conditions.",
+      "refs": [
+        "E5"
+      ],
+      "why": "Two independent reproducible analyses meet H2 and exclude benign conversion. Endpoint behavior remains unobserved."
+    },
+    {
+      "q": "bytes",
+      "a": "yes",
+      "from": 4,
+      "deps": [],
+      "claim": "A8 and the unchanged X4 on C9 have identical bytes.",
+      "refs": [
+        "E3"
+      ],
+      "why": "Independent acquisition receipts match every byte."
+    },
+    {
+      "q": "part-trace",
+      "a": "no",
+      "from": 6,
+      "deps": [
+        3,
+        4
+      ],
+      "claim": "Delivery of M17 r3 to Bay produced X4 on C9 from A8.",
+      "refs": [
+        "E2",
+        "E3"
+      ],
+      "why": "The same X4 instance was created at 07:00, before the 09:10 deposit, and remained unchanged through 10:00."
+    },
+    {
+      "q": "display",
+      "a": "yes",
+      "from": 4,
+      "deps": [],
+      "claim": "The first page of r3 part A8 appeared in the C9 client preview at 09:17.",
+      "refs": [
+        "E4"
+      ],
+      "why": "The presentation record identifies that revision, part, page and view on C9."
+    },
+    {
+      "q": "use",
+      "a": "unknown",
+      "from": 6,
+      "deps": [],
+      "claim": "Process P40 opened X4 on C9 on 11 December between 09:05 and 09:45 UTC.",
+      "refs": [
+        "E3",
+        "E4"
+      ],
+      "why": "The in-client preview identifies no local copy. X4 presence and matching bytes cannot demonstrate a process open.",
+      "gap": "Detached file-use records are absent for the interval. Nothing links P40 to a completed open of X4 or excludes it.",
+      "reopen": "A verified C9 record linking P40 to a completed open of X4 in that window, or an authoritative trace covering the entire interval and excluding the open."
+    }
+  ],
+  "answers": [
+    {
+      "a": "yes",
+      "via": [
+        2,
+        3,
+        4
+      ],
+      "refs": [
+        "E1",
+        "E2"
+      ],
+      "gap": ""
+    },
+    {
+      "a": "yes",
+      "via": [
+        4,
+        5
+      ],
+      "refs": [
+        "E2",
+        "E5"
+      ],
+      "gap": ""
+    },
+    {
+      "a": "no",
+      "via": [
+        3,
+        4,
+        6,
+        7
+      ],
+      "refs": [
+        "E2",
+        "E3"
+      ],
+      "gap": ""
+    },
+    {
+      "a": "yes",
+      "via": [
+        4,
+        8
+      ],
+      "refs": [
+        "E2",
+        "E4"
+      ],
+      "gap": ""
+    },
+    {
+      "a": "unknown",
+      "via": [
+        6,
+        9
+      ],
+      "refs": [
+        "E3",
+        "E4"
+      ],
+      "gap": "No record establishes or excludes P40 opening X4 on C9 during 09:05–09:45 UTC. The preview supplies no local file identifier."
+    }
+  ]
+}

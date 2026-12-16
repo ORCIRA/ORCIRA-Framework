@@ -1,0 +1,17 @@
+{
+  "pins": {
+    "11": "8bfef45a2e0e7ac218dc01e9377925aa5d46a197c8f1d9b94690c9ebe0146003",
+    "12": "88274fdfb435a62cbb81db7efc8d7e597b52d10f09082f36ff4bdf15d5d46060"
+  },
+  "checks": {
+    "typedReject": 14,
+    "typedAccept": 8,
+    "sourceMismatchBlocked": 8,
+    "changedAndRenewed": 4
+  },
+  "hours": 236664,
+  "unresolved": 140,
+  "ties": 0,
+  "typed": 473328,
+  "wrongDefiniteRejected": 473608
+}

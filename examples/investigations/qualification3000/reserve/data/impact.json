@@ -1,0 +1,52 @@
+{
+  "primary": {
+    "groups": 119,
+    "largest": 8,
+    "n": 138,
+    "org": {
+      "broad_omission_groups": 119,
+      "broad_omission_largest": 8,
+      "changes": 0,
+      "dominant_relief": 0,
+      "frequent": 1,
+      "max_uses": 3,
+      "shared": 3,
+      "smallest_largest": 8
+    },
+    "ref": {
+      "broad_omission_groups": 130,
+      "broad_omission_largest": 4,
+      "changes": 5,
+      "dominant_relief": 7,
+      "frequent": 3,
+      "max_uses": 8,
+      "shared": 8,
+      "smallest_largest": 5
+    }
+  },
+  "secondary": {
+    "groups": 246,
+    "largest": 147,
+    "n": 438,
+    "org": {
+      "broad_omission_groups": 253,
+      "broad_omission_largest": 129,
+      "changes": 9,
+      "dominant_relief": 3,
+      "frequent": 3,
+      "max_uses": 6,
+      "shared": 12,
+      "smallest_largest": 129
+    },
+    "ref": {
+      "broad_omission_groups": 310,
+      "broad_omission_largest": 37,
+      "changes": 82,
+      "dominant_relief": 4,
+      "frequent": 61,
+      "max_uses": 13,
+      "shared": 250,
+      "smallest_largest": 137
+    }
+  }
+}

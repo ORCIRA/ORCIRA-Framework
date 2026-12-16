@@ -1,0 +1,184 @@
+[
+  {
+    "token": "d8bd18d5e0",
+    "answers": [
+      {
+        "a": "yes",
+        "refs": [
+          "E5"
+        ],
+        "action": "agree"
+      },
+      {
+        "a": "no",
+        "refs": [
+          "E2",
+          "E3"
+        ],
+        "action": "agree"
+      },
+      {
+        "a": "unknown",
+        "refs": [
+          "E6"
+        ],
+        "action": "agree"
+      }
+    ],
+    "ease": 5,
+    "friction": ""
+  },
+  {
+    "token": "796db28a55",
+    "answers": [
+      {
+        "a": "unknown",
+        "refs": [
+          "E5",
+          "E6"
+        ],
+        "action": "agree"
+      },
+      {
+        "a": "yes",
+        "refs": [
+          "E3",
+          "E4"
+        ],
+        "action": "agree"
+      },
+      {
+        "a": "no",
+        "refs": [
+          "E1",
+          "E4"
+        ],
+        "action": "agree"
+      }
+    ],
+    "ease": 4,
+    "friction": "The export records only the first viewport for V-36 and no display for V-39."
+  },
+  {
+    "token": "868acf2f89",
+    "answers": [
+      {
+        "a": "yes",
+        "refs": [
+          "E1",
+          "E2",
+          "E5"
+        ],
+        "action": "agree"
+      },
+      {
+        "a": "no",
+        "refs": [
+          "E3"
+        ],
+        "action": "agree"
+      },
+      {
+        "a": "unknown",
+        "refs": [
+          "E6"
+        ],
+        "action": "agree"
+      }
+    ],
+    "ease": 4,
+    "friction": "Two files share a display name. The receipt and ledger match by digest and size."
+  },
+  {
+    "token": "5bcbe690bf",
+    "answers": [
+      {
+        "a": "unknown",
+        "refs": [
+          "E3",
+          "E4"
+        ],
+        "action": "agree"
+      },
+      {
+        "a": "no",
+        "refs": [
+          "E4",
+          "E5"
+        ],
+        "action": "agree"
+      },
+      {
+        "a": "yes",
+        "refs": [
+          "E1",
+          "E4"
+        ],
+        "action": "agree"
+      }
+    ],
+    "ease": 4,
+    "friction": "The return slip names F14, but the kiosk read QN4783. The export went to QN4738."
+  },
+  {
+    "token": "ecc2a00691",
+    "answers": [
+      {
+        "a": "yes",
+        "refs": [
+          "E4"
+        ],
+        "action": "agree"
+      },
+      {
+        "a": "unknown",
+        "refs": [
+          "E5",
+          "E6"
+        ],
+        "action": "agree"
+      },
+      {
+        "a": "no",
+        "refs": [
+          "E3"
+        ],
+        "action": "agree"
+      }
+    ],
+    "ease": 4,
+    "friction": "The 08:35 restart fell in a monitoring gap. The first confirmed customer booking was at 08:47."
+  },
+  {
+    "token": "f90c79d185",
+    "answers": [
+      {
+        "a": "no",
+        "refs": [
+          "E1",
+          "E5"
+        ],
+        "action": "agree"
+      },
+      {
+        "a": "yes",
+        "refs": [
+          "E1",
+          "E2",
+          "E4"
+        ],
+        "action": "agree"
+      },
+      {
+        "a": "unknown",
+        "refs": [
+          "E1",
+          "E6"
+        ],
+        "action": "agree"
+      }
+    ],
+    "ease": 4,
+    "friction": "The portal summary excludes the archive original, which has a separate display log."
+  }
+]

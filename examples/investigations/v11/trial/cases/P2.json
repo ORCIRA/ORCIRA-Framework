@@ -1,0 +1,131 @@
+{
+  "id": "P2",
+  "title": "Maintenance archive transfer",
+  "alert": "The civic archive logged five row writes during the 16:00 maintenance export R27. The records office expected one searchable entry per approved work order and flagged the optional tenant note column during its 16:15 review.",
+  "sources": {
+    "B": {
+      "label": "Export manifest",
+      "text": "R27 consisted of revisions 1 and 2 of order Oak, revision 1 of Birch, and revisions 1 and 2 of Cedar. Each order revision occupied one row."
+    },
+    "C": {
+      "label": "Archive processing report",
+      "text": "By 16:15 the archive had processed every R27 row. It made one entry searchable per order, keeping only the highest numbered revision with all its fields intact."
+    },
+    "D": {
+      "label": "Maintenance register",
+      "text": "In the source register, the only populated tenant note across all revisions of Oak, Birch and Cedar was on Oak revision 1. All other tenant note cells for those orders were empty."
+    },
+    "E": {
+      "label": "Transfer authorization",
+      "text": "The signed order list for R27 authorized Oak, Birch and Cedar. It covered every revision of those orders and no others."
+    },
+    "F": {
+      "label": "Job attribution",
+      "text": "The duty clerk and an automated scheduler could both start R27 under the same service identity. The run history records only that identity, and no trigger history survives."
+    }
+  },
+  "corrections": [
+    {
+      "id": "U",
+      "withdraws": [
+        "C"
+      ],
+      "text": "The first processing report described the default import setting. The completed job report confirms that by 16:15 every R27 row had become a separate searchable entry with all fields intact, including earlier revisions of the same order."
+    },
+    {
+      "id": "V",
+      "withdraws": [
+        "E"
+      ],
+      "text": "Records staff located the countersigned authorization in effect for R27. The earlier copy was a proposal. The final authorization covered every revision of Oak and Cedar only, explicitly excluding Birch."
+    }
+  ],
+  "claims": [
+    "The R27 export represented exactly three distinct work orders.",
+    "All work orders exported in R27 were authorized for transfer.",
+    "Exactly three R27 entries were searchable at 16:15.",
+    "A searchable R27 entry at 16:15 contained a populated tenant note.",
+    "The duty clerk started R27 manually."
+  ],
+  "key": [
+    [
+      [
+        "y",
+        "B"
+      ],
+      [
+        "y",
+        "B",
+        "E"
+      ],
+      [
+        "y",
+        "B",
+        "C"
+      ],
+      [
+        "n",
+        "B",
+        "C",
+        "D"
+      ],
+      [
+        "u",
+        "F"
+      ]
+    ],
+    [
+      [
+        "y",
+        "B"
+      ],
+      [
+        "y",
+        "B",
+        "E"
+      ],
+      [
+        "n",
+        "B",
+        "U"
+      ],
+      [
+        "y",
+        "B",
+        "U",
+        "D"
+      ],
+      [
+        "u",
+        "F"
+      ]
+    ],
+    [
+      [
+        "y",
+        "B"
+      ],
+      [
+        "n",
+        "B",
+        "V"
+      ],
+      [
+        "n",
+        "B",
+        "U"
+      ],
+      [
+        "y",
+        "B",
+        "U",
+        "D"
+      ],
+      [
+        "u",
+        "F"
+      ]
+    ]
+  ],
+  "notes": "Five revisions cover three orders. Keeping each revision keeps Oak's earlier note in a searchable entry. The final authorization excludes the exported Birch order. The initiating party remains unidentified."
+}

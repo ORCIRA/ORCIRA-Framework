@@ -1,0 +1,139 @@
+{
+  "id": "P4",
+  "alert": "2026-11-03 04:27 UTC | AL-318. During storage incident IN-811, security event feed F23 fell behind on receipt delivery. Operators credited both worker expansion WR-18 and a journal switch for the apparent recovery. The site indicator turned green at 04:20 UTC.",
+  "claims": [
+    "Workers added by WR-18 completed at least one final receipt for F23 in the minute starting at 04:16 UTC.",
+    "In the minute starting at 04:16 UTC, F23 final receipts completed by workers outside WR-18 outnumbered new F23 arrivals.",
+    "F23 met its recovery objective of an oldest pending event no more than 60 seconds old at each of the ten minute boundaries from 04:17 through 04:26 UTC inclusive.",
+    "The first successful F23 write to the replacement journal completed before 04:16 UTC.",
+    "In the minute starting at 04:14 UTC, waiting for a storage slot accounted for more than half of F23's cumulative write time on the original journal."
+  ],
+  "sources": [
+    {
+      "id": "B",
+      "label": "Feed activity register",
+      "needs": [],
+      "text": "From 04:16:00 to just before 04:17:00 UTC, the F23 intake counter recorded 1,180 new arrivals. Its final receipt bundle for that minute was V-27. Independent queue timer TM-9 monitored F23 throughout the incident."
+    },
+    {
+      "id": "C",
+      "label": "Worker allocation history",
+      "needs": [],
+      "text": "Throughout the minute starting at 04:16 UTC, every worker added by WR-18 ran exclusively in pool W9. W9 contained only those workers. Both W9 and the existing pools could serve F23 and F24."
+    },
+    {
+      "id": "D",
+      "label": "Journal transition register",
+      "needs": [],
+      "text": "F23's first successful write to replacement journal J-94 completed at 04:15:19 UTC. Its original journal J-73 retained performance sample PS-128 covering all F23 writes in the minute starting at 04:14 UTC."
+    },
+    {
+      "id": "E",
+      "label": "Site service panel",
+      "needs": [],
+      "text": "The site indicator turned green at 04:20 UTC and stayed green through 04:26 UTC. It used median delivery time across 82 feeds. The panel reported a site median of 11 seconds at 04:20 UTC."
+    },
+    {
+      "id": "F",
+      "label": "Receipt bundle V-27",
+      "needs": [
+        "B"
+      ],
+      "text": "Bundle V-27 lists 1,400 distinct final receipts, each credited to exactly one completing worker. Pool W9 completed 300. The other pools combined completed 1,100."
+    },
+    {
+      "id": "G",
+      "label": "Timer TM-9 history",
+      "needs": [
+        "B"
+      ],
+      "text": "TM-9 recorded the oldest pending event's age in seconds at consecutive minute boundaries from 04:17 through 04:26 UTC inclusive. The readings in order were 54, 51, 48, 56, 72, 77, 65, 58, 51 and 49."
+    },
+    {
+      "id": "H",
+      "label": "Performance sample PS-128",
+      "needs": [
+        "D"
+      ],
+      "text": "PS-128 measured 30 seconds of cumulative write time, consisting of slot wait and device service. Coarse device accounting bounds cumulative service time between 11 and 19 seconds. The sample contains no separate slot timestamps."
+    },
+    {
+      "id": "J",
+      "label": "Reconciliation RC-92",
+      "needs": [
+        "U"
+      ],
+      "text": "RC-92 verified 1,260 distinct F23 final receipts in the minute starting at 04:16 UTC. Each receipt had exactly one completing worker. This count combines all pools."
+    }
+  ],
+  "update": "At 04:33 UTC the receipt service withdrew V-27 for the minute starting at 04:16 UTC. Every W9 completion that minute belonged to F24. Other pools had feed assignments swapped in both directions. Reconciliation RC-92 replaces the F23 receipt count.",
+  "key": {
+    "before": [
+      [
+        "yes",
+        "B",
+        "C",
+        "F"
+      ],
+      [
+        "no",
+        "B",
+        "C",
+        "F"
+      ],
+      [
+        "no",
+        "B",
+        "G"
+      ],
+      [
+        "yes",
+        "D"
+      ],
+      [
+        "unknown",
+        "D",
+        "H"
+      ]
+    ],
+    "after": [
+      [
+        "no",
+        "C",
+        "U"
+      ],
+      [
+        "yes",
+        "B",
+        "C",
+        "U",
+        "J"
+      ],
+      [
+        "no",
+        "B",
+        "G"
+      ],
+      [
+        "yes",
+        "D"
+      ],
+      [
+        "unknown",
+        "D",
+        "H"
+      ]
+    ],
+    "changes": [
+      1,
+      2
+    ],
+    "reuse": [
+      [
+        1,
+        2
+      ]
+    ],
+    "trap": "The green site median can coexist with F23 breaching its own age limit even after its completion count briefly exceeded arrivals."
+  }
+}

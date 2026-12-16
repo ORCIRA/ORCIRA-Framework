@@ -1,0 +1,17 @@
+{
+  "opening": [-1, 4, 4, 4, 4],
+  "reports": [
+    ["n12", "Y11", "Y11", "N4", "u3"],
+    ["n12", "N19", "N19", "N16", "u3"],
+    ["n12", "y32", "N32", "Y23", "u3"]
+  ],
+  "flags": [],
+  "extra": [
+    "Did the forward and both completed downloads identify the same link?",
+    "Did Lumen pin a revision or follow the latest publication?",
+    "How many populated rate rows were delivered across the transfers?",
+    "Were any rate cells visible to the contractor?",
+    "Did the mill authorize the contractor's downloads?"
+  ],
+  "note": "Opening 1 asks about the link and omits attachments. Opening 4 asks for all completed downloads with operators, revisions, rate data and times, covering the rate-free set and, with opening 3, timing relative to publication. The bases of 11 and 19 give the revision pairs 24/24 and 24/25. Visit 32 explicitly places both on revision 25. The two-download total and reported rate coverage imply two, one and zero rate-free downloads respectively. The 10:12 completion precedes the initial 10:30 publication time in 4 and 16. Both reported completions follow the corrected 10:08 time in 23."
+}

@@ -1,0 +1,1 @@
+Use the smallest set of active records sufficient for a careful reviewer to check the conclusion. Give a concise factual basis or specific gap covering the records you rely on.

@@ -1,0 +1,72 @@
+{
+  "first": {
+    "n": 100,
+    "emerging": 64,
+    "unknown": 55,
+    "exhibits": 498,
+    "corrections": 200,
+    "issues": {
+      "a": 374,
+      "e": 85
+    }
+  },
+  "previous": {
+    "n": 81,
+    "emerging": 41,
+    "unknown": 32,
+    "exhibits": 468,
+    "corrections": 162,
+    "issues": {
+      "a": 651,
+      "e": 41
+    }
+  },
+  "prior_surviving": {
+    "n": 71,
+    "emerging": 38,
+    "unknown": 30,
+    "exhibits": 413,
+    "corrections": 142,
+    "issues": {
+      "a": 567,
+      "e": 38
+    }
+  },
+  "incoming": {
+    "n": 11,
+    "emerging": 6,
+    "unknown": 3,
+    "exhibits": 65,
+    "corrections": 22,
+    "issues": {
+      "a": 88,
+      "e": 9
+    }
+  },
+  "reserve": {
+    "n": 82,
+    "emerging": 44,
+    "unknown": 33,
+    "exhibits": 478,
+    "corrections": 164,
+    "issues": {
+      "a": 655,
+      "e": 47
+    }
+  },
+  "remaining": 418,
+  "reopened": 10,
+  "aliases": {
+    "org": 182,
+    "alert": 182,
+    "mechanism": 182,
+    "sources": 182,
+    "updates": 182,
+    "claims": 182,
+    "proof": 182
+  },
+  "first_commitment": "e3ad839fc0e81ab28943f16780b5cecbf89e5bb37fb9a69b5293ae5eb3ee6987",
+  "reserve_commitment": "61c13401a8bb8fcdd4b74d18ad6d8d6163612fa4783271ccfed485cde751e1bb",
+  "attempts": 0,
+  "qualified": 0
+}

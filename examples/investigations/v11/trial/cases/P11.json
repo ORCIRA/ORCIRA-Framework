@@ -1,0 +1,134 @@
+{
+  "id": "P11",
+  "title": "Mill Bay rebuilds",
+  "alert": "At 16:00 UTC on 23 March, a software audit in the Mill Bay print shop flagged more TraceCut installation records than the shop had licenses. Several terminals had been rebuilt, and the supervisor was concerned that someone had started TraceCut at the stencil desk during the afternoon shift.",
+  "sources": {
+    "B": {
+      "label": "Subscription terms",
+      "text": "On 23 March, Mill Bay was licensed to have TraceCut installed on at most two physical terminals. Each chassis counts once regardless of how many agent registrations it carries."
+    },
+    "C": {
+      "label": "Package inventory",
+      "text": "The complete 16:00 UTC Mill Bay inventory on 23 March shows five positive TraceCut installation records. The reporting registrations are Q7, Q9, Q10, Q11 and Q13, with one record each."
+    },
+    "D": {
+      "label": "Agent directory",
+      "text": "At 16:00 UTC on 23 March, registrations Q7, Q9 and Q10 all belonged to chassis Birch. Q11 belonged to Elm and Q13 to Larch."
+    },
+    "E": {
+      "label": "Desk assignments",
+      "text": "Larch was the sole chassis at the stencil desk on 23 March. It remained there for the entire afternoon shift, from 14:00 through 16:00 UTC."
+    },
+    "F": {
+      "label": "Application history",
+      "text": "The Mill Bay application recorder was offline from 14:00 to 16:15 UTC on 23 March. The shop retained no other record of launches on any of its terminals for that interval."
+    }
+  },
+  "corrections": [
+    {
+      "id": "U",
+      "withdraws": [
+        "D"
+      ],
+      "text": "A rebuild ticket had been matched to the wrong asset tag. The corrected directory for 16:00 UTC on 23 March places Q7, Q9 and Q10 on Birch and both Q11 and Q13 on Elm."
+    },
+    {
+      "id": "V",
+      "withdraws": [
+        "C"
+      ],
+      "text": "The inventory team removed records for a standalone driver that had been mistaken for the application. The complete 16:00 UTC Mill Bay inventory on 23 March contains three positive TraceCut installation records, one each for Q7, Q9 and Q10."
+    }
+  ],
+  "claims": [
+    "The 16:00 Mill Bay inventory contains five positive TraceCut installation records.",
+    "Someone launched TraceCut on a Mill Bay terminal between 14:00 and 16:00 UTC on 23 March.",
+    "The positive TraceCut records at 16:00 represent exactly two physical terminals.",
+    "The physical terminals represented in the 16:00 TraceCut inventory exceed Mill Bay's licensed allowance.",
+    "The 16:00 TraceCut records include the terminal assigned to the stencil desk."
+  ],
+  "key": [
+    [
+      [
+        "y",
+        "C"
+      ],
+      [
+        "u",
+        "F"
+      ],
+      [
+        "n",
+        "C",
+        "D"
+      ],
+      [
+        "y",
+        "B",
+        "C",
+        "D"
+      ],
+      [
+        "y",
+        "C",
+        "D",
+        "E"
+      ]
+    ],
+    [
+      [
+        "y",
+        "C"
+      ],
+      [
+        "u",
+        "F"
+      ],
+      [
+        "y",
+        "C",
+        "U"
+      ],
+      [
+        "n",
+        "B",
+        "C",
+        "U"
+      ],
+      [
+        "n",
+        "C",
+        "E",
+        "U"
+      ]
+    ],
+    [
+      [
+        "n",
+        "V"
+      ],
+      [
+        "u",
+        "F"
+      ],
+      [
+        "n",
+        "U",
+        "V"
+      ],
+      [
+        "n",
+        "B",
+        "U",
+        "V"
+      ],
+      [
+        "n",
+        "E",
+        "U",
+        "V"
+      ]
+    ]
+  ],
+  "notes": "The records initially represent Birch, Elm and Larch. The directory correction removes Larch from that set, and the package correction leaves Birch alone. The installation inventory cannot establish a launch."
+}

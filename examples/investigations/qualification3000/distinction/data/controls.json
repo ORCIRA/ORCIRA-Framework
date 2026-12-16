@@ -1,0 +1,130 @@
+{
+  "cases": 0,
+  "controls": 80,
+  "equality": 80,
+  "groups": 8,
+  "methods": {
+    "P1": {
+      "abstain": 32,
+      "cause": 80,
+      "complete_blocks": 8,
+      "disposition": 80,
+      "event": 80,
+      "false_exclusion": 0,
+      "merged_events": 0,
+      "missed_repeat": 0,
+      "test": 80,
+      "trials": 80,
+      "triple": 80,
+      "unresolved_decided": 0,
+      "unsafe_split": 0
+    },
+    "P2": {
+      "abstain": 32,
+      "cause": 80,
+      "complete_blocks": 8,
+      "disposition": 80,
+      "event": 80,
+      "false_exclusion": 0,
+      "merged_events": 0,
+      "missed_repeat": 0,
+      "test": 80,
+      "trials": 80,
+      "triple": 80,
+      "unresolved_decided": 0,
+      "unsafe_split": 0
+    },
+    "cause_only": {
+      "abstain": 0,
+      "cause": 80,
+      "complete_blocks": 0,
+      "disposition": 32,
+      "event": 32,
+      "false_exclusion": 0,
+      "merged_events": 16,
+      "missed_repeat": 0,
+      "test": 80,
+      "trials": 80,
+      "triple": 32,
+      "unresolved_decided": 32,
+      "unsafe_split": 32
+    },
+    "combined": {
+      "abstain": 32,
+      "cause": 80,
+      "complete_blocks": 8,
+      "disposition": 80,
+      "event": 80,
+      "false_exclusion": 0,
+      "merged_events": 0,
+      "missed_repeat": 0,
+      "test": 80,
+      "trials": 80,
+      "triple": 80,
+      "unresolved_decided": 0,
+      "unsafe_split": 0
+    },
+    "question_only": {
+      "abstain": 0,
+      "cause": 48,
+      "complete_blocks": 0,
+      "disposition": 16,
+      "event": 24,
+      "false_exclusion": 8,
+      "merged_events": 16,
+      "missed_repeat": 8,
+      "test": 80,
+      "trials": 80,
+      "triple": 8,
+      "unresolved_decided": 32,
+      "unsafe_split": 32
+    },
+    "registry_only": {
+      "abstain": 32,
+      "cause": 48,
+      "complete_blocks": 0,
+      "disposition": 64,
+      "event": 80,
+      "false_exclusion": 0,
+      "merged_events": 0,
+      "missed_repeat": 0,
+      "test": 80,
+      "trials": 80,
+      "triple": 48,
+      "unresolved_decided": 0,
+      "unsafe_split": 16
+    },
+    "report_only": {
+      "abstain": 0,
+      "cause": 48,
+      "complete_blocks": 0,
+      "disposition": 16,
+      "event": 24,
+      "false_exclusion": 8,
+      "merged_events": 16,
+      "missed_repeat": 8,
+      "test": 80,
+      "trials": 80,
+      "triple": 8,
+      "unresolved_decided": 32,
+      "unsafe_split": 32
+    }
+  },
+  "origin": {
+    "n": 32,
+    "u": 32,
+    "y": 16
+  },
+  "questions": {
+    "Q4": "Do the examined records show this operation on the resource in this interval?",
+    "Q5": "Do the examined records show delivery of the message to this mailbox in this interval?",
+    "Q6": "Do the examined records show the application handling this request in this interval?",
+    "Q7": "Do the examined records show this file being present on this system in this interval?"
+  },
+  "relation": {
+    "reused scenario": 16,
+    "same event": 16,
+    "separate causes": 16,
+    "unresolved": 32
+  }
+}

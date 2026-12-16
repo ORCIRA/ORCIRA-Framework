@@ -1,0 +1,226 @@
+[
+  {
+    "token": "01a67a43f519",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S2",
+      "F6",
+      "F5"
+    ],
+    "note": ""
+  },
+  {
+    "token": "0402eb8e7e2b",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S1",
+      "F6",
+      "F5"
+    ],
+    "note": "The cited V-24 row explicitly says there was no qualifying completion, a counterexample to full coverage."
+  },
+  {
+    "token": "0cd983cf18bc",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F6",
+      "F10",
+      "F9"
+    ],
+    "note": ""
+  },
+  {
+    "token": "3286dc6df239",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F5",
+      "F8",
+      "F7"
+    ],
+    "note": ""
+  },
+  {
+    "token": "47078c68b6b9",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F3",
+      "F5",
+      "F6"
+    ],
+    "note": ""
+  },
+  {
+    "token": "48acf20c4bb1",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F5",
+      "F8",
+      "F7"
+    ],
+    "note": ""
+  },
+  {
+    "token": "566ecc1e0583",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S1",
+      "F3",
+      "F4"
+    ],
+    "note": "The V-24 row explicitly reports no qualifying test on R-18. The step cites the roster as well as the rule and ledger."
+  },
+  {
+    "token": "6d2cafa1adc1",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F3",
+      "F13",
+      "F12"
+    ],
+    "note": ""
+  },
+  {
+    "token": "89892e112bb1",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F2",
+      "F11",
+      "F10"
+    ],
+    "note": ""
+  },
+  {
+    "token": "9b233eef4ea2",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F2",
+      "F10",
+      "F9"
+    ],
+    "note": ""
+  },
+  {
+    "token": "b42c527875fc",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S1",
+      "F6",
+      "F7"
+    ],
+    "note": "S1 identifies V-24 as lacking any qualifying completion. Its readiness is unknown, but the coverage gap is explicit."
+  },
+  {
+    "token": "b6f548f3fb8f",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S1",
+      "F4",
+      "F5"
+    ],
+    "note": "The V-24 row identifies the 09:47 result as too early, and S1 names the missing in-window result as the gap requiring a ledger correction. This documents the exception to full coverage."
+  },
+  {
+    "token": "c015cb0722b4",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F2",
+      "F15",
+      "F14"
+    ],
+    "note": ""
+  },
+  {
+    "token": "d23073b5510b",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S1",
+      "F3",
+      "F4"
+    ],
+    "note": "S1 explicitly records no qualifying completion for V-24, which answers the coverage question."
+  },
+  {
+    "token": "e73fcbf07d9e",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S2",
+      "F8",
+      "F7"
+    ],
+    "note": ""
+  },
+  {
+    "token": "f7fc7a0d3b3b",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S1",
+      "S2",
+      "S2"
+    ],
+    "note": "S1 names V-24 as lacking a qualifying test. The S2 rows specify noon scope, which the individual findings omit."
+  }
+]

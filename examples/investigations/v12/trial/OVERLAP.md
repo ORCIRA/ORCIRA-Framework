@@ -1,0 +1,9 @@
+# Check for earlier exposure
+
+Lock this plan before comparing the public notice queue against the previous development archive. No investigation narratives, people, exhibit contents or target labels enter this comparison.
+
+Use the exact edition and validated-file digest of the [VERIS Community Database](https://github.com/vz-risk/VCDB/tree/2c5d47e91c646725835bc9f7bec5b810627561ad) already used in the [published source register](../../qualification11/SOURCES.md). Require all 2,500 previously sampled hashes to be present exactly once. Verify that the original two-source selection regenerates all 100 positions under the [existing selection protocol](../../qualification3000/SOURCE-PLAN.md).
+
+Compare the normalized victim organization with each queued reporting organization. Use the existing normalizer. A match on the name alone raises a potential organization conflict. Report agreements on year and full date with any recorded event boundary separately. Use all validated records, then the previously sampled subset, without selecting a favorite overlap rule. Do not compare raw narratives, approach an organization, infer a cause, distribute identifiers or use publication dates as event dates. Report records lacking a comparable name separately.
+
+The tested queue is fixed. Flag possible overlaps for independent review. Neither a match nor its absence resolves common cause, alias, rights, evidence quality or prior exposure. No lead enters the blind trial through this check. All 100 stay outside tuning and the final holdout. Preserve the combined-source readout separately from the unreleased originals. Publish only positional flags, input commitments and aggregates. VCDB-derived statistics and flags are adaptations credited to the VERIS Community Database contributors under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).

@@ -1,0 +1,59 @@
+{
+  "id": "W1",
+  "steps": [
+    {
+      "q": "distinct",
+      "a": "yes",
+      "from": 0,
+      "deps": [],
+      "claim": "The complete I4 sample at 09:09 UTC represents exactly two completed P7 jobs.",
+      "refs": ["E1", "E2", "E3", "E4", "E5"],
+      "why": "P7 emits one event per completion. The preserved printer, boot and event keys resolve all three receipts into two groups, P7/B1/17 (061, 095) and P7/B2/17 (096)."
+    },
+    {
+      "q": "same-entity",
+      "a": "no",
+      "from": 1,
+      "deps": [],
+      "claim": "Relay B receipts 095 and 096 represent the same source event.",
+      "refs": ["E1", "E3", "E4"],
+      "why": "Receipt 095 identifies P7/B1/17 and 096 identifies P7/B2/17. Event numbers restart at boot."
+    },
+    {
+      "q": "relation",
+      "a": "unknown",
+      "from": 2,
+      "deps": [],
+      "claim": "One submission caused both P7 completions represented by 095 and 096.",
+      "refs": ["E1", "E3", "E4", "E5"],
+      "why": "Matching document H3, page count and account team9 fit either a repeated completion from one submission or separate submissions. Both receipts originate in P7's completion audit.",
+      "gap": "I4 retains no submission records linking either event to a submission.",
+      "reopen": "Independent spooler records mapping P7/B1/17 and P7/B2/17 to the same or different originating submission identifiers."
+    },
+    {
+      "q": "same-entity",
+      "a": "yes",
+      "from": 1,
+      "deps": [],
+      "claim": "Relay A receipt 061 and Relay B receipt 095 record the same P7 completion.",
+      "refs": ["E1", "E2", "E3"],
+      "why": "A at 09:02:11 and B at 09:02:14 both preserved the full source key P7/B1/17."
+    },
+    {
+      "q": "distinct",
+      "a": "no",
+      "from": 4,
+      "deps": [2],
+      "claim": "The complete I4 sample at 09:09 UTC represents three distinct completed P7 jobs.",
+      "refs": ["E1", "E2", "E3", "E4", "E5"],
+      "why": "The three receipts exhaust I4. Receipts 061 and 095 share P7/B1/17, leaving only 096 at P7/B2/17 as another completion."
+    }
+  ],
+  "answers": [
+    {"a": "yes", "via": [1], "refs": ["E1", "E2", "E3", "E4", "E5"], "gap": ""},
+    {"a": "no", "via": [2], "refs": ["E1", "E3", "E4"], "gap": ""},
+    {"a": "unknown", "via": [3], "refs": ["E1", "E3", "E4", "E5"], "gap": "No submission record links the two completion keys to their originating submissions."},
+    {"a": "yes", "via": [4], "refs": ["E1", "E2", "E3"], "gap": ""},
+    {"a": "no", "via": [2, 4, 5], "refs": ["E1", "E2", "E3", "E4", "E5"], "gap": ""}
+  ]
+}

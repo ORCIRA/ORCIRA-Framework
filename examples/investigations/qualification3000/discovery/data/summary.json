@@ -1,0 +1,152 @@
+{
+  "status": {
+    "provisional": 11,
+    "new_holds": 89,
+    "withdrawn": 0,
+    "prior": 71,
+    "reopened": 10,
+    "remaining": 418,
+    "opening_cohort": 100,
+    "attempts": 0,
+    "qualified": 0,
+    "commitments": {
+      "register": "197e816a6973f6d4998220798eb30a1ced406f96b0146f964990a104fb75f808",
+      "provisional": "8c260be7b39604705911de49d68310c666c7070eb796e617aea9b2e79fd56336",
+      "held": "c56bb87bba4c4f3d9e58cdf897bf3401dc7f82f4506223f130a82a4b89bd416f",
+      "initial": "6f27c7491642f48cbd3347d01860b7b9ff4e2d5ade46ddc4bc08b0d76e8051c6",
+      "reopen": "abecfaab1489617b04a05321d971be4e4a94e577ea91d622ed5d14bbf46206f5",
+      "judgments": "48f47054d41a326f427e0175b588d2ceed9f6311ab40568bf528c12bb9b4dc65",
+      "triggers": "b542ec23baabec09db2c704e9596dbc7b47bc73a2a1189f5dffa9abbbea4322d",
+      "paired": "58b69876615100e211e7bc7646e7abca7ea9ba9c2a17daef9d4d68e914400f64",
+      "first_shape_warnings": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "scope": "a6abec193572ad0f8b94314f254baf6abb85882abb1232955cdcd7795471b954",
+      "independent": "819b9eedd0b3e99bfdaba1419cde2979abd571643ba8c8b5e454700d87006183",
+      "additions": "fb7fd1a6ebcd3cdbb4b4bb83c8c30c769f614302ac3b193b80b4beb14b0f0d78",
+      "identity": "e80658c449e384d917a4b92416d2124c1652af70af89d3b0c9efa34afed3c34e"
+    }
+  },
+  "proof": {
+    "objectives": 865,
+    "opening": 853,
+    "readers_opening": 861,
+    "opportunities": 2595,
+    "joint_yy": 1647,
+    "readers_backed": 2436,
+    "verdict": 2583,
+    "backed": 2336,
+    "state0_backed": 776,
+    "state1_backed": 782,
+    "state2_backed": 778,
+    "joint_nn": 879,
+    "packets": 100,
+    "opening_count": 755,
+    "records": 592,
+    "updates": 200,
+    "strict": 32,
+    "complete_verdict": 95,
+    "complete_support": 43,
+    "complete_opening": 88,
+    "review_evidence": 112,
+    "resolved_evidence": 92,
+    "joint_uu": 60,
+    "flags": 11,
+    "joint_uy": 1,
+    "review_opening": 12,
+    "resolved_opening": 12,
+    "change_e_e": 2,
+    "change_e_a": 10,
+    "joint_yn": 2,
+    "joint_ny": 4,
+    "joint_yu": 2,
+    "retained_records": 65,
+    "retained_issues": 97,
+    "retained_updates": 22,
+    "unknown_cases": 3,
+    "joined": 119,
+    "changed": 33,
+    "renewed": 35,
+    "strict_eligible": 4
+  },
+  "identity": {
+    "names": 66085,
+    "prior": 592,
+    "comparisons": 64150,
+    "within": 4950,
+    "cues": 914,
+    "automated": 0,
+    "panels": [
+      {
+        "hold": 35,
+        "clear": 50,
+        "uncertain": 15
+      },
+      {
+        "hold": 57,
+        "clear": 36,
+        "uncertain": 7
+      }
+    ],
+    "held": 65,
+    "prior_reopened": 10,
+    "warnings": 5,
+    "post_ruling_flags": 0,
+    "post_ruling_first": 0,
+    "held_final": 65,
+    "reopened_final": 10
+  },
+  "boundary": {
+    "total": 5,
+    "joint_distinct": 1,
+    "agreement": 4,
+    "new_distinct": 1,
+    "quarantined_pairs": 4,
+    "affected_first": 4
+  },
+  "preparation": {
+    "input": 1086,
+    "measurement": 563,
+    "mapped": 1064,
+    "proposed": 679,
+    "from_two": 557,
+    "from_one": 122,
+    "from_editor": 0,
+    "additions": 76,
+    "clear": 30,
+    "unsignaled": 1,
+    "add": 70,
+    "optional": 16,
+    "procedural": 5
+  },
+  "origins": {
+    "both": {
+      "count": 557,
+      "matched": 429,
+      "liberal": 448
+    },
+    "one": {
+      "count": 122,
+      "matched": 52,
+      "liberal": 56
+    },
+    "challenger": {
+      "count": 76,
+      "matched": 35,
+      "liberal": 39
+    }
+  },
+  "reasons": {
+    "identity": 65,
+    "omitted_addition": 47,
+    "timing_conflict": 10,
+    "reference_gap": 8,
+    "omitted_issue": 11,
+    "evidence": 19,
+    "novelty": 1
+  },
+  "multiplicity": {
+    "2": 36,
+    "1": 37,
+    "4": 4,
+    "3": 12
+  }
+}

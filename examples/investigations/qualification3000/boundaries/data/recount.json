@@ -1,0 +1,90 @@
+{
+  "numbers": {
+    "P": 509,
+    "Q": 562,
+    "W": 530,
+    "questions": 776,
+    "matched": 559,
+    "liberal": 595,
+    "different_index": 7,
+    "both_map": 566,
+    "complete": 11,
+    "flagged": 14,
+    "low": 7,
+    "recognized": 1552
+  },
+  "evidence": {
+    "records": 546,
+    "updates": 200,
+    "packets": 100,
+    "objectives": 832,
+    "opening": 805,
+    "opening_count": 776,
+    "flags": 25,
+    "opportunities": 2496,
+    "verdict": 2474,
+    "backed": 1940,
+    "state0_backed": 649,
+    "state1_backed": 646,
+    "state2_backed": 645,
+    "review_evidence": 224,
+    "complete_verdict": 89,
+    "complete_support": 12,
+    "complete_opening": 74
+  },
+  "origin": {
+    "both": {
+      "count": 568,
+      "matched": 455,
+      "liberal": 484
+    },
+    "challenger": {
+      "count": 96,
+      "matched": 47,
+      "liberal": 53
+    },
+    "one": {
+      "count": 111,
+      "matched": 57,
+      "liberal": 58
+    },
+    "editor": {
+      "count": 1,
+      "matched": 0,
+      "liberal": 0
+    }
+  },
+  "retention": {
+    "accepted": 13,
+    "low_accepted": 0,
+    "held": 87
+  },
+  "remaining": 415,
+  "timing": {
+    "aa": 1552,
+    "ee": 63,
+    "both_new": 48,
+    "agreed_trigger": 48,
+    "ea": 49
+  },
+  "discovery": {
+    "repeated": 18,
+    "none": 54,
+    "multi": 9,
+    "active_none": 48,
+    "additions": 212,
+    "opened": 559,
+    "covered_late": 38,
+    "full_late": 18,
+    "complete": 15,
+    "late": 56,
+    "required": 832,
+    "recovered": 65,
+    "anticipated": 15,
+    "discovered": 23
+  },
+  "late": {
+    "author": 19,
+    "reviewer": 37
+  }
+}

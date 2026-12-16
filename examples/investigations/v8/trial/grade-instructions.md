@@ -1,0 +1,3 @@
+Read only the anonymized answers and the corresponding evidence and key. Grade the three key facts in order for each submission. Credit explicit findings, answered steps or cited rows with adequate citations and material scope. Accept equivalent wording, negation, sufficient alternate evidence and justified Unknown. Do not infer unreported conclusions.
+
+Use supported, partial (narrower or weak citations), omitted, abstain (explicit Unknown on a decidable fact) or wrong (contradiction or false certainty). Give a single best location per fact, one-based F or S including a row under S, or a dash if omitted. Prefer a finding when equally good. Explain every non-supported grade and flag any key issues.

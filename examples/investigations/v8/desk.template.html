@@ -1,0 +1,465 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
+<title>ORCIRA · Analyst rehearsal · Draft 8</title>
+<style>
+:root{--navy:#102c40;--teal:#006b60;--ink:#152e40;--dim:#526774;--line:#ccdbe1;--mist:#eef5f8;--mint:#e1f5ee;--mono:ui-monospace,SFMono-Regular,Consolas,monospace}
+*{box-sizing:border-box;min-width:0} [hidden]{display:none!important}
+body{margin:0;background:var(--mist);color:var(--ink);font:16px/1.46 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+.wrap{width:min(94%,1340px);margin:auto}
+.row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.split{justify-content:space-between}
+h1,h2,h3,p,fieldset{margin:0}h1,h2,h3{line-height:1.2;letter-spacing:-.025em;color:var(--navy)}
+h1{font-size:clamp(30px,3.5vw,50px);color:white;margin-bottom:4px}h2{font-size:clamp(24px,2.3vw,31px)}h3{font-size:20px;margin:15px 0 8px}
+header{background:var(--navy);color:white}.brand{font-size:clamp(18px,2vw,27px);font-weight:730;letter-spacing:.15em;border-bottom:1px solid #7896a5;padding:12px 0}
+.brand svg,.brand b{color:#83ead3}.brand b{font:650 clamp(14px,1.4vw,19px) var(--mono);letter-spacing:.05em}
+.hero{padding:18px 0 23px;font-size:clamp(16px,1.5vw,21px)}
+svg{width:1.35em;height:1.35em;fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.8}
+button,select,input,textarea,summary{font:inherit;color:inherit}
+button,select,input,textarea{max-width:100%;background:white;border:1px solid #99aab6;border-radius:7px;padding:8px 11px;min-height:43px}
+input,select,textarea{width:100%}textarea{display:block;resize:vertical}
+button,select,summary,label:has(input[type=checkbox]),label:has(input[type=radio]){cursor:pointer}
+button{display:inline-flex;align-items:center;justify-content:center;gap:9px;font-weight:650;padding:10px 18px;min-height:46px;color:var(--navy)}
+button:hover,summary:hover{background:var(--mint);color:var(--teal)}
+button:disabled{opacity:.48;cursor:default;background:transparent;color:var(--dim)}
+#import{background:transparent;color:white;border:1.5px solid white}#import:hover{background:#21455b}
+.primary{color:white;background:var(--teal);border-color:var(--teal);padding-inline:24px}.primary:hover{color:white;background:#005448}
+:focus-visible{outline:3px solid #2489ca;outline-offset:3px}
+.toolbar{padding:22px 3px 26px;gap:14px;font-size:18px}.toolbar label{font-size:24px;font-weight:700}.toolbar select{width:125px}
+.columns{display:grid;grid-template-columns:2fr 3fr;gap:20px;align-items:start}
+article{background:white;border:1px solid var(--line);border-top:5px solid #2476dd;border-radius:10px;padding:clamp(16px,1.8vw,26px)}
+.desk{border-top-color:#008879;padding-top:10px}
+.fine,small{font-size:15px;color:var(--dim)}
+#evidence{position:sticky;top:12px;max-height:calc(100vh - 24px);overflow:auto;scrollbar-gutter:stable}
+#exhibits{margin-top:19px}
+.ex{display:grid;grid-template-columns:22px 1fr;gap:14px;border-top:1px solid var(--line);padding:16px 0;align-items:start;scroll-margin-top:12px}
+.ex:has(:checked),.ex:hover{background:#effaf7}
+#exhibits :target>.ex{background:var(--mint);box-shadow:inset 0 0 0 2px var(--teal);padding-inline:6px}
+.ex b,.code{font:650 15px var(--mono);color:var(--teal)}.ex b{display:block;margin:0 0 5px}
+input:is([type=checkbox],[type=radio]){accent-color:var(--teal);width:20px;height:20px;padding:0;min-height:0;margin:0;flex:none;cursor:pointer}.ex input{margin-top:5px}
+.switch{display:flex;gap:24px;border-bottom:1px solid var(--line);margin-bottom:22px}
+.switch button{color:var(--dim);font-weight:500;background:none;border:0;border-bottom:4px solid transparent;border-radius:0;padding:8px 3px 10px;font-size:clamp(17px,1.5vw,21px)}
+.switch [aria-pressed=true]{color:var(--teal);border-bottom-color:var(--teal);font-weight:700}
+.field{display:grid;grid-template-columns:clamp(122px,12vw,160px) 1fr;gap:8px;align-items:start;margin:16px 0}
+.field>label,.field>span{font-weight:670;padding:9px 0}
+.choices{display:flex;align-items:center;flex-wrap:wrap;gap:0 20px}
+.choices label,.pick{display:flex;align-items:center;gap:8px;min-height:44px}
+.pick{align-items:flex-start;padding:8px 2px}.pick input{margin-top:2px}
+fieldset{border:none;padding:0}summary{font-weight:600;padding:12px 0}
+details{border-top:1px solid var(--line);margin-top:14px}details+details{margin-top:0}
+#criteria,.member{background:#f2f7f9;border-left:3px solid var(--teal);padding:12px 15px;margin:15px 0}
+#criteria p,.entry p{margin:7px 0}
+.actions{margin:22px 0}
+#message:not(:empty){padding:10px 13px;background:var(--mint);margin:12px 0;color:#005448;white-space:pre-line}
+#message.error:not(:empty){background:#fff1de;color:#803606}
+.ref{color:var(--teal);font-size:14px;font-weight:650;margin-right:10px;text-decoration:underline;text-underline-offset:3px}
+.entry{padding:14px 0;border-bottom:1px solid var(--line)}
+.entry:target{background:var(--mint)}
+#guide{margin-bottom:28px}
+#guide p{margin:5px 0}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.5 var(--mono)}
+.mobile{display:none}
+@media(max-width:1040px){.field{grid-template-columns:1fr;gap:5px;margin:12px 0}.field>label,.field>span{padding:0}}
+@media(max-width:760px){
+ .columns{grid-template-columns:1fr;gap:14px}#evidence{position:static;max-height:none;overflow:visible}.mobile{display:inline}
+ #exhibits{margin-top:10px;max-height:30vh;overflow:auto}#exhibits.expanded{max-height:none}
+ #expand{font-size:14px;min-height:40px;padding:6px 10px}
+ .hero{padding:14px 0}.toolbar{padding:14px 0}.toolbar label{font-size:20px}.toolbar select{width:88px}
+ .toolbar,.fine,small{font-size:14px}.row{gap:9px}button{padding:9px 12px;font-size:15px}
+ .switch{gap:16px;margin-bottom:14px}.choices{column-gap:14px}.ex{gap:8px}
+}
+@media(max-width:400px){.hero button{font-size:14px;padding:8px;gap:6px}.wrap{width:95%}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap">
+  <div class="row split brand">
+   <span class="row"><svg aria-hidden="true" viewBox="0 0 26 26"><path d="M11 8 6 17M15 8l5 9"/><circle cx="13" cy="5" r="4"/><circle cx="5" cy="21" r="4"/><circle cx="21" cy="21" r="4"/></svg>ORCIRA</span>
+   <b>DRAFT 8</b>
+  </div>
+  <div class="hero row split">
+   <div><h1>Analyst rehearsal</h1><p>Synthetic cases. Export each case before closing this page.</p></div>
+   <div class="row">
+    <input type="file" id="file" hidden accept=".json,application/json">
+    <button id="import"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 16V2m-6 6 6-6 6 6M3 15v6h18v-6"/></svg>Import JSON</button>
+    <button id="export"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2v14m-6-6 6 6 6-6M3 15v6h18v-6"/></svg>Export JSON</button>
+   </div>
+  </div>
+ </div>
+</header>
+<main class="wrap">
+ <div class="toolbar row split">
+  <div class="row"><label for="case">Case</label><select id="case"></select></div>
+  <div class="row"><span id="counts" aria-live="polite"></span><button id="undo" disabled><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8 3 2 9l6 6M2 9h12a6 6 0 0 1 0 12h-2"/></svg>Undo</button></div>
+ </div>
+ <div id="surface"></div>
+ <details id="guide"><summary>Rehearsal guide and graph notes</summary>
+  <p>Use only the case exhibits. Test one scoped claim per visit and preserve contrary evidence. A lead alone cannot establish an event. Start another entry or follow a saved answer. Record other assessments you relied on as dependencies.</p>
+  <p>Use Case record to add material findings, including uncertainty. Record an obstacle only if a question or connection is missing or confusing. The checks cover structure and links. You decide whether the evidence supports the claims.</p>
+  <p>Each case stays in this tab until you reload or close it. Export saves only the current case’s recorded entries. Nothing is sent.</p>
+  <pre id="notes"></pre>
+ </details>
+</main>
+<template id="workspace">
+ <div class="columns">
+  <article id="evidence" aria-labelledby="exTitle">
+   <div class="row split"><h2 id="exTitle">Exhibits</h2><button id="expand" class="mobile" aria-expanded="false" aria-controls="exhibits"></button></div>
+   <p class="fine">Select the exhibits that support this step.</p>
+   <div id="exhibits"></div>
+  </article>
+  <article class="desk" aria-label="Case workspace">
+   <div class="switch">
+    <button id="new" aria-pressed="true" aria-controls="compose">New step</button>
+    <button id="record" aria-pressed="false" aria-controls="review">Case record</button>
+   </div>
+   <div id="message" role="status" tabindex="-1"></div>
+   <form id="compose">
+    <div class="field"><label for="from">Start from</label><select id="from"></select></div>
+    <div class="field"><label for="question">Question</label>
+     <div><select id="question" required></select><input style="margin-top:8px" id="filter" type="search" placeholder="Filter by ID, topic or prompt" aria-label="Filter questions"></div>
+    </div>
+    <div id="criteria" hidden></div>
+    <div class="field"><span id="answerLabel">Answer</span><div class="choices" id="answer" role="group" aria-labelledby="answerLabel"></div></div>
+    <div class="field"><label for="claim">Specific claim</label><input id="claim" required></div>
+    <div class="field"><label for="why">Brief basis</label><textarea id="why" rows="4" required></textarea></div>
+    <fieldset id="unknown" hidden disabled>
+     <div class="field"><label for="gap">Missing fact</label><input id="gap" required></div>
+     <div class="field"><label for="reopen">Reopen with</label><input id="reopen" required></div>
+    </fieldset>
+    <fieldset id="inventory" hidden disabled>
+     <legend><b>Inventory</b></legend><p class="fine">Add each known member. Test one property over one interval. Select each row’s exhibits in the main list too.</p>
+     <div id="rows"></div><button id="add" type="button">Add member</button>
+    </fieldset>
+    <details id="depends" hidden><summary>Dependencies</summary><p class="fine">Select other prior steps needed for this assessment, including any required proofs.</p><div id="deps"></div></details>
+    <p class="mobile fine"><a class="ref" href="#evidence">Select exhibits</a></p>
+    <div class="row actions"><button class="primary">Save step</button><button id="clear" type="button">Clear</button></div>
+   </form>
+   <div id="review" hidden>
+    <details id="handoff"><summary>Check before handoff</summary><p id="handoffText" style="white-space:pre-line"></p></details>
+    <h2>Steps</h2><div id="steps"></div>
+    <h3>Findings</h3><div id="findings"></div>
+    <details id="findingBox"><summary>Add finding</summary>
+     <form id="finding">
+      <div class="field"><label for="conclusion">Conclusion</label><input id="conclusion" required></div>
+      <div class="field"><span id="resultLabel">Answer</span><div id="result" class="choices" role="group" aria-labelledby="resultLabel"></div></div>
+      <b>Supporting steps</b><div id="via"></div>
+      <b>Exhibits</b><div id="sources" class="choices"></div>
+      <button class="primary">Save finding</button>
+     </form>
+    </details>
+    <div id="obstacles"></div>
+   </div>
+   <details id="obstacleBox"><summary>Obstacle note (optional)</summary>
+    <p class="fine">Report a missing or confusing question or connection. Record missing evidence under Unknown.</p>
+    <form id="obstacle">
+     <div class="field"><label for="at">At step</label><select id="at" required></select></div>
+     <div class="field"><label for="wanted">Goal</label><input id="wanted" required></div>
+     <div class="field"><label for="block">Obstacle</label><textarea id="block" rows="2" required></textarea></div>
+     <button class="primary">Save note</button>
+    </form>
+   </details>
+  </article>
+ </div>
+</template>
+<script>
+'use strict';
+const data = /*DATA*/;
+/*CHECKER*/
+(() => {
+ const {graph,packets}=data, policy=graph.metadata.reviewPolicy;
+ const $=id=>document.getElementById(id);
+ const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+ const short=id=>id.split(':').pop();
+ const questions=new Map(graph.questions.map(q=>[short(q.id),q]));
+ const choices=['yes','no','unknown'];
+ const title=s=>s[0].toUpperCase()+s.slice(1);
+ const radios=name=>choices.map(a=>'<label><input required type="radio" name="'+name+'" value="'+a+'">'+title(a)+'</label>').join('');
+ const checked=node=>[...node.querySelectorAll('input:checked')].map(t=>t.value);
+ const check=(v,label,cls='')=>'<label class="'+cls+'"><input type="checkbox" value="'+esc(v)+'"><span>'+label+'</span></label>';
+ const plural=(n,s)=>n+' '+s+(n===1?'':'s');
+ const count=run=>plural(run.steps.length,'step')+' · '+plural(run.findings.length,'finding');
+ const stepName=(s,n)=>n+'. '+s.q+' ('+s.a+') · '+s.claim;
+ const option=(v,label)=>'<option value="'+esc(v)+'">'+esc(label)+'</option>';
+ const cases=new Map();
+ let active;
+ const fresh=id=>({version:graph.version,id,steps:[],findings:[],stuck:[]});
+ const fail=(msg)=>{throw new Error(msg)};
+ function verify(packet,run){
+  if(!run || run.version!==graph.version || run.id!==packet.id || !['steps','findings','stuck'].every(k=>Array.isArray(run[k]))) fail('Use a case file exported from this graph version.');
+  const {issues}=auditCase(graph,packet,run);
+  if(issues.length) fail(issues.join('\n'));
+  if(run.steps.some(s=>s.rows!==undefined && (!Array.isArray(s.rows)||s.q!==policy.inventory.question))) fail('Member rows belong only on an inventory step.');
+  return run;
+ }
+ function show(id){
+  const packet=packets.find(p=>p.id===id);
+  if(!cases.has(id)) cases.set(id,createCase(packet));
+  active=cases.get(id);
+  $('case').value=id;
+  $('surface').replaceChildren(active.node);
+  active.toolbar();
+ }
+ function createCase(packet){
+  const node=$('workspace').content.firstElementChild.cloneNode(true);
+  const el=id=>node.querySelector('#'+id);
+  const val=id=>el(id).value.trim();
+  const nums=id=>checked(el(id)).map(Number);
+  const exhibits=packet.exhibits.map(x=>check(x.id,esc(x.id))).join('');
+  el('handoffText').textContent=data.review;
+  const history=[];
+  let run=fresh(packet.id), edges=[], memberSerial=0;
+  function report(text,error=false){
+   const msg=el('message');
+   msg.textContent=text;
+   msg.classList.toggle('error',error);
+   if(text) msg.focus();
+  }
+  function toolbar(){
+   $('counts').textContent=count(run);
+   $('undo').disabled=!history.length;
+  }
+  function commit(next){
+   verify(packet,next);
+   history.push(run);
+   run=next;
+   refresh();
+  }
+  function save(key,item){
+   commit({...run,[key]:[...run[key],item]});
+  }
+  function tab(record){
+   report('');
+   el('new').setAttribute('aria-pressed',!record);
+   el('record').setAttribute('aria-pressed',record);
+   el('review').hidden=!record;
+   el('compose').hidden=record;
+  }
+  function enable(id,on){
+   el(id).disabled=el(id).hidden=!on;
+  }
+  function renderCriteria(){
+   const id=val('question'), q=questions.get(id);
+   const box=el('criteria');
+   enable('inventory',id===policy.inventory.question);
+   box.hidden=!q;
+   if(!q)return;
+   const meta=q.metadata, edge=edges.find(e=>short(e.targetQuestionId)===id);
+   const proof=edge?.metadata?.requiresIndependentMatch;
+   box.innerHTML='<strong>'+esc(q.prompt)+'</strong><p class="fine">'+esc(q.applicabilityCriteria)+'</p>'+
+    choices.map(a=>'<p><b>'+title(a)+'</b> '+esc(q.assessmentCriteria[a])+'</p>').join('')+
+    (meta.usage?'<p>'+esc(meta.usage)+'</p>':'')+
+    (edge?.metadata?.leadBasis?'<p><b>Follow-up</b> '+esc(edge.metadata.leadBasis)+'</p>':'')+
+    (!edge && meta.resumePrerequisites?.length?'<p><b>Required prior assessments</b> '+esc(meta.resumePrerequisites.join(', '))+'</p>':'')+
+    (proof?'<p>Include an independent match from '+esc(short(proof))+' in Dependencies.</p>':'')+
+    '<details><summary>Evidence requirements</summary>'+q.evidenceRequirements.map(r=>'<p>'+esc(r)+'</p>').join('')+'</details>';
+  }
+  function populate(){
+   const parent=run.steps[Number(val('from'))-1];
+   edges=parent?graph.transitions.filter(e=>short(e.sourceQuestionId)===parent.q && e.guardOutcome===parent.a):[];
+   const ids=parent?edges.map(e=>e.targetQuestionId):entryOptions(graph,run);
+   const terms=val('filter').toLowerCase().split(/\s+/);
+   const matches=[...new Set(ids.map(short))].filter(id=>{
+    const q=questions.get(id);
+    const haystack=[id,q.metadata.title,q.metadata.domain,q.prompt].join(' ').toLowerCase();
+    return terms.every(t=>haystack.includes(t));
+   });
+   const list=el('question'), prior=list.value;
+   const hint=!ids.length?'No follow-up available. Start a new entry.':!matches.length?'No matches. Change the filter.':'Choose a question';
+   list.innerHTML=option('',hint)+matches.map(id=>{
+    const q=questions.get(id);
+    return option(id,id+' · '+q.metadata.title+' · '+q.prompt);
+   }).join('');
+   if(matches.includes(prior))list.value=prior;
+   renderCriteria();
+  }
+  function resetStep(){
+   el('compose').reset();
+   el('from').value='0';
+   el('rows').replaceChildren();
+   el('depends').open=false;
+   el('exhibits').querySelectorAll('input').forEach(i=>i.checked=false);
+   enable('unknown',false);
+   populate();
+  }
+  function addMember(){
+   const name='member'+(++memberSerial);
+   const row=document.createElement('fieldset');
+   row.className='member';
+   row.innerHTML='<legend>Member '+memberSerial+'</legend>'+
+    '<label>Member ID<input class="memberID" required></label>'+
+    '<label>Observation time or interval<input class="time" required></label>'+
+    '<div class="choices">'+radios(name)+'</div>'+
+    '<label>Brief reason or gap<input class="basis" required></label>'+
+    '<fieldset><legend>Exhibits</legend><div class="choices rowRefs">'+exhibits+'</div></fieldset>'+
+    '<button type="button">Remove member</button>';
+   row.querySelector('button').onclick=()=>{row.remove();el('add').focus()};
+   el('rows').append(row);
+   row.querySelector('input').focus();
+  }
+  function memberRow(row){
+   const value=selector=>row.querySelector(selector).value.trim();
+   return {member:value('.memberID'),time:value('.time'),basis:value('.basis'),a:value('input[type=radio]:checked'),refs:checked(row.querySelector('.rowRefs'))};
+  }
+  function step(){
+   const q=val('question'),a=checked(el('answer'))[0];
+   const s={q,a,from:Number(val('from')),deps:nums('deps'),refs:checked(el('exhibits')),claim:val('claim'),why:val('why')};
+   if(a==='unknown')Object.assign(s,{gap:val('gap'),reopen:val('reopen')});
+   if(q===policy.inventory.question)s.rows=[...el('rows').children].map(memberRow);
+   if(!s.refs.length) fail('Select the exhibits for this step in the Exhibits list.');
+   save('steps',s);
+   resetStep();
+   memberSerial=0;
+   report('Step '+run.steps.length+' saved. '+(a==='unknown'?'Pause this lead until you have new evidence. Other leads stay open.':'Use Case record to add findings or Start from to follow a saved answer.'));
+  }
+  function finding(){
+   const via=nums('via');
+   save('findings',{claim:val('conclusion'),a:checked(el('result'))[0],via,refs:checked(el('sources'))});
+   el('finding').reset();
+   el('findingBox').open=false;
+   report(via.length?'Finding saved.':'Finding saved without a supporting step.');
+  }
+  function obstacle(){
+   save('stuck',{at:Number(val('at')),wanted:val('wanted'),why:val('block')});
+   el('obstacle').reset();
+   el('obstacleBox').open=false;
+   report('Obstacle saved in Case record.');
+  }
+  function refs(ids){
+   return ids.map(id=>'<a class="ref" href="#ex-'+esc(id)+'">'+esc(id)+'</a>').join('');
+  }
+  function links(nums){
+   return nums.map(n=>'<a class="ref" href="#visit-'+esc(n)+'">Step '+esc(n)+'</a>').join('');
+  }
+  function visit(s,i){
+   const inventory=s.q==='inventory'?inventoryCounts(s.rows):null;
+   const counts=inventory?'<p><b>Recorded rows</b> · '+inventory.total+' total · '+inventory.distinct+' distinct IDs · '+inventory.unresolved+' unresolved. Check roster coverage separately.</p>':'';
+   const rows=counts+(s.rows||[]).map(r=>'<p><b>'+esc(r.member)+'</b> · '+esc(r.time)+' · '+esc(r.a)+'<br>'+esc(r.basis)+' '+refs(r.refs)+'</p>').join('');
+   return '<div class="entry" id="visit-'+(i+1)+'" tabindex="-1">'+
+    '<b class="code">'+(i+1)+'. '+esc(s.q)+' · '+esc(s.a)+'</b><p>'+esc(questions.get(s.q).prompt)+'</p>'+
+    '<p><b>'+esc(s.claim)+'</b></p><p>'+esc(s.why)+'</p>'+
+    (s.a==='unknown'?'<p><b>Missing</b> '+esc(s.gap)+'</p><p><b>Reopen with</b> '+esc(s.reopen)+'</p>':'')+
+    rows+'<p class="fine">'+(s.from?'From '+links([s.from]):'Entry')+
+    (s.deps.length?' · Depends on '+links(s.deps):'')+' · '+refs(s.refs)+'</p>'+
+    '<button type="button" data-use="'+(i+1)+'">' + (inventory?'Draft row summary':'Use as finding')+'</button></div>';
+  }
+  function renderRecord(){
+   el('steps').innerHTML=run.steps.map(visit).join('')||'<p>Save a step to begin.</p>';
+   el('findings').innerHTML=run.findings.map(f=>'<div class="entry"><b>'+esc(f.a)+'</b> · '+esc(f.claim)+'<p>'+
+    (f.via.length?links(f.via):'Unlinked · ')+refs(f.refs)+'</p></div>').join('')||'<p>No findings yet.</p>';
+   el('obstacles').innerHTML=run.stuck.map(s=>'<div class="entry">'+links([s.at])+'<b>'+esc(s.wanted)+'</b><p>'+esc(s.why)+'</p></div>').join('');
+   el('findingBox').hidden=!run.steps.length;
+  }
+  function refresh(){
+   const steps=run.steps.map((s,i)=>option(i+1,stepName(s,i+1))).join('');
+   for(const id of ['from','at']){
+    const value=val(id);
+    el(id).innerHTML=(id==='from'?option(0,'Entry question'):option('','Choose a saved step'))+steps;
+    if(value && +value<=run.steps.length)el(id).value=value;
+   }
+   for(const id of ['deps','via']){
+    const keep=nums(id);
+    el(id).innerHTML=run.steps.map((s,i)=>check(i+1,esc(stepName(s,i+1)),'pick')).join('');
+    el(id).querySelectorAll('input').forEach(i=>i.checked=keep.includes(+i.value));
+   }
+   el('depends').hidden=!run.steps.length;
+   populate();
+   renderRecord();
+   toolbar();
+  }
+  function use(n){
+   if((val('conclusion')||checked(el('finding')).length) && !confirm('Replace the unfinished finding with this step?'))return;
+   const s=run.steps[n-1];
+   el('findingBox').open=true;
+   const draft=s.q==='inventory'?rowFinding(s,n):s;
+   el('conclusion').value=draft.claim;
+   if(s.q==='inventory')report('Check these counts against the source roster. Add the group and time, then record any individual conclusions separately.');
+   el('result').querySelectorAll('input').forEach(i=>i.checked=i.value===draft.a);
+   el('via').querySelectorAll('input').forEach(i=>i.checked=+i.value===n);
+   el('sources').querySelectorAll('input').forEach(i=>i.checked=s.refs.includes(i.value));
+   el('conclusion').focus();
+  }
+  el('exhibits').innerHTML=packet.exhibits.map(e=>'<div id="ex-'+esc(e.id)+'">'+check(e.id,'<b>'+esc(e.id)+'</b>'+esc(e.text),'ex')+'</div>').join('');
+  const expand=el('expand'), showAll='Show all '+packet.exhibits.length;
+  expand.textContent=showAll;
+  expand.onclick=()=>{
+   const open=el('exhibits').classList.toggle('expanded');
+   expand.setAttribute('aria-expanded',open);
+   expand.textContent=open?'Collapse':showAll;
+  };
+  el('answer').innerHTML=radios('a');
+  el('result').innerHTML=radios('result');
+  el('sources').innerHTML=exhibits;
+  el('unknown').insertAdjacentHTML('afterbegin','<p class="fine">'+esc(policy.unknown.resume)+'</p>');
+  el('new').onclick=()=>tab(false);
+  el('record').onclick=()=>tab(true);
+  el('question').onchange=renderCriteria;
+  el('from').onchange=()=>{el('question').value='';el('filter').value='';populate()};
+  el('filter').oninput=populate;
+  el('filter').onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();el('question').focus()}};
+  el('answer').onchange=()=>enable('unknown',checked(el('answer'))[0]==='unknown');
+  el('add').onclick=addMember;
+  el('clear').onclick=()=>{resetStep();memberSerial=0;report('');el('from').focus()};
+  el('steps').onclick=e=>{if(e.target.dataset.use)use(+e.target.dataset.use)};
+  for (const [id,handler] of [['compose',step],['finding',finding],['obstacle',obstacle]]){
+   el(id).onsubmit=e=>{
+    e.preventDefault();
+    try{handler()}catch(err){report(err.message,true)}
+   };
+  }
+  refresh();
+  return {node,toolbar,report,
+   undo(){
+    if(!history.length)return;
+    run=history.pop();
+    refresh();
+    report('Last recorded change undone.');
+   },
+   load(next){
+    if(run.steps.length && !confirm('Replace the saved record for '+packet.id+'? Undo restores it.'))return;
+    commit(next);
+    tab(true);
+    report('Imported '+count(run)+'.');
+   },
+   exportFile(){
+    if(!run.steps.length || !run.findings.length)fail('Save at least one step and one finding in Case record before exporting.');
+    verify(packet,run);
+    const blob=new Blob([JSON.stringify(run,null,2)+'\n'],{type:'application/json'});
+    const a=document.createElement('a');
+    a.href=URL.createObjectURL(blob);
+    a.download='ORCIRA-'+packet.id+'.json';
+    document.body.append(a);
+    a.click();
+    a.remove();
+    setTimeout(()=>URL.revokeObjectURL(a.href),30000);
+    report('Export requested for '+packet.id+' · '+count(run)+'. Unfinished form entries are excluded.');
+   }
+  };
+ }
+ $('case').innerHTML=packets.map(p=>option(p.id,p.id)).join('');
+ $('case').onchange=e=>show(e.target.value);
+ $('undo').onclick=()=>active.undo();
+ $('export').onclick=()=>{try{active.exportFile()}catch(err){active.report(err.message,true)}};
+ $('import').onclick=()=>$('file').click();
+ $('file').onchange=async e=>{
+  const file=e.target.files[0];
+  if(!file)return;
+  e.target.value='';
+  try{
+   const next=JSON.parse(await file.text());
+   const packet=packets.find(p=>p.id===next?.id);
+   if(!packet)fail('Choose a single exported case from this rehearsal.');
+   verify(packet,next);
+   show(next.id);
+   active.load(next);
+  }catch(err){active.report('Import failed. '+err.message,true)}
+ };
+ $('notes').textContent=[graph.version,graph.metadata.composition,...policy.directions,policy.unknown.resume,...Object.values(graph.metadata.entryModes),graph.metadata.conclusions].join('\n\n');
+ show(packets[0].id);
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,135 @@
+{
+  "id": "P3",
+  "title": "Forwarded mill estimate",
+  "alert": "At 11:10 a mill coordinator reported forwarding a link to the tender workbook to a contractor that morning. The forwarded subject names revision 24, but the contractor logged two downloads between 10:00 and 11:00 while the mill was publishing a revision with an optional hourly rate column.",
+  "sources": {
+    "B": {
+      "label": "Sent message",
+      "text": "The 10:03 forward to the contractor contained workbook link Lumen. Its complete attachment list was empty."
+    },
+    "C": {
+      "label": "File service log",
+      "text": "The only completed downloads through Lumen from 10:00 to 11:00 were at 10:12 and 10:46, in separate sessions of the contractor's shared account. Neither session can be traced to an individual operator."
+    },
+    "D": {
+      "label": "Link settings",
+      "text": "Lumen was set to a fixed workbook revision throughout 10:00 to 11:00. Every request through it during that hour would return revision 24."
+    },
+    "E": {
+      "label": "Release journal",
+      "text": "Revision 24 was the latest published workbook at 10:00. The only publication change through 11:00 was revision 25 replacing it at 10:30."
+    },
+    "F": {
+      "label": "Workbook comparison",
+      "text": "Revision 24 contains no hourly rates. Revision 25 has a numeric hourly rate in each of six rows."
+    }
+  },
+  "corrections": [
+    {
+      "id": "U",
+      "withdraws": [
+        "D"
+      ],
+      "text": "The settings report described the link preview, which displayed a fixed revision. The file service configuration confirms that throughout 10:00 to 11:00 Lumen returned the latest published workbook revision at the instant of each download."
+    },
+    {
+      "id": "V",
+      "withdraws": [
+        "E"
+      ],
+      "text": "The release journal had listed the notification time. Publication receipts show revision 24 was latest at 10:00, then revision 25 replaced it at 10:08. There were no further changes through 11:00."
+    }
+  ],
+  "claims": [
+    "The coordinator attached a workbook file to the 10:03 forward.",
+    "The two completed Lumen downloads that hour returned the same workbook revision.",
+    "Exactly two completed Lumen downloads that hour delivered a workbook free of hourly rates.",
+    "Both Lumen downloads that hour occurred after revision 25 was published.",
+    "One person operated both contractor download sessions."
+  ],
+  "key": [
+    [
+      [
+        "n",
+        "B"
+      ],
+      [
+        "y",
+        "C",
+        "D"
+      ],
+      [
+        "y",
+        "C",
+        "D",
+        "F"
+      ],
+      [
+        "n",
+        "C",
+        "E"
+      ],
+      [
+        "u",
+        "C"
+      ]
+    ],
+    [
+      [
+        "n",
+        "B"
+      ],
+      [
+        "n",
+        "C",
+        "U",
+        "E"
+      ],
+      [
+        "n",
+        "C",
+        "U",
+        "E",
+        "F"
+      ],
+      [
+        "n",
+        "C",
+        "E"
+      ],
+      [
+        "u",
+        "C"
+      ]
+    ],
+    [
+      [
+        "n",
+        "B"
+      ],
+      [
+        "y",
+        "C",
+        "U",
+        "V"
+      ],
+      [
+        "n",
+        "C",
+        "U",
+        "V",
+        "F"
+      ],
+      [
+        "y",
+        "C",
+        "V"
+      ],
+      [
+        "u",
+        "C"
+      ]
+    ]
+  ],
+  "notes": "The fixed link gives 24 twice. A current-version link gives 24 then 25 under the journal, but 25 twice under the publication receipts. Separate sessions do not identify the people involved."
+}

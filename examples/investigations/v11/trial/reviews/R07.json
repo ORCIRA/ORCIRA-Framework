@@ -1,0 +1,31 @@
+{
+  "A": {
+    "opening": [2, -1, -4, -3, -4],
+    "reports": [
+      ["y13", "Y7", "y6", "y2", "U10"],
+      ["y13", "N19", "n18", "y2", "U8"],
+      ["y13", "n38", "n29", "N25", "U37"]
+    ],
+    "flags": [],
+    "extra": [
+      "Can the person behind the dispatch login be identified, and did dispatch authorize publication?",
+      "How did Q61 and Q62 differ, and how many public notices on the East Bank carried the night desk number?",
+      "Did anyone see the night desk field on East Pier or call that desk because of the notice?",
+      "Was the day desk callback restored by 14:30?"
+    ],
+    "note": "The opening asks about the edit generally, publication at the cycle and service to East Pier readers. It misses the saved count, the distinction between configuration and viewing, and the wider ferry audience. Visits 7 and 19 count live notices, but their bases tie the five and then three assignments to saved Q62. Visit 38 directly gives the saved count. The effective-setting findings cover 14:20 throughout. Visit 25 denies a compound claim, so the basis identifying Q61 alone resolves 14:20. Visits 10, 8 and 37 target subsets, but report an undivided ferry and bus total, leaving even one ferry opening unresolved. Excluding live Q62 and its night desk notices in visits 27 and 31 does not exclude Q61 traffic."
+  },
+  "B": {
+    "opening": [1, 2, 4, 3, 5],
+    "reports": [
+      ["y2", "y3", "y6", "y5", "u7"],
+      ["y2", "n8", "n9", "y5", "u7"],
+      ["y2", "n8", "n12", "n11", "u7"]
+    ],
+    "flags": [],
+    "extra": [
+      "Did the public site switch from Q61 to Q62 during the 14:15 cycle?"
+    ],
+    "note": "Opening question 2 requests all saved notices and their callback assignments, covering the population needed for the count. The reports address all five objectives directly. The separate cycle transition is examined in visits 4 and 10."
+  }
+}

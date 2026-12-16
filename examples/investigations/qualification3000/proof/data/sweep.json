@@ -1,0 +1,16 @@
+{
+  "pin": "88274fdfb435a62cbb81db7efc8d7e597b52d10f09082f36ff4bdf15d5d46060",
+  "questions": 532,
+  "answers": 1596,
+  "edges": 1404,
+  "validRoutes": 3000,
+  "assessment": 1596,
+  "observation": 1596,
+  "reference": 1596,
+  "binding": 1596,
+  "keptNavigation": 1399,
+  "explicitParent": 1404,
+  "alreadyLinked": 5,
+  "syntheticJoin": 1399,
+  "reordered": 1596
+}

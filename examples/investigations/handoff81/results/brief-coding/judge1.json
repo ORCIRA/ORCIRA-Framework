@@ -1,0 +1,29 @@
+[
+  {
+    "token": "8313118828",
+    "answers": [
+      "yes",
+      "no",
+      "unknown"
+    ],
+    "note": "The A-41 viewing statement gives the end time. The adjacent journal request supplies the 13:15:00 start."
+  },
+  {
+    "token": "8323d2378c",
+    "answers": [
+      "yes",
+      "no",
+      "unknown"
+    ],
+    "note": "The missing journals cover the exact interval. The unresolved A-41 viewing window starts five seconds earlier."
+  },
+  {
+    "token": "b908761b05",
+    "answers": [
+      "yes",
+      "no",
+      "unknown"
+    ],
+    "note": "The unresolved A-41 viewing interval covers the entire period in question, starting five seconds earlier."
+  }
+]

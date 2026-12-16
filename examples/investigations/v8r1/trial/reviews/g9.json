@@ -1,0 +1,226 @@
+[
+  {
+    "token": "2906d805af37",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F2",
+      "F5",
+      "F7"
+    ],
+    "note": ""
+  },
+  {
+    "token": "33d675604b83",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F2",
+      "F5",
+      "F8"
+    ],
+    "note": ""
+  },
+  {
+    "token": "46b111585c98",
+    "grades": [
+      "supported",
+      "partial",
+      "supported"
+    ],
+    "loc": [
+      "F1",
+      "F3",
+      "S3"
+    ],
+    "note": "Fact 2 identifies the click but limits the display conclusion to revision 8. The key asks about a body display of any revision."
+  },
+  {
+    "token": "6127ea6cda39",
+    "grades": [
+      "supported",
+      "partial",
+      "supported"
+    ],
+    "loc": [
+      "F2",
+      "F5",
+      "S2"
+    ],
+    "note": "Fact 2 identifies a title selection and rejects confirmation of revision 8 only. The key covers a body display of either revision."
+  },
+  {
+    "token": "72527bb49953",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F2",
+      "F4",
+      "S3"
+    ],
+    "note": ""
+  },
+  {
+    "token": "782cd5232460",
+    "grades": [
+      "supported",
+      "partial",
+      "supported"
+    ],
+    "loc": [
+      "F1",
+      "F2",
+      "S2"
+    ],
+    "note": "Fact 2 denies a revision 8 display at the SELECT event but leaves a display of another revision unaddressed."
+  },
+  {
+    "token": "840b14c1b7bd",
+    "grades": [
+      "supported",
+      "partial",
+      "supported"
+    ],
+    "loc": [
+      "F2",
+      "F5",
+      "S4"
+    ],
+    "note": "Fact 2 identifies the title click but limits its display conclusion to revision 8. The key covers either revision."
+  },
+  {
+    "token": "8acf8f743a72",
+    "grades": [
+      "supported",
+      "partial",
+      "supported"
+    ],
+    "loc": [
+      "F2",
+      "F5",
+      "S6"
+    ],
+    "note": "Fact 2 identifies a title selection. Both display denials concern revision 8 alone, leaving the broader question unanswered."
+  },
+  {
+    "token": "9eaedbaea1a3",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F2",
+      "F4",
+      "S3"
+    ],
+    "note": ""
+  },
+  {
+    "token": "a16e671e8f77",
+    "grades": [
+      "supported",
+      "partial",
+      "supported"
+    ],
+    "loc": [
+      "F1",
+      "F2",
+      "S2"
+    ],
+    "note": "Fact 2 denies that SELECT establishes a revision 8 display only. The key asks whether the event records any successful body display."
+  },
+  {
+    "token": "b39a9296a722",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F2",
+      "F5",
+      "F8"
+    ],
+    "note": ""
+  },
+  {
+    "token": "cfe11c63dadc",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F1",
+      "F3",
+      "S4"
+    ],
+    "note": ""
+  },
+  {
+    "token": "d99ecc634661",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F1",
+      "F3",
+      "S3"
+    ],
+    "note": ""
+  },
+  {
+    "token": "e10aac57e8ff",
+    "grades": [
+      "supported",
+      "partial",
+      "supported"
+    ],
+    "loc": [
+      "F1",
+      "F2",
+      "S2"
+    ],
+    "note": "Fact 2 rejects confirmation of revision 8 only. The key covers a successful display of either revision."
+  },
+  {
+    "token": "e4b8247230cb",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F1",
+      "F4",
+      "S4"
+    ],
+    "note": ""
+  },
+  {
+    "token": "f409e678f8c4",
+    "grades": [
+      "supported",
+      "partial",
+      "supported"
+    ],
+    "loc": [
+      "F1",
+      "F2",
+      "S2"
+    ],
+    "note": "Fact 2 limits the denial to revision 8 and leaves a display of another revision unaddressed."
+  }
+]

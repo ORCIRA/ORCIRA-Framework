@@ -1,0 +1,118 @@
+1	n	Q305	y	Disk read, paired T22 receipts confirm direction
+2	u	distinct	n	D4 copied J31, three unique requests verified
+3	n	Q14	u	Expected manifest only, V9 lacks hash
+4	y	threshold	n	Complete history shows only sheets A and B
+5	y	actor-test	n	P76 allowed only automatic approval
+6	u	coverage	n	Shared Swift label, port 2 readings filtered
+7	y	relation	n	Nonoverlapping clocks, distinct run numbers 7391 and 7392
+8	y	Q279	u	R91 could straddle the cutoff
+9	y	-	-	H38 boot and hardware exclude H33
+10	n	effective	y	Interactive submission, E4 confirms A5 export permission
+11	y	service-effect	y	North successes fell from 298 to 284
+12	n	-	-	N7 follows A2, meter covers another organization
+13	u	approval	y	Completion missing, A86 permits Bea at 09:24
+14	y	threshold	u	Three pages verified, final ten minutes missing
+15	y	service-effect	n	Both North medians remained 14 seconds
+16	u	-	-	Site registry excludes Vault5 and both peers
+17	n	relation	y	B3 and T8 independently match D4 sequence 118
+18	n	payload	n	T68 final receiver count shows only overhead
+19	u	Q304	u	Issuer unreadable, S62 lacks H90 binding
+20	n	relation	n	A7 and O9 differ by two bytes
+21	u	-	-	Test directory excludes U74 and production
+22	u	custody	n	Video shows Noa retaining Z55
+23	n	Q509	y	P4 peak rose from 12 to 29
+24	y	use	u	H11 lost file version and completion fields
+25	u	reconciled	u	PL3 undated, W9 history stops at 09:45
+26	u	-	-	Retired lab serial and file identifiers differ
+27	y	Q284	y	L58 confirms B58 North and B59 South
+28	u	content	u	Truncated handler ID, IB58 request body missing
+29	u	-	-	Demo tenancy excludes Fern and X11
+30	u	-	-	Signed tenant excludes T32 and W19
+31	y	Q299	u	BX5 delivery time could cross 10:00
+32	y	order	u	U77 plate verified, crossing bounds overlap
+33	y	-	-	Separate H92 cluster reuses P91
+34	y	Q1	u	DP3 lost principal IDs during activation
+35	u	Q268	y	X90 documents P29 uncertainty and P25 exclusion
+36	u	payload	u	T73 sender count lacks receiving totals
+37	y	-	-	Demonstration deployment excludes H14
+38	y	grant-used	y	E65 names G65 as deciding grant
+39	u	Q509	u	Second timer lacks millisecond conversion
+40	n	-	-	Simulated volumes lie outside T6
+41	n	inventory	n	Amber manifest omits registered D2
+42	u	-	-	R80 predates revision 5 on discontinued route
+43	u	-	-	Former D53 never hosted T94
+44	u	comparison	y	Matched Library retries rose from three to seven
+45	n	received	u	Manual F5, relay acceptance lacks D72 receipt
+46	y	-	-	V62 exclusively shows another mailbox and revision
+47	n	comparison	y	Timeouts increased despite unchanged lookup success
+48	u	coverage	n	F9 permanently lost decisions spanning M42
+49	u	delivery	n	P2 received only revision 6, parcel expired
+50	y	Q3	y	G11 records N11 between both planned endpoints
+51	n	-	-	Training parcels never entered live sorting
+52	y	-	-	H43 Map belonged to another tenant last month
+53	u	Q13	n	Ambiguous E9, complete W2 search returned only R72
+54	y	Q245	n	NB8 observed at 09:55 contradicts exclusion
+55	n	relation	u	E4 repeats index, original writer field lost
+56	u	use	y	Filesystem confirms P37 completed O13 read
+57	n	Q233	y	H7 transfer verified, restart excluded
+58	u	threshold	y	K64 confirms Lin signed three distinct shifts
+59	y	controller	u	Obscured occupant, shared account and possible remote input
+60	y	Q261	n	P42 started during B2 at 09:57
+61	n	Q9	y	E71 scheduled only, S9 independently records P53 execution
+62	u	coverage	y	W9 verifies unmasked originals and continuous retrieval
+63	n	inventory	u	B5 timed out without final disposition
+64	u	Q284	u	O18 delay bounds overlap cutoff
+65	n	coverage	n	M60 omitted final deliveries before 09:28
+66	y	-	-	Catalog68 depends exclusively on S86
+67	y	artifact-risk	y	Replicated HD44 deletions of unexpired reports
+68	n	-	-	Desk31 identifies different publisher and digest
+69	n	Q304	u	Promptless A17, D5 lacks principal and direction
+70	n	relation	n	Catalogue 88 revisions 3 and 2 differ
+71	y	-	-	Separate mill uses different job namespace
+72	u	lineage	n	C16 witnessed local inspection with feed disconnected
+73	u	coverage	y	MO48 verifies uninterrupted original capture and retrieval
+74	u	service-effect	n	Both West windows met 99 of 100
+75	n	-	-	Unattended S75, MX9 belongs to another tenant
+76	u	-	-	Namespace maps T26 to earlier unrelated depot
+77	n	-	-	New F12 belongs to different subscriber
+78	n	Q507	y	R7 peak fell from 21 to nine
+79	u	threshold	u	Two sections verified, later workspace records missing
+80	n	-	-	Elm C87 identifies another laboratory’s calibration
+81	y	-	-	H29 registration identifies unrelated O92 and audience
+82	y	display	y	C85 shows W8 visible in V85
+83	u	relation	y	P4 and J8 independently confirm Suite7 build 48
+84	y	Q253	y	Verified U3 timestamp 10:19 supports exclusion
+85	y	Q283	u	E6 pool transfer time missing
+86	u	-	-	Separate portal shares neither boards nor grants
+87	u	-	-	Second T54 predates attempt by one year
+88	u	behavior	u	J23 lacks commit details, draft cleanup possible
+89	u	effective	u	S8 historical object restrictions missing
+90	n	coverage	y	Three imports confirmed, CA7 reconciles continuous coverage
+91	n	-	-	Different tenant independently numbers T77
+92	u	-	-	D22 identifies separate P63 account
+93	u	Q506	y	F83 retransmissions rose from two to five
+94	y	received	n	TR71 intake confirms only revision 5
+95	n	distinct	n	H2 confirms distinct R78 and R79
+96	n	use	u	U19 lacks preview version and completion
+97	y	effective	y	H64 resolved all controls and confirmed viewing permission
+98	u	received	y	M82 deposit receipt matches T62 and revision digest
+99	n	Q268	u	P8 clock corrections conflict across replicas
+100	y	-	-	DR6 lists M66 in unrelated boxes
+101	y	Q257	y	H2 confirms B4 North and B7 South
+102	y	service-effect	y	West late deliveries rose from four to 21
+103	y	-	-	Vault identifiers differ across T9 and T19
+104	n	Q14	u	ST9 catalogs lack object IDs
+105	y	relation	u	C9 parent key lost, lineage copies J52
+106	y	actor-test	y	Video and witness identify Sol composing layout
+107	u	coverage	u	S5 lacks indexed interval and retrieval verification
+108	n	payload	n	D33 final T47 meter shows only overhead
+109	u	Q9	n	Independent V1 search returned only P62
+110	n	-	-	Duplicate S1, other S2 serial differs
+111	y	received	n	Equal length, T11 trace identifies only revision 5
+112	n	coverage	u	C54 historical filters and retention unavailable
+113	u	Q8	y	H7 certificate missing, S4 independently records edit
+114	u	Q581	n	Both F19 peaks measured 640 KiB
+115	u	submitted	y	Booking journal confirms I75 acceptance via B52
+116	y	payload	u	Peak2 partial counter measures framing alone
+117	u	coverage	u	Only north lane validated, clock reconciliation missing
+118	n	Q581	y	Restore receipt, mean F12 allocation doubled

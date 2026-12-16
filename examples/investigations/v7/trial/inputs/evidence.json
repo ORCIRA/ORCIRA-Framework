@@ -1,0 +1,252 @@
+[
+  {
+    "id": "N01",
+    "exhibits": [
+      {
+        "id": "E1",
+        "text": "At the Halewick Print Museum, the signed press roster for 2026-03-04 10:00–10:15 UTC lists only presses LP and RP in the proof room. Each press increments its own mechanical counter once per finished impression. The controller uses the counter value as its run number."
+      },
+      {
+        "id": "E2",
+        "text": "LP's sealed strip for 2026-03-04 10:00–10:15 UTC opens at 0416 and closes at 0417. Its sole impression line reads 10:07:12 | LP | 0417 | block BR-9 | proof stock."
+      },
+      {
+        "id": "E3",
+        "text": "The conservation desk's 10:07:14 UTC ticket CT-820 for block BR-9 names LP/0417 as its source. The desk printer produces tickets from the press controller feed."
+      },
+      {
+        "id": "E4",
+        "text": "The museum's daily accounting extract shows charge AC-785 at 10:08:00 UTC for proof stock, block BR-9. Its import history reads CT-820, controller key LP/0417. The timestamp is the posting time."
+      },
+      {
+        "id": "E5",
+        "text": "RP's sealed strip for 2026-03-04 10:00–10:15 UTC opens at 0416 and closes at 0417. Its sole impression line reads 10:12:39 | RP | 0417 | block BR-9 | proof stock. The custodian verified both strips against the opening and closing counter photographs."
+      }
+    ]
+  },
+  {
+    "id": "N02",
+    "exhibits": [
+      {
+        "id": "E1",
+        "text": "The Fenlight Youth Orchestra's score vault catalog for 2026-04-18 13:00–14:00 UTC lists three immutable objects named River.pdf under score S-17. Object V-71 is the pencil draft, V-78 the marked rehearsal part and V-83 the clean part. Their stored content digests differ."
+      },
+      {
+        "id": "E2",
+        "text": "At 13:08:11 UTC the vault recorded session K-42 for reader account R-208 at stand terminal ST-6. Its signed session register shows the session closed at 13:49:02. The register identifies accounts and terminals only."
+      },
+      {
+        "id": "E3",
+        "text": "At 13:14:23 UTC the vault logged a successful full read of V-78 by K-42 under transaction T-910. ST-6's local reader journal records page 1 rendered from T-910 at 13:14:24. The journal retains no screen images."
+      },
+      {
+        "id": "E4",
+        "text": "At 13:27:10 UTC the export queue accepted job J-61 from K-42 for V-83. The last surviving worker entry, at 13:27:13, records 2 of 9 pages prepared in temporary storage. The queue issues a separate record on file release."
+      },
+      {
+        "id": "E5",
+        "text": "The archivist's audit export for 13:00–14:00 UTC on 2026-04-18 ends at 13:28:00. Its manifest records a read error on the remaining partition. The missing interval covers vault reads, worker progress and file releases. ST-6's reader journal rotated at 13:28:00."
+      }
+    ]
+  },
+  {
+    "id": "N03",
+    "exhibits": [
+      {
+        "id": "E1",
+        "text": "The Wren Shoal Sound Library's listening application recorded request Q-340 at 2026-05-12 08:03:20 UTC. Listening booth B-7 selected recording A-204, 'Reed bank, dawn'. The signed catalog maps A-204 to master M-62 and A-240, 'Reed bank, dusk', to master M-89."
+      },
+      {
+        "id": "E2",
+        "text": "At 08:04:17 UTC the application's staging journal records Q-340, slot S-8, master M-62, checksum verified, ready for pickup. The journal covers the staging volume only."
+      },
+      {
+        "id": "E3",
+        "text": "The library's separate audio switch recorded dispatch D-712 at 08:05:01 UTC to B-7 with request tag Q-340. Its analyzer matched the outgoing audio to M-89 by full content digest. The switch takes the request tag from the application."
+      },
+      {
+        "id": "E4",
+        "text": "B-7's signed receiver log records D-712 at 08:05:09 UTC, complete, with a locally computed digest matching M-89. The receiver records completed transfers whether or not the listener presses Play."
+      },
+      {
+        "id": "E5",
+        "text": "On 2026-05-12 from 08:00 to 08:30 UTC the booth's sole input was the audio switch. The switch's destination ledger and B-7's input ledger both passed sequence and opening-to-closing counter checks for that interval. D-712 is the only transfer to B-7 in either ledger."
+      }
+    ]
+  },
+  {
+    "id": "N04",
+    "exhibits": [
+      {
+        "id": "E1",
+        "text": "At the Sable Tarn ice-core depot, the 2026-06-11 06:00 UTC inventory associates case label BLUE-3 with logger serial LG-510 and case label BLUE-8 with LG-501. The clerk copied the pairings from the previous evening's shelf list."
+      },
+      {
+        "id": "E2",
+        "text": "At 06:18 UTC the depot clerk's handwritten issue slip H-29 reads 'BLUE-3, LG-510, to traverse team T-4'. The serial field was filled from the shelf list before the case was opened."
+      },
+      {
+        "id": "E3",
+        "text": "At 06:21:08 UTC the issue desk's single-device cradle read factory serial LG-501 from the logger electronics under H-29. Its time-linked photograph shows the logger sitting in the open BLUE-3 case. The cradle cannot read the case label electronically."
+      },
+      {
+        "id": "E4",
+        "text": "At 06:22:14 UTC depot custodian C-11 and team T-4 lead P-27 both signed the electronic handoff H-29. The signed fields include the cradle reading LG-501, release by C-11 and acceptance by P-27."
+      },
+      {
+        "id": "E5",
+        "text": "At 06:31:42 UTC on 2026-06-11 the T-4 sled station read LG-501 directly from its attached logger and recorded H-29. The station's complete connection journal for 06:00–06:40 UTC contains no other logger connection."
+      }
+    ]
+  },
+  {
+    "id": "N05",
+    "exhibits": [
+      {
+        "id": "E1",
+        "text": "The Bellglass Bat Observatory's signed deployment register lists exactly four active roost recorders, R-11, R-12, R-13 and R-14, for 2026-07-01 through 2026-07-08 UTC. The permit requires each recorder's local audio retention setting to be 24 hours or less. Field checks read the configured value only."
+      },
+      {
+        "id": "E2",
+        "text": "On 2026-07-02 at 09:10 UTC the field reader obtained signed settings from R-11 and R-12. Both returned 72 hours. On 2026-07-08 at 09:10 UTC the same reader obtained 24 hours from R-11 and 72 hours from R-12. All four replies passed device identity and timestamp checks."
+      },
+      {
+        "id": "E3",
+        "text": "R-13's signed settings replies show 12 hours on 2026-07-02 at 09:12 UTC and 12 hours on 2026-07-08 at 09:12 UTC. Its field reader verified both signatures against the deployment register."
+      },
+      {
+        "id": "E4",
+        "text": "R-14's last verified settings reply, dated 2026-07-02 09:14 UTC, shows 48 hours. The relay accepted change order CO-28 for 24 hours on 2026-07-07 at 16:03 UTC. The relay receipt covers queue entry only."
+      },
+      {
+        "id": "E5",
+        "text": "The 2026-07-08 poll of R-14 at 09:14 UTC ended at 09:16 with a reply timeout after two retries. The complete field check index through 10:00 UTC that day lists no later reading for any of the four recorders and no device acknowledgment for CO-28."
+      }
+    ]
+  },
+  {
+    "id": "N06",
+    "exhibits": [
+      {
+        "id": "E1",
+        "text": "2026-06-12 07:45 CDT · Lake Street Silent Film Archive, instrument register IR-42. Portable film shrinkage gauge G-14 carries factory number 8K206 stamped into the measuring bed. The fitted case bears only the archive initials."
+      },
+      {
+        "id": "E2",
+        "text": "2026-06-12 08:16 CDT · Equipment desk slip L-801. Clerk D. Vu checked the bed stamp 8K206 and handed G-14 to projectionist Mira Bell, who signed the borrower line. Due back at 17:00."
+      },
+      {
+        "id": "E3",
+        "text": "2026-06-12 10:04 CDT · Screening room B, bench log BL-9. Mira Bell wrote “Left the gauge on the winding bench for the relief crew.” The space for a receiving signature is blank."
+      },
+      {
+        "id": "E4",
+        "text": "2026-06-12 13:27 CDT · Conservation camera B, clip 0612-31. The close view shows 8K206 on the bed as a pair of gloved hands fits a film strip over the pins and takes a reading. The frame ends at the wrists. Recording began at 13:26."
+      },
+      {
+        "id": "E5",
+        "text": "2026-06-12 14:00 CDT · Desk export LX-27. L-801 is open under Bell. The desk records checkouts and returns. Staff exchanges inside the screening suite are entered on paper at the bench."
+      }
+    ]
+  },
+  {
+    "id": "N07",
+    "exhibits": [
+      {
+        "id": "E1",
+        "text": "2026-08-03 09:00–09:30 BST · North Fen Reed Boat Centre, booking kiosk K2. The paper roll records two presses of “Request a berth”, R81 at 09:04:18 and R82 at 09:05:03. Both specify Coracle Club, 14 August, 11:00, two boats. The printer jammed at 09:05:20 and resumed at 09:12:00."
+      },
+      {
+        "id": "E2",
+        "text": "2026-08-03 09:14 BST · K2 service ticket ST-17. Each new button press gets a new request number. K2 resends unacknowledged forms with the same number. During the jam the screen stayed available and the kiosk continued transmitting."
+      },
+      {
+        "id": "E3",
+        "text": "2026-08-03 09:31 BST · Berth office intake ledger IN-66, all K2 transmissions for Coracle Club from 09:00 through 09:30. 09:04:19 R81, 09:04:49 R81, 09:05:04 R82, 09:05:34 R82, 09:06:04 number unreadable. All five bodies have the same date, time and boat count."
+      },
+      {
+        "id": "E4",
+        "text": "2026-08-03 09:33 BST · Office mail journal MJ-41. Notice M301 quotes R81 and M302 quotes R82. The dock and cashier copies of each retain the original Message-ID. A forwarded copy of M302 at 09:09 adds “They've asked again.” No request number appears in the added text."
+      },
+      {
+        "id": "E5",
+        "text": "2026-08-03 10:10 BST · K2 maintenance sheet ST-17, closeout. The last intake row lost its number in a torn fold. K2 cleared its local queue at 09:12. The surviving shift counter totals transmission attempts across all clubs."
+      }
+    ]
+  },
+  {
+    "id": "N08",
+    "exhibits": [
+      {
+        "id": "E1",
+        "text": "2026-09-21 15:48 UTC · Tide Clock Pavilion, projection desk manifest PM-52. Package tide-loop.zip was replaced at 15:46. Revision 17 had SHA-256 prefix 718b24c256de. Revision 18 has prefix e5a4129643cb. Both are 64,208,896 bytes."
+      },
+      {
+        "id": "E2",
+        "text": "2026-09-21 16:06 UTC · Transfer journal TJ-23, job J90 pinned to revision 18 for East Dome. Attempt 1 at 15:53 lost the reply after upload. Attempt 2 at 16:05 reused J90 and returned receipt ED-409."
+      },
+      {
+        "id": "E3",
+        "text": "2026-09-21 16:07 UTC · East Dome intake station, signed receipt ED-409 for J90. The station completed a readback of the stored file at 16:04:51 and matched the full SHA-256 against PM-52 revision 18. Its receipt register lists one stored object, DO-91."
+      },
+      {
+        "id": "E4",
+        "text": "2026-09-21 16:25 UTC · Pavilion vault appliance, nightly copy report V-116. The run scanned the projection desk from 15:35 to 16:15. Tape T-7 lists tide-loop.zip at 64,208,896 bytes. The catalog omits individual read times, revisions and digests. East Dome is outside the copy set."
+      },
+      {
+        "id": "E5",
+        "text": "2026-09-22 08:40 UTC · Vault shift book VB-55. T-7 passed the drive's write verification. The operator restored the opening still from V-116 for inspection. The only recorded restore of tide-loop.zip used tape T-6 on 20 September."
+      }
+    ]
+  },
+  {
+    "id": "N09",
+    "exhibits": [
+      {
+        "id": "E1",
+        "text": "2026-10-07 08:30 CEST · Bobbin Lace Teaching Collection, signed dispatch list DL-12. The complete traveling class set for Hall C consists of six work pillows, P04, P07, P09, P11, P16 and P20. Each pillow has one removable pattern card slot on its underside."
+      },
+      {
+        "id": "E2",
+        "text": "2026-10-07 08:42 CEST · Hall C intake sheet IC-6, inspector F. Moss. Turned over P04 and P07 and opened both slot covers. P04 held card LC-32. P07 had a bare slot with its backing visible."
+      },
+      {
+        "id": "E3",
+        "text": "2026-10-07 08:47 CEST · Hall C intake sheet IC-7, inspector F. Moss. With both covers open, read LC-18 from the card in P09 and LC-22 from the card in P11. Replaced the covers with the cards in place."
+      },
+      {
+        "id": "E4",
+        "text": "2026-10-07 08:51 CEST · Hall C intake sheet IC-8, inspector J. Rey. Opened the underside covers of P16 and P20. P16's slot was empty. P20 contained card LC-40. Loose card LC-11 was in the instructor's satchel."
+      },
+      {
+        "id": "E5",
+        "text": "2026-10-07 09:00 CEST · Hall C handover HC-21. Each inspected pillow went directly into an individually sealed sleeve with its contents unchanged. Rey and Moss checked all six seals intact at handover. The practice pillow P21 remained in the gallery."
+      }
+    ]
+  },
+  {
+    "id": "N10",
+    "exhibits": [
+      {
+        "id": "E1",
+        "text": "2026-11-04 11:45 GMT · City Carillon Library, score register SR-19. The winter peal arrangement has two separately retained editions in the reading cabinet, W6 and W7. W7 became the default at 11:30. Saved bookmarks retain their original edition."
+      },
+      {
+        "id": "E2",
+        "text": "2026-11-04 12:00 GMT · Reading cabinet directory snapshot DS-8. Account C14 is assigned to Ana Vale. Account C32 is assigned to Tom Pike. Vale is the catalog editor for both editions of the winter peal."
+      },
+      {
+        "id": "E3",
+        "text": "2026-11-04 12:40 GMT · Duty librarian's attachment DL-3. A cabinet activity tile captured at 12:33 reads “Ana Vale · Winter peal W7 · Viewed 12:31”. The tile links to event 8803. The display guide printed below assigns the name field to the score's catalog editor."
+      },
+      {
+        "id": "E4",
+        "text": "2026-11-04 13:02 GMT · Reading cabinet transaction roll CR-28, 12:00 inclusive to 13:00 exclusive. 8801 12:06 C14 W6 bookmark, page displayed. 8802 12:17 C14 W6 print, issued. 8803 12:31 C32 W7 preview, page displayed. 8804 12:52 C32 W7 print, issued."
+      },
+      {
+        "id": "E5",
+        "text": "2026-11-04 13:08 GMT · Cabinet reconciliation RC-28. Opening counter 8800, closing counter 8804. The cabinet records each successful display, including previews and repeat views, and every print before release. All four releases across all terminals and accounts matched CR-28. The cabinet offers no file export. The reading room keeps no record of who handles paper copies."
+      }
+    ]
+  }
+]

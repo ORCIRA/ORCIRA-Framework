@@ -1,0 +1,128 @@
+[
+  {
+    "token": "ed0572a008",
+    "answers": [
+      {
+        "a": "yes",
+        "loc": "F8"
+      },
+      {
+        "a": "unknown",
+        "loc": "F19"
+      },
+      {
+        "a": "no",
+        "loc": "F6"
+      }
+    ],
+    "open": 7,
+    "reopen": "Recover the missing North Quay test outcomes with timestamps and reservation results.",
+    "ease": 4,
+    "friction": "The 08:35 restart, the first customer success and the first successful test pair have separate findings."
+  },
+  {
+    "token": "d55a545472",
+    "answers": [
+      {
+        "a": "no",
+        "loc": "F14"
+      },
+      {
+        "a": "yes",
+        "loc": "F8"
+      },
+      {
+        "a": "unknown",
+        "loc": "F16"
+      }
+    ],
+    "open": 2,
+    "reopen": "Obtain a session-linked viewer receipt, a recovered completion log or complete alternative histories for P15 across both copies.",
+    "ease": 5,
+    "friction": ""
+  },
+  {
+    "token": "f95c35a306",
+    "answers": [
+      {
+        "a": "yes",
+        "loc": "S10"
+      },
+      {
+        "a": "no",
+        "loc": "F6"
+      },
+      {
+        "a": "unknown",
+        "loc": "F15"
+      }
+    ],
+    "open": 14,
+    "reopen": "Recover client and viewer history for this item and interval.",
+    "ease": 4,
+    "friction": "The viewing finding starts five seconds before the gap in the journals."
+  },
+  {
+    "token": "696f5d78d3",
+    "answers": [
+      {
+        "a": "unknown",
+        "loc": "S10"
+      },
+      {
+        "a": "yes",
+        "loc": "F8"
+      },
+      {
+        "a": "no",
+        "loc": "F7"
+      }
+    ],
+    "open": 10,
+    "reopen": "Obtain complete per-request viewport histories and independent evidence of reading for any claim of human awareness.",
+    "ease": 4,
+    "friction": "The initial viewport and the full page visit have separate results for V-36."
+  },
+  {
+    "token": "b9c9c75a9f",
+    "answers": [
+      {
+        "a": "yes",
+        "loc": "S9"
+      },
+      {
+        "a": "no",
+        "loc": "F3"
+      },
+      {
+        "a": "unknown",
+        "loc": "F12"
+      }
+    ],
+    "open": 14,
+    "reopen": "Obtain recovered viewer history or independent row-specific access evidence for B76 at 09:22–10:00 UTC.",
+    "ease": 3,
+    "friction": "The finding on the other 236 reads leaves the operator unresolved. Only the first four reads name Venn."
+  },
+  {
+    "token": "64310793e7",
+    "answers": [
+      {
+        "a": "unknown",
+        "loc": "F20"
+      },
+      {
+        "a": "no",
+        "loc": "F13"
+      },
+      {
+        "a": "yes",
+        "loc": "F8"
+      }
+    ],
+    "open": 7,
+    "reopen": "An independently attributable activity record or witness tied to the export and time.",
+    "ease": 5,
+    "friction": ""
+  }
+]

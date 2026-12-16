@@ -1,0 +1,101 @@
+1	y	Q506	u	Baseline covers only half the cohort
+2	n	-	-	H534 namespace missing across two machines
+3	u	Q453	u	Caller unavailable and later unit missing
+4	n	order	n	Seal preceded authorization by eleven seconds
+5	y	-	-	H742 and P742 lack machine disambiguation
+6	n	Q490	y	One grant, fetch time increased 16 ms
+7	y	Q147	y	Calibrated storage trace confirms completed deposit
+8	y	-	-	Two devices share D68 and F995
+9	y	Q5	y	T1434 manifest and mailbox receipt agree
+10	y	Q2	u	Scheduler gap after PID allocation
+11	y	Q7	u	Storage journal gap after transfer header
+12	u	-	-	PID 348 spans two hosts
+13	y	order	y	Latest start precedes earliest response
+14	y	Q1	y	Linked account authenticated at 09:30
+15	y	Q108	n	Parent records disagree between 120 and 182
+16	u	Q299	n	Matching 09:46 entry exceeds proposed cutoff
+17	u	-	-	Startup counters pool PID 183 across hosts
+18	y	-	-	Tenant prefix missing for reused T1896
+19	n	order	y	Publish preceded acknowledgment beyond tolerance
+20	y	Q313	y	Maximum separation two seconds within three
+21	y	Q363	u	Receiver kept only trace prefix
+22	y	-	-	Two relay pools reuse T2358
+23	y	Q223	n	Complete history shows one original envelope
+24	y	Q279	n	09:40 entry exceeds proposed request interval
+25	y	-	-	Two partitions report C418 without disambiguation
+26	n	Q508	n	Mobile receipt, sync time unchanged
+27	u	Q288	u	Second caller could duplicate U304
+28	y	-	-	Sites recycle endpoint pair and flow number
+29	n	Q455	y	Provisioning signature, median increased 16 ms
+30	y	Q223	y	Separate operations share unique client reference
+31	y	-	-	Attachment name alone across two branch computers
+32	y	Q3	u	Capture ends before connection identifier appears
+33	y	-	-	Missing site codes for independent directories
+34	y	lineage	y	Verbatim reproduction and inventory establish one origin
+35	y	Q440	y	Unique automation instance excludes console backend
+36	y	-	-	D74 alias duplicated across sites
+37	y	coverage	y	All workers and minute sequences reconciled
+38	u	order	n	Three to seven seconds, attestation first
+39	y	-	-	Four simultaneous sessions share the account
+40	n	Q506	n	Archive owner, both medians 179 ms
+41	y	Q233	y	Wake linked to E731 excludes rotation
+42	n	Q485	y	Reconciliation signature, median increased 13 ms
+43	y	Q1	n	Complete directory lacks authentication for acct1679
+44	y	Q323	u	Wake receipt survives, display journal incomplete
+45	y	Q299	u	Journal stops before 09:38 cutoff
+46	y	Q348	u	Matching adapter trace lacks direction
+47	y	Q200	u	Release signature table missing
+48	u	Q581	u	Baseline covers half the service writers
+49	y	-	-	H361 lacks site prefix across virtual machines
+50	y	-	-	Three branches issued R347 without branch codes
+51	y	Q3	n	Continuous capture shows no N3822 packets
+52	y	-	-	Parent extracts omit boot for reused T1812
+53	n	Q299	y	Direct submission, complete journal confirms only B567
+54	y	-	-	Ceiling belongs to another region
+55	u	Q245	y	Complete history excludes unrelated S770 entry
+56	y	-	-	Regional catalogs reuse local build and request identifiers
+57	y	Q11	y	Independent controller counters confirm O613 resize
+58	y	Q3	y	Matching unique frame received by S697
+59	n	order	y	Start precedes transition by eleven seconds
+60	y	Q207	n	Host remained awake, launch was manual
+61	y	Q6	y	Archive handler completed linked request R3367
+62	y	Q323	y	Separate receipts identify unique transfer C472
+63	y	Q509	u	Four distinct keys, later unit absent
+64	n	Q581	n	Backup signature, both medians 193 ms
+65	n	Q233	u	Above ceiling, gap before dispatch
+66	y	Q500	y	Branch receipt, median increased 51 ms
+67	y	Q4	y	Resource register confirms linked O550 resize
+68	n	Q276	y	Viewer role, separate receipts distinguish edge167
+69	y	order	u	Overlapping bounds permit reversed order
+70	y	Q4	y	Storage ledger confirms O2326 advanced V742
+71	u	-	-	Two volumes use local F261
+72	n	order	y	Login launch precedes receipt by eleven seconds
+73	y	-	-	Chart combines systems under shared display name
+74	n	Q509	y	One workload, median increased seven milliseconds
+75	y	Q430	n	Origin identifies interactive client over queue worker
+76	y	Q430	u	Worker and client share runtime
+77	y	-	-	Reused tenant references cannot bind W4172
+78	y	Q268	u	Journal ends before proposed cutoff
+79	y	Q2	u	Scheduling data missing after PID reservation
+80	y	Q2	u	Collector restart left dispatch accounting gap
+81	y	Q159	y	Repeated invocation key and incremented attempt counter
+82	u	Q276	n	Complete registry resolves edge384 as alias
+83	y	Q5	n	Final rejection and complete journal without deposit
+84	n	Q299	u	Manual upload, gap spans proposed end
+85	u	Q492	n	Device unavailable, both medians 136 ms
+86	y	Q253	y	Complete ledger excludes unrelated U827 entry
+87	y	-	-	Filename alone cannot distinguish two coexisting revisions
+88	y	Q323	u	Missing batch key leaves preview unresolved
+89	y	-	-	L349 reused across independently numbered regions
+90	n	Q581	y	Indexer matched, median increased 16 ms
+91	y	Q5	n	Complete mailbox records lack linked N4081 receipt
+92	n	order	n	Handoff precedes relay start by eleven seconds
+93	n	Q279	n	09:22 entry exceeds 09:19 cutoff
+94	y	Q1	u	Journal gap covers expected authentication
+95	u	Q508	u	Document binding and later time unit missing
+96	u	Q253	n	Matching 09:49 entry exceeds proposed cutoff
+97	u	Q255	u	Unidentified initiator may duplicate worker282
+98	n	Q255	n	Complete register resolves worker884 as alias
+99	y	-	-	Session range and disk alias reused across pools
+100	y	Q268	u	Outbound socket, gap spans interval end
+101	y	Q439	y	Unique proxy instance excludes local client

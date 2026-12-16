@@ -1,0 +1,81 @@
+{
+  "id": "P2",
+  "alert": "On 2026-11-18 at 09:14:02 UTC, a monitor flagged unexpected edit E-784 on a shared exhibition signage system. The alert named account desk-12, operator Tavi Orrel and the East Lobby screen.",
+  "claims": [
+    "The system authenticated the submission of E-784 under account desk-12.",
+    "Tavi Orrel personally submitted E-784.",
+    "E-784 changed the saved heading from Studios to Workshops and left all other layout fields unchanged.",
+    "The physical panel addressed by E-784 was mounted in the East Lobby at commit time.",
+    "The panel addressed by E-784 displayed the revision created by that edit for at least 30 consecutive seconds between 09:14:02 and 09:15:00 UTC on 2026-11-18."
+  ],
+  "sources": [
+    {
+      "id": "B",
+      "label": "Commit journal",
+      "needs": [],
+      "text": "At 09:14:02 UTC on 2026-11-18, edit E-784 committed revision L-992 to the layout for panel serial P-215. The only destination was that hardware serial. The entry links submission receipt R-662 and layout comparison V-38."
+    },
+    {
+      "id": "C",
+      "label": "Booth attendance record",
+      "needs": [],
+      "text": "From 09:10 to 09:20 UTC on 2026-11-18, Tavi Orrel and Nemi Voss shared the sole console in booth K-6. Both took turns entering edits. The observer could not distinguish who pressed submit at 09:14."
+    },
+    {
+      "id": "D",
+      "label": "Panel placement register",
+      "needs": [],
+      "text": "The signed placement register lists serial P-215 as the sole panel in the East Lobby throughout 2026-11-18 UTC. It links room camera archive EL-4, which records the visible revision stamp on the screen independently of the placement register."
+    },
+    {
+      "id": "E",
+      "label": "Staff rota",
+      "needs": [],
+      "text": "The rota prepared on 2026-11-15 assigns Tavi Orrel sole responsibility for East Lobby captions from 09:00 to 10:00 UTC on 2026-11-18. The rota lists planned duties only."
+    },
+    {
+      "id": "F",
+      "label": "Submission receipt R-662",
+      "needs": ["B"],
+      "text": "Receipt R-662 records a local submission from booth K-6 at 09:14:01 UTC on 2026-11-18. The authenticated principal was desk-12, a shared booth account. The receipt contains no individual operator identifier."
+    },
+    {
+      "id": "G",
+      "label": "Room camera archive EL-4",
+      "needs": ["D"],
+      "text": "Continuous footage from the fixed East Lobby camera on 2026-11-18 shows the room's only panel displaying revision stamp L-977 from 09:14:02 through 09:15:00 UTC. No hardware serial is visible."
+    },
+    {
+      "id": "H",
+      "label": "Layout comparison V-38",
+      "needs": ["B"],
+      "text": "Comparison V-38 covers every saved layout field immediately before and after the commit. The heading changed from Studios to Workshops. All remaining fields were identical."
+    },
+    {
+      "id": "I",
+      "label": "Room camera archive NA-7",
+      "needs": ["U"],
+      "text": "Continuous footage from the fixed North Arcade camera on 2026-11-18 shows the room's sole panel displaying revision L-981 from 09:14:02 until 09:14:17 UTC, then L-992 through 09:15:00 UTC."
+    }
+  ],
+  "update": "A signed physical inventory correction supersedes the placement register for all of 2026-11-18 UTC. Serial photographs confirm P-215 was the sole North Arcade panel and P-296 the sole East Lobby panel throughout that day. The North Arcade room camera archive is NA-7.",
+  "key": {
+    "before": [
+      ["yes", "B", "F"],
+      ["unknown", "B", "C", "F"],
+      ["yes", "B", "H"],
+      ["yes", "B", "D"],
+      ["no", "B", "D", "G"]
+    ],
+    "after": [
+      ["yes", "B", "F"],
+      ["unknown", "B", "C", "F"],
+      ["yes", "B", "H"],
+      ["no", "B", "U"],
+      ["yes", "B", "U", "I"]
+    ],
+    "changes": [4, 5],
+    "reuse": [[4, 5]],
+    "trap": "The rota suggests a person without establishing authorship, and the East Lobby footage only rules out display in that room."
+  }
+}

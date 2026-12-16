@@ -1,0 +1,104 @@
+{
+  "before": [
+    {
+      "a": "y",
+      "via": [
+        1,
+        2
+      ],
+      "grade": "direct",
+      "note": "Visit 1 limits its negative to the manifest. Visit 2 links MX-70481 through DK-623 to MC-175 committed to the named inbox at 15:52:03 UTC."
+    },
+    {
+      "a": "y",
+      "via": [
+        3,
+        4
+      ],
+      "grade": "direct",
+      "note": "Visit 3 establishes the sole attachment's byte identity CT-8029. Visit 4 matches it to the full transfer for PV-448 at 15:54:10 UTC."
+    },
+    {
+      "a": "u",
+      "via": [
+        2,
+        5
+      ],
+      "grade": "direct",
+      "note": "The MC-175 visit had no viewport tracking from 15:54:08 to 15:54:37 UTC. Offscreen preparation and preview were possible without the tile ever appearing."
+    },
+    {
+      "a": "y",
+      "via": [
+        4,
+        6
+      ],
+      "grade": "direct",
+      "note": "PV-448 used CS-736. Its lease LS-564 covered the request and ED-27 assigned that lease exclusively to WS-19."
+    },
+    {
+      "a": "y",
+      "via": [
+        3,
+        6,
+        7,
+        8
+      ],
+      "grade": "direct",
+      "note": "Visit 7 matches the closed file to the original by CT-8029. Visit 8 matches the direct WS-19 write tag to the workstation identified in visit 6."
+    }
+  ],
+  "after": [
+    {
+      "a": "y",
+      "via": [
+        1,
+        2
+      ],
+      "grade": "direct",
+      "note": "Visit 1 limits its negative to the manifest. Visit 2 links MX-70481 through DK-623 to MC-175 committed to the named inbox at 15:52:03 UTC."
+    },
+    {
+      "a": "y",
+      "via": [
+        3,
+        4
+      ],
+      "grade": "direct",
+      "note": "Visit 3 establishes the sole attachment's byte identity CT-8029. Visit 4 matches it to the full transfer for PV-448 at 15:54:10 UTC."
+    },
+    {
+      "a": "u",
+      "via": [
+        2,
+        5
+      ],
+      "grade": "direct",
+      "note": "The MC-175 visit had no viewport tracking from 15:54:08 to 15:54:37 UTC. Offscreen preparation and preview were possible without the tile ever appearing."
+    },
+    {
+      "a": "n",
+      "via": [
+        4,
+        9
+      ],
+      "grade": "direct",
+      "note": "Visit 9 retains CS-736 and LS-564 under U. RC-88 places that lease on WS-61 throughout the request interval, superseding ED-27."
+    },
+    {
+      "a": "n",
+      "via": [
+        3,
+        7,
+        9,
+        10
+      ],
+      "grade": "direct",
+      "note": "The CT-8029 match stands. Visit 10 compares the unchanged FW-291 tag WS-19 to the corrected PV-448 workstation WS-61. RC-88 identifies distinct devices."
+    }
+  ],
+  "invalidSteps": [],
+  "issues": [
+    "Q430 refers to the application handling a request. Visits 6 and 9 test the originating client workstation. The wording leaves the client versus service role ambiguous."
+  ]
+}

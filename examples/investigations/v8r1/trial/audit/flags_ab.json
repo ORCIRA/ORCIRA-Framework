@@ -1,0 +1,14 @@
+[
+  {
+    "agent": "A",
+    "packet": "P03",
+    "step": 8,
+    "reason": "E2 and E3 establish publication and matching mirror content. Neither identifies a process that used the archived file, as use requires."
+  },
+  {
+    "agent": "B",
+    "packet": "P05",
+    "step": 10,
+    "reason": "E3 and E4 establish J-619 acceptance. The job ID is immutable, but received requires an immutable destination and authenticated evidence of exact content receipt. Neither is established."
+  }
+]

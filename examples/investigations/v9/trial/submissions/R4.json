@@ -1,0 +1,181 @@
+{
+  "id": "T4",
+  "steps": [
+    {
+      "q": "Q2",
+      "a": "yes",
+      "from": 0,
+      "deps": [],
+      "claim": "The journal records P9 executing on Cedar on 3 November.",
+      "refs": [
+        "E1"
+      ],
+      "why": "It identifies the completed export process within 10:02:01–10:02:05 UTC."
+    },
+    {
+      "q": "Q156",
+      "a": "yes",
+      "from": 1,
+      "deps": [],
+      "claim": "The Cedar journal supports P9's completion time.",
+      "refs": [
+        "E1"
+      ],
+      "why": "The validated journal gives a clock-corrected inclusive interval for the completed process."
+    },
+    {
+      "q": "Q214",
+      "a": "yes",
+      "from": 2,
+      "deps": [],
+      "claim": "P9 reached export process completion on Cedar by 10:02:05 UTC.",
+      "refs": [
+        "E1"
+      ],
+      "why": "The journal identifies completion explicitly, ruling out a launch-only record. This says nothing about delivery."
+    },
+    {
+      "q": "Q268",
+      "a": "yes",
+      "from": 3,
+      "deps": [],
+      "claim": "The host event is scoped to Cedar and P9 from 10:02:01 through 10:02:05 UTC on 3 November.",
+      "refs": [
+        "E1",
+        "E2"
+      ],
+      "why": "The journal resolves the host and process. T9 is a separate comparison event whose originating device and process remain unknown."
+    },
+    {
+      "q": "Q348",
+      "a": "unknown",
+      "from": 4,
+      "deps": [],
+      "claim": "Cedar's P9 completed strictly before T9 started.",
+      "refs": [
+        "E1",
+        "E2"
+      ],
+      "why": "Completion at 10:02:01–05 and initiation at 10:02:04–07 UTC overlap at 10:02:04–05 inclusive. Either order or a tie is possible.",
+      "gap": "No order token or finer timing resolves the overlap.",
+      "reopen": "A shared event sequence or tighter corrected bounds that settle the order."
+    },
+    {
+      "q": "Q348",
+      "a": "yes",
+      "from": 4,
+      "deps": [],
+      "claim": "Cedar's P9 completed strictly before T9 reached the acceptance gate.",
+      "refs": [
+        "E1",
+        "E3"
+      ],
+      "why": "Latest completion at 10:02:05 UTC precedes earliest gate arrival at 10:02:10 UTC by five seconds. The independent service identifies T9."
+    },
+    {
+      "q": "relation",
+      "a": "unknown",
+      "from": 6,
+      "deps": [],
+      "claim": "P9 on Cedar initiated T9 at 10:02:04–10:02:07 UTC.",
+      "refs": [
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "why": "Six devices shared the gateway. Neither the journal nor the gateway binds T9 to a process. Gate arrival identifies the attempt only.",
+      "gap": "No process-to-transfer identifier distinguishes P9 from alternative initiators.",
+      "reopen": "An independently corroborated initiation record linking T9 to its source host and process."
+    },
+    {
+      "q": "Q3",
+      "a": "yes",
+      "from": 6,
+      "deps": [],
+      "claim": "The records identify T9 between the shared gateway and the transfer service.",
+      "refs": [
+        "E2",
+        "E3"
+      ],
+      "why": "The gateway records T9 starting at 10:02:04–07 UTC and the service records the same T9 reaching its gate at 10:02:10–11 UTC."
+    },
+    {
+      "q": "delivery",
+      "a": "no",
+      "from": 8,
+      "deps": [],
+      "claim": "Any of T9's payload bytes reached its destination.",
+      "refs": [
+        "E3"
+      ],
+      "why": "The complete destination ledger records final rejection and zero payload bytes for T9. Reaching the gate did not deliver payload."
+    },
+    {
+      "q": "service-effect",
+      "a": "yes",
+      "from": 0,
+      "deps": [],
+      "claim": "The failed delivery count increased for the measured service population.",
+      "refs": [
+        "E4"
+      ],
+      "why": "Validated counts rose from zero to six in matched five-minute windows for the same bounded population. No linkage to P9 is established."
+    }
+  ],
+  "answers": [
+    {
+      "a": "unknown",
+      "via": [
+        5
+      ],
+      "refs": [
+        "E1",
+        "E2"
+      ],
+      "gap": "The corrected bounds overlap. Q348 permits an explicit relationship, but the graph lacks a dedicated strict-order test. Temporal coincidence would test a different claim."
+    },
+    {
+      "a": "yes",
+      "via": [
+        6
+      ],
+      "refs": [
+        "E1",
+        "E3"
+      ],
+      "gap": "Q348 expresses the strict order using the corrected bounds. There is no dedicated precedence question."
+    },
+    {
+      "a": "unknown",
+      "via": [
+        7
+      ],
+      "refs": [
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "gap": "No process-level link identifies the initiator behind the shared gateway."
+    },
+    {
+      "a": "no",
+      "via": [
+        9
+      ],
+      "refs": [
+        "E3"
+      ],
+      "gap": ""
+    },
+    {
+      "a": "yes",
+      "via": [
+        10
+      ],
+      "refs": [
+        "E4"
+      ],
+      "gap": ""
+    }
+  ]
+}

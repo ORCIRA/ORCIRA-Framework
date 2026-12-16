@@ -1,0 +1,29 @@
+[
+  {
+    "token": "7957e26655",
+    "answers": [
+      "yes",
+      "no",
+      "unstated"
+    ],
+    "note": "The remaining 236 are unresolved generally. The 10:00 cutoff describes the history to recover, without specifying Venn’s own additional reading by then."
+  },
+  {
+    "token": "85bd587973",
+    "answers": [
+      "yes",
+      "no",
+      "unstated"
+    ],
+    "note": "Four is a minimum, but the open issue concerns viewing generally. The journal interval does not specify whether Venn personally read more rows by 10:00."
+  },
+  {
+    "token": "cf957371d6",
+    "answers": [
+      "unstated",
+      "no",
+      "unstated"
+    ],
+    "note": "The summary confirms complete transfer to B76 without stating storage. It leaves reading generally unresolved and gives a recovery interval without tying further reading by 10:00 to Venn."
+  }
+]

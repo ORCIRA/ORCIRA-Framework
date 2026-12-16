@@ -1,0 +1,10 @@
+# Cases 26–50 | Keep new leads separate from repeated checks
+
+**Both drafts supported 146/153 required answers and every required answer in 19/25 cases.** Guided runs supported all 153. Neutral supported 142. Draft.12 needed 411 assessments versus 264 guided. [Scorecard](cases-026-050.md)
+
+* **Make repeated checks easy.** A positive display finding led to another display test in seven cases. Offer a clear choice to repeat the test for a different item or view. Preserve the case scope, create a fresh binding and require evidence for each new item. Do not multiply nodes or copy one item's answer onto another. Test two views of the same revision where only one is visible.
+* **Keep a short list of questions raised by the evidence.** Four of draft.12's seven shortfalls involved questions that emerged later. Trigger an open question only when an exhibit supplies the subject and a reason to investigate. Keep optional inquiries accessible. Verify that an unrelated document never triggers the question.
+* **Measure the cost of finding a fit.** Draft.12 made 138 follow-ups to different tests without a listed transition, versus 65 guided. It also recorded 75 reassessments versus 45 guided. It used fewer starts or parallel leads, 77 versus 89. The workload difference cannot be attributed to opening too many parallel lines alone. Some unlisted leads were reasonable. Four definite claims lacked adequate support across all draft.12 work. Keep the evidence requirement even if steps are combined.
+* **Check the report cap in the next experiment.** Draft.12 reached 14 initial findings in 15 cases. Five of the six omissions occurred in those cases. Difficult cases could independently increase both the volume of reporting and the chance of an omission. Keep the limit constant here. Test a larger limit on matched development cases before assigning cause.
+
+[Work breakdown](data/work-026-050.json) · [Exposure to limits](data/effort-026-050.json) · [Reference comparison](data/conflicts-026-050.json)

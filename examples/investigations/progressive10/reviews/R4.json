@@ -1,0 +1,23 @@
+{
+  "before": [
+    {"a":"n","via":[1,2],"grade":"direct","note":"RC-771 identifies IB-048 as the sole receiver at 09:16:22Z. The order assigned IB-044 alone from 09:00 to 10:00Z."},
+    {"a":"n","via":[1,3],"grade":"direct","note":"RI-83 covers all 15 delivered rows. H28, H51, H19 and H62 each occur twice, leaving 11 distinct households."},
+    {"a":"n","via":[1,2,3,4],"grade":"direct","note":"The only delivery went to unassigned IB-048. Its 11 distinct RH-17 households leave one of the 12 roster members unrepresented."},
+    {"a":"u","via":[1,5,6,7],"grade":"direct","note":"The sole Open was an automated thumbnail render. AE-230 could not observe any local human viewing between acceptance and 09:30Z."},
+    {"a":"n","via":[1,9],"grade":"direct","note":"Visit 9 resolves visit 8. FL-62 revision 4 placed the only full address field in an optional column. The production renderer omitted all optional columns."}
+  ],
+  "after": [
+    {"a":"n","via":[1,2],"grade":"direct","note":"U changes household assignments only. IB-048 accepted the file while IB-044 alone was assigned."},
+    {"a":"y","via":[1,10],"grade":"direct","note":"U supersedes RI-83 for RC-771. RS-916 changes row 14 from H62 to H38, leaving three repeated keys and 12 distinct households across 15 rows."},
+    {"a":"y","via":[1,2,10,11],"grade":"direct","note":"All 15 rows belong to RH-17. The corrected 12 distinct households exhaust the 12-member roster, and every row went to unassigned IB-048."},
+    {"a":"u","via":[1,5,6,7],"grade":"direct","note":"The automated render provides no evidence of a human view. The correction supplies no local viewing records through 09:30Z."},
+    {"a":"n","via":[1,9],"grade":"direct","note":"U preserves the delivered file. Its renderer omitted the only field capable of carrying a full street address under FL-62 revision 4."}
+  ],
+  "invalidSteps": [
+    {"id":3,"why":"The distinct test counts events using event keys. RI-83 keys identify households, and multiple rows for a household do not establish copies of one event."},
+    {"id":10,"why":"RS-916 corrects household identities. Counting those keys still measures households rather than the events specified by the distinct test."}
+  ],
+  "issues": [
+    "Visit 5 asks what AE-230 recorded, while its reopening condition also considers unrecorded local reads. Visit 7 separately resolves the human-viewing question as unknown."
+  ]
+}

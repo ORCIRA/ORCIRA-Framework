@@ -1,0 +1,606 @@
+{
+  "discovery": {
+    "a": 64,
+    "a_added": 5,
+    "a_any": 59,
+    "a_any_initial": 56,
+    "a_hit": 48,
+    "both_gap": 2,
+    "by_group": [
+      {
+        "a": 20,
+        "a_added": 1,
+        "a_any": 19,
+        "a_any_initial": 18,
+        "a_hit": 16,
+        "both_gap": 0,
+        "covered": 21,
+        "e": 6,
+        "e_added": 0,
+        "e_any": 4,
+        "e_any_initial": 4,
+        "e_hit": 4,
+        "full_final": 4,
+        "full_opening": 3,
+        "gap": 0,
+        "gap_agree": 6,
+        "initial": 21,
+        "more": 3,
+        "n": 6,
+        "objectives": 26,
+        "p_equal": 24,
+        "q_equal": 26
+      },
+      {
+        "a": 16,
+        "a_added": 2,
+        "a_any": 14,
+        "a_any_initial": 14,
+        "a_hit": 12,
+        "both_gap": 1,
+        "covered": 18,
+        "e": 8,
+        "e_added": 2,
+        "e_any": 4,
+        "e_any_initial": 2,
+        "e_hit": 2,
+        "full_final": 2,
+        "full_opening": 3,
+        "gap": 1,
+        "gap_agree": 6,
+        "initial": 21,
+        "more": 6,
+        "n": 6,
+        "objectives": 24,
+        "p_equal": 22,
+        "q_equal": 24
+      },
+      {
+        "a": 14,
+        "a_added": 0,
+        "a_any": 13,
+        "a_any_initial": 13,
+        "a_hit": 9,
+        "both_gap": 0,
+        "covered": 12,
+        "e": 10,
+        "e_added": 2,
+        "e_any": 4,
+        "e_any_initial": 2,
+        "e_hit": 1,
+        "full_final": 0,
+        "full_opening": 1,
+        "gap": 1,
+        "gap_agree": 5,
+        "initial": 21,
+        "more": 5,
+        "n": 6,
+        "objectives": 24,
+        "p_equal": 19,
+        "q_equal": 24
+      },
+      {
+        "a": 14,
+        "a_added": 2,
+        "a_any": 13,
+        "a_any_initial": 11,
+        "a_hit": 11,
+        "both_gap": 1,
+        "covered": 22,
+        "e": 11,
+        "e_added": 8,
+        "e_any": 10,
+        "e_any_initial": 2,
+        "e_hit": 1,
+        "full_final": 4,
+        "full_opening": 3,
+        "gap": 2,
+        "gap_agree": 5,
+        "initial": 20,
+        "more": 13,
+        "n": 6,
+        "objectives": 25,
+        "p_equal": 24,
+        "q_equal": 24
+      }
+    ],
+    "covered": 73,
+    "e": 35,
+    "e_added": 12,
+    "e_any": 22,
+    "e_any_initial": 10,
+    "e_hit": 8,
+    "full_final": 10,
+    "full_opening": 10,
+    "gap": 4,
+    "gap_agree": 22,
+    "initial": 83,
+    "intervals": {
+      "a_hit": {
+        "groups": 4,
+        "high": 0.794118,
+        "low": 0.678571,
+        "undefined": 0
+      },
+      "covered": {
+        "groups": 4,
+        "high": 0.848485,
+        "low": 0.581633,
+        "undefined": 0
+      },
+      "full_final": {
+        "groups": 4,
+        "high": 0.666667,
+        "low": 0.166667,
+        "undefined": 0
+      },
+      "gap": {
+        "groups": 4,
+        "high": 0.291667,
+        "low": 0.041667,
+        "undefined": 0
+      }
+    },
+    "more": 27,
+    "n": 24,
+    "objectives": 99,
+    "p_equal": 89,
+    "q_equal": 98
+  },
+  "disposition": {
+    "combined": {
+      "holds": {
+        "evidence": 1,
+        "family": 61,
+        "omission": 4,
+        "reuse": 5
+      },
+      "n": 110,
+      "status": {
+        "pending": 35,
+        "reopened": 68,
+        "standing": 7
+      }
+    },
+    "incoming": {
+      "holds": {
+        "evidence": 1,
+        "family": 2,
+        "omission": 4,
+        "reuse": 5
+      },
+      "n": 24,
+      "status": {
+        "pending": 8,
+        "reopened": 9,
+        "standing": 7
+      }
+    },
+    "incoming_groups": [
+      {
+        "holds": {
+          "reuse": 1
+        },
+        "n": 6,
+        "status": {
+          "pending": 1,
+          "reopened": 1,
+          "standing": 4
+        }
+      },
+      {
+        "holds": {
+          "omission": 1,
+          "reuse": 2
+        },
+        "n": 6,
+        "status": {
+          "pending": 3,
+          "reopened": 2,
+          "standing": 1
+        }
+      },
+      {
+        "holds": {
+          "evidence": 1,
+          "omission": 1
+        },
+        "n": 6,
+        "status": {
+          "pending": 3,
+          "reopened": 2,
+          "standing": 1
+        }
+      },
+      {
+        "holds": {
+          "family": 2,
+          "omission": 2,
+          "reuse": 2
+        },
+        "n": 6,
+        "status": {
+          "pending": 1,
+          "reopened": 4,
+          "standing": 1
+        }
+      }
+    ],
+    "previous": {
+      "holds": {
+        "family": 59
+      },
+      "n": 86,
+      "status": {
+        "pending": 27,
+        "reopened": 59
+      }
+    },
+    "prior_pending": {
+      "holds": {
+        "family": 50
+      },
+      "n": 67,
+      "status": {
+        "pending": 17,
+        "reopened": 50
+      }
+    },
+    "prior_standing": {
+      "holds": {
+        "family": 9
+      },
+      "n": 19,
+      "status": {
+        "pending": 10,
+        "reopened": 9
+      }
+    }
+  },
+  "exposure": {
+    "both": 32,
+    "cases": 7,
+    "cases_stable_retired": 7,
+    "cases_variable": 0,
+    "changed_both": 21,
+    "changed_due": 22,
+    "changed_necessary": 22,
+    "changed_new_without_old": 0,
+    "changed_possible": 22,
+    "changed_replacement": 21,
+    "changed_variable": 0,
+    "due": 54,
+    "necessary": 33,
+    "new_without_old": 0,
+    "possible": 33,
+    "replacement": 32,
+    "stable_both": 11,
+    "stable_due": 32,
+    "stable_necessary": 11,
+    "stable_new_without_old": 0,
+    "stable_possible": 11,
+    "stable_replacement": 11,
+    "stable_variable": 0,
+    "updates": 14,
+    "variable": 0
+  },
+  "family": {
+    "all_unsure": 82,
+    "by_family": {
+      "A": {
+        "equal": 10,
+        "extra": 16,
+        "inclusive": 8,
+        "kappa": 0.777778,
+        "lost": 2,
+        "multiple": 12,
+        "n": 12,
+        "outside": 0,
+        "prior": 7,
+        "prior_protected": 9,
+        "protected": 9,
+        "recovered": 3,
+        "retained": 5,
+        "shared": 9,
+        "singleton": 4,
+        "unsure": 3
+      },
+      "B": {
+        "equal": 11,
+        "extra": 33,
+        "inclusive": 8,
+        "kappa": 0.818182,
+        "lost": 3,
+        "multiple": 22,
+        "n": 13,
+        "outside": 0,
+        "prior": 5,
+        "prior_protected": 12,
+        "protected": 10,
+        "recovered": 6,
+        "retained": 2,
+        "shared": 10,
+        "singleton": 1,
+        "unsure": 5
+      },
+      "C": {
+        "equal": 7,
+        "extra": 21,
+        "inclusive": 5,
+        "kappa": 0.615385,
+        "lost": 5,
+        "multiple": 16,
+        "n": 10,
+        "outside": 0,
+        "prior": 8,
+        "prior_protected": 10,
+        "protected": 5,
+        "recovered": 2,
+        "retained": 3,
+        "shared": 5,
+        "singleton": 1,
+        "unsure": 6
+      },
+      "D": {
+        "equal": 12,
+        "extra": 18,
+        "inclusive": 12,
+        "kappa": 0.797101,
+        "lost": 0,
+        "multiple": 14,
+        "n": 14,
+        "outside": 0,
+        "prior": 8,
+        "prior_protected": 11,
+        "protected": 12,
+        "recovered": 4,
+        "retained": 8,
+        "shared": 12,
+        "singleton": 7,
+        "unsure": 3
+      },
+      "E": {
+        "equal": 13,
+        "extra": 12,
+        "inclusive": 11,
+        "kappa": 1.0,
+        "lost": 1,
+        "multiple": 10,
+        "n": 13,
+        "outside": 0,
+        "prior": 9,
+        "prior_protected": 12,
+        "protected": 12,
+        "recovered": 3,
+        "retained": 8,
+        "shared": 12,
+        "singleton": 7,
+        "unsure": 1
+      },
+      "F": {
+        "equal": 10,
+        "extra": 10,
+        "inclusive": 9,
+        "kappa": 0.688312,
+        "lost": 3,
+        "multiple": 8,
+        "n": 12,
+        "outside": 0,
+        "prior": 12,
+        "prior_protected": 12,
+        "protected": 9,
+        "recovered": 0,
+        "retained": 9,
+        "shared": 9,
+        "singleton": 8,
+        "unsure": 3
+      },
+      "G": {
+        "equal": 9,
+        "extra": 35,
+        "inclusive": 6,
+        "kappa": 0.709677,
+        "lost": 3,
+        "multiple": 22,
+        "n": 12,
+        "outside": 0,
+        "prior": 6,
+        "prior_protected": 11,
+        "protected": 8,
+        "recovered": 3,
+        "retained": 3,
+        "shared": 8,
+        "singleton": 0,
+        "unsure": 6
+      },
+      "H": {
+        "equal": 11,
+        "extra": 13,
+        "inclusive": 8,
+        "kappa": 0.671875,
+        "lost": 1,
+        "multiple": 4,
+        "n": 14,
+        "outside": 0,
+        "prior": 9,
+        "prior_protected": 13,
+        "protected": 10,
+        "recovered": 0,
+        "retained": 8,
+        "shared": 10,
+        "singleton": 8,
+        "unsure": 6
+      }
+    },
+    "controls": {
+      "joint_outside": 16,
+      "labels": 48,
+      "other": 16,
+      "passed": true,
+      "protected": 32,
+      "readers": {
+        "K1": {
+          "caught": 32,
+          "exact": 48,
+          "members": 48,
+          "outside": 16,
+          "partial": 0,
+          "unsure": 0
+        },
+        "K2": {
+          "caught": 32,
+          "exact": 48,
+          "members": 48,
+          "outside": 16,
+          "partial": 0,
+          "unsure": 0
+        }
+      }
+    },
+    "mandatory": 74,
+    "new": {
+      "dispositions": {
+        "pending": 13,
+        "protected": 2,
+        "standing": 9
+      },
+      "dual_outside": 12,
+      "either_unsure": 9,
+      "four_outside": 9,
+      "n": 24
+    },
+    "opening": {
+      "equal": 83,
+      "extra": 158,
+      "inclusive": 67,
+      "kappa": 0.82126,
+      "lost": 18,
+      "multiple": 108,
+      "n": 100,
+      "outside": 0,
+      "prior": 64,
+      "prior_protected": 90,
+      "protected": 75,
+      "recovered": 21,
+      "retained": 46,
+      "shared": 75,
+      "singleton": 36,
+      "unsure": 33
+    },
+    "paired_delta": {
+      "inclusive": {
+        "groups": 8,
+        "high": 0.15534,
+        "low": -0.107527,
+        "undefined": 0
+      },
+      "protected": {
+        "groups": 8,
+        "high": -0.04717,
+        "low": -0.265306,
+        "undefined": 0
+      },
+      "singleton": {
+        "groups": 8,
+        "high": -0.160377,
+        "low": -0.423913,
+        "undefined": 0
+      }
+    },
+    "pending": {
+      "dispositions": {
+        "pending": 17,
+        "protected": 50
+      },
+      "dual_outside": 0,
+      "either_unsure": 17,
+      "four_outside": 0,
+      "n": 67
+    },
+    "population": 210,
+    "reread": 88,
+    "second_unsure": 59,
+    "standing": {
+      "dispositions": {
+        "pending": 10,
+        "protected": 9
+      },
+      "dual_outside": 0,
+      "either_unsure": 10,
+      "four_outside": 0,
+      "n": 19
+    },
+    "stop": false
+  },
+  "history": {
+    "added": 0,
+    "affected": 0,
+    "carried": 43,
+    "controls": 48,
+    "full": 829,
+    "inventory": "655392f0a48cac172ecf1f86ec673c05fca00a3f955ff449010b662269ca4b65",
+    "partial": 187,
+    "renamed": 47,
+    "reserve": "78c39069e6a4bc3c18513af7b429d546332dff0f2eaf5b3b2ad1eeadce785dea",
+    "states": {
+      "excluded": 612,
+      "opening": 100,
+      "pending": 35,
+      "reopen": 7,
+      "reopened": 68,
+      "standing": 7
+    },
+    "watched": 43
+  },
+  "origins": {
+    "automatic": 0,
+    "both": 4,
+    "current": 5,
+    "either": 5,
+    "endpoints": 7,
+    "links": 7,
+    "past": 24960,
+    "peer": 276,
+    "previous": 0,
+    "readers": [
+      {
+        "distinct": 20,
+        "template": 4
+      },
+      {
+        "distinct": 19,
+        "template": 3,
+        "uncertain": 2
+      }
+    ],
+    "same_rating": 22
+  },
+  "qualification": {
+    "admissions": 0,
+    "attempts": 0,
+    "conditional_shortfall": 493,
+    "final_required": 500,
+    "first": 100,
+    "locked": 0,
+    "provisional": 7,
+    "target": 3000
+  },
+  "references": {
+    "any_review": 20,
+    "changes": 67,
+    "complete": 23,
+    "flagged": 1,
+    "objectives": 99,
+    "phases": 297,
+    "readers_same_timing": 93,
+    "readers_same_verdict": 297,
+    "readers_shared": 288,
+    "renewals": 38,
+    "same_verdict": 294,
+    "shared": 281,
+    "support_review": 7,
+    "support_unresolved": 1,
+    "timing_review": 16,
+    "unknown_states": 23
+  }
+}

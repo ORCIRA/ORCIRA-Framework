@@ -1,0 +1,16 @@
+{
+  "opening": [3, -4, -2, -5, -4],
+  "reports": [
+    ["Y12", "y6", "y7", "n11", "u5"],
+    ["Y17", "y6", "n14", "y16", "u5"],
+    ["Y25", "n20", "y22", "n24", "u5"]
+  ],
+  "flags": [],
+  "extra": [
+    "Did Claims receive S5 unaltered in M63?",
+    "Which scan contained the populated bank account field?",
+    "Did every message have a known recipient and authorization outcome?",
+    "Did Practice retain attachment-open records that morning?"
+  ],
+  "note": "The opening asks about destinations and authorization, but does not specifically count deliveries or unique scans at Practice. It asks about financial fields across transmitted material and subsequent access generally. Visits 12, 17 and 25 establish an unauthorized receipt in their itemized bases by placing at least one delivery at unapproved Practice. Their findings address roster completeness."
+}

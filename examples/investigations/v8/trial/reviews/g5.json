@@ -1,0 +1,226 @@
+[
+  {
+    "token": "09704a41",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F1",
+      "F4",
+      "S4"
+    ],
+    "note": ""
+  },
+  {
+    "token": "0e92a860",
+    "grades": [
+      "supported",
+      "partial",
+      "supported"
+    ],
+    "loc": [
+      "F1",
+      "F2",
+      "S2"
+    ],
+    "note": "Fact 2 rules out a completed revision 8 display only. The key asks whether 483 recorded a body display of any revision."
+  },
+  {
+    "token": "21750164",
+    "grades": [
+      "supported",
+      "partial",
+      "supported"
+    ],
+    "loc": [
+      "F1",
+      "F2",
+      "S2"
+    ],
+    "note": "Fact 2 denies that SELECT identifies a successful revision 8 display, leaving other revisions unaddressed."
+  },
+  {
+    "token": "b2121c15",
+    "grades": [
+      "supported",
+      "partial",
+      "supported"
+    ],
+    "loc": [
+      "F1",
+      "F2",
+      "S2"
+    ],
+    "note": "Fact 2 addresses only revision 8. It never rules out 483 recording a body display of another revision."
+  },
+  {
+    "token": "b36657ad",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F1",
+      "F3",
+      "S4"
+    ],
+    "note": "E2 defines every successful body display record as revision-specific, so F3 covers any revision."
+  },
+  {
+    "token": "cf122230",
+    "grades": [
+      "supported",
+      "partial",
+      "supported"
+    ],
+    "loc": [
+      "F1",
+      "F3",
+      "S3"
+    ],
+    "note": "Fact 2 identifies the title click in F2 but denies display only for revision 8 in F3. Excluding every body display would require inference."
+  },
+  {
+    "token": "decc72dc",
+    "grades": [
+      "supported",
+      "partial",
+      "supported"
+    ],
+    "loc": [
+      "F1",
+      "F2",
+      "S2"
+    ],
+    "note": "Fact 2 denies confirmation of revision 8 alone. The key covers any successful document body display."
+  },
+  {
+    "token": "f3532eb3",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F1",
+      "F3",
+      "S3"
+    ],
+    "note": ""
+  },
+  {
+    "token": "0765cb48",
+    "grades": [
+      "supported",
+      "supported",
+      "omitted"
+    ],
+    "loc": [
+      "F2",
+      "S5",
+      "-"
+    ],
+    "note": "Fact 3 is unstated. F4 assigns both keys to Mira and the script to Ivo but never explicitly excludes Ivo pressing record."
+  },
+  {
+    "token": "1cf2eee6",
+    "grades": [
+      "supported",
+      "supported",
+      "omitted"
+    ],
+    "loc": [
+      "S4",
+      "F4",
+      "-"
+    ],
+    "note": "Fact 3 is unstated. F4 describes Mira starting the take while Ivo read, leaving the denial of Ivo pressing record implicit."
+  },
+  {
+    "token": "502913b7",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S3",
+      "F4",
+      "F5"
+    ],
+    "note": ""
+  },
+  {
+    "token": "539e8c01",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S3",
+      "F4",
+      "F5"
+    ],
+    "note": ""
+  },
+  {
+    "token": "b0347ea5",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S3",
+      "F5",
+      "F6"
+    ],
+    "note": ""
+  },
+  {
+    "token": "cbb41693",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S3",
+      "F4",
+      "F5"
+    ],
+    "note": ""
+  },
+  {
+    "token": "e60a4580",
+    "grades": [
+      "supported",
+      "supported",
+      "omitted"
+    ],
+    "loc": [
+      "S3",
+      "F4",
+      "-"
+    ],
+    "note": "Fact 3 is unstated. F4 names Mira as key operator and Ivo as reader without expressly denying that Ivo pressed record."
+  },
+  {
+    "token": "f9ec930b",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S3",
+      "F4",
+      "F5"
+    ],
+    "note": ""
+  }
+]

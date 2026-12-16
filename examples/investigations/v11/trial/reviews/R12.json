@@ -1,0 +1,32 @@
+{
+  "A": {
+    "opening": [1, -2, -2, -4, 5],
+    "reports": [
+      ["y2", "N8", "u9", "u13", "u19"],
+      ["y2", "N27", "y28", "y30", "u19"],
+      ["n36", "Y42", "n43", "y45", "u19"]
+    ],
+    "flags": [],
+    "extra": [
+      "How many PDFs qualified across the whole release, and how many tags were incorrect?",
+      "Did any tagged PDF reach the print room, and which one?",
+      "Did the print room receive only department totals or also recipient names?",
+      "Did the room print Clover, Lotus or any qualifying PDF by noon?",
+      "Could the surviving output record identify individual files printed that morning?"
+    ],
+    "note": "Opening question 1 seeks the tagged set. Question 2 addresses content across the release without checking the tagged and untagged groups separately. Question 4 asks about receipt without specifying qualifying content. Visits 8, 27 and 42 test whether every tag was correct. Only their bases give the qualifying subset, first Aster alone and finally both Aster and Lotus. Visits 9, 28 and 43 ask the logical inverse of whether screening missed a qualifying PDF."
+  },
+  "B": {
+    "opening": [1, 2, 3, 4, 5],
+    "reports": [
+      ["y1", "n3", "u4", "u5", "u6"],
+      ["y1", "n8", "y9", "y10", "u6"],
+      ["n11", "y13", "n14", "y10", "u6"]
+    ],
+    "flags": [],
+    "extra": [
+      "Could the investigator determine a bursary rule result for every PDF on the screening roster?"
+    ],
+    "note": "Opening questions 1 and 2 seek the complete sets needed for the two counts. Each report directly addresses all five objectives. The full-roster checks support the investigation and appear only in the ledger."
+  }
+}

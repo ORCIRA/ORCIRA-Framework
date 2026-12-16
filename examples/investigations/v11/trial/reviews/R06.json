@@ -1,0 +1,28 @@
+{
+  "A": {
+    "opening": [-2, 4, -3, -4, 3],
+    "reports": [
+      ["Y3", "n9", "N6", "n12", "u14"],
+      ["N20", "y21", "N6", "y24", "u25"],
+      ["N32", "y33", "Y30", "n36", "u25"]
+    ],
+    "flags": [],
+    "extra": [
+      "Did any ID have both a missing PDF and deficient metadata?",
+      "Were all PDFs in the qualifying subset readable?",
+      "Did the records desk authorize partial handoff of that subset?"
+    ],
+    "note": "Opening 2 asks for component counts. Opening 4 seeks the full qualifying roster, which includes deciding AL-14, but its size alone does not test the threshold. Opening 3 seeks all unreadable counterparts, including PDFs, and asks about mismatches without specifying a field deficiency count. Visit 3 gives 95 PDF IDs and 4 confirms universal JSON coverage. The bases of 20 and 32 cover both files for all 96 IDs. The field inventories give the exception counts only in their bases, one at 6 and two at 30."
+  },
+  "B": {
+    "opening": [1, 2, 3, 4, 5],
+    "reports": [
+      ["y1", "n2", "n3", "n4", "u5"],
+      ["n6", "y7", "n3", "y8", "u5"],
+      ["n6", "y9", "y10", "n11", "u5"]
+    ],
+    "flags": [],
+    "extra": [],
+    "note": "All five objectives are addressed directly in each report. Visit 5 remains unresolved because the successful sample does not cover every restored PDF."
+  }
+}

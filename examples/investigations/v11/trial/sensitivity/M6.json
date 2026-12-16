@@ -1,0 +1,16 @@
+{
+  "opening": [-4, 4, -3, -5, 3],
+  "reports": [
+    ["Y3", "n9", "N6", "n12", "u14"],
+    ["N20", "y21", "N6", "y24", "u25"],
+    ["N32", "y33", "Y30", "n36", "u25"]
+  ],
+  "flags": [],
+  "extra": [
+    "How many distinct catalog IDs qualified for handoff?",
+    "Did any ID have both a missing PDF and a metadata defect?",
+    "Were the PDFs for all qualifying IDs readable?",
+    "Did the desk authorize a partial handoff?"
+  ],
+  "note": "Opening question 4 seeks the full qualifying set, including AL-14. Usability adds a field requirement to file pairing. Question 3 seeks unreadable counterparts but never specifies reportingPeriod. Subset release and snapshot completeness are separate decisions. Visit 3 gives 95 PDF IDs and visit 4 gives universal JSON coverage. The bases of visits 20 and 32 establish 96 pairs. The inventory bases at 6 and 30 identify one and then two empty fields."
+}

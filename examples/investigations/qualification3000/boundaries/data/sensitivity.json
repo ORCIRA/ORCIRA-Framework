@@ -1,0 +1,66 @@
+{
+  "timing": {
+    "later": {
+      "n": 29,
+      "anticipated": 5,
+      "discovered": 12,
+      "missing": 12
+    },
+    "unresolved": {
+      "n": 1,
+      "anticipated": 1,
+      "discovered": 0,
+      "missing": 0
+    },
+    "opening": {
+      "n": 26,
+      "anticipated": 9,
+      "discovered": 11,
+      "missing": 6
+    }
+  },
+  "movement": [
+    {
+      "round": 4,
+      "proposed": 21,
+      "provisional": 2,
+      "reopened": 0,
+      "remaining": 2
+    },
+    {
+      "round": 5,
+      "proposed": 64,
+      "provisional": 11,
+      "reopened": 0,
+      "remaining": 13
+    },
+    {
+      "round": 6,
+      "proposed": 100,
+      "provisional": 43,
+      "reopened": 5,
+      "remaining": 51
+    },
+    {
+      "round": 7,
+      "proposed": 100,
+      "provisional": 37,
+      "reopened": 7,
+      "remaining": 81
+    },
+    {
+      "round": 8,
+      "proposed": 100,
+      "provisional": 11,
+      "reopened": 10,
+      "remaining": 82
+    },
+    {
+      "round": 9,
+      "proposed": 100,
+      "provisional": 13,
+      "reopened": 10,
+      "remaining": 85
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "status": {
+    "slots": 64,
+    "withdrawn": 0,
+    "held": 53,
+    "provisional": 11,
+    "prior_retained": 2,
+    "remaining": 487,
+    "first_reserved": 100,
+    "known_real": 0,
+    "qualification_attempts": 0,
+    "qualified": 0,
+    "stage": 3000,
+    "original_commitment": "86a2e5d413f8b529c6d8278eda4482daba571523d1f48eb271ba77775753a74e",
+    "plan_lock": "68352a1add5f46a850ec88ff1d35f9cd1fcd41c0e5e03e3d44550229181d4dfd",
+    "alternate_alerts": 3,
+    "register_commitment": "aff36e29096676ece885cdeb80e26579c4e84b71ae50b0fc695ac8c760635187",
+    "keys_commitment": "f05271983031b3317df85bc38ad0dc2ce088e11346fc642bd853d18babe98e38",
+    "rights": "original simulated offline research only"
+  },
+  "identity": {
+    "comparisons": 23008,
+    "prior": 328,
+    "within": 2016,
+    "automated": 1,
+    "cues": 267,
+    "names": 65821,
+    "panels": [
+      {
+        "clear": 39,
+        "uncertain": 9,
+        "hold": 16
+      },
+      {
+        "clear": 42,
+        "uncertain": 9,
+        "hold": 13
+      }
+    ],
+    "held": 26,
+    "reopen_previous": 0,
+    "carried": 2
+  },
+  "effort": {
+    "P": {
+      "6": 20,
+      "5": 33,
+      "7": 5,
+      "4": 3,
+      "9": 2,
+      "8": 1
+    },
+    "Q": {
+      "5": 31,
+      "6": 22,
+      "4": 7,
+      "8": 1,
+      "7": 3
+    }
+  },
+  "stats": {
+    "objectives": 335,
+    "opening": 297,
+    "readers_opening": 328,
+    "opportunities": 1005,
+    "joint_yy": 576,
+    "readers_backed": 984,
+    "verdict": 1004,
+    "backed": 960,
+    "state0_backed": 321,
+    "state1_backed": 320,
+    "state2_backed": 319,
+    "joint_uu": 63,
+    "joint_nn": 365,
+    "proposals": 64,
+    "exhibits": 340,
+    "corrections": 128,
+    "strict_keys": 31,
+    "strict_backed": 46,
+    "strict_verdict": 63,
+    "strict_opening": 36,
+    "strict_with_identity": 5,
+    "unresolved_from_a": 0,
+    "unresolved_labels": 0,
+    "nominated_later": 5,
+    "both_gap": 34,
+    "review_evidence": 21,
+    "resolved_evidence": 17,
+    "review_opening": 40,
+    "resolved_opening": 40,
+    "change_e_a": 36,
+    "change_a_a": 3,
+    "provisional_exhibits": 53,
+    "provisional_questions": 55,
+    "provisional_opening": 51,
+    "provisional_corrections": 22,
+    "change_e_e": 1,
+    "flags": 1,
+    "joint_uy": 1
+  },
+  "strict_issues": {
+    "opening": 28,
+    "support": 18,
+    "flagged": 1,
+    "answer": 1,
+    "revision": 1
+  },
+  "verdict_readers": {
+    "agreement": 0.9990049751243781,
+    "kappa": 0.9981403215300806
+  },
+  "reasons": {
+    "identity": 26,
+    "omitted_issue": 48,
+    "evidence": 4,
+    "timing_conflict": 1,
+    "revision": 1
+  }
+}

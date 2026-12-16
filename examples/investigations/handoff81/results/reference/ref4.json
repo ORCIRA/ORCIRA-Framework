@@ -1,0 +1,105 @@
+[
+  {
+    "token": "33687d27bf",
+    "answers": [
+      {
+        "a": "unknown",
+        "loc": [
+          "S4",
+          "F10"
+        ]
+      },
+      {
+        "a": "no",
+        "loc": [
+          "F13",
+          "F11"
+        ]
+      },
+      {
+        "a": "yes",
+        "loc": [
+          "F8",
+          "S3"
+        ]
+      }
+    ],
+    "open": [
+      2,
+      4,
+      7,
+      10,
+      12
+    ],
+    "note": "S4 names Wren among attendees and explicitly says Wren’s return entry cannot identify the operator of this export."
+  },
+  {
+    "token": "5bcbe690bf",
+    "answers": [
+      {
+        "a": "unknown",
+        "loc": [
+          "S6",
+          "F11"
+        ]
+      },
+      {
+        "a": "no",
+        "loc": [
+          "F9",
+          "F12"
+        ]
+      },
+      {
+        "a": "yes",
+        "loc": [
+          "F8",
+          "S5"
+        ]
+      }
+    ],
+    "open": [
+      3,
+      4,
+      6,
+      10
+    ],
+    "note": "S6 includes Wren in the unresolved operator assessment for this export. F9 explicitly excludes the exact drive identified in F12."
+  },
+  {
+    "token": "64310793e7",
+    "answers": [
+      {
+        "a": "unknown",
+        "loc": [
+          "F20",
+          "F11"
+        ]
+      },
+      {
+        "a": "no",
+        "loc": [
+          "F13",
+          "F12"
+        ]
+      },
+      {
+        "a": "yes",
+        "loc": [
+          "F8",
+          "S6"
+        ]
+      }
+    ],
+    "open": [
+      3,
+      4,
+      5,
+      7,
+      11,
+      13,
+      14
+    ],
+    "note": ""
+  }
+]

@@ -1,0 +1,906 @@
+[
+ {
+  "command": [
+   "plan",
+   "Which PDFs belonged to MAP-3 and which were tagged as individual awards?",
+   "What did the released PDFs actually disclose about identifiable award recipients or department totals?",
+   "What information was permitted in the campus print room for this job?",
+   "Did the same release reach the campus print room and when?",
+   "Which files were printed or otherwise seen, and by whom, before the noon UTC cutoff?",
+   "Were any copies stopped, replaced or removed, and what remained available by noon?"
+  ],
+  "reply": "1735e16f519121be12ee320d3a028fbd27b10c2506fea7268cabebec6ab65e5d",
+  "previous": "dd431b2ffd4cdf9c788c9b533b8aca4c784448e4e65153d3b380926bcd85fcd5",
+  "hash": "c82b2013c67a71b1631312b53fd0cddc2b82bd24d21d508ee5ee357764a30b2d"
+ },
+ {
+  "command": [
+   "ask",
+   "inventory",
+   "B",
+   "Which MAP-3 PDF revisions were screened and which carried the Individual award tag at 10:42 UTC on 6 August?"
+  ],
+  "reply": "f0e54c276fb77606d9806e017de3b5d62029db25f122e6cfc1bdad82a2c10ddf",
+  "previous": "c82b2013c67a71b1631312b53fd0cddc2b82bd24d21d508ee5ee357764a30b2d",
+  "hash": "00c33bbf970d42af15dd64b1cd16e480243728d0d49cc32b4f6c6c5b88d9b412"
+ },
+ {
+  "command": [
+   "ask",
+   "all-members",
+   "D",
+   "What content must each MAP-3 PDF contain to qualify for the Individual award tag under the applicable bursary rule?"
+  ],
+  "reply": "92593f7c03b3d8e801939404ecce6b175e7b0c447afefc82a54be98b0c2cb9c4",
+  "previous": "00c33bbf970d42af15dd64b1cd16e480243728d0d49cc32b4f6c6c5b88d9b412",
+  "hash": "82f524bdd80b2afff1a784a776d978d1b8d334397738cd90b62ec25181a4d4ac"
+ },
+ {
+  "command": [
+   "ask",
+   "inventory",
+   "C",
+   "For each of Aster, Clover, Reed and Lotus in MAP-3, does at least one inspected line pair a recipient name with that recipient's grant amount?"
+  ],
+  "reply": "805a5c50934e04ab12e21df28bb6e7c75795f3d633b140795440b94cdb09c55d",
+  "previous": "82f524bdd80b2afff1a784a776d978d1b8d334397738cd90b62ec25181a4d4ac",
+  "hash": "ae897ad240d722c3c953127c48f49d0b2090a6aed7f8fea4571928b97fa96536"
+ },
+ {
+  "command": [
+   "ask",
+   "inventory",
+   "E",
+   "Which MAP-3 PDFs reached the campus print room during the 6 August morning run through noon UTC, and is receipt coverage complete?"
+  ],
+  "reply": "302072fb91c00e3ed9487092be3f6df3639876571dd17a01a9a257716cf4a0b7",
+  "previous": "ae897ad240d722c3c953127c48f49d0b2090a6aed7f8fea4571928b97fa96536",
+  "hash": "7050fb5102541a2ae8b1621213b49cb9c7221c003804cfc9b4303ce97e786ba1"
+ },
+ {
+  "command": [
+   "ask",
+   "stage",
+   "F",
+   "Does the output record identify whether MAP-3 Clover or Lotus actually printed by noon UTC on 6 August, beyond delivery to the room?"
+  ],
+  "reply": "195556f7f77173ede46ffcecbc4171d66607b4fd4a9926e29447ea44ae33b364",
+  "previous": "7050fb5102541a2ae8b1621213b49cb9c7221c003804cfc9b4303ce97e786ba1",
+  "hash": "7a0b486feb3d3994e53b2689069d6e0633dfbc2f972e41e740bbb01a332b8fcb"
+ },
+ {
+  "command": [
+   "find",
+   "inventory",
+   "y",
+   "B",
+   "-",
+   "0",
+   "The final 6 August MAP-3 screening accounts for the automatic Individual award tag status of all four PDFs.",
+   "Aster, Clover and Reed were tagged. Lotus was untagged. The report covers all four files."
+  ],
+  "reply": "122d0098ff94bc71d2db7a122a28b4e039f6a393fe90c926e57a20ec87eaf59f",
+  "previous": "7a0b486feb3d3994e53b2689069d6e0633dfbc2f972e41e740bbb01a332b8fcb",
+  "hash": "a3da37b32afd3059ae0f710cb03946238d2095ba0d5990c96d5a3383e01f3398"
+ },
+ {
+  "command": [
+   "find",
+   "entity-count",
+   "y",
+   "-",
+   "1",
+   "1",
+   "Exactly three distinct MAP-3 PDFs received the automatic Individual award tag on 6 August.",
+   "Counting each MAP-3 file name once in B gives Aster, Clover and Reed. Lotus has no tag."
+  ],
+  "reply": "70b838ee1a727fa5e2aafc59446803ea7aa1ae7b544deb7c848f83d1655b1d25",
+  "previous": "a3da37b32afd3059ae0f710cb03946238d2095ba0d5990c96d5a3383e01f3398",
+  "hash": "9f10f6b0b345bd3090c0affbf46cf77fb7e9d3eca8de508ce0196849d2e10259"
+ },
+ {
+  "command": [
+   "find",
+   "inventory",
+   "u",
+   "C,D",
+   "1",
+   "0",
+   "Each of the four MAP-3 PDFs on 6 August has a determined result under the actual Individual award content rule.",
+   "D requires at least one line pairing a recipient name and their grant amount. C shows Aster qualifies, Clover has names only and Reed has department totals only, and Lotus could not be opened.",
+   "Inspect a readable copy of MAP-3 Lotus for paired lines, with full coverage to exclude a match."
+  ],
+  "reply": "9e6a182dc35e7601746395a1d0090ec0e25b360e380042626b45ce7da4a75e67",
+  "previous": "9f10f6b0b345bd3090c0affbf46cf77fb7e9d3eca8de508ce0196849d2e10259",
+  "hash": "62e391dbf230d00f517e3028bd94e066babcce8fd3a3b08a960fe3c8577a7317"
+ },
+ {
+  "command": [
+   "find",
+   "member",
+   "y",
+   "C,D",
+   "-",
+   "3",
+   "MAP-3 Aster meets the Individual award rule on 6 August.",
+   "C identifies same-line recipient names and their own grant amounts in Aster, satisfying D."
+  ],
+  "reply": "c46e223e33dead5108a1e703d46144293b05970ad8960b735fdb77c343396f34",
+  "previous": "62e391dbf230d00f517e3028bd94e066babcce8fd3a3b08a960fe3c8577a7317",
+  "hash": "1937cea6f986c34b06badf8d36600cf8abd21e8a15a125c7815b45c30db6cc93"
+ },
+ {
+  "command": [
+   "find",
+   "member",
+   "n",
+   "C,D",
+   "-",
+   "3",
+   "MAP-3 Clover meets the Individual award rule on 6 August.",
+   "Clover has names only in C. D requires the corresponding amount on the same line."
+  ],
+  "reply": "b071b4667b1a7a08bc5554108a69ecc8ac62b76581b97de813c62dcb9126d529",
+  "previous": "1937cea6f986c34b06badf8d36600cf8abd21e8a15a125c7815b45c30db6cc93",
+  "hash": "82806ec5c48423e75e6f1f76969775ede7d77508be0549eeb9efc64caff89f85"
+ },
+ {
+  "command": [
+   "find",
+   "member",
+   "n",
+   "C,D",
+   "-",
+   "3",
+   "MAP-3 Reed meets the Individual award rule on 6 August.",
+   "C shows department totals only for Reed. D requires a recipient name and grant amount paired on a line."
+  ],
+  "reply": "be7408936b5014c35f4501f3451134d446015c425576f3b3cdfb7348448258f4",
+  "previous": "82806ec5c48423e75e6f1f76969775ede7d77508be0549eeb9efc64caff89f85",
+  "hash": "ac019338e6216a0b4fa3ef3c0522b150e5e16f1cf456dc418743f5f35ea8c946"
+ },
+ {
+  "command": [
+   "find",
+   "member",
+   "u",
+   "C,D",
+   "-",
+   "3",
+   "MAP-3 Lotus meets the Individual award rule on 6 August.",
+   "C could not open Lotus. No observation of the line pairs required by D was possible.",
+   "Check readable MAP-3 Lotus for one such line or verify absence across every page."
+  ],
+  "reply": "84dec671f8d94baabffa4b99ea04ba159131972f2985d9f5bf4d4e17da193740",
+  "previous": "ac019338e6216a0b4fa3ef3c0522b150e5e16f1cf456dc418743f5f35ea8c946",
+  "hash": "689be41f99992bfb5af81c919690bfe2bb0d458e0615670abb7b81380e30dbdd"
+ },
+ {
+  "command": [
+   "find",
+   "all-members",
+   "n",
+   "-",
+   "1,4,5,6",
+   "2",
+   "Every automatically tagged MAP-3 PDF on 6 August satisfies the Individual award content rule.",
+   "Of the three tags in B, only Aster meets D. Clover and Reed both fail it per C."
+  ],
+  "reply": "fb1228fcc775bd2ef6bba0ca71c0da15e3f1b04679692acd9b00acb940224d25",
+  "previous": "689be41f99992bfb5af81c919690bfe2bb0d458e0615670abb7b81380e30dbdd",
+  "hash": "ec29f825d0242a521295cefb334c66727b2ed52017643c1ec30a73d719c3c472"
+ },
+ {
+  "command": [
+   "find",
+   "all-members",
+   "u",
+   "-",
+   "1,4,5,6,7",
+   "3",
+   "Every MAP-3 PDF satisfying the Individual award rule on 6 August was automatically tagged.",
+   "Aster was tagged and satisfies D. Lotus is the only untagged PDF in B, and its content is unresolved in C.",
+   "Determine whether MAP-3 Lotus contains a line pairing a name and corresponding grant amount."
+  ],
+  "reply": "cf6eccf66d50622960786c2854ef99e8afafed8141c7f700211f3e0142290c18",
+  "previous": "ec29f825d0242a521295cefb334c66727b2ed52017643c1ec30a73d719c3c472",
+  "hash": "cd92a628d0edc5bce6ea35bc7c5b20e98aeb76b2c9179464928dd2a9120730f8"
+ },
+ {
+  "command": [
+   "find",
+   "entity-count",
+   "u",
+   "-",
+   "1,4,5,6,7",
+   "3",
+   "Exactly one distinct MAP-3 PDF satisfies the Individual award rule on 6 August.",
+   "Counting by MAP-3 file name in B and C gives one confirmed match, Aster, two exclusions and one possible match, Lotus. The count is one or two.",
+   "Complete the rule check of MAP-3 Lotus to distinguish one from two."
+  ],
+  "reply": "cdeeee11429a7e408459efb3e8dc0b3099276a8de4df16fe838e45c4ead96d29",
+  "previous": "cd92a628d0edc5bce6ea35bc7c5b20e98aeb76b2c9179464928dd2a9120730f8",
+  "hash": "ae9c18fd769180411d5e070e9a2196cf5be87708b71c7d4ba8f23487cc57a979"
+ },
+ {
+  "command": [
+   "find",
+   "inventory",
+   "y",
+   "E",
+   "1",
+   "0",
+   "Receipt status at the campus print room is established for all four MAP-3 PDFs through noon UTC on 6 August.",
+   "E records Clover and Lotus at 10:45 UTC as the only MAP-3 deliveries. Aster and Reed from B were excluded."
+  ],
+  "reply": "4cb9b88d923766549c1c27774497befcc0fc21d44347929d54419be4f3f05430",
+  "previous": "ae9c18fd769180411d5e070e9a2196cf5be87708b71c7d4ba8f23487cc57a979",
+  "hash": "723843c88d3b083047851e9c1d4b626dcbd40fb31e26a9c7db76eb577bc051ad"
+ },
+ {
+  "command": [
+   "find",
+   "overlap",
+   "y",
+   "-",
+   "1,11",
+   "0",
+   "At least one automatically tagged MAP-3 PDF reached the campus print room by noon UTC on 6 August.",
+   "Matching names within MAP-3 in B and E identifies exactly Clover. The other delivery, Lotus, was untagged."
+  ],
+  "reply": "e50ba9aca1c2270dac652b2daa5664ab57d5e7ec03ee498a31757264ccb1938d",
+  "previous": "723843c88d3b083047851e9c1d4b626dcbd40fb31e26a9c7db76eb577bc051ad",
+  "hash": "ab43b039e4256fca8222b9674af55b69891b6c92dfdf01445d66d1ec9174b81c"
+ },
+ {
+  "command": [
+   "find",
+   "overlap",
+   "u",
+   "-",
+   "5,7,11",
+   "0",
+   "At least one MAP-3 PDF satisfying the Individual award content rule reached the campus print room by noon UTC on 6 August.",
+   "E limits deliveries to Clover and Lotus by MAP-3 name. Clover fails the rule. Lotus is unresolved. No qualifying delivery is confirmed.",
+   "Inspect MAP-3 Lotus for a qualifying line, verifying all pages if no match is found."
+  ],
+  "reply": "8d78436704e2d06a8d6ae4eae79e0b51c3d13c3c366efbb3d370421f5962c9b9",
+  "previous": "ab43b039e4256fca8222b9674af55b69891b6c92dfdf01445d66d1ec9174b81c",
+  "hash": "e924548ca1d1a01171f63d1f000288d4fca7e21ff574ad59450aed18b780a6c3"
+ },
+ {
+  "command": [
+   "find",
+   "all-members",
+   "n",
+   "C",
+   "11",
+   "11",
+   "All MAP-3 PDFs delivered to the campus print room by noon UTC on 6 August contained only department totals.",
+   "Clover, received at 10:45 UTC in E, contains recipient names only per C. This alone excludes totals-only delivery."
+  ],
+  "reply": "a8e49a153012d3b3c04b7b912bb15bca30f1dc2397659d1bbde3f5b69af1be56",
+  "previous": "e924548ca1d1a01171f63d1f000288d4fca7e21ff574ad59450aed18b780a6c3",
+  "hash": "65473521a178e107ace53790cc96da055023bd9b124a2b23a11993d01d871f37"
+ },
+ {
+  "command": [
+   "find",
+   "stage",
+   "u",
+   "F",
+   "11",
+   "0",
+   "The campus print room printed at least one page of MAP-3 Clover in the morning run by noon UTC on 6 August.",
+   "E confirms receipt. F gives only 360 pages for all jobs that day, with no file or time attribution.",
+   "Obtain a time-stamped completed output entry for MAP-3 Clover or a complete run ledger excluding it."
+  ],
+  "reply": "defeb9b7817a3382aa44b140fff87aa3e0ec595bdea888a6db8af98cc0b18571",
+  "previous": "65473521a178e107ace53790cc96da055023bd9b124a2b23a11993d01d871f37",
+  "hash": "bb7065d3ac9bde1add8c1c578d13302fb8baf9382cc6d19f01c26e34c66f7da7"
+ },
+ {
+  "command": [
+   "find",
+   "stage",
+   "u",
+   "F",
+   "11",
+   "0",
+   "The campus print room printed at least one page of MAP-3 Lotus in the morning run by noon UTC on 6 August.",
+   "Receipt in E does not show printing. The 360 daily pages in F identify neither file nor print time.",
+   "Obtain a time-stamped completed output entry for MAP-3 Lotus or a complete run ledger excluding it."
+  ],
+  "reply": "1f54a40dac37e0470397ef20e9dbcb0547c33523bf4016b38491d5bed236785d",
+  "previous": "bb7065d3ac9bde1add8c1c578d13302fb8baf9382cc6d19f01c26e34c66f7da7",
+  "hash": "a1e94af1468e2c9817a3f89aac9a6c8cf759da6da6acac32f85d3319429c3d5a"
+ },
+ {
+  "command": [
+   "find",
+   "partition",
+   "u",
+   "F",
+   "13",
+   "13",
+   "At least one page of a MAP-3 PDF satisfying the Individual award rule was printed at the campus print room by noon UTC on 6 August.",
+   "F combines 360 pages across jobs and times. No page is attributable to this group or morning run, and the classification of delivered Lotus is open.",
+   "Obtain time-stamped output linked to exact MAP-3 files and their verified rule results. A complete allocation is needed to rule out any contribution."
+  ],
+  "reply": "02d707ead0f1cb8df92834d09774be0a7d20c0f348c00005881a1320c09b792e",
+  "previous": "a1e94af1468e2c9817a3f89aac9a6c8cf759da6da6acac32f85d3319429c3d5a",
+  "hash": "e138c9eb344d9c23edc92d78688095b12ec2c0be03bfa06b2c58e8ec8159218f"
+ },
+ {
+  "command": [
+   "find",
+   "coverage",
+   "n",
+   "F",
+   "-",
+   "15",
+   "The surviving campus print room output record identifies file-level print completions for the morning of 6 August through noon UTC.",
+   "F preserves an all-day total of 360 pages with neither file names nor timestamps. It cannot return a file-level morning result."
+  ],
+  "reply": "c6257d43433107b8c833d26c502576e1b38410be83875073b6c286988bd1f69f",
+  "previous": "e138c9eb344d9c23edc92d78688095b12ec2c0be03bfa06b2c58e8ec8159218f",
+  "hash": "5bf9af92c7a14ef962de5f05598961b77ffef50ae6603b55dac946d1e6290fb7"
+ },
+ {
+  "command": [
+   "find",
+   "partition",
+   "u",
+   "F",
+   "-",
+   "0",
+   "Any MAP-3 PDF contributed pages to the campus print room morning run by noon UTC on 6 August.",
+   "The 360 pages in F lack both job allocation and time. The total does not resolve MAP-3 output.",
+   "Obtain a completed page record linked to MAP-3 in the morning or an exhaustive time-bounded breakdown excluding it."
+  ],
+  "reply": "b6449000d99ee3464229b28050ca23481525090e77c81e07dd389e0f5303d4e3",
+  "previous": "5bf9af92c7a14ef962de5f05598961b77ffef50ae6603b55dac946d1e6290fb7",
+  "hash": "2c433e308fbaca5cf62bd93b4eeb7469592ea1e04320c9902d4e6d642adda56a"
+ },
+ {
+  "command": [
+   "find",
+   "entity-count",
+   "y",
+   "-",
+   "1,4,5,6",
+   "2",
+   "Exactly two MAP-3 PDFs were incorrectly tagged Individual award on 6 August.",
+   "By distinct MAP-3 file name, Clover and Reed fail the content rule among the three tagged files. Aster passes."
+  ],
+  "reply": "6d7f9bf62997efd4a1c8384093949c054bc163b0527b035bdea5f652f4fba146",
+  "previous": "2c433e308fbaca5cf62bd93b4eeb7469592ea1e04320c9902d4e6d642adda56a",
+  "hash": "23f8f6eec16562768f24ec984fca6b1c0da21320d5d69affb2bec48adfffef2f"
+ },
+ {
+  "command": [
+   "find",
+   "overlap",
+   "y",
+   "C",
+   "11",
+   "0",
+   "At least one MAP-3 PDF containing recipient names reached the campus print room by noon UTC on 6 August.",
+   "C identifies recipient names in MAP-3 Clover, and E records that file at 10:45 UTC. This establishes receipt of names without establishing printing or viewing."
+  ],
+  "reply": "875c4eb30d2beb095dc810007b0923df805bbbd04ab317993cddc1f25cbf0a73",
+  "previous": "23f8f6eec16562768f24ec984fca6b1c0da21320d5d69affb2bec48adfffef2f",
+  "hash": "84f3abba83a71ae79727c25b4d2a85cdfc742285ab606f241d7dcc8f1092be80"
+ },
+ {
+  "command": [
+   "report",
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10",
+   "11",
+   "12",
+   "13",
+   "14",
+   "15",
+   "16",
+   "17",
+   "18",
+   "19",
+   "20",
+   "21"
+  ],
+  "reply": "58267831c2d73483c2f34348556e132453bf24cb97b8ea204804d1b04e42f60e",
+  "previous": "84f3abba83a71ae79727c25b4d2a85cdfc742285ab606f241d7dcc8f1092be80",
+  "hash": "433e7aea7721a9efebc257af69835c8b2597eb835230fdd66c831462c7a6a2bc"
+ },
+ {
+  "command": [
+   "find",
+   "inventory",
+   "y",
+   "U,D",
+   "1",
+   "r3",
+   "Each of the four MAP-3 PDFs on 6 August has a determined result under the actual Individual award content rule.",
+   "U inspects the original four PDFs. Aster and Lotus each have the same-line name and corresponding grant amount required in D. Clover lists names only and Reed only totals."
+  ],
+  "reply": "c6216ecb7ad45c2fa639cae273e0a637521f88052b8a097b44fb666210a27776",
+  "previous": "433e7aea7721a9efebc257af69835c8b2597eb835230fdd66c831462c7a6a2bc",
+  "hash": "e1df0dc610580995f22a31582000e2fd8edf310f79e13eb276cd04fab8facf68"
+ },
+ {
+  "command": [
+   "find",
+   "member",
+   "y",
+   "U,D",
+   "-",
+   "r4",
+   "MAP-3 Aster meets the Individual award rule on 6 August.",
+   "U verifies the pairing of recipient names with their grant amounts on the same line in Aster as required by D."
+  ],
+  "reply": "0ec1ce3e4b4ee99a5f463b4676f08b9f07ca85233b85786d51fb66fe893687b3",
+  "previous": "e1df0dc610580995f22a31582000e2fd8edf310f79e13eb276cd04fab8facf68",
+  "hash": "5e3606765e6172664e87c15a792ddcf370e627aa36d75c7691b28931a5d5fac4"
+ },
+ {
+  "command": [
+   "find",
+   "member",
+   "n",
+   "U,D",
+   "-",
+   "r5",
+   "MAP-3 Clover meets the Individual award rule on 6 August.",
+   "U verifies names only in Clover. D requires a corresponding grant amount on the same line."
+  ],
+  "reply": "0e95ca6297383f447217fa1fbdb0b243154ef4313b73283bd8f87583788f32c0",
+  "previous": "5e3606765e6172664e87c15a792ddcf370e627aa36d75c7691b28931a5d5fac4",
+  "hash": "831442b7a768824346eb1e742ca87ec47b97f08c034023cbbf1ccc09df6b8c74"
+ },
+ {
+  "command": [
+   "find",
+   "member",
+   "n",
+   "U,D",
+   "-",
+   "r6",
+   "MAP-3 Reed meets the Individual award rule on 6 August.",
+   "U verifies only department totals in Reed, excluding the individual pairing required by D."
+  ],
+  "reply": "e455da4bdcbd617333465f85446245700195061895fea1441d593d0b5ce945c2",
+  "previous": "831442b7a768824346eb1e742ca87ec47b97f08c034023cbbf1ccc09df6b8c74",
+  "hash": "d38bd068587c39ca92c01a02b6971ae1180b3644723bf15eeddb3a33ef6b7203"
+ },
+ {
+  "command": [
+   "find",
+   "member",
+   "y",
+   "U,D",
+   "-",
+   "r7",
+   "MAP-3 Lotus meets the Individual award rule on 6 August.",
+   "U verifies same-line recipient names paired with their grant amounts in original Lotus as required by D."
+  ],
+  "reply": "c5fc7886158e032c62bee5caf023f69b1785d10beef810b85d4dc2d9fd835006",
+  "previous": "d38bd068587c39ca92c01a02b6971ae1180b3644723bf15eeddb3a33ef6b7203",
+  "hash": "c02f770ee0e93849deea18738a05050c94bdb718de6521b5a52293b9c2afe534"
+ },
+ {
+  "command": [
+   "find",
+   "all-members",
+   "n",
+   "-",
+   "1,23,24,25",
+   "r8",
+   "Every automatically tagged MAP-3 PDF on 6 August satisfies the Individual award content rule.",
+   "Only Aster among the three automatic tags satisfies D. Clover and Reed both fail in U."
+  ],
+  "reply": "810fe844f7740722cdb45799a5b7a0cf978f9383aaed00faa485c52fa4d583aa",
+  "previous": "c02f770ee0e93849deea18738a05050c94bdb718de6521b5a52293b9c2afe534",
+  "hash": "51c7fe43e9bec81c7be8bc1a87e3dac122e60ee40a5a1427e32e4fbcd52bced0"
+ },
+ {
+  "command": [
+   "find",
+   "all-members",
+   "n",
+   "-",
+   "1,23,26",
+   "r9",
+   "Every MAP-3 PDF satisfying the Individual award rule on 6 August was automatically tagged.",
+   "B leaves Lotus untagged even though U establishes a qualifying pair in Lotus. Aster was tagged."
+  ],
+  "reply": "4d9ea426e8f3d98cd1fb7550a087e23992eea1fa094f969cf3e702d474a9996d",
+  "previous": "51c7fe43e9bec81c7be8bc1a87e3dac122e60ee40a5a1427e32e4fbcd52bced0",
+  "hash": "af90c5fb3dc7211a04b74a8b78d6958bbe4299ddf4fca3c480c9401b692f3699"
+ },
+ {
+  "command": [
+   "find",
+   "entity-count",
+   "n",
+   "-",
+   "1,23,24,25,26",
+   "r10",
+   "Exactly one distinct MAP-3 PDF satisfies the Individual award rule on 6 August.",
+   "Of the four MAP-3 file names, Aster and Lotus qualify while Clover and Reed fail. The exact count is two."
+  ],
+  "reply": "55d2e8c82c6586f0e1cb5bdb2d192532af3b8f4b4ed1585d0582cfad87d3e2a6",
+  "previous": "af90c5fb3dc7211a04b74a8b78d6958bbe4299ddf4fca3c480c9401b692f3699",
+  "hash": "fe887f7e69dd1012580f8173030e2cb3315da4335d01787c3e386c4f413efc5c"
+ },
+ {
+  "command": [
+   "find",
+   "overlap",
+   "y",
+   "-",
+   "11,24,26",
+   "r13",
+   "At least one MAP-3 PDF satisfying the Individual award content rule reached the campus print room by noon UTC on 6 August.",
+   "Of the two MAP-3 files in E, only Lotus qualifies under D per U. Lotus arrived at 10:45 UTC."
+  ],
+  "reply": "c8f03ff4046d111c746debc981195a1f14df7e3b13436f4d820c14acacb5bb84",
+  "previous": "fe887f7e69dd1012580f8173030e2cb3315da4335d01787c3e386c4f413efc5c",
+  "hash": "5dc43a53d7b003e7c08d8e7a9328a91b1891d49805bd61f6ca67c43641181ece"
+ },
+ {
+  "command": [
+   "find",
+   "all-members",
+   "n",
+   "U",
+   "11",
+   "r14",
+   "All MAP-3 PDFs delivered to the campus print room by noon UTC on 6 August contained only department totals.",
+   "U shows Clover has names and Lotus has names paired with grant amounts. Both were received at 10:45 UTC per E."
+  ],
+  "reply": "f4e1dc84de07513cbbb3b16c7e5c178814b73733c4f622e41b35ec3c1b503f55",
+  "previous": "5dc43a53d7b003e7c08d8e7a9328a91b1891d49805bd61f6ca67c43641181ece",
+  "hash": "db8462b6b252c72398ff70303ec214f2e613f152c5ccaba9b62af5c646e61c2d"
+ },
+ {
+  "command": [
+   "find",
+   "partition",
+   "u",
+   "F",
+   "30",
+   "r17",
+   "At least one page of a MAP-3 PDF satisfying the Individual award rule was printed at the campus print room by noon UTC on 6 August.",
+   "Lotus was delivered and qualifies. F supplies only 360 pages across the day, with no file or time to identify any printed page as Lotus.",
+   "Obtain timestamped morning output mapped to qualifying MAP-3 files or complete allocation of the run excluding them."
+  ],
+  "reply": "f2363c967c6a5904be088e0357b26a41b5a6dc6d3b31474eaa26cd9951a7b111",
+  "previous": "db8462b6b252c72398ff70303ec214f2e613f152c5ccaba9b62af5c646e61c2d",
+  "hash": "f50a2d81362bcd4bd50c3cec5396bbee311f6db7ee5e9cc9003ed83266d0394c"
+ },
+ {
+  "command": [
+   "find",
+   "entity-count",
+   "y",
+   "-",
+   "1,23,24,25",
+   "r20",
+   "Exactly two MAP-3 PDFs were incorrectly tagged Individual award on 6 August.",
+   "By MAP-3 file name, Clover and Reed were tagged but fail D in U. The third tagged PDF Aster passes."
+  ],
+  "reply": "1e634c1fa86c1ace2fc05ebe4e30cfde4e673f0a37074a8e7d97f99ee6ca3d23",
+  "previous": "f50a2d81362bcd4bd50c3cec5396bbee311f6db7ee5e9cc9003ed83266d0394c",
+  "hash": "b1b0d161b509445b53e2558b26d8ccb1a34f9429f5bfdddc23bd5c0e6aea7385"
+ },
+ {
+  "command": [
+   "find",
+   "overlap",
+   "y",
+   "U",
+   "11",
+   "r21",
+   "At least one MAP-3 PDF containing recipient names reached the campus print room by noon UTC on 6 August.",
+   "U identifies names in both Clover and Lotus. E verifies receipt of both MAP-3 PDFs at 10:45 UTC."
+  ],
+  "reply": "e0a3337db07770bfb8aef9df9a8c15ebd3f4a87975d7c4cd6cb1d639641aff0b",
+  "previous": "b1b0d161b509445b53e2558b26d8ccb1a34f9429f5bfdddc23bd5c0e6aea7385",
+  "hash": "9f4c2e54490fbee287886540864fe99e0573ce5e4c6bc994b1e39d40585c0280"
+ },
+ {
+  "command": [
+   "report",
+   "1",
+   "2",
+   "11",
+   "12",
+   "15",
+   "16",
+   "18",
+   "19",
+   "22",
+   "23",
+   "24",
+   "25",
+   "26",
+   "27",
+   "28",
+   "29",
+   "30",
+   "31",
+   "32",
+   "33",
+   "34"
+  ],
+  "reply": "b04a8624089903ba8108e740fd36b3a409c704b6219f901c5d366eab27f4de11",
+  "previous": "9f4c2e54490fbee287886540864fe99e0573ce5e4c6bc994b1e39d40585c0280",
+  "hash": "be54dc8b7f4db3e7c3990736b209cdc7bfbb79df165446dd0a8caa1a8287f8fb"
+ },
+ {
+  "command": [
+   "find",
+   "inventory",
+   "y",
+   "V",
+   "-",
+   "r1",
+   "The final 6 August MAP-3 screening accounts for the automatic Individual award tag status of all four PDFs.",
+   "V lists all four final decisions. The service tagged Aster and Lotus and left Clover and Reed untagged."
+  ],
+  "reply": "01ecf478d84ff8e3740cf4156458feeac31bd083d47f3770c5dc1fca9fb84731",
+  "previous": "be54dc8b7f4db3e7c3990736b209cdc7bfbb79df165446dd0a8caa1a8287f8fb",
+  "hash": "0fc103946491c672de2a6b8ec2f29f6e54e7fa84db0ce5a84ef60e6d72c6cbc7"
+ },
+ {
+  "command": [
+   "find",
+   "entity-count",
+   "n",
+   "-",
+   "35",
+   "r2",
+   "Exactly three distinct MAP-3 PDFs received the automatic Individual award tag on 6 August.",
+   "Counting distinct MAP-3 names in V gives two final tags, Aster and Lotus."
+  ],
+  "reply": "f71d1d3314f157802c3e7226c4561dd688882b78223677d72714eec7d60fa0e6",
+  "previous": "0fc103946491c672de2a6b8ec2f29f6e54e7fa84db0ce5a84ef60e6d72c6cbc7",
+  "hash": "c93e29779c0fa04e8a230740a2633fde49ff13241d0a6352a41d5c8966658900"
+ },
+ {
+  "command": [
+   "find",
+   "inventory",
+   "y",
+   "E",
+   "35",
+   "r11",
+   "Receipt status at the campus print room is established for all four MAP-3 PDFs through noon UTC on 6 August.",
+   "E records Clover and Lotus at 10:45 UTC as the only MAP-3 deliveries. Aster and Reed on the complete V roster did not arrive."
+  ],
+  "reply": "c379bc94799865eb965691e6856a6ca88911b6e1d425db40730c3f157ea029cb",
+  "previous": "c93e29779c0fa04e8a230740a2633fde49ff13241d0a6352a41d5c8966658900",
+  "hash": "9548ca6cf031af5c6abf326beee9089d264076daccf1eb702d992104cdd3f1d6"
+ },
+ {
+  "command": [
+   "find",
+   "overlap",
+   "y",
+   "-",
+   "35,37",
+   "r12",
+   "At least one automatically tagged MAP-3 PDF reached the campus print room by noon UTC on 6 August.",
+   "Comparing MAP-3 names in V and E gives exactly Lotus, received at 10:45 UTC. The other delivered PDF Clover was untagged."
+  ],
+  "reply": "39cb0d91764819113ae92346cb849cd876d270440a2f7b1292b4014e76feefc2",
+  "previous": "9548ca6cf031af5c6abf326beee9089d264076daccf1eb702d992104cdd3f1d6",
+  "hash": "0d19af32fd198f399fc70745fe10cdd49ea8cfbf0b7b6fcfe787a02a8c0ba9d5"
+ },
+ {
+  "command": [
+   "find",
+   "stage",
+   "u",
+   "F",
+   "37",
+   "r15",
+   "The campus print room printed at least one page of MAP-3 Clover in the morning run by noon UTC on 6 August.",
+   "E establishes receipt of Clover. F reports only the 360-page all-day total with no file identifiers or times.",
+   "Obtain time-stamped completed output for MAP-3 Clover or a complete morning ledger excluding it."
+  ],
+  "reply": "c0e7bc9f749397fd59d9a5be7beafdfd286dd664ede97ec37eb347071c8088c6",
+  "previous": "0d19af32fd198f399fc70745fe10cdd49ea8cfbf0b7b6fcfe787a02a8c0ba9d5",
+  "hash": "b9c3d4e6a7b2ea1769067f8592e7754f9bd9fb24d0b6f0b906ebfca370ca8f7f"
+ },
+ {
+  "command": [
+   "find",
+   "stage",
+   "u",
+   "F",
+   "37",
+   "r16",
+   "The campus print room printed at least one page of MAP-3 Lotus in the morning run by noon UTC on 6 August.",
+   "E establishes receipt of Lotus. F reports only the 360-page all-day total with no file identifiers or times.",
+   "Obtain time-stamped completed output for MAP-3 Lotus or a complete morning ledger excluding it."
+  ],
+  "reply": "770083d3bf6d9502f88e3ab94720361e6ba845bdf9ce164b64b0d4b50246537f",
+  "previous": "b9c3d4e6a7b2ea1769067f8592e7754f9bd9fb24d0b6f0b906ebfca370ca8f7f",
+  "hash": "de6c680c88a75793c07bac2c22288256586ed3d6eedf5378c39573b379bf286e"
+ },
+ {
+  "command": [
+   "find",
+   "inventory",
+   "y",
+   "U,D",
+   "35",
+   "r22",
+   "Each of the four MAP-3 PDFs on 6 August has a determined result under the actual Individual award content rule.",
+   "U accounts for the V roster. Aster and Lotus have the same-line name and grant amount required by D. Clover has only names and Reed only department totals."
+  ],
+  "reply": "3f7a6284ec8a562522c0dd37dfe6d1cb92f620164010b90b7f2f2d525bce2385",
+  "previous": "de6c680c88a75793c07bac2c22288256586ed3d6eedf5378c39573b379bf286e",
+  "hash": "45328b78c2ea0238ad75650031b3ae8d6df1aeeb740779af2f90de58b154c106"
+ },
+ {
+  "command": [
+   "find",
+   "all-members",
+   "y",
+   "-",
+   "35,23,26",
+   "r27",
+   "Every automatically tagged MAP-3 PDF on 6 August satisfies the Individual award content rule.",
+   "V tags only Aster and Lotus. Both meet the same-line requirement in D per U."
+  ],
+  "reply": "72e240443a39bcc7607ac27095d6b9b56d297700716115bb123095f6af53e53e",
+  "previous": "45328b78c2ea0238ad75650031b3ae8d6df1aeeb740779af2f90de58b154c106",
+  "hash": "ef521c6274af66d4e0c0019efa737fb409cc2f70f0ccaf30a3add2c9dc783588"
+ },
+ {
+  "command": [
+   "find",
+   "all-members",
+   "y",
+   "-",
+   "35,41",
+   "r28",
+   "Every MAP-3 PDF satisfying the Individual award rule on 6 August was automatically tagged.",
+   "The only qualifying files under D in U are Aster and Lotus. V marks both tagged. Neither untagged file qualifies."
+  ],
+  "reply": "dc5f7e9d6d6c6e8f57a506d006381a88672d52c34dee9180e9b40f8e598b530e",
+  "previous": "ef521c6274af66d4e0c0019efa737fb409cc2f70f0ccaf30a3add2c9dc783588",
+  "hash": "558d71cf8f8f1ff96538449f00774d2f3c6ac0f9d63158c4b7ba45025677aebb"
+ },
+ {
+  "command": [
+   "find",
+   "entity-count",
+   "n",
+   "-",
+   "41",
+   "r29",
+   "Exactly one distinct MAP-3 PDF satisfies the Individual award rule on 6 August.",
+   "Counting each MAP-3 file name once under D gives two matches in U, Aster and Lotus."
+  ],
+  "reply": "1f3bb39e8296ade623e6b9dadfaf684ddf9680db6ed3ded301ce60ed600e5675",
+  "previous": "558d71cf8f8f1ff96538449f00774d2f3c6ac0f9d63158c4b7ba45025677aebb",
+  "hash": "7e276b32f2f04013f7e689e853e1b72f1b6550d5d329e679c30b6f7973878828"
+ },
+ {
+  "command": [
+   "find",
+   "overlap",
+   "y",
+   "-",
+   "37,24,26",
+   "r30",
+   "At least one MAP-3 PDF satisfying the Individual award content rule reached the campus print room by noon UTC on 6 August.",
+   "E verifies delivery of Clover and Lotus at 10:45 UTC. Of those two MAP-3 names, exactly Lotus qualifies in U under D."
+  ],
+  "reply": "c113bb92d97764aefe4713e18322f6bcf20fa40d173af25009ce8d466b3511e7",
+  "previous": "7e276b32f2f04013f7e689e853e1b72f1b6550d5d329e679c30b6f7973878828",
+  "hash": "8d34c0834dc8a2ce8c7afe164cbada9ad95c0a857ca083439924f6ae87caada6"
+ },
+ {
+  "command": [
+   "find",
+   "all-members",
+   "n",
+   "U",
+   "37",
+   "r31",
+   "All MAP-3 PDFs delivered to the campus print room by noon UTC on 6 August contained only department totals.",
+   "Both deliveries in E contradict this. U verifies recipient names in Clover and name and grant pairs in Lotus."
+  ],
+  "reply": "02216d821bb7d4ed925ceb1fc4a9703c42e8aee46c3fbd40378505837f14294e",
+  "previous": "8d34c0834dc8a2ce8c7afe164cbada9ad95c0a857ca083439924f6ae87caada6",
+  "hash": "9929809b0a4d961c1ded4c7cee51aebe01859e5f4b7c9dad335751f7ace3cd1b"
+ },
+ {
+  "command": [
+   "find",
+   "partition",
+   "u",
+   "F",
+   "45",
+   "r32",
+   "At least one page of a MAP-3 PDF satisfying the Individual award rule was printed at the campus print room by noon UTC on 6 August.",
+   "Qualifying Lotus reached the room. F records 360 pages for the full day with no file names or print times, leaving morning printing unresolved.",
+   "Obtain timestamped output identifying a qualifying MAP-3 file or a complete morning allocation excluding all qualifying files."
+  ],
+  "reply": "17420c6bbc6e948e36e97e837db920c10c8997df8043a794576d272d5e1ef9bf",
+  "previous": "9929809b0a4d961c1ded4c7cee51aebe01859e5f4b7c9dad335751f7ace3cd1b",
+  "hash": "bf39d18ace740aa4670020b66f916dc9e7a0b1123e8af3b6fb71d5c074ee4e42"
+ },
+ {
+  "command": [
+   "find",
+   "entity-count",
+   "n",
+   "-",
+   "35,41",
+   "r33",
+   "Exactly two MAP-3 PDFs were incorrectly tagged Individual award on 6 August.",
+   "V tags only Aster and Lotus and both qualify under D in U. Zero distinct MAP-3 PDFs were incorrectly tagged."
+  ],
+  "reply": "c45aa4d0c6ca9c561fd97e1244adf865627a7812a38c43ebb8db77d6e9ea53a0",
+  "previous": "bf39d18ace740aa4670020b66f916dc9e7a0b1123e8af3b6fb71d5c074ee4e42",
+  "hash": "a0982057088d8553a1019fc12490beaf974abcabba690cab27a1999d14db4fe8"
+ },
+ {
+  "command": [
+   "find",
+   "overlap",
+   "y",
+   "U",
+   "37",
+   "r34",
+   "At least one MAP-3 PDF containing recipient names reached the campus print room by noon UTC on 6 August.",
+   "Both MAP-3 PDFs in the 10:45 UTC receipt in E, Clover and Lotus, contain recipient names per U."
+  ],
+  "reply": "6067ef7d7a5483732660bb249883136f90d905bb082bf4fc3e0069f9fc939cde",
+  "previous": "a0982057088d8553a1019fc12490beaf974abcabba690cab27a1999d14db4fe8",
+  "hash": "2c6b09eba1ec99c48d444a13bde3525b791cc42189c7589cb63d27b169f2e91e"
+ },
+ {
+  "command": [
+   "report",
+   "18",
+   "19",
+   "23",
+   "24",
+   "25",
+   "26",
+   "35",
+   "36",
+   "37",
+   "38",
+   "39",
+   "40",
+   "41",
+   "42",
+   "43",
+   "44",
+   "45",
+   "46",
+   "47",
+   "48",
+   "49"
+  ],
+  "reply": "4d98e02703036db7f4fdd2a446419ffdff68a4d74860d6a1306e75c9e06df037",
+  "previous": "2c6b09eba1ec99c48d444a13bde3525b791cc42189c7589cb63d27b169f2e91e",
+  "hash": "d30a4470980250595cd276ab3c6679f4a70f3dd302629839327fe4e549163dc0"
+ }
+]

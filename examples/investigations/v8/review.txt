@@ -1,0 +1,7 @@
+Before handing off, check what another analyst could miss. Add a finding from existing steps wherever they already support it.
+
+• State the exact item, action, place and time. Separate what was observed at one instant from what is known across a period. Cite only the source actually supplied.
+• For a group, report who belongs, duplicates or omissions, and how many have a usable result. Say explicitly whether everyone was covered. A missing result can prove coverage incomplete while the member’s actual state stays unknown.
+• Distinguish events from attempts, copies and status messages. Say which records describe the same event and which represent separate events.
+• Separate possession, use and the person responsible. If the evidence rules out a plausible alternative, say so explicitly. Keep unresolved alternatives open.
+• Check each claim against its exhibits, including contrary evidence. State the gap and the evidence that could resolve it. Keep the earlier result when revisiting.

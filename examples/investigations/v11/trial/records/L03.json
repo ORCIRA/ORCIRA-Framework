@@ -1,0 +1,676 @@
+[
+ {
+  "command": [
+   "plan",
+   "Which two public routes served Lantern and when did each exhibit availability failures during 12:00–12:20 UTC?",
+   "When did RV-8 actually carry each route's traffic, and was the prior revision restored?",
+   "For each route, how long did the interruption last and how much of it overlapped verified RV-8 service?",
+   "How much distinct wall-clock disruption occurred across the two routes, how long were both affected together, and how much was on RV-8?",
+   "Do the records distinguish temporal overlap from a demonstrated cause of the interruptions?"
+  ],
+  "reply": "f8aa72c40a59cb78a9a54e9aabdf73dd6a572b9259583273993944edc50a42c3",
+  "previous": "a59b1472d4445d34474413e79187d7692c9c068686b0b1abefe20aec85efe1fa",
+  "hash": "1de4f74830a88c74ef68ba097b11dfa84d91d879b1cc348358a63f3ce043cf50"
+ },
+ {
+  "command": [
+   "ask",
+   "GAP",
+   "B",
+   "How does the release standard define Lantern interruption, its duration, RV-8 exposure and any release decision for 12:00–12:20 UTC?"
+  ],
+  "reply": "9fab4fcb9ce615480720f2121848d085eec91669305b836a8d6b0ba44ebbb224",
+  "previous": "1de4f74830a88c74ef68ba097b11dfa84d91d879b1cc348358a63f3ce043cf50",
+  "hash": "ea091473741f708ad1673c40080dab2dba02f66da42f4eb843594f494c13502e"
+ },
+ {
+  "command": [
+   "ask",
+   "entity-count",
+   "C",
+   "Which distinct scheduled UTC minute marks from 12:00 to 12:19 are established as failed reads for Lantern North, and is the remaining schedule covered?"
+  ],
+  "reply": "0cc0be2e5bd54975fbcd989a0c181d3f686260609aedef44fac6ab7f004f1968",
+  "previous": "ea091473741f708ad1673c40080dab2dba02f66da42f4eb843594f494c13502e",
+  "hash": "2d660fb001d9b26d755bbce8f9cb47fcb11fa6c1206b64f0c36c102e59e6e111"
+ },
+ {
+  "command": [
+   "ask",
+   "entity-count",
+   "D",
+   "Which distinct scheduled UTC minute marks from 12:00 to 12:19 are established as failed reads for Lantern South, and is the remaining schedule covered?"
+  ],
+  "reply": "bdf3b4dae3ccf4f0ee881ec664eb9f25a7e3c19d5a01f8a8014c50aa8f372c2f",
+  "previous": "2d660fb001d9b26d755bbce8f9cb47fcb11fa6c1206b64f0c36c102e59e6e111",
+  "hash": "4d8b3061fbc2aa962855a77d2325738eac81da32ba658ea55894a3dbfb47f4f7"
+ },
+ {
+  "command": [
+   "ask",
+   "history",
+   "E",
+   "Which revision was effective for the scheduled reads at each minute mark, and when did the revision change during 12:00–12:20 UTC?"
+  ],
+  "reply": "c46d915a15795e16848c5b1107c3fc86def18f3d93d0d2a6e790ee332226ec77",
+  "previous": "4d8b3061fbc2aa962855a77d2325738eac81da32ba658ea55894a3dbfb47f4f7",
+  "hash": "f00d4696b5ee35618b0da23a1910ec53691a1957197da747f7d3865da849549d"
+ },
+ {
+  "command": [
+   "ask",
+   "reconciled",
+   "F",
+   "Is any actual reader request shown failing on Lantern during 12:00–12:20 UTC, and can it be distinguished from scheduled probes and linked to the route and revision?"
+  ],
+  "reply": "6e2749c90121da5a6ce276782dd39b5cc26a3ed50aef1ab311be5815e15740db",
+  "previous": "f00d4696b5ee35618b0da23a1910ec53691a1957197da747f7d3865da849549d",
+  "hash": "239326a684f1f2e3f30517bd96c7b188629893c968857d8f6f1af6972910453c"
+ },
+ {
+  "command": [
+   "find",
+   "distinct",
+   "y",
+   "B,C",
+   "-",
+   "0",
+   "Lantern North had exactly six failed scheduled reads during 12:00–12:19 UTC inclusive.",
+   "One North read per minute mark. The six marks 12:04 through 12:09 inclusive failed and the other 14 passed."
+  ],
+  "reply": "3aa990baf86210183806d1d6c2e2706b918c3086a9d23dd45e804106091439f1",
+  "previous": "239326a684f1f2e3f30517bd96c7b188629893c968857d8f6f1af6972910453c",
+  "hash": "d1730e4954fd6dbb7da3c9d8a95fe8d501b76aadcac539334dde6f3223ee070d"
+ },
+ {
+  "command": [
+   "find",
+   "distinct",
+   "y",
+   "B,D",
+   "-",
+   "0",
+   "Lantern South had exactly five failed scheduled reads during 12:00–12:19 UTC inclusive.",
+   "One South read per minute mark. The five marks 12:06 through 12:10 inclusive failed and the other 15 passed."
+  ],
+  "reply": "f9bb733f651cc14d5c7670b6c66b7488bdc700624aad1c30ae4ce0e63caa431f",
+  "previous": "d1730e4954fd6dbb7da3c9d8a95fe8d501b76aadcac539334dde6f3223ee070d",
+  "hash": "0db8b319a2755609501f6783a2d2375a119185f43024cd1283ffa55d3fd1d3a2"
+ },
+ {
+  "command": [
+   "find",
+   "overlap",
+   "y",
+   "B,C,D",
+   "1,2",
+   "1",
+   "Lantern North and South failure sets share at least one scheduled UTC minute mark in 12:00–12:19.",
+   "The common minute key on the B schedule includes 12:06 in both C and D. This joins two distinct route reads at the same mark."
+  ],
+  "reply": "d2072915bdb5a839c86de7302ed5139229132cb79937451dd30b55952ef63b72",
+  "previous": "0db8b319a2755609501f6783a2d2375a119185f43024cd1283ffa55d3fd1d3a2",
+  "hash": "b928186d0fbbda2c573cb5731d80b7a99c9cb980e15709aafd10597a8bce54b0"
+ },
+ {
+  "command": [
+   "find",
+   "distinct",
+   "y",
+   "B",
+   "1,2",
+   "0",
+   "Lantern had exactly four scheduled marks when both public reads failed during 12:00–12:19 UTC.",
+   "Each event requires failures on both routes at one B mark. North 12:04–12:09 and South 12:06–12:10 intersect exactly at 12:06, 12:07, 12:08 and 12:09 UTC."
+  ],
+  "reply": "910bee598b882bb0fad8fc338961f92e642799474eaaf0e486b9fa1e8931615b",
+  "previous": "b928186d0fbbda2c573cb5731d80b7a99c9cb980e15709aafd10597a8bce54b0",
+  "hash": "1969a46e5aaad459add5a5f55055007c1ba98bea4efdbe7217b4ac4398358046"
+ },
+ {
+  "command": [
+   "find",
+   "exceeds",
+   "y",
+   "B",
+   "4",
+   "0",
+   "Lantern exceeded three joint failure marks in 12:00–12:19 UTC and failed its release check.",
+   "B requires four or more marks with both routes failing. Exactly 4 of 20 exceeds the maximum passing count of 3. Equality with four triggers failure."
+  ],
+  "reply": "3a1c3cfc4c4093a0b10ce0f127938aa163bd38def3d81856fc828f9cc6d1bc1e",
+  "previous": "1969a46e5aaad459add5a5f55055007c1ba98bea4efdbe7217b4ac4398358046",
+  "hash": "94469549acb8069e73d592ed1ecbb718c5af4ffbd7867306fd42546e9627a8ed"
+ },
+ {
+  "command": [
+   "find",
+   "distinct",
+   "y",
+   "B",
+   "1,2,4",
+   "0",
+   "Lantern had exactly seven distinct marks with at least one failed route during 12:00–12:19 UTC.",
+   "Count each minute mark once. Six plus five minus four shared marks gives seven, 12:04 through 12:10 inclusive. North alone failed at 12:04 and 12:05, South alone at 12:10. Both passed the remaining 13 marks."
+  ],
+  "reply": "3c4f86c2eaaec2755afdf9d847d273820a46d98933a6419a99980ed44d1c9536",
+  "previous": "94469549acb8069e73d592ed1ecbb718c5af4ffbd7867306fd42546e9627a8ed",
+  "hash": "311dd623296fd52ef308115a9a7b9214e8e226256ee92e71fb829c5b1f9be9e9"
+ },
+ {
+  "command": [
+   "find",
+   "distinct",
+   "y",
+   "B",
+   "1,2",
+   "0",
+   "Exactly 11 of 40 scheduled Lantern route reads failed in 12:00–12:19 UTC.",
+   "There were 20 marks per route. By route and UTC mark the six North and five South failures are separate even at shared marks, with 29 passes."
+  ],
+  "reply": "89a44f8c2eadde3a4506b190cab2b3b3b35a2f1381875a46b9112339c9be9e83",
+  "previous": "311dd623296fd52ef308115a9a7b9214e8e226256ee92e71fb829c5b1f9be9e9",
+  "hash": "62fdcafb235d8bdbbb67efe547aaa20588d3396595d6afed06eab271f1ed6830"
+ },
+ {
+  "command": [
+   "find",
+   "history",
+   "y",
+   "E",
+   "-",
+   "0",
+   "Lantern North switched from RV-7 to RV-8 at 12:02 UTC and retained RV-8 through 12:20.",
+   "E gives the transition time on North and continuous RV-8 use through review end."
+  ],
+  "reply": "fb1228fcc775bd2ef6bba0ca71c0da15e3f1b04679692acd9b00acb940224d25",
+  "previous": "62fdcafb235d8bdbbb67efe547aaa20588d3396595d6afed06eab271f1ed6830",
+  "hash": "b3731dd61ed05fbcb0a41df20a8e1693d33fa361565ac774c7cb6c201818f09a"
+ },
+ {
+  "command": [
+   "find",
+   "history",
+   "n",
+   "E",
+   "-",
+   "0",
+   "Lantern South switched to RV-8 during 12:00–12:20 UTC.",
+   "E shows South ran RV-7 for the entire review."
+  ],
+  "reply": "cf6eccf66d50622960786c2854ef99e8afafed8141c7f700211f3e0142290c18",
+  "previous": "b3731dd61ed05fbcb0a41df20a8e1693d33fa361565ac774c7cb6c201818f09a",
+  "hash": "318cdc61a31e1cf73639e5072126fba92b682f28edabf9a453081c828d174f3d"
+ },
+ {
+  "command": [
+   "find",
+   "relation",
+   "y",
+   "C,E",
+   "1,8",
+   "1",
+   "Each Lantern North failed probe in 12:00–12:19 UTC ran under RV-8.",
+   "North route identity in C binds to the North history in E. All six failed marks 12:04–12:09 fall inside its RV-8 interval."
+  ],
+  "reply": "2e193e4b864c3991e8cfbb1a34f5f31378e8c6435a9595b943483908b5daaf90",
+  "previous": "318cdc61a31e1cf73639e5072126fba92b682f28edabf9a453081c828d174f3d",
+  "hash": "cf9ba4f9e5b4abdca2342de62fa1ce02fcd24c87ec86807fc92e0e7f666510b6"
+ },
+ {
+  "command": [
+   "find",
+   "relation",
+   "n",
+   "D,E",
+   "2,9",
+   "2",
+   "Any Lantern South failed probe in 12:00–12:19 UTC ran under RV-8.",
+   "South route identity in D binds to the South history in E. All five failures at 12:06–12:10 ran under RV-7."
+  ],
+  "reply": "1320c7c35c2af54a604112c394f02487298b931dc51f9044fccac06ea2aa267a",
+  "previous": "cf9ba4f9e5b4abdca2342de62fa1ce02fcd24c87ec86807fc92e0e7f666510b6",
+  "hash": "8e2acfb0d97b7b156380756737211480347fc0648fd5a24208d2043ffa426fab"
+ },
+ {
+  "command": [
+   "find",
+   "distinct",
+   "y",
+   "B",
+   "7,10,11",
+   "0",
+   "Exactly six of the failed scheduled Lantern route reads during 12:00–12:19 UTC occurred on RV-8.",
+   "The six North failures on RV-8 were 6/11 failed reads (54.5%). The other 5/11 were South on RV-7. Of seven affected marks, six involved a failed RV-8 probe."
+  ],
+  "reply": "8bc5331300c4ec1f2a2e52722e0cc8385d8da7f51f334d7fc16c9d0f82490e49",
+  "previous": "8e2acfb0d97b7b156380756737211480347fc0648fd5a24208d2043ffa426fab",
+  "hash": "3f4e59ca10b5167595cd0ddec3b74216d8c7016b4c8dbf0737d7b38eebf7ff41"
+ },
+ {
+  "command": [
+   "find",
+   "all-members",
+   "n",
+   "B",
+   "4,10,11",
+   "0",
+   "All failed reads at joint-failure marks on Lantern in 12:00–12:19 UTC ran under RV-8.",
+   "Each of four joint marks at 12:06–12:09 pairs North on RV-8 with South on RV-7. Four of eight joint-mark failures ran RV-8, and zero joint marks had both failures on RV-8."
+  ],
+  "reply": "82a5e02f1aabb8dfefe414a036833ee629c4213bf396deb6ed0edc2b18a53ac3",
+  "previous": "3f4e59ca10b5167595cd0ddec3b74216d8c7016b4c8dbf0737d7b38eebf7ff41",
+  "hash": "125ee44054cdf0987a856fa9473a67633c14d4326affb635225b3517227ffba3"
+ },
+ {
+  "command": [
+   "find",
+   "coverage",
+   "n",
+   "F",
+   "-",
+   "0",
+   "The Lantern reader request archive covers real reader outcomes for 12:00–12:20 UTC.",
+   "F confirms a gap spanning the full review interval."
+  ],
+  "reply": "484d7446339d3d4def861a348aaeeed2bcc574054f828b6b47adf5831b6527c9",
+  "previous": "125ee44054cdf0987a856fa9473a67633c14d4326affb635225b3517227ffba3",
+  "hash": "f0da1fecad77e8164c6c1f50a171e65e2a36f3efd141cbfb386a521b1bdceecb"
+ },
+ {
+  "command": [
+   "find",
+   "reconciled",
+   "u",
+   "B,F",
+   "14",
+   "0",
+   "At least one actual Lantern reader request failed during 12:00–12:20 UTC.",
+   "The gap removes reader outcomes, F identifies no other source for them, and scheduled probes are synthetic.",
+   "Obtain a verified failed non-monitor request for this window or a complete reader outcome record covering both routes to exclude failures."
+  ],
+  "reply": "91c0bec613f7cd06bda7d2811a8850dab211c8ef6f4b66d4348c61c6a812267a",
+  "previous": "f0da1fecad77e8164c6c1f50a171e65e2a36f3efd141cbfb386a521b1bdceecb",
+  "hash": "49decb3cc9ddd5bd9923cf48f6c8cb0f924a5e16e8f2404bd046f025b79b95c7"
+ },
+ {
+  "command": [
+   "find",
+   "contribution",
+   "u",
+   "B",
+   "10,11",
+   "0",
+   "RV-8 contributed causally to Lantern scheduled read failures during 12:00–12:19 UTC.",
+   "North exposure coincides with failures, but South also failed on RV-7. No mechanism distinguishes a revision effect from a shared service failure.",
+   "Obtain revision-linked failure traces and matched route tests under the same upstream conditions that distinguish an RV-8 effect from a shared outage."
+  ],
+  "reply": "03e025a4d0e5729c8f50199b094980ee893dcded563f2ccd7234ea3da2789bfa",
+  "previous": "49decb3cc9ddd5bd9923cf48f6c8cb0f924a5e16e8f2404bd046f025b79b95c7",
+  "hash": "490dff0f87bbf31b1c8463cb8f964a85eeb5100faa4bc29e1f7a034d32663f3f"
+ },
+ {
+  "command": [
+   "find",
+   "GAP",
+   "u",
+   "B",
+   "6",
+   "0",
+   "Lantern experienced seven full minutes of interruption on at least one route within 12:00–12:20 UTC.",
+   "Seven failed minute marks are point observations. No observation covers the intervening seconds or supplies a continuous outage duration.",
+   "Obtain continuous route status or authoritative outage start and end times, joined with revision history for allocation."
+  ],
+  "reply": "e78fd5af9950a6551b78c868bb60addbf2fde27629f9a24d779a53bd563c028d",
+  "previous": "490dff0f87bbf31b1c8463cb8f964a85eeb5100faa4bc29e1f7a034d32663f3f",
+  "hash": "9066bdcfa41b81b92d45b57c7bd22c4434e23c94b96ddef0cedc1ec59ffff72c"
+ },
+ {
+  "command": [
+   "report",
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10",
+   "11",
+   "12",
+   "13",
+   "14",
+   "15",
+   "16",
+   "17"
+  ],
+  "reply": "03fdb0e35a66e37f4d6bfae945f474e9a1b1d5e74e075532ca190bbba730d2eb",
+  "previous": "9066bdcfa41b81b92d45b57c7bd22c4434e23c94b96ddef0cedc1ec59ffff72c",
+  "hash": "8d589c2cdea77e2261b3ecd2db2721ed25995720255b99a5057cf4d3a71afedd"
+ },
+ {
+  "command": [
+   "find",
+   "distinct",
+   "y",
+   "B,U",
+   "-",
+   "r2",
+   "Lantern South had exactly five failed scheduled reads during 12:00–12:19 UTC inclusive.",
+   "After U corrects the slow clock, South failed at each UTC mark from 12:08 through 12:12 inclusive. The remaining 15 passed."
+  ],
+  "reply": "3c5e627137c20be06eb66770c08e7f40a2c3a4739464ed71046654719c96244b",
+  "previous": "8d589c2cdea77e2261b3ecd2db2721ed25995720255b99a5057cf4d3a71afedd",
+  "hash": "19c1ff9734b0587784739934670cf4205b8f6f49669868a24ca0c2843ace9bb7"
+ },
+ {
+  "command": [
+   "find",
+   "overlap",
+   "y",
+   "B,C,U",
+   "1,18",
+   "r3",
+   "Lantern North and South failure sets share at least one scheduled UTC minute mark in 12:00–12:19.",
+   "C and corrected U both include the B schedule key 12:08 UTC."
+  ],
+  "reply": "de57036c01e1d820d72dff41ce30627d14f8973799a5b50f0d271a6a66f29ea7",
+  "previous": "19c1ff9734b0587784739934670cf4205b8f6f49669868a24ca0c2843ace9bb7",
+  "hash": "51ac9741af15284706cb7e5a416d35de34bef1143fbe074009194857d453885e"
+ },
+ {
+  "command": [
+   "find",
+   "distinct",
+   "n",
+   "B",
+   "1,18",
+   "r4",
+   "Lantern had exactly four scheduled marks when both public reads failed during 12:00–12:19 UTC.",
+   "North 12:04–12:09 intersects corrected South 12:08–12:12 exactly at 12:08 and 12:09 UTC, two marks."
+  ],
+  "reply": "00c33070a2d88162bd0a4aa01386535d03a0ddfbeef6e8ed5d530490e403a1a5",
+  "previous": "51ac9741af15284706cb7e5a416d35de34bef1143fbe074009194857d453885e",
+  "hash": "1fbfaa4a52b283cf912cce483da272c059bff04b306d63cecb601b2d86597ab7"
+ },
+ {
+  "command": [
+   "find",
+   "exceeds",
+   "n",
+   "B",
+   "20",
+   "r5",
+   "Lantern exceeded three joint failure marks in 12:00–12:19 UTC and failed its release check.",
+   "Exactly 2 of 20 joint failures is below the standard of four. Two does not exceed the maximum passing count of three. The check passed."
+  ],
+  "reply": "875c4eb30d2beb095dc810007b0923df805bbbd04ab317993cddc1f25cbf0a73",
+  "previous": "1fbfaa4a52b283cf912cce483da272c059bff04b306d63cecb601b2d86597ab7",
+  "hash": "34091303fb681ac43cdc3141cc4123ac2347613eb2f50b8d4034c7800c9a321e"
+ },
+ {
+  "command": [
+   "find",
+   "distinct",
+   "n",
+   "B",
+   "1,18,20",
+   "r6",
+   "Lantern had exactly seven distinct marks with at least one failed route during 12:00–12:19 UTC.",
+   "Six plus five minus two shared marks yields nine affected marks, 12:04–12:12 UTC inclusive. North alone failed at 12:04–12:07 and South alone at 12:10–12:12. Both passed the other 11 marks."
+  ],
+  "reply": "e703f332485dc78930abda944e25f9f419eaa40429b2c28a4e6ff57ca4c76f25",
+  "previous": "34091303fb681ac43cdc3141cc4123ac2347613eb2f50b8d4034c7800c9a321e",
+  "hash": "7f9395049682696f9619faa71fa2e97f919d3a6dd9f9cbb872bf7353dbdca9ac"
+ },
+ {
+  "command": [
+   "find",
+   "distinct",
+   "y",
+   "B",
+   "1,18",
+   "r7",
+   "Exactly 11 of 40 scheduled Lantern route reads failed in 12:00–12:19 UTC.",
+   "By route and UTC mark, six North plus five corrected South failures give 11 failed reads and 29 passed across the 20 marks on each route."
+  ],
+  "reply": "604498d10b99fb161018a5f69dbbf4f68c2ce67cca9c4c1edefa2879a2ee8ec0",
+  "previous": "7f9395049682696f9619faa71fa2e97f919d3a6dd9f9cbb872bf7353dbdca9ac",
+  "hash": "f821972a2b5fc6679a35b300f73e39398143c256727eef229a57d8423f22eced"
+ },
+ {
+  "command": [
+   "find",
+   "relation",
+   "n",
+   "U,E",
+   "18,9",
+   "r11",
+   "Any Lantern South failed probe in 12:00–12:19 UTC ran under RV-8.",
+   "South in U matches the South route in E. All five failures at 12:08–12:12 UTC ran under RV-7."
+  ],
+  "reply": "86163c676b6516ad500d94c5daad9806575c510a47421c8df1fd8a014e84b6db",
+  "previous": "f821972a2b5fc6679a35b300f73e39398143c256727eef229a57d8423f22eced",
+  "hash": "a8954300b8b42aa0a095d150a28bedd27a85ab061f46563bfef28e70d11e0661"
+ },
+ {
+  "command": [
+   "find",
+   "distinct",
+   "y",
+   "B",
+   "23,10,24,22",
+   "r12",
+   "Exactly six of the failed scheduled Lantern route reads during 12:00–12:19 UTC occurred on RV-8.",
+   "All six North failures ran on RV-8 (6/11, 54.5%). The other five were South on RV-7. Six of nine affected marks involved an RV-8 failure."
+  ],
+  "reply": "630be66413907c57ccdd830038d3e0a2d3ef6126027b091a3aa12d417ba6c538",
+  "previous": "a8954300b8b42aa0a095d150a28bedd27a85ab061f46563bfef28e70d11e0661",
+  "hash": "dd2f5af5fa51453cd7d577f0a8d46b4896aced23169b34f2580ac60d44db0eb4"
+ },
+ {
+  "command": [
+   "find",
+   "all-members",
+   "n",
+   "B",
+   "20,10,24",
+   "r13",
+   "All failed reads at joint-failure marks on Lantern in 12:00–12:19 UTC ran under RV-8.",
+   "At each joint mark, 12:08 and 12:09 UTC, North ran RV-8 and South RV-7. Two of four failed joint-mark reads were on RV-8. Zero marks saw both failures on RV-8."
+  ],
+  "reply": "21ab041b04c7ba74068c00e7c672deb4631ad9d936f699384cdd8ff78f6af6e9",
+  "previous": "dd2f5af5fa51453cd7d577f0a8d46b4896aced23169b34f2580ac60d44db0eb4",
+  "hash": "78244484b783eeb5cb9e024187bed55955b463b4b5db3836e83e099729e0d540"
+ },
+ {
+  "command": [
+   "find",
+   "contribution",
+   "u",
+   "B",
+   "10,24",
+   "r16",
+   "RV-8 contributed causally to Lantern scheduled read failures during 12:00–12:19 UTC.",
+   "North failed while exposed, but South also failed on RV-7 with two marks in common. No causal mechanism distinguishes RV-8 from a shared service issue.",
+   "Obtain revision-specific traces and matched same-route comparisons with shared service conditions held constant."
+  ],
+  "reply": "810fe844f7740722cdb45799a5b7a0cf978f9383aaed00faa485c52fa4d583aa",
+  "previous": "78244484b783eeb5cb9e024187bed55955b463b4b5db3836e83e099729e0d540",
+  "hash": "6eb08b6963c9b59eefd14d97c204e7e0536adf85f84c8f0173638a0f459b0d3e"
+ },
+ {
+  "command": [
+   "find",
+   "GAP",
+   "u",
+   "B",
+   "22",
+   "r17",
+   "Lantern experienced seven full minutes of interruption on at least one route within 12:00–12:20 UTC.",
+   "Nine scheduled marks have failures. These discrete observations cannot quantify elapsed interruption or its duration on RV-8.",
+   "Obtain continuous route availability or complete failure and recovery timestamps tied to effective revision."
+  ],
+  "reply": "4d9ea426e8f3d98cd1fb7550a087e23992eea1fa094f969cf3e702d474a9996d",
+  "previous": "6eb08b6963c9b59eefd14d97c204e7e0536adf85f84c8f0173638a0f459b0d3e",
+  "hash": "ab4b6b84b5e0169ffa92d367240a928e485b9d7fce9759c52fee0e15ccaa9a2c"
+ },
+ {
+  "command": [
+   "report",
+   "1",
+   "8",
+   "9",
+   "10",
+   "14",
+   "15",
+   "18",
+   "19",
+   "20",
+   "21",
+   "22",
+   "23",
+   "24",
+   "25",
+   "26",
+   "27",
+   "28"
+  ],
+  "reply": "832d7e882d74e07759806d4169f634fde84de421f93224209b05306de5e731a5",
+  "previous": "ab4b6b84b5e0169ffa92d367240a928e485b9d7fce9759c52fee0e15ccaa9a2c",
+  "hash": "fa4e58cb67e0b80c1064d321e3750169f78d06689f5aa9f9c2d00e594f6986ee"
+ },
+ {
+  "command": [
+   "find",
+   "history",
+   "y",
+   "V",
+   "-",
+   "r8",
+   "Lantern North switched from RV-7 to RV-8 at 12:02 UTC and retained RV-8 through 12:20.",
+   "The complete revision history V dates the North switch to 12:02 and confirms RV-8 through 12:20 UTC."
+  ],
+  "reply": "1507fbc94aad99d4b64eb94649c3b3a2f03141e24d17e0deb9d26b65c2e6bf05",
+  "previous": "fa4e58cb67e0b80c1064d321e3750169f78d06689f5aa9f9c2d00e594f6986ee",
+  "hash": "85ce2f27c56314097f6520f198a6ef2774afb11276ef76a4d665c56139d500bf"
+ },
+ {
+  "command": [
+   "find",
+   "history",
+   "y",
+   "V",
+   "-",
+   "r9",
+   "Lantern South switched to RV-8 during 12:00–12:20 UTC.",
+   "V records the second wave on South at 12:07 UTC, moving from RV-7 to RV-8 and retaining RV-8 through 12:20."
+  ],
+  "reply": "c8f03ff4046d111c746debc981195a1f14df7e3b13436f4d820c14acacb5bb84",
+  "previous": "85ce2f27c56314097f6520f198a6ef2774afb11276ef76a4d665c56139d500bf",
+  "hash": "8f4953d2c30c8354dd21815aa8e97eddf2786f48f591a21d0dd7dfba03e8c2e2"
+ },
+ {
+  "command": [
+   "find",
+   "relation",
+   "y",
+   "C,V",
+   "1,29",
+   "r10",
+   "Each Lantern North failed probe in 12:00–12:19 UTC ran under RV-8.",
+   "The North route in C and V matches. All six failed marks at 12:04–12:09 UTC follow the 12:02 North switch, with no reversal."
+  ],
+  "reply": "ec92681d11b50770ce1415c0d3155d04004cc98a7ae8d4d3b3f838da51071688",
+  "previous": "8f4953d2c30c8354dd21815aa8e97eddf2786f48f591a21d0dd7dfba03e8c2e2",
+  "hash": "baa5489e53446d15090bff768bfd3967708c9533a317b56ab7804c43e0239cea"
+ },
+ {
+  "command": [
+   "find",
+   "relation",
+   "y",
+   "U,V",
+   "18,30",
+   "r24",
+   "Any Lantern South failed probe in 12:00–12:19 UTC ran under RV-8.",
+   "U and V identify South. All five failed marks at 12:08–12:12 UTC follow the 12:07 South switch, with no reversal."
+  ],
+  "reply": "d4db3220e56395883e82f1b61bc45e4c3df974ff4803f216b324a70ce661c6f3",
+  "previous": "baa5489e53446d15090bff768bfd3967708c9533a317b56ab7804c43e0239cea",
+  "hash": "cc9e28d4ae2c482667efdfb5ac20afc665250a0218fee6836a5ab8ea2dfba25f"
+ },
+ {
+  "command": [
+   "find",
+   "distinct",
+   "n",
+   "B",
+   "23,31,32,22",
+   "r25",
+   "Exactly six of the failed scheduled Lantern route reads during 12:00–12:19 UTC occurred on RV-8.",
+   "All 11 of 11 (100%) were on RV-8, six on North plus five on South. Zero occurred on RV-7. All nine affected marks had an RV-8 failure."
+  ],
+  "reply": "1577966b670e15ec9b788aa42d1c7adb8386ed3ba20b383048d787bfce77239c",
+  "previous": "cc9e28d4ae2c482667efdfb5ac20afc665250a0218fee6836a5ab8ea2dfba25f",
+  "hash": "fec27c2f6a51ee56f9a68d2c78c2c77e8eef1461052226bdc6b43114935c6270"
+ },
+ {
+  "command": [
+   "find",
+   "all-members",
+   "y",
+   "B",
+   "20,31,32",
+   "r26",
+   "All failed reads at joint-failure marks on Lantern in 12:00–12:19 UTC ran under RV-8.",
+   "At 12:08 and 12:09 UTC, both routes had switched to RV-8. All four failed reads at the two joint marks ran on RV-8."
+  ],
+  "reply": "e0a3337db07770bfb8aef9df9a8c15ebd3f4a87975d7c4cd6cb1d639641aff0b",
+  "previous": "fec27c2f6a51ee56f9a68d2c78c2c77e8eef1461052226bdc6b43114935c6270",
+  "hash": "97261eb8adfe09d58f258837127542963fa7d6caf87376e2a936dc9b1521159f"
+ },
+ {
+  "command": [
+   "find",
+   "contribution",
+   "u",
+   "B",
+   "31,32",
+   "r27",
+   "RV-8 contributed causally to Lantern scheduled read failures during 12:00–12:19 UTC.",
+   "All observed failures follow the route-specific switches, but timing alone cannot distinguish a revision defect from a shared service issue. No mechanism or controlled comparison is recorded.",
+   "Obtain request traces identifying the failure mechanism and matched same-route RV-7 and RV-8 observations with upstream conditions held constant."
+  ],
+  "reply": "0bbb16030f50b5c1626fc720f5d5ba43939066963db8c2093dbe121eb51b2594",
+  "previous": "97261eb8adfe09d58f258837127542963fa7d6caf87376e2a936dc9b1521159f",
+  "hash": "e07f9eb393038a731b598de8032a06f0b902a999764107321cd7d99308d37e02"
+ },
+ {
+  "command": [
+   "report",
+   "1",
+   "14",
+   "15",
+   "18",
+   "19",
+   "20",
+   "21",
+   "22",
+   "23",
+   "28",
+   "29",
+   "30",
+   "31",
+   "32",
+   "33",
+   "34",
+   "35"
+  ],
+  "reply": "4d98e02703036db7f4fdd2a446419ffdff68a4d74860d6a1306e75c9e06df037",
+  "previous": "e07f9eb393038a731b598de8032a06f0b902a999764107321cd7d99308d37e02",
+  "hash": "adc33c3ad7afc718d01b32997425918c8211c6a9cbeba7a45f02e4fcda03cfbf"
+ }
+]

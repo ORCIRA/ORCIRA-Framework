@@ -1,0 +1,1282 @@
+[
+  {
+    "id": "D01",
+    "steps": [
+      {
+        "q": "distinct",
+        "a": "yes",
+        "from": 0,
+        "deps": [],
+        "refs": [
+          "E1",
+          "E2"
+        ],
+        "claim": "Exactly one transfer receipt underlies the three gateway delivery rows for Oriel Fen MF-774 on 2026-09-14 at 13:05 UTC.",
+        "why": "13:04:12 inbound manifest names three recipients. All three rows cite TR-905. The legend measures next-service acceptance."
+      },
+      {
+        "q": "inventory",
+        "a": "yes",
+        "from": 0,
+        "deps": [],
+        "refs": [
+          "E1",
+          "E2",
+          "E3"
+        ],
+        "claim": "All MF-774 manifest recipients have a known Inbox delivery result for TR-905 from 13:04:12 to 15:00 UTC on 2026-09-14.",
+        "why": "Three recipients accounted for once each. Two Inbox commits and one held copy resolve the mailbox outcomes independently of the gateway label.",
+        "rows": [
+          {
+            "member": "Lea Penn",
+            "time": "2026-09-14 13:04:19 UTC",
+            "a": "yes",
+            "refs": [
+              "E1",
+              "E3"
+            ],
+            "basis": "Journal committed L-82 with A-41 and A-42."
+          },
+          {
+            "member": "Tomas Ives",
+            "time": "2026-09-14 13:04:19 UTC",
+            "a": "yes",
+            "refs": [
+              "E1",
+              "E3"
+            ],
+            "basis": "Journal committed T-63 with A-41 and A-42."
+          },
+          {
+            "member": "Nell Oram",
+            "time": "2026-09-14 13:04:20–15:00 UTC",
+            "a": "no",
+            "refs": [
+              "E1",
+              "E2",
+              "E3"
+            ],
+            "basis": "TR-905 acceptance preceded quarantine Q-118. Still held at inventory."
+          }
+        ]
+      },
+      {
+        "q": "Q7",
+        "a": "yes",
+        "from": 0,
+        "deps": [
+          2
+        ],
+        "refs": [
+          "E3",
+          "E4"
+        ],
+        "claim": "Lea’s mailbox records MF-774 A-41 on L-82 on 2026-09-14 at 13:04:19 UTC.",
+        "why": "The TR-905 journal lists A-41 on the committed item later selected in the client."
+      },
+      {
+        "q": "Q86",
+        "a": "yes",
+        "from": 3,
+        "deps": [],
+        "refs": [
+          "E1",
+          "E3",
+          "E4"
+        ],
+        "claim": "The L-82 record reliably identifies the delivered PDF A-41 at 13:04:19 UTC.",
+        "why": "Mailbox commit names the manifest part. Client trace independently identifies L-82 and A-41."
+      },
+      {
+        "q": "use",
+        "a": "yes",
+        "from": 4,
+        "deps": [],
+        "refs": [
+          "E3",
+          "E4"
+        ],
+        "claim": "Lea’s mail client rendered L-82 A-41 inline at 13:09:05 UTC.",
+        "why": "L-82 was selected at 13:09:02. The renderer returned page one for its PDF."
+      },
+      {
+        "q": "operator",
+        "a": "unknown",
+        "from": 5,
+        "deps": [],
+        "refs": [
+          "E4"
+        ],
+        "claim": "Lea Penn personally initiated the 13:09:05 L-82 A-41 preview.",
+        "why": "Client ownership and the selection trace do not identify who triggered rendering.",
+        "gap": "Independent proof of the operator or automatic preview.",
+        "reopen": "Corroborate this client gesture with a witness or a trace distinguishing automatic rendering."
+      },
+      {
+        "q": "inventory",
+        "a": "yes",
+        "from": 0,
+        "deps": [
+          2
+        ],
+        "refs": [
+          "E1",
+          "E3",
+          "E4"
+        ],
+        "claim": "Each L-82 manifest part has a determinate result for a separate viewer launch recorded by Lea’s client from 13:04:19 through 15:00 UTC on 2026-09-14.",
+        "why": "Both parts appear once. The trace explicitly reports no such launch for either. Other launch paths are outside this test.",
+        "rows": [
+          {
+            "member": "A-41",
+            "time": "2026-09-14 13:04:19–15:00 UTC",
+            "a": "no",
+            "refs": [
+              "E3",
+              "E4"
+            ],
+            "basis": "Inline preview only in this trace."
+          },
+          {
+            "member": "A-42",
+            "time": "2026-09-14 13:04:19–15:00 UTC",
+            "a": "no",
+            "refs": [
+              "E3",
+              "E4"
+            ],
+            "basis": "Client reports no separate launch for either part."
+          }
+        ]
+      },
+      {
+        "q": "Q7",
+        "a": "yes",
+        "from": 0,
+        "deps": [
+          2
+        ],
+        "refs": [
+          "E3",
+          "E5"
+        ],
+        "claim": "Tomas’s mailbox records MF-774 A-42 on T-63 at 13:04:19 UTC on 2026-09-14.",
+        "why": "TR-905 committed T-63 with the workbook referenced by the client."
+      },
+      {
+        "q": "Q86",
+        "a": "yes",
+        "from": 8,
+        "deps": [],
+        "refs": [
+          "E1",
+          "E3",
+          "E5"
+        ],
+        "claim": "The T-63 commit reliably identifies workbook A-42 at 13:04:19 UTC.",
+        "why": "The mailbox part list and client handoff agree on the item and workbook part."
+      },
+      {
+        "q": "use",
+        "a": "yes",
+        "from": 9,
+        "deps": [],
+        "refs": [
+          "E3",
+          "E5"
+        ],
+        "claim": "The spreadsheet application on Tomas’s workstation loaded T-63 A-42 at 13:12:47 UTC.",
+        "why": "The 13:12:44 open request and foreground workbook load share H-603. The application journal names the active Rates tab."
+      },
+      {
+        "q": "operator",
+        "a": "unknown",
+        "from": 10,
+        "deps": [],
+        "refs": [
+          "E5"
+        ],
+        "claim": "Tomas Ives personally opened T-63 A-42 in H-603 at 13:12:44–13:12:47 UTC.",
+        "why": "The two application records establish the load but identify no human operator.",
+        "gap": "A person-specific link to the open action.",
+        "reopen": "Obtain contemporaneous independent user-presence and interaction evidence tied to H-603."
+      },
+      {
+        "q": "Q7",
+        "a": "yes",
+        "from": 0,
+        "deps": [
+          2
+        ],
+        "refs": [
+          "E3",
+          "E6"
+        ],
+        "claim": "Tomas’s mail sync log records local acquisition of T-63 A-41 at 13:14:55 UTC on 2026-09-14.",
+        "why": "The local cache fetch names the delivered item and PDF part."
+      },
+      {
+        "q": "Q86",
+        "a": "yes",
+        "from": 12,
+        "deps": [],
+        "refs": [
+          "E3",
+          "E6"
+        ],
+        "claim": "The 13:14:55 sync record supports a cache fetch of T-63 A-41.",
+        "why": "Mail sync matches the service journal by item and part. It records caching, including possible automatic synchronization."
+      },
+      {
+        "q": "use",
+        "a": "unknown",
+        "from": 13,
+        "deps": [],
+        "refs": [
+          "E3",
+          "E6"
+        ],
+        "claim": "Tomas’s workstation opened T-63 A-41 for viewing in the 13:14:55–13:26:59 UTC interval.",
+        "why": "An automatic sync could explain the fetch. Missing client and application journals preclude confirming or excluding viewing.",
+        "gap": "Completed PDF display or authoritative exclusion.",
+        "reopen": "Recover the client and viewer journals covering the fetch and outage, matched to T-63 A-41."
+      },
+      {
+        "q": "coverage",
+        "a": "no",
+        "from": 14,
+        "deps": [],
+        "refs": [
+          "E6"
+        ],
+        "claim": "Tomas’s workstation journals continuously cover attachment opens from 13:14:55 to 13:26:59 UTC.",
+        "why": "Collection report confirms missing client and application records from 13:15:00 through 13:26:59 UTC."
+      }
+    ],
+    "findings": [
+      {
+        "claim": "Oriel Fen received MF-774 from billing@hollowreed.example at 13:04:12 UTC on 2026-09-14. The 13:05 export’s three Delivered rows share one next-service receipt, TR-905.",
+        "a": "yes",
+        "via": [
+          1
+        ],
+        "refs": [
+          "E1",
+          "E2"
+        ]
+      },
+      {
+        "claim": "TR-905 resulted in three Inbox deliveries by 15:00 UTC.",
+        "a": "no",
+        "via": [
+          1,
+          2
+        ],
+        "refs": [
+          "E2",
+          "E3"
+        ]
+      },
+      {
+        "claim": "Lea Penn, Tomas Ives and Nell Oram appear once each. All 3/3 mailbox outcomes are known by 15:00 UTC, two Inbox and one quarantine.",
+        "a": "yes",
+        "via": [
+          2
+        ],
+        "refs": [
+          "E1",
+          "E3"
+        ]
+      },
+      {
+        "claim": "Lea Penn received L-82 with A-41 (September rates.pdf) and A-42 (September adjustments.xlsx) in Inbox at 13:04:19 UTC.",
+        "a": "yes",
+        "via": [
+          2
+        ],
+        "refs": [
+          "E1",
+          "E3"
+        ]
+      },
+      {
+        "claim": "Tomas Ives received T-63 with A-41 and A-42 in Inbox at 13:04:19 UTC.",
+        "a": "yes",
+        "via": [
+          2
+        ],
+        "refs": [
+          "E1",
+          "E3"
+        ]
+      },
+      {
+        "claim": "Nell Oram received MF-774 in Inbox through 15:00 UTC. Her copy remained in Q-118 from 13:04:20.",
+        "a": "no",
+        "via": [
+          2
+        ],
+        "refs": [
+          "E2",
+          "E3"
+        ]
+      },
+      {
+        "claim": "Lea’s client selected L-82 at 13:09:02 UTC and rendered page one of A-41 inline at 13:09:05.",
+        "a": "yes",
+        "via": [
+          5
+        ],
+        "refs": [
+          "E3",
+          "E4"
+        ]
+      },
+      {
+        "claim": "Lea herself initiated the preview. Independent evidence of human interaction with L-82 is needed.",
+        "a": "unknown",
+        "via": [
+          6
+        ],
+        "refs": [
+          "E4"
+        ]
+      },
+      {
+        "claim": "Both L-82 parts appear once and have known client launch results through 15:00 UTC. Zero of two show a separate viewer launch.",
+        "a": "yes",
+        "via": [
+          7
+        ],
+        "refs": [
+          "E1",
+          "E3",
+          "E4"
+        ]
+      },
+      {
+        "claim": "Lea’s client recorded a separate viewer launch for A-41 through 15:00 UTC.",
+        "a": "no",
+        "via": [
+          7
+        ],
+        "refs": [
+          "E3",
+          "E4"
+        ]
+      },
+      {
+        "claim": "Lea’s client recorded a separate viewer launch for A-42 through 15:00 UTC.",
+        "a": "no",
+        "via": [
+          7
+        ],
+        "refs": [
+          "E3",
+          "E4"
+        ]
+      },
+      {
+        "claim": "H-603 links the 13:12:44 UTC open request for T-63 A-42 to a completed foreground spreadsheet load at 13:12:47 with Rates active.",
+        "a": "yes",
+        "via": [
+          10
+        ],
+        "refs": [
+          "E3",
+          "E5"
+        ]
+      },
+      {
+        "claim": "Tomas himself operated H-603. Independent evidence identifying the person at the workstation is missing.",
+        "a": "unknown",
+        "via": [
+          11
+        ],
+        "refs": [
+          "E5"
+        ]
+      },
+      {
+        "claim": "Tomas’s mail sync fetched T-63 A-41 into cache at 13:14:55 UTC. Automatic sync remains possible.",
+        "a": "yes",
+        "via": [
+          13
+        ],
+        "refs": [
+          "E3",
+          "E6"
+        ]
+      },
+      {
+        "claim": "Client and application journals cover all attachment opens on Tomas’s workstation. Both are missing from 13:15:00 through 13:26:59 UTC.",
+        "a": "no",
+        "via": [
+          15
+        ],
+        "refs": [
+          "E6"
+        ]
+      },
+      {
+        "claim": "Tomas’s workstation opened A-41 for viewing at 13:14:55–13:26:59 UTC. Recover the missing journals to distinguish opening from automatic caching.",
+        "a": "unknown",
+        "via": [
+          14,
+          15
+        ],
+        "refs": [
+          "E3",
+          "E6"
+        ]
+      }
+    ],
+    "stuck": [],
+    "handoff": {
+      "scope": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "coverage": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        9,
+        10,
+        11
+      ],
+      "events": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        9,
+        10,
+        11,
+        12,
+        14,
+        15,
+        16
+      ],
+      "attribution": [
+        8,
+        13,
+        14,
+        16
+      ],
+      "evidence": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ]
+    }
+  },
+  {
+    "id": "D03",
+    "steps": [
+      {
+        "q": "Q7",
+        "a": "yes",
+        "from": 0,
+        "deps": [],
+        "refs": [
+          "E1",
+          "E2"
+        ],
+        "claim": "Mallowfin’s export records identify the complete C84 file for Alderquay Review on 2026-10-08 at 09:02–09:03 UTC.",
+        "why": "Signed manifest gives 240 distinct members, one row each, with regulated fields. Ledger gives 86,410 bytes and SHA-256 83cb24036b68e98decb3e8abc4059dd729cb26243c8bb3857fb4471dc6909f24. The same-name training file has six rows, 2,105 bytes and another digest."
+      },
+      {
+        "q": "Q6",
+        "a": "yes",
+        "from": 0,
+        "deps": [],
+        "refs": [
+          "E3"
+        ],
+        "claim": "Alderquay intake processed Mallowfin attempt P310 at 09:05 UTC on 2026-10-08.",
+        "why": "Intake journal names the sender, attempt, time and expired processing window."
+      },
+      {
+        "q": "stage",
+        "a": "no",
+        "from": 2,
+        "deps": [
+          1
+        ],
+        "refs": [
+          "E1",
+          "E3",
+          "E4"
+        ],
+        "claim": "P310 reached file acceptance for C84 at Alderquay at 09:05 UTC.",
+        "why": "The unchanged-source retry identifies the file. The intake journal explicitly rejected the original before acceptance because its window expired."
+      },
+      {
+        "q": "received",
+        "a": "no",
+        "from": 3,
+        "deps": [],
+        "refs": [
+          "E3",
+          "E4"
+        ],
+        "claim": "Alderquay received C84 payload in P310 at 09:05 UTC.",
+        "why": "P310’s final intake record shows zero payload bytes and no stored object."
+      },
+      {
+        "q": "Q6",
+        "a": "yes",
+        "from": 0,
+        "deps": [],
+        "refs": [
+          "E4"
+        ],
+        "claim": "Mallowfin dispatch handled a separate automatic retry P311 at 09:12 UTC on 2026-10-08.",
+        "why": "Dispatch history explicitly links P311 to P310 and leaves the sender awaiting acknowledgment."
+      },
+      {
+        "q": "content",
+        "a": "yes",
+        "from": 5,
+        "deps": [
+          1
+        ],
+        "refs": [
+          "E1",
+          "E2",
+          "E4"
+        ],
+        "claim": "P311 requested transfer of unchanged C84 to Brindlewake Indexing at 09:12 UTC.",
+        "why": "Dispatch identifies C84 and a different destination from the export assignment."
+      },
+      {
+        "q": "approval",
+        "a": "no",
+        "from": 6,
+        "deps": [],
+        "refs": [
+          "E4",
+          "E5"
+        ],
+        "claim": "Mallowfin’s assignment register covers Brindlewake processing C84 under P311.",
+        "why": "The register explicitly lists no C84 work order for this processor. Other authority is outside the register test."
+      },
+      {
+        "q": "stage",
+        "a": "yes",
+        "from": 5,
+        "deps": [
+          6
+        ],
+        "refs": [
+          "E4",
+          "E5"
+        ],
+        "claim": "P311 completed dispatch toward Brindlewake by 09:13 UTC.",
+        "why": "The dispatch history records a retry at 09:12. Brindlewake’s signed P311 receipt independently confirms arrival despite the pending sender status."
+      },
+      {
+        "q": "received",
+        "a": "yes",
+        "from": 8,
+        "deps": [
+          1,
+          6
+        ],
+        "refs": [
+          "E1",
+          "E2",
+          "E4",
+          "E5"
+        ],
+        "claim": "Brindlewake stored the complete C84 version as B76 under P311 at 09:13 UTC.",
+        "why": "The signed P311 receipt binds B76 to 86,410 stored bytes. Its receiver-computed SHA-256 exactly matches the complete ledger file and excludes the same-name training file."
+      },
+      {
+        "q": "Q7",
+        "a": "yes",
+        "from": 0,
+        "deps": [
+          9
+        ],
+        "refs": [
+          "E5",
+          "E6"
+        ],
+        "claim": "Brindlewake records show B76 present for preview at 09:21 UTC on 2026-10-08.",
+        "why": "The preview source identifies the stored object in Venn’s session."
+      },
+      {
+        "q": "Q86",
+        "a": "yes",
+        "from": 10,
+        "deps": [],
+        "refs": [
+          "E5",
+          "E6"
+        ],
+        "claim": "The 09:21 viewer record reliably identifies stored object B76.",
+        "why": "The object in the preview record matches the signed intake receipt and Venn’s separate statement."
+      },
+      {
+        "q": "use",
+        "a": "yes",
+        "from": 11,
+        "deps": [
+          9
+        ],
+        "refs": [
+          "E5",
+          "E6"
+        ],
+        "claim": "The Brindlewake viewer displayed the first four B76 member rows in Venn’s session at 09:21 UTC.",
+        "why": "The preview log confirms the four rows independently described in the signed account."
+      },
+      {
+        "q": "operator",
+        "a": "yes",
+        "from": 12,
+        "deps": [],
+        "refs": [
+          "E6"
+        ],
+        "claim": "Lio Venn personally read the first four B76 rows at 09:21 UTC.",
+        "why": "Venn’s signed firsthand description of reading those rows matches the timed preview in Venn’s session. A solely unattended display would not explain that account."
+      },
+      {
+        "q": "use",
+        "a": "unknown",
+        "from": 11,
+        "deps": [
+          12
+        ],
+        "refs": [
+          "E5",
+          "E6"
+        ],
+        "claim": "The Brindlewake viewer displayed additional B76 member rows during 09:22–10:00 UTC.",
+        "why": "The four displayed rows at 09:21 provide no upper bound on later viewing. The viewer retained no activity for the later interval.",
+        "gap": "Row-level display history for the missing interval.",
+        "reopen": "Obtain recovered viewer history or independent row-specific access evidence for B76 at 09:22–10:00 UTC."
+      }
+    ],
+    "findings": [
+      {
+        "claim": "Mallowfin’s 2026-10-08 09:02 UTC C84 export for Alderquay contains exactly 240 distinct members, one row each. Names, dates of birth and diagnosis codes are regulated health information under plan policy.",
+        "a": "yes",
+        "via": [
+          1
+        ],
+        "refs": [
+          "E1"
+        ]
+      },
+      {
+        "claim": "Alderquay accepted C84 in P310 at 09:05 UTC. The intake window had expired and the attempt was rejected before acceptance.",
+        "a": "no",
+        "via": [
+          3
+        ],
+        "refs": [
+          "E1",
+          "E3",
+          "E4"
+        ]
+      },
+      {
+        "claim": "Any P310 payload reached Alderquay at 09:05 UTC. Intake recorded zero payload bytes and no stored object.",
+        "a": "no",
+        "via": [
+          4
+        ],
+        "refs": [
+          "E3",
+          "E4"
+        ]
+      },
+      {
+        "claim": "At 09:12 UTC Mallowfin automatically retried P310 as P311 with C84 unchanged but switched the destination from Alderquay Review to Brindlewake Indexing.",
+        "a": "yes",
+        "via": [
+          5,
+          6
+        ],
+        "refs": [
+          "E1",
+          "E4"
+        ]
+      },
+      {
+        "claim": "Mallowfin’s assignment register lists a Brindlewake work order for C84.",
+        "a": "no",
+        "via": [
+          7
+        ],
+        "refs": [
+          "E4",
+          "E5"
+        ]
+      },
+      {
+        "claim": "Brindlewake stored all 86,410 C84 bytes as B76 in P311 by 09:13 UTC. The signed receipt and exact SHA-256 match establish completion despite the sender awaiting acknowledgment.",
+        "a": "yes",
+        "via": [
+          8,
+          9
+        ],
+        "refs": [
+          "E2",
+          "E4",
+          "E5"
+        ]
+      },
+      {
+        "claim": "P311 delivered the six-row, 2,105-byte same-name training file as B76. Its digest differs.",
+        "a": "no",
+        "via": [
+          1,
+          9
+        ],
+        "refs": [
+          "E2",
+          "E5"
+        ]
+      },
+      {
+        "claim": "All 240 distinct members’ regulated rows reached Brindlewake once each within B76. The signed manifest and matching stored digest establish complete file coverage.",
+        "a": "yes",
+        "via": [
+          1,
+          9
+        ],
+        "refs": [
+          "E1",
+          "E2",
+          "E4",
+          "E5"
+        ]
+      },
+      {
+        "claim": "The Brindlewake preview displayed B76 rows one through four at 09:21 UTC.",
+        "a": "yes",
+        "via": [
+          12
+        ],
+        "refs": [
+          "E5",
+          "E6"
+        ]
+      },
+      {
+        "claim": "Lio Venn personally read those first four member rows at 09:21 UTC, supported by a signed account and the matching session log.",
+        "a": "yes",
+        "via": [
+          13
+        ],
+        "refs": [
+          "E6"
+        ]
+      },
+      {
+        "claim": "Further B76 member rows were viewed from 09:22 through 10:00 UTC. Row-level viewer records are missing for that interval.",
+        "a": "unknown",
+        "via": [
+          14
+        ],
+        "refs": [
+          "E5",
+          "E6"
+        ]
+      },
+      {
+        "claim": "All 240 transferred members’ rows were read by a person by 10:00 UTC. Four reads are confirmed. The other 236 remain unresolved without additional viewing and operator evidence.",
+        "a": "unknown",
+        "via": [
+          1,
+          9,
+          13,
+          14
+        ],
+        "refs": [
+          "E1",
+          "E2",
+          "E5",
+          "E6"
+        ]
+      }
+    ],
+    "stuck": [],
+    "handoff": {
+      "scope": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "coverage": [
+        1,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "events": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "attribution": [
+        4,
+        5,
+        9,
+        10,
+        12
+      ],
+      "evidence": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    }
+  },
+  {
+    "id": "D05",
+    "steps": [
+      {
+        "q": "service-effect",
+        "a": "yes",
+        "from": 0,
+        "deps": [],
+        "refs": [
+          "E1",
+          "E2",
+          "E3"
+        ],
+        "claim": "North Quay TB-44 public booking success per scheduled run changed from the 08:05 UTC reference during 08:10–08:30 on 2026-10-14.",
+        "why": "For the same single public account, one of one succeeded at 08:05 and zero of five succeeded at five-minute intervals thereafter. The office form check ends before submission."
+      },
+      {
+        "q": "comparison",
+        "a": "yes",
+        "from": 1,
+        "deps": [],
+        "refs": [
+          "E1",
+          "E3"
+        ],
+        "claim": "TB-44 public reservation success differed between North Quay and South Bay during the five matched runs at 08:10–08:30 UTC.",
+        "why": "Both booked at 08:05. The same one-account-per-region method produced 0/5 North Quay and 5/5 South Bay reservation numbers. Queues are separate."
+      },
+      {
+        "q": "service-effect",
+        "a": "no",
+        "from": 0,
+        "deps": [],
+        "refs": [
+          "E2"
+        ],
+        "claim": "BW-731-A internal booking-form availability changed in either regional office in the 08:10–08:30 interval compared to 08:00–08:09 UTC.",
+        "why": "One-minute internal retrieval checks show 100% in both offices throughout 08:00–09:00. They cannot measure completed public bookings."
+      },
+      {
+        "q": "distinct",
+        "a": "yes",
+        "from": 0,
+        "deps": [],
+        "refs": [
+          "E1",
+          "E4"
+        ],
+        "claim": "BW-731-B documents exactly three distinct rejected North Quay carrier submissions on 2026-10-14.",
+        "why": "Three different carriers supplied 08:12, 08:18 and 08:26 UTC receipts matched to queue declines. Each receipt and decline describe one rejection. Two carriers booked by phone and one left without a slot."
+      },
+      {
+        "q": "service-effect",
+        "a": "unknown",
+        "from": 0,
+        "deps": [
+          1,
+          2,
+          4
+        ],
+        "refs": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E6"
+        ],
+        "claim": "The success rate across all North Quay online customer submissions during 08:10–08:30 UTC fell relative to the 08:05 baseline.",
+        "why": "Real declines and the monitored account show impact. Neither the one-account samples, selected complaints, form checks nor successes-only ledger gives customer-wide rates.",
+        "gap": "Complete real submission denominators and outcomes in both periods.",
+        "reopen": "Obtain regional accepted and declined submission logs with matching pre-incident observations."
+      },
+      {
+        "q": "distinct",
+        "a": "yes",
+        "from": 0,
+        "deps": [],
+        "refs": [
+          "E6"
+        ],
+        "claim": "BW-731-D cites exactly two distinct successful North Quay online carrier reservations at 08:47 and 08:49 UTC on 2026-10-14.",
+        "why": "The ledger confirms bookings by two different carriers at those times. Count is limited to the cited confirmations."
+      },
+      {
+        "q": "coverage",
+        "a": "no",
+        "from": 6,
+        "deps": [],
+        "refs": [
+          "E6"
+        ],
+        "claim": "The North Quay ledger export covers failed as well as successful online booking submissions at 08:35–08:49 UTC.",
+        "why": "It includes only successes, so the two bookings cannot exclude simultaneous failures."
+      },
+      {
+        "q": "recovery",
+        "a": "unknown",
+        "from": 1,
+        "deps": [
+          6,
+          7
+        ],
+        "refs": [
+          "E2",
+          "E3",
+          "E5",
+          "E6"
+        ],
+        "claim": "North Quay TB-44 returned to a reservation number every scheduled run throughout 08:35–08:55 UTC.",
+        "why": "The 08:35 entry is based on a restart. TB-44 was offline 08:31–08:49 for both regions. Carrier successes at 08:47 and 08:49 cannot fill the 08:35, 08:40 and 08:45 gaps. Both test accounts booked at 08:50 and 08:55.",
+        "gap": "Matched public reservation outcomes for three missing runs.",
+        "reopen": "Recover TB-44 results or equivalent server records for the same test account and scheduled attempts."
+      },
+      {
+        "q": "stable",
+        "a": "unknown",
+        "from": 1,
+        "deps": [
+          6,
+          8
+        ],
+        "refs": [
+          "E3",
+          "E5",
+          "E6"
+        ],
+        "claim": "The first sustained North Quay TB-44 recovery after the last 08:30 failure can be timed by 08:55 UTC, testing two consecutive successful five-minute runs.",
+        "why": "08:50 and 08:55 are the earliest documented qualifying pair. A pair could have occurred earlier during the recorder gap. This is a review test, not a contractual threshold.",
+        "gap": "Uninterrupted matched results after 08:30 and before 08:50.",
+        "reopen": "Obtain continuous comparable public booking history for the gap to locate the first qualifying pair."
+      },
+      {
+        "q": "contribution",
+        "a": "unknown",
+        "from": 1,
+        "deps": [
+          6,
+          8
+        ],
+        "refs": [
+          "E1",
+          "E3",
+          "E5",
+          "E6"
+        ],
+        "claim": "The North Quay queue restart contributed to the later improvement in public booking success on 2026-10-14.",
+        "why": "The restart-based 08:35 entry precedes documented successes. Missing observations and no queue-level causal trace leave independent recovery possible.",
+        "gap": "Time-linked queue behavior distinguishing a restart effect from independent resolution.",
+        "reopen": "Compare restart and queue processing histories with end-to-end outcomes and records of other changes."
+      }
+    ],
+    "findings": [
+      {
+        "claim": "North Quay public booking failed in TB-44 on 2026-10-14. The account booked at 08:05 UTC, then got booking unavailable at 08:10, 08:15, 08:20, 08:25 and 08:30. BW-731 opened at 08:14 after sign-in succeeded but reservations failed.",
+        "a": "yes",
+        "via": [
+          1
+        ],
+        "refs": [
+          "E1",
+          "E3"
+        ]
+      },
+      {
+        "claim": "South Bay’s separate queue returned a reservation number in 5/5 matched runs at 08:10–08:30 UTC versus 0/5 for North Quay. Each region had just one monitored public account.",
+        "a": "yes",
+        "via": [
+          2
+        ],
+        "refs": [
+          "E1",
+          "E3"
+        ]
+      },
+      {
+        "claim": "Both regional TB-44 accounts suffered booking failures at 08:10–08:30 UTC.",
+        "a": "no",
+        "via": [
+          2
+        ],
+        "refs": [
+          "E3"
+        ]
+      },
+      {
+        "claim": "Both office checks showed 100% one-minute form retrieval availability from 08:00 through 09:00 UTC.",
+        "a": "yes",
+        "via": [
+          3
+        ],
+        "refs": [
+          "E2"
+        ]
+      },
+      {
+        "claim": "BW-731-A establishes successful customer reservations throughout the hour. Its internal checks ended before submission.",
+        "a": "no",
+        "via": [
+          1,
+          3
+        ],
+        "refs": [
+          "E2",
+          "E3"
+        ]
+      },
+      {
+        "claim": "Three distinct North Quay carriers had queue-confirmed online rejections at 08:12, 08:18 and 08:26 UTC. Receipt and queue records count once per event.",
+        "a": "yes",
+        "via": [
+          4
+        ],
+        "refs": [
+          "E4"
+        ]
+      },
+      {
+        "claim": "Of those three carriers, two booked by telephone and one left without a slot. The transcript gives no mapping from outcomes to rejection times.",
+        "a": "yes",
+        "via": [
+          4
+        ],
+        "refs": [
+          "E4"
+        ]
+      },
+      {
+        "claim": "North Quay’s customer-wide online booking success rate fell at 08:10–08:30 UTC. All-submission totals for both windows are missing. The observed failures do not show a universal outage.",
+        "a": "unknown",
+        "via": [
+          5
+        ],
+        "refs": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E6"
+        ]
+      },
+      {
+        "claim": "Two North Quay carriers completed online reservations at 08:47 and 08:49 UTC. The earliest documented post-failure customer success was 08:47.",
+        "a": "yes",
+        "via": [
+          6
+        ],
+        "refs": [
+          "E6"
+        ]
+      },
+      {
+        "claim": "The successes-only export can exclude continuing North Quay failures alongside those bookings.",
+        "a": "no",
+        "via": [
+          7
+        ],
+        "refs": [
+          "E6"
+        ]
+      },
+      {
+        "claim": "TB-44 was offline from 08:31 through 08:49 UTC. Neither region has results at 08:35, 08:40 or 08:45.",
+        "a": "yes",
+        "via": [
+          8
+        ],
+        "refs": [
+          "E5"
+        ]
+      },
+      {
+        "claim": "North Quay booking was restored at the manager’s 08:35 UTC entry and stayed successful through 08:55. The restart lacks a matching booking test and three runs are missing.",
+        "a": "unknown",
+        "via": [
+          8
+        ],
+        "refs": [
+          "E3",
+          "E5",
+          "E6"
+        ]
+      },
+      {
+        "claim": "Both public accounts booked at 08:50 and 08:55 UTC. This is the earliest documented pair of consecutive post-failure successes for North Quay.",
+        "a": "yes",
+        "via": [
+          8,
+          9
+        ],
+        "refs": [
+          "E5"
+        ]
+      },
+      {
+        "claim": "08:50 UTC began the first actual two-run North Quay recovery. Matched observations during 08:31–08:49 are needed to exclude earlier recovery or intermittent failures.",
+        "a": "unknown",
+        "via": [
+          9
+        ],
+        "refs": [
+          "E3",
+          "E5",
+          "E6"
+        ]
+      },
+      {
+        "claim": "The queue restart helped restore North Quay booking. Queue traces tied to outcomes and concurrent changes are needed to separate causation from timing.",
+        "a": "unknown",
+        "via": [
+          10
+        ],
+        "refs": [
+          "E3",
+          "E5",
+          "E6"
+        ]
+      }
+    ],
+    "stuck": [],
+    "handoff": {
+      "scope": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "coverage": [
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        10,
+        11,
+        13
+      ],
+      "events": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "attribution": [],
+      "evidence": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ]
+    }
+  }
+]

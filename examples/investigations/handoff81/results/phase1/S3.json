@@ -1,0 +1,128 @@
+[
+  {
+    "token": "f90c79d185",
+    "answers": [
+      {
+        "a": "no",
+        "loc": "F18"
+      },
+      {
+        "a": "yes",
+        "loc": "F24"
+      },
+      {
+        "a": "unknown",
+        "loc": "F20"
+      }
+    ],
+    "open": 2,
+    "reopen": "Recover a verified display record for P15 on either copy or complete both histories through noon including the archive outage.",
+    "ease": 5,
+    "friction": ""
+  },
+  {
+    "token": "d8bd18d5e0",
+    "answers": [
+      {
+        "a": "yes",
+        "loc": "F14"
+      },
+      {
+        "a": "no",
+        "loc": "F6"
+      },
+      {
+        "a": "unknown",
+        "loc": "S14"
+      }
+    ],
+    "open": 14,
+    "reopen": "Recover client and viewer logs covering the fetch and gap with T-63 A-41 open or rendering outcomes.",
+    "ease": 4,
+    "friction": "The A-41 finding starts at the cache fetch, five seconds before the interval in the question. Step 14 specifies the exact gap."
+  },
+  {
+    "token": "796db28a55",
+    "answers": [
+      {
+        "a": "unknown",
+        "loc": "S12"
+      },
+      {
+        "a": "yes",
+        "loc": "F5"
+      },
+      {
+        "a": "no",
+        "loc": "F7"
+      }
+    ],
+    "open": 12,
+    "reopen": "Seek request-linked scroll or viewport evidence and direct viewer confirmation.",
+    "ease": 4,
+    "friction": "The record discusses table visibility and human observation together. The initial viewport covers only one request."
+  },
+  {
+    "token": "868acf2f89",
+    "answers": [
+      {
+        "a": "yes",
+        "loc": "F6"
+      },
+      {
+        "a": "no",
+        "loc": "F2"
+      },
+      {
+        "a": "unknown",
+        "loc": "F11"
+      }
+    ],
+    "open": 10,
+    "reopen": "Recover or independently reconstruct viewer events for B76 through 10:00.",
+    "ease": 5,
+    "friction": ""
+  },
+  {
+    "token": "5bcbe690bf",
+    "answers": [
+      {
+        "a": "unknown",
+        "loc": "S6"
+      },
+      {
+        "a": "no",
+        "loc": "S8"
+      },
+      {
+        "a": "yes",
+        "loc": "F8"
+      }
+    ],
+    "open": 6,
+    "reopen": "Obtain an operator-specific workstation record or witnessed identification tied to this export.",
+    "ease": 4,
+    "friction": "The export and deposit are indexed separately by two easily transposed serial numbers."
+  },
+  {
+    "token": "ecc2a00691",
+    "answers": [
+      {
+        "a": "yes",
+        "loc": "F6"
+      },
+      {
+        "a": "unknown",
+        "loc": "F12"
+      },
+      {
+        "a": "no",
+        "loc": "F2"
+      }
+    ],
+    "open": 8,
+    "reopen": "Recover TB-44 results or equivalent server records for the same test account and scheduled attempts.",
+    "ease": 4,
+    "friction": "The 08:35 finding combines initial restoration with continued success through 08:55."
+  }
+]

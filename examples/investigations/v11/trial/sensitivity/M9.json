@@ -1,0 +1,15 @@
+{
+  "opening": [-1, 4, -4, 4, 2],
+  "reports": [
+    ["y3", "Y9", "y9", "Y7", "u2"],
+    ["y3", "Y21", "n17", "N15", "u2"],
+    ["n22", "Y21", "n17", "N15", "u24"]
+  ],
+  "flags": [],
+  "extra": [
+    "Did the loading clerk personally initiate the release?",
+    "Did delivered sheets exceed the number requested?",
+    "Had staff recovered every printed register sheet by 11:30 UTC?"
+  ],
+  "note": "Opening 1 asks about account or session, leaving physical pass assignment separate. Opening 4 seeks a complete inventory of requested pages and printed copies, covering batch contents and register copies. Pages and copies do not by themselves specify a total in physical sheets. Visit 1 identifies the recorded pass addressed in 3 and 22. The breakdowns in 9 and 21 include four map sheets, corresponding to the route map identified in 8 and 16. The sheet-count bases in 7 and 15 report two complete register copies initially, then one complete copy and one cancellation."
+}

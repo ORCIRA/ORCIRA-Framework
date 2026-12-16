@@ -1,0 +1,101 @@
+1	y	Q2	y	Scheduler recorded PID 4305 in boot B4305
+2	n	Q259	y	Digest mismatch, catalog confirms S24 and bounds
+3	y	-	-	Repeated tenant alias lacks region
+4	y	Q4	n	O403 canceled before resize began
+5	u	Q509	y	Truncated key, median rose from 144 to 183
+6	y	Q303	n	C284 continued past 09:45
+7	n	Q279	n	Single author, same request continues at 09:20
+8	y	Q299	y	Scheduled attachment, exclusive B262 delivery window
+9	y	Q345	y	L520 shares R1512's unique server span
+10	y	-	-	T2274 receipts omit issuing realm
+11	n	Q245	u	File predates policy, journal ends before cutoff
+12	u	Q492	u	Second commit unverified, baseline covers half cohort
+13	y	Q279	y	Queue receipt, complete trace isolates App924
+14	n	Q581	u	Only one independent request, later unit missing
+15	y	Q245	y	Two editors, complete histories isolate S786
+16	y	Q493	n	Scheduler identified, both startup medians 173 ms
+17	n	-	-	Single execution, O251 reused across tenants
+18	n	-	-	Replica identified, F218 shared across volumes
+19	y	order	u	Maximum separation three seconds, clock bounds overlap
+20	u	-	-	Missing retry key, F240 shared across servers
+21	n	Q456	y	Archive signature, median increased to 61 ms
+22	u	order	y	Separation spans three to seven seconds, enqueue first
+23	u	Q299	u	Rule details absent, gap crosses 09:38
+24	y	-	-	R1063 lacks application instance prefix
+25	u	Q302	n	Provider unknown, matching process entry at 09:43
+26	y	Q253	u	First registration, journal gap spans 09:39
+27	y	Q431	n	T2078 requester was the interactive client
+28	u	Q268	y	Account type missing, B889 exclusively confirmed
+29	y	Q256	u	Worker resumed, gap crosses proposed endpoint
+30	y	Q4	y	T1518 maps to confirmed W3619 write
+31	y	Q3	u	Capture ends before N3409 connection identifier appears
+32	n	Q509	n	Two records, both means 109 ms
+33	u	-	-	Policy lacks identifiers, cloned systems share numbering
+34	u	-	-	T1504 exports omit tenant qualifiers
+35	u	-	-	Client attestation incomplete, deployments reuse R258
+36	y	Q269	u	Simultaneous sessions, second device identifier lost
+37	y	-	-	Two contributors, R615 lacks deployment namespace
+38	u	order	n	Three to seven seconds apart, federation response first
+39	y	Q6	u	Worker trace lost across R1655 handoff
+40	y	Q256	n	Lease unexpired, matching entry beyond 09:37
+41	n	Q268	y	Component absent from manifest, B751 exclusively confirmed
+42	y	-	-	Mailbox alias shared across independent directories
+43	y	Q5	u	Receipt archive skips destination partition
+44	y	Q223	u	O962 lease history stops before commit
+45	u	order	u	Clock bounds overlap and permit three seconds
+46	u	-	-	Editor truncated, cloned systems share file numbering
+47	y	Q5	n	Receiving store rejected M1270 before deposit
+48	u	Q507	n	Restart marker missing, both medians 22 s
+49	y	Q184	n	F1182 resides on permanent project disk
+50	y	Q508	n	Two documents, both medians 106 s
+51	y	Q425	n	AU1021 issued by local identity service
+52	y	Q493	u	Editor identified, second sample lacks unit
+53	y	Q350	n	Immutable revisions 18 and 19 differ
+54	y	Q7	n	Cancellation before creation, inventory confirms absence
+55	u	order	u	Clock bounds overlap and permit three seconds
+56	y	-	-	Site export uses overlapping endpoint labels
+57	u	Q303	y	Handshake missing, complete journal confirms C878 scope
+58	y	Q345	n	R1347 read only, D475 belongs elsewhere
+59	y	-	-	Campus relay verified, two mailboxes share M193
+60	y	Q581	u	Preview generator identified, later samples incomplete
+61	y	Q422	y	Four invitation IDs remain after retry grouping
+62	y	-	-	Release signer verified, directories reuse signing references
+63	y	Q165	u	Invocation log stops after two calls
+64	u	-	-	Previous setting missing, virtual machines share H442
+65	y	Q233	u	E2480 sponsorship field unreadable
+66	u	Q245	n	Session close missing, same file recorded at 09:34
+67	y	Q2	n	Reservation released, complete history excludes execution
+68	n	-	-	Eleven exceeds six, other cluster reuses labels
+69	y	-	-	Regional mirrors share alias and flow numbering
+70	y	-	-	Scheduler verified, O232 allocated locally by tenant
+71	u	order	u	Overlapping dispatch bounds permit three seconds
+72	y	-	-	Proxy identified, two collectors assigned F304
+73	n	Q299	u	Only one relay, journal gap spans 09:18
+74	y	Q233	n	Invitation issued after E1006 sign-in
+75	y	Q256	u	Scheduler ticket confirmed, gap spans 09:20
+76	n	Q503	u	Preview service launched, later samples incomplete
+77	n	Q478	n	Two destinations, both means 121 ms
+78	u	Q279	y	Prior grants missing, trace confirms App613 exclusively
+79	y	-	-	Repeated J564 lacks host binding
+80	y	-	-	R1392 traces omit issuing application instance
+81	y	Q299	n	Changed digest, matching delivery past 09:27
+82	y	Q473	n	Two recipient accounts, both means 175 s
+83	n	order	n	Directory response precedes process by nine seconds minimum
+84	y	Q502	y	Preview worker confirmed, mean increased to 127 ms
+85	y	Q498	n	Regional proxy identified, both medians 188 ms
+86	y	-	-	R1616 traces omit issuing application instance
+87	y	Q7	y	Volume snapshot shows F3479 on elm3479
+88	y	Q1	u	Directory journal lost authentication segment
+89	n	Q253	n	Single invocation, matching ledger entry past 09:33
+90	y	-	-	Campuses reuse endpoint names and flow counters
+91	y	-	-	Secondary index lacks tenant-specific grant binding
+92	y	Q4	n	Complete hourly ledger lacks W3213
+93	y	-	-	M1595 receipt omits mailbox partition prefix
+94	y	Q439	n	C1959 socket owned by local client
+95	y	-	-	Two clusters issue same local file reference
+96	y	Q453	y	Monitoring daemon confirmed, median rose to 60 ms
+97	u	Q452	n	Incomplete attestation, both medians 178 ms
+98	y	Q6	n	Complete Archive ledger excludes R3465 execution
+99	n	Q245	u	Local export, journal ends before cutoff
+100	n	-	-	New upload digest, deployments reuse application identifiers
+101	y	Q259	n	Digest matched, revision still present at 09:52

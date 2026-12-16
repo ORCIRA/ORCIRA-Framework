@@ -1,0 +1,100 @@
+[
+  {
+    "id": "cloud",
+    "change": "Swap the targets of two selected routes",
+    "alone": {
+      "status": "fail",
+      "failedRequirements": [
+        "TC-23"
+      ]
+    },
+    "withOriginal": {
+      "status": "fail",
+      "failedRequirements": [
+        "TC-23",
+        "TC-07"
+      ]
+    }
+  },
+  {
+    "id": "cloud",
+    "change": "Delete the reason for an unknown assessment",
+    "alone": {
+      "status": "fail",
+      "failedRequirements": [
+        "TC-20"
+      ]
+    },
+    "withOriginal": {
+      "status": "fail",
+      "failedRequirements": [
+        "TC-20",
+        "TC-07"
+      ]
+    }
+  },
+  {
+    "id": "cloud",
+    "change": "Replace a definition digest on an instance",
+    "alone": {
+      "status": "fail",
+      "failedRequirements": [
+        "TC-13",
+        "TC-06",
+        "TC-23"
+      ]
+    },
+    "withOriginal": {
+      "status": "fail",
+      "failedRequirements": [
+        "TC-13",
+        "TC-06",
+        "TC-23",
+        "TC-07"
+      ]
+    }
+  },
+  {
+    "id": "cloud",
+    "change": "Change the policy version in place",
+    "alone": {
+      "status": "pass",
+      "failedRequirements": []
+    },
+    "withOriginal": {
+      "status": "fail",
+      "failedRequirements": [
+        "TC-07"
+      ]
+    }
+  },
+  {
+    "id": "cloud",
+    "change": "Replace a rationale with an uninformative sentence",
+    "alone": {
+      "status": "pass",
+      "failedRequirements": []
+    },
+    "withOriginal": {
+      "status": "fail",
+      "failedRequirements": [
+        "TC-07",
+        "TC-23"
+      ]
+    }
+  },
+  {
+    "id": "a",
+    "change": "Remove the link to the earlier assessment",
+    "alone": {
+      "status": "pass",
+      "failedRequirements": []
+    },
+    "withOriginal": {
+      "status": "fail",
+      "failedRequirements": [
+        "TC-07"
+      ]
+    }
+  }
+]

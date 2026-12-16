@@ -1,0 +1,126 @@
+{
+  "id": "T3",
+  "steps": [
+    {
+      "q": "received",
+      "a": "yes",
+      "from": 0,
+      "deps": [],
+      "claim": "R6 received all of V8 revision B at 11:02 UTC on 9 December.",
+      "refs": [
+        "E1"
+      ],
+      "why": "The signed storage receipt identifies R6 and the complete revision. Its immutable manifest lists 28 distinct pages."
+    },
+    {
+      "q": "display",
+      "a": "yes",
+      "from": 1,
+      "deps": [],
+      "claim": "Page 3 of V8 revision B appeared on R6 before 11:06 UTC on 9 December.",
+      "refs": [
+        "E1",
+        "E2"
+      ],
+      "why": "The signed display report and local presentation trace agree on page 3. Matching page and display IDs identify the second record as a forwarded copy."
+    },
+    {
+      "q": "threshold",
+      "a": "yes",
+      "from": 2,
+      "deps": [],
+      "claim": "Priya personally read at least four distinct pages of V8 revision B by noon UTC on 9 December.",
+      "refs": [
+        "E3"
+      ],
+      "why": "Priya\u2019s signed statement and the independent review record confirm pages 1, 2, 4 and 5. Both readings of page 4 count as one page."
+    },
+    {
+      "q": "threshold",
+      "a": "unknown",
+      "from": 2,
+      "deps": [],
+      "claim": "Priya personally read at least five distinct pages of V8 revision B by noon UTC on 9 December.",
+      "refs": [
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "why": "Only pages 1, 2, 4 and 5 are confirmed. Page 3 appeared on screen, and reading page 4 twice adds no distinct page.",
+      "gap": "Personal reading of a fifth page is unconfirmed. Missing per-page records from 11:06 to noon prevent an upper bound below five.",
+      "reopen": "Independent evidence of Priya reading another distinct page by noon or complete coverage limiting her to four pages."
+    },
+    {
+      "q": "member",
+      "a": "unknown",
+      "from": 0,
+      "deps": [],
+      "claim": "Priya personally read page 3 of the 28-page V8 revision B by noon UTC on 9 December.",
+      "refs": [
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "why": "Page 3 belongs to the manifest and was displayed. Priya\u2019s statement and the review record leave her reading of that page unresolved.",
+      "gap": "No observation confirms or excludes Priya reading page 3, including during the 11:06 to noon gap.",
+      "reopen": "An attributable page 3 review with independent corroboration or complete evidence excluding Priya\u2019s reading of that page through noon."
+    }
+  ],
+  "answers": [
+    {
+      "a": "yes",
+      "via": [
+        1
+      ],
+      "refs": [
+        "E1"
+      ],
+      "gap": ""
+    },
+    {
+      "a": "yes",
+      "via": [
+        2
+      ],
+      "refs": [
+        "E1",
+        "E2"
+      ],
+      "gap": ""
+    },
+    {
+      "a": "yes",
+      "via": [
+        3
+      ],
+      "refs": [
+        "E3"
+      ],
+      "gap": ""
+    },
+    {
+      "a": "unknown",
+      "via": [
+        4
+      ],
+      "refs": [
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "gap": "Four distinct pages are confirmed. Incomplete records leave a fifth possible."
+    },
+    {
+      "a": "unknown",
+      "via": [
+        5
+      ],
+      "refs": [
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "gap": "The display does not establish personal reading. Neither display nor threshold links directly to member, so page 3 requires a separate manifest member check."
+    }
+  ]
+}

@@ -1,0 +1,254 @@
+[
+  {
+    "token": "57a9adb5",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S1",
+      "F4",
+      "F3"
+    ],
+    "note": "S1 gives both passing results explicitly in the C1 and C4 rows."
+  },
+  {
+    "token": "d1e06fa1",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S1",
+      "F3",
+      "F2"
+    ],
+    "note": "S1 gives both passing results explicitly in the C1 and C4 rows."
+  },
+  {
+    "token": "e3eddb60",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S1",
+      "F4",
+      "F3"
+    ],
+    "note": "S1 gives both passing results explicitly in the C1 and C4 rows."
+  },
+  {
+    "token": "ea05c17f",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S1",
+      "F4",
+      "F3"
+    ],
+    "note": "S1 gives both passing results explicitly in the C1 and C4 rows."
+  },
+  {
+    "token": "ec66c648",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S1",
+      "F5",
+      "F4"
+    ],
+    "note": "S1 gives both passing results explicitly in the C1 and C4 rows."
+  },
+  {
+    "token": "fe62cdca",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S1",
+      "F3",
+      "F2"
+    ],
+    "note": "S1 gives both passing results explicitly in the C1 and C4 rows."
+  },
+  {
+    "token": "132443f0",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S1",
+      "F2",
+      "F4"
+    ],
+    "note": "S4 specifies the button press for the timed take in F2."
+  },
+  {
+    "token": "25a5771f",
+    "grades": [
+      "supported",
+      "partial",
+      "supported"
+    ],
+    "loc": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "note": "Fact 2 explicitly identifies the manual press and the take. S2 calls it an interview, but no answer states its 93-second duration. E2 supplies that detail only in the exhibit."
+  },
+  {
+    "token": "56a73c0f",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S1",
+      "S3",
+      "F3"
+    ],
+    "note": "S3 identifies a manual A17 start, F2 gives its 93-second duration, S2 identifies the interview and F4 refers to the observed start press."
+  },
+  {
+    "token": "583a0708",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F1",
+      "F2",
+      "F4"
+    ],
+    "note": "S4 specifies the red-button press."
+  },
+  {
+    "token": "858d5f9c",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S1",
+      "F2",
+      "F4"
+    ],
+    "note": ""
+  },
+  {
+    "token": "ce70f606",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "note": ""
+  },
+  {
+    "token": "0c0b5938",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F2",
+      "S3",
+      "F9"
+    ],
+    "note": "S3 explicitly singles out the gap in public availability evidence after 09:07 in its explanation of the uncertain outage through 09:19. The outage claim alone starts at 09:04."
+  },
+  {
+    "token": "56e508a3",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F2",
+      "S4",
+      "F9"
+    ],
+    "note": "S4 explicitly identifies the actual restoration time after 09:07 through 09:19 as unknown. F5 alone uses the longer 09:04 interval."
+  },
+  {
+    "token": "6bc80f77",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F3",
+      "S6",
+      "F10"
+    ],
+    "note": "S6 explicitly leaves the time service resumed after the 09:07 failure unresolved through 09:19. F6 also says first restoration is unresolved."
+  },
+  {
+    "token": "9959e36c",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F2",
+      "S3",
+      "F10"
+    ],
+    "note": "S3 states that availability between samples is unobserved, explicitly including 09:11. S5 and F3 identify the entire 09:07–09:19 gap. The broader 09:04 outage claim alone would be insufficient."
+  },
+  {
+    "token": "9ff0d62d",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F2",
+      "F8",
+      "F10"
+    ],
+    "note": "F8 explicitly leaves the first actual recovery at 09:19 unresolved. F3 and F4 distinguish the 09:07–09:19 gap from the first documented success."
+  },
+  {
+    "token": "cc29f0bb",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F2",
+      "S3",
+      "F9"
+    ],
+    "note": "S3 explicitly singles out the gap in public response evidence after 09:07 through 09:19 in explaining the uncertain outage. S5 also marks recovery time in this interval as unresolved."
+  }
+]

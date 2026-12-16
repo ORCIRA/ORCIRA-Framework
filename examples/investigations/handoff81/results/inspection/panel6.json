@@ -1,0 +1,40 @@
+[
+  {
+    "token": "45e5f80c63",
+    "grades": "SSSSSSSSSSSSSSSSSSSS",
+    "issues": [],
+    "resume": [
+      true,
+      true,
+      true
+    ],
+    "resumeNote": ""
+  },
+  {
+    "token": "49fc1aa349",
+    "grades": "SSSSSSSUSSSSSSSSSS",
+    "issues": [
+      {
+        "n": 8,
+        "note": "Step 5 and E4 confirm the completed 32-sheet export to QN4738 during 14:12–14:19 UTC. E1 identifies that serial as F14. The negative verdict contradicts the export record."
+      }
+    ],
+    "resume": [
+      true,
+      true,
+      true
+    ],
+    "resumeNote": ""
+  },
+  {
+    "token": "9b0dca6585",
+    "grades": "SSSSSSSSSSSSSSSSS",
+    "issues": [],
+    "resume": [
+      true,
+      true,
+      true
+    ],
+    "resumeNote": ""
+  }
+]

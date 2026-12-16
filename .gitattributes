@@ -1,0 +1,4 @@
+# Preserve the original line endings of the three pinned research tables.
+examples/investigations/qualification11/data/guide.csv -text whitespace=cr-at-eol
+examples/investigations/qualification11/data/guide-signatures.csv -text whitespace=cr-at-eol
+examples/investigations/qualification11/data/vcdb.csv -text whitespace=cr-at-eol

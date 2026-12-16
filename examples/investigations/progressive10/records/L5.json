@@ -1,0 +1,319 @@
+[
+ {
+  "seq": 1,
+  "command": [
+   "ask",
+   "stage",
+   "C",
+   "0",
+   "Did production lodging dispatch DG-574 reach final inbox acceptance on 2026-11-18 by 09:18:00Z, with receiving inbox ID and acceptance time recorded?"
+  ],
+  "response": "9c586c9a9543a3db07a55837bf8bf31be515f4b4fc1dfc1d38eeeab97bb19b48",
+  "previous": "2d3a79a0782df2180c562e6a69354ccebed4a271fc97ef1e7715a58e5574acd8",
+  "hash": "5f58a665ea62cb81caa025012b8cca1edb908f0aa4c416ba4f128670e5a5a4f0"
+ },
+ {
+  "seq": 2,
+  "command": [
+   "record",
+   "y",
+   "C",
+   "-",
+   "DG-574 closed with one delivery. Receipt RC-771 names IB-048 accepting the sole unchanged production file at 2026-11-18T09:16:22Z. All 15 rows concern RH-17, indexed by RI-83. Inbox activity extract is AE-230."
+  ],
+  "response": "1e0f57bab60c88d8e8665f88c6009a1a1bae876968c4a4324dd100398ebe55d8",
+  "previous": "5f58a665ea62cb81caa025012b8cca1edb908f0aa4c416ba4f128670e5a5a4f0",
+  "hash": "bc5e5d41cf2fe32acde8401d806f3e626e3bcb8c76622e798be89b9c60a318b5"
+ },
+ {
+  "seq": 3,
+  "command": [
+   "ask",
+   "same-entity",
+   "B",
+   "0",
+   "Did the destination assigned by the distribution orders for DG-574 and the accepting inbox IB-048 of RC-771 resolve to the same stable inbox identifier at 2026-11-18T09:16:22Z?"
+  ],
+  "response": "c20ca3a3a72501b6865abced3122dd891b4846af17406a2f66809bda1fa68ea3",
+  "previous": "bc5e5d41cf2fe32acde8401d806f3e626e3bcb8c76622e798be89b9c60a318b5",
+  "hash": "90948f295d8ad5625aca45f89726280698e029ce49d8217424521210c2bb60a7"
+ },
+ {
+  "seq": 4,
+  "command": [
+   "record",
+   "n",
+   "B,C",
+   "1",
+   "At RC-771 acceptance 2026-11-18T09:16:22Z the signed DG-574 order assigned IB-044 alone (09:00:00–10:00:00Z). The sole receiver was IB-048, a different inbox ID regardless of display names."
+  ],
+  "response": "b48fce42d3af8dd080451389d91b640e332144dcc4c6aa2b7dd91315c654b276",
+  "previous": "90948f295d8ad5625aca45f89726280698e029ce49d8217424521210c2bb60a7",
+  "hash": "ce0046d6bb97e5eedff6cd08d3c315007e2ba273daa6dcc8ada97a385a311a17"
+ },
+ {
+  "seq": 5,
+  "command": [
+   "ask",
+   "distinct",
+   "G",
+   "2",
+   "Across the 15 rows accepted in DG-574 receipt RC-771 on 2026-11-18T09:16:22Z, does RI-83 identify exactly 12 distinct RH-17 households after collapsing repeated household keys?"
+  ],
+  "response": "ac5a551e276b9984d478185d66c63479952e3ba79574122481c509800556ea73",
+  "previous": "ce0046d6bb97e5eedff6cd08d3c315007e2ba273daa6dcc8ada97a385a311a17",
+  "hash": "eb255f161509c22153fd88a66395a8a4e48e812b10a8db3a7c2d6b62f3949dbe"
+ },
+ {
+  "seq": 6,
+  "command": [
+   "record",
+   "n",
+   "C,G",
+   "1",
+   "DG-574 RC-771 at 2026-11-18T09:16:22Z covers all 15 RI-83 rows. Repeats are H28 (1,4), H51 (2,8), H19 (3,12), H62 (5,14). H07,H44,H30,H86,H75,H13,H94 occur once each. Exactly 11 permanent household keys, excluding 12."
+  ],
+  "response": "b311ddc7a5c38d6bbed0ecfa1f54b644bfcc5e525f7aeedbc354cbb2800346b3",
+  "previous": "eb255f161509c22153fd88a66395a8a4e48e812b10a8db3a7c2d6b62f3949dbe",
+  "hash": "bb79ad6686b416fc7f919584bb7eb73b001d6ee039aa03a7c3810ca2edfc6fdc"
+ },
+ {
+  "seq": 7,
+  "command": [
+   "ask",
+   "all-members",
+   "-",
+   "0",
+   "Did each of the 12 households frozen in RH-17 have at least one delivered row at an unassigned inbox across the entire closed DG-574 dispatch on 2026-11-18 (receipt RC-771 at 09:16:22Z)?"
+  ],
+  "response": "2df3d6df4cb048e12f56da7944ebfd1f0bc55e91fbc2b67d7e877f50fd21f817",
+  "previous": "bb79ad6686b416fc7f919584bb7eb73b001d6ee039aa03a7c3810ca2edfc6fdc",
+  "hash": "2060521e82e5c03e09f9a6351099287414c2f232949f849cbbe06cd06ad404e1"
+ },
+ {
+  "seq": 8,
+  "command": [
+   "record",
+   "n",
+   "B,C,G",
+   "1,2,3",
+   "B fixes RH-17 at 12 households. C binds every RI-83 row to RH-17 and the only delivery, RC-771 to unassigned IB-048 on 2026-11-18 at 09:16:22Z. RI-83 exhausts the rows with 11 distinct members. Exactly one roster household had no delivered row, though its key is unnamed."
+  ],
+  "response": "d97dcd3712d15c6fc4990a8c161e2a692b32896fbb7baca7e067fc3b714e4c09",
+  "previous": "2060521e82e5c03e09f9a6351099287414c2f232949f849cbbe06cd06ad404e1",
+  "hash": "58ae6dab45c511f764ea19fcd02af5e44c6696ec46551c3e9f1956737ca8e72e"
+ },
+ {
+  "seq": 9,
+  "command": [
+   "ask",
+   "read",
+   "H",
+   "0",
+   "Does AE-230 record any completed read of the delivered DG-574 production content in inbox IB-048 between RC-771 acceptance at 2026-11-18T09:16:22Z and 09:30:00Z inclusive, including automated access?"
+  ],
+  "response": "9182d376e2126b120aee3374e483163c02fe75f3c9bb79f6386427b8b45bd926",
+  "previous": "58ae6dab45c511f764ea19fcd02af5e44c6696ec46551c3e9f1956737ca8e72e",
+  "hash": "90b0bbe6969d68b287ecf52c03fbf63ab9cc364c23488d3ff512d1a6200cb63a"
+ },
+ {
+  "seq": 10,
+  "command": [
+   "record",
+   "u",
+   "C,H",
+   "1",
+   "For RC-771 in IB-048, AE-230 covers server processing on 2026-11-18 from 09:16:22Z through 09:30:00Z. Its only Open at 09:19:03Z is an automated thumbnail render, with no completed read of the production content established. Local reads are unobserved.",
+   "Obtain a completed full-content read record for DG-574 or complete server and local reader coverage excluding such a read in that window."
+  ],
+  "response": "5a20d2a4bfa7e1c56d6ab732fd559dbdc4f89b3ac7a20ab4ddf1f8680f131390",
+  "previous": "90b0bbe6969d68b287ecf52c03fbf63ab9cc364c23488d3ff512d1a6200cb63a",
+  "hash": "d7e1034377d6eb9b18e2e0a4f626f40d873b6c40df2a8c8f59981ed2c2f0b968"
+ },
+ {
+  "seq": 11,
+  "command": [
+   "ask",
+   "coverage",
+   "-",
+   "5",
+   "Could AE-230 observe human views of DG-574 content via the local reader for IB-048 throughout 2026-11-18T09:16:22Z through 09:30:00Z?"
+  ],
+  "response": "2767991bfe33ca10937f224c4de9a92c188333b7a1fa72a666bec76fb45eff70",
+  "previous": "d7e1034377d6eb9b18e2e0a4f626f40d873b6c40df2a8c8f59981ed2c2f0b968",
+  "hash": "1fb192d28c069092a3ba2e9cdaa81daacddd5d99ced3f7ba9904da4504a6189b"
+ },
+ {
+  "seq": 12,
+  "command": [
+   "record",
+   "n",
+   "C,H",
+   "1",
+   "The documented scope of AE-230 for IB-048 from RC-771 acceptance at 09:16:22Z through 09:30:00Z on 2026-11-18 is server processing only. Human viewing occurs in a local reader without viewing telemetry."
+  ],
+  "response": "286173708bd883d187c8fda63a9e5a7a35ccfbd98923afed97a8c492db6be375",
+  "previous": "1fb192d28c069092a3ba2e9cdaa81daacddd5d99ced3f7ba9904da4504a6189b",
+  "hash": "db1f65d9e98f595720c12e07825e163e2860e7cd452880b56cfa25519e60a12e"
+ },
+ {
+  "seq": 13,
+  "command": [
+   "ask",
+   "reconciled",
+   "-",
+   "6",
+   "Did any person view the delivered contents of DG-574 in IB-048 from 2026-11-18T09:16:22Z through 09:30:00Z, distinguishing the Open event from local human viewing?"
+  ],
+  "response": "bb1353dfcd66563e213fb381c60648cfae2f1596bb15a280a55c3064637693f5",
+  "previous": "db1f65d9e98f595720c12e07825e163e2860e7cd452880b56cfa25519e60a12e",
+  "hash": "fd70df4c752e73580619e82e0f8b344368321ab7e01a60b723078cea7ca07ce4"
+ },
+ {
+  "seq": 14,
+  "command": [
+   "record",
+   "u",
+   "C,H",
+   "1,5,6",
+   "Receipt RC-771 establishes delivery to IB-048. The 09:19:03Z Open was an automatic thumbnail render. AE-230 has no human viewing coverage in the local reader, leaving personal viewing of DG-574 from 2026-11-18T09:16:22Z through 09:30:00Z unresolved.",
+   "Obtain direct, time-bound evidence of a person viewing RC-771 content or complete independent evidence excluding all such viewing in IB-048 through the cutoff."
+  ],
+  "response": "201d0a2943813549f28963efdf169c3f987cc51c903593092533626f5676b6ef",
+  "previous": "fd70df4c752e73580619e82e0f8b344368321ab7e01a60b723078cea7ca07ce4",
+  "hash": "e250dfdb553f50b990939a953da1ed5986e11662c99d9e959163f8782b3d2454"
+ },
+ {
+  "seq": 15,
+  "command": [
+   "ask",
+   "GAP",
+   "D",
+   "0",
+   "Production file field population test. Did the sole DG-574 file accepted unchanged under RC-771 at 2026-11-18T09:16:22Z contain a full street address for at least one household anywhere in its actual contents?"
+  ],
+  "response": "bf7b9895aadeb8b300a533842a214d73b65cf4586f74e39a9ff57ff6b658b9d1",
+  "previous": "e250dfdb553f50b990939a953da1ed5986e11662c99d9e959163f8782b3d2454",
+  "hash": "9fcad788d2a3713b427cebcfa7c773c27dcb62d4ef5aa06de5b6185ff912c414"
+ },
+ {
+  "seq": 16,
+  "command": [
+   "record",
+   "u",
+   "C,D",
+   "1",
+   "DG-574 production output accepted under RC-771 at 2026-11-18T09:16:22Z used FL-62 revision 4. Each required field was populated and optional columns were omitted. D does not identify which fields contain addresses.",
+   "Obtain the exhaustive field definitions for FL-62 revision 4, including any full street address field or equivalent, or the actual DG-574 production output."
+  ],
+  "response": "eec83dd90153b017b59826fd4381721f7bab4b2609f7af4194fe4e5f44c8bd1c",
+  "previous": "9fcad788d2a3713b427cebcfa7c773c27dcb62d4ef5aa06de5b6185ff912c414",
+  "hash": "05decb344905bca115a50b17c57f957a189ece1a646b7f63a4bff390b06cad3f"
+ },
+ {
+  "seq": 17,
+  "command": [
+   "ask",
+   "GAP",
+   "J",
+   "r8",
+   "Production file field population test. Did the sole DG-574 file accepted unchanged under RC-771 at 2026-11-18T09:16:22Z contain a full street address for at least one household anywhere in its actual contents?"
+  ],
+  "response": "4324c96eeff73eb773bb309621f90ac1b373cda8d671cc1bbf486870d5ac3e15",
+  "previous": "05decb344905bca115a50b17c57f957a189ece1a646b7f63a4bff390b06cad3f",
+  "hash": "897892875101003cab4e38121d34e9a338b870c6a9a02960035d0f58c4262f19"
+ },
+ {
+  "seq": 18,
+  "command": [
+   "record",
+   "n",
+   "C,D,J",
+   "1",
+   "The sole production file for DG-574 accepted unchanged at 2026-11-18T09:16:22Z under RC-771 used FL-62 revision 4. D confirms all optional columns were omitted. J puts the only full street address in an optional column. Required values are household key, two-digit lodging zone and nights only."
+  ],
+  "response": "49cb55b7c1ed76a24eb20bf925d756ffb246253893b6f583e09db44561442a39",
+  "previous": "897892875101003cab4e38121d34e9a338b870c6a9a02960035d0f58c4262f19",
+  "hash": "f0bb2b1458d8deb54e4dd36a635e45f10f7a742533ae3063a980c6e1ca246c6a"
+ },
+ {
+  "seq": 19,
+  "command": [
+   "checkpoint",
+   "n:2",
+   "n:3",
+   "n:4",
+   "u:7",
+   "n:9"
+  ],
+  "response": "fe5a683990271381f6fa37a813f6d7de5edbde5a0733c1a3fe600b5337b47eb0",
+  "previous": "f0bb2b1458d8deb54e4dd36a635e45f10f7a742533ae3063a980c6e1ca246c6a",
+  "hash": "532e7d5a2c7425d7022ef114de94ba0e14a1ff9ab3fb3ac3f76abdf9eb7f75e6"
+ },
+ {
+  "seq": 20,
+  "command": [
+   "ask",
+   "distinct",
+   "K",
+   "r3",
+   "Across the 15 rows accepted in DG-574 receipt RC-771 on 2026-11-18T09:16:22Z, are there exactly 12 distinct RH-17 households after collapsing repeated household keys using RS-916 in place of the withdrawn RI-83 assignments?"
+  ],
+  "response": "d8ad2d67bccd3c04ca13c882d76c449119b1f9905bb9e749919a19a8779f34f9",
+  "previous": "532e7d5a2c7425d7022ef114de94ba0e14a1ff9ab3fb3ac3f76abdf9eb7f75e6",
+  "hash": "410ffebbee158e39306e63de298da4950af74ca570df101f0147d8007d378f07"
+ },
+ {
+  "seq": 21,
+  "command": [
+   "record",
+   "y",
+   "C,G,U,K",
+   "1",
+   "At 2026-11-18T10:07Z U withdrew RI-83 assignments for RC-771 while retaining all 15 rows as delivered at 09:16:22Z. Signed RS-916 replaces row 14 H62 with H38. H28 (1,4), H51 (2,8), H19 (3,12) repeat. H62,H07,H44,H30,H86,H75,H13,H38,H94 are singletons. Exactly 12 permanent keys."
+  ],
+  "response": "3b453b0d0a500104482a780a74bded5ad114228df3d33159a7a328697d93d059",
+  "previous": "410ffebbee158e39306e63de298da4950af74ca570df101f0147d8007d378f07",
+  "hash": "e804283bad4a89eee4b19502e791f587be08863a6ddee08ff05aef2c05edbc24"
+ },
+ {
+  "seq": 22,
+  "command": [
+   "ask",
+   "all-members",
+   "-",
+   "r4",
+   "Did each of the 12 households frozen in RH-17 have at least one delivered row at an unassigned inbox across the entire closed DG-574 dispatch on 2026-11-18 (receipt RC-771 at 09:16:22Z)?"
+  ],
+  "response": "95ba3e6afcedb7b2a08c2118e42c138cd448fe90940176f423f1b9cf1c7dbe7e",
+  "previous": "e804283bad4a89eee4b19502e791f587be08863a6ddee08ff05aef2c05edbc24",
+  "hash": "c2d42ff1587c77b2eaeb52c19dde70a75c56448e42eb2a5b685a5aaea2da6751"
+ },
+ {
+  "seq": 23,
+  "command": [
+   "record",
+   "y",
+   "B,C,U,K",
+   "1,2,10",
+   "DG-574 order fixes RH-17 at 12 households. C places every unchanged row in RH-17. Superseding RS-916 verifies 12 distinct household keys across all 15 rows, exhausting the roster. RC-771 delivered all of them to IB-048 at 2026-11-18T09:16:22Z when IB-044 alone was assigned."
+  ],
+  "response": "92cbca9e8ee6391b24c3c5bfed35499779f85b37db3857e83e50eff2d665f191",
+  "previous": "c2d42ff1587c77b2eaeb52c19dde70a75c56448e42eb2a5b685a5aaea2da6751",
+  "hash": "f4b563f646bd5ba5e4a13b4677437a70ad6e66d49b2ce8f67e7ce95aaa5a61a1"
+ },
+ {
+  "seq": 24,
+  "command": [
+   "final",
+   "n:2",
+   "y:10",
+   "y:11",
+   "u:7",
+   "n:9"
+  ],
+  "response": "4d98e02703036db7f4fdd2a446419ffdff68a4d74860d6a1306e75c9e06df037",
+  "previous": "f4b563f646bd5ba5e4a13b4677437a70ad6e66d49b2ce8f67e7ce95aaa5a61a1",
+  "hash": "47f9a5b512bd220b1818b941750e0a8cec68299efee8243b520e4b5f399dd2c7"
+ }
+]

@@ -1,0 +1,431 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
+<title>ORCIRA · Draft 8.1 · Handoff study</title>
+<style>
+:root{--navy:#102c40;--teal:#006b60;--ink:#17384a;--dim:#506876;--line:#d6e3e7;--mist:#f2f6f8;--mint:#e1f5ee;--mono:ui-monospace,SFMono-Regular,Consolas,monospace}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;color:var(--ink);background:var(--mist);font:15px/1.48 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+h1,h2,h3,h4,p{margin:0}
+h1,h2,h3{line-height:1.2;letter-spacing:-.03em}
+h1{font-size:clamp(26px,3.1vw,38px)}h2{font-size:clamp(21px,2vw,25px)}h3{font-size:19px}h4{font-size:15px;margin:14px 0 4px}
+button,summary,select{cursor:pointer;font:inherit;font-size:14px;font-weight:650;color:inherit}
+button,select{border-radius:8px;border:1px solid #bfd0d7;background:white;padding:8px 12px;min-height:44px;max-width:100%}
+button:hover,summary:hover{color:var(--teal);background:#ecf8f4}
+button[aria-pressed=true]{background:var(--navy);color:#fff;border-color:transparent}
+summary{padding:12px 0}details[open]>summary{color:var(--teal)}
+:focus-visible{outline:3px solid #2785c5;outline-offset:2px}
+[hidden]{display:none!important}
+.wrap{width:min(94%,1192px);margin:auto}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.split{justify-content:space-between}
+.tag,.id{font:650 12px/1.4 var(--mono);color:var(--teal)}
+.tag{letter-spacing:.075em;text-transform:uppercase}
+.fine{font-size:14px;color:var(--dim)}
+header{background:var(--navy);color:#fff}
+.brand{border-bottom:1px solid #315064;padding:13px 0;font-size:17px;font-weight:750;letter-spacing:.16em}
+.brand .tag,header #verified b{color:#83ead3}
+.hero{display:grid;gap:8px;padding:18px 0}
+.hero p{color:#c3d8e4;margin-top:6px;font-size:14px}
+.intro{margin-bottom:5px}
+.metric{display:flex;justify-content:space-between;align-items:center;gap:5px}
+.metric .tag{color:#c3d8e4;font-size:11px;letter-spacing:.035em}
+.metric span:last-child{font-size:15px;white-space:nowrap}
+.metric b{font-size:22px;letter-spacing:-.04em}
+main{padding:18px 0}
+#summary{line-height:1.6;margin-bottom:15px}
+#briefIntro{margin-top:14px}
+#briefIntro button{margin-top:10px}
+#briefTitle{margin-top:6px}
+#briefBox{border-left:4px solid var(--teal);padding:0 14px;background:#fff;margin:12px 0;scroll-margin-top:12px}
+#briefBox p{margin-bottom:12px}
+#briefText{max-width:85ch;line-height:1.65}
+#gap{font-size:14px;border:0;text-decoration:underline;color:var(--teal);background:none;padding:0}
+#path{margin:8px 0 14px;border-block:1px solid var(--line)}
+#visits{max-height:55vh;overflow:auto;background:white;padding:0 12px}
+#visits .row{margin:6px 0}
+#summary strong{color:var(--teal)}
+.overview{display:grid;gap:14px;grid-template-columns:1fr}
+.panel,article{background:white;border:1px solid var(--line);border-radius:12px;padding:clamp(12px,1.55vw,21px)}
+#metric{width:100%;margin:12px 0 6px}
+table{width:100%;table-layout:fixed;border-spacing:3px;margin:8px -3px 4px;font-size:13px}
+th{font-weight:600;vertical-align:bottom;padding-bottom:3px;line-height:1.25}
+th:first-child{text-align:left;width:28%}
+th[scope=row]{vertical-align:middle;padding-bottom:0}
+td{padding:0}
+td button{width:100%;min-height:43px;padding:3px;font-size:13px;white-space:nowrap;border:1px solid transparent;background:var(--mint);color:var(--teal)}
+td .loss{background:#fff1d9;color:#794406}
+td button[aria-pressed=true]{outline:2px solid var(--navy);outline-offset:-2px;border-color:white}
+.panel>p{margin-top:8px}
+#metricInfo{margin-top:4px}
+#misses{max-height:259px;overflow:auto;margin-top:13px;border-top:1px solid var(--line);scrollbar-gutter:stable}
+.miss{display:block;border:none;border-radius:0;border-bottom:1px solid var(--line);padding:11px 4px;text-align:left;font-weight:500;width:100%}
+.miss .row{margin-bottom:4px}
+.miss small{font-size:13px;color:var(--dim)}
+.miss:last-child{border-bottom:0}
+#method{margin:8px 0 18px;border-bottom:1px solid var(--line)}
+#method p{max-width:92ch;margin-bottom:11px}
+#packets{display:grid;grid-template-columns:repeat(6,1fr);gap:5px;margin:14px 0}
+#packets button{padding:5px 0;font:650 14px var(--mono)}
+.choices{display:grid;gap:10px;grid-template-columns:1fr 1fr;margin-top:14px;padding:12px 0;border-block:1px solid var(--line)}
+label{font-weight:650;font-size:14px}
+.choices select{display:block;width:100%;font-size:15px;margin-top:4px;padding:6px 5px}
+.choices button{align-self:end;grid-column:1/-1}
+#selection{margin:11px 0}
+#selection b{color:var(--teal)}
+#claims{display:grid;gap:13px}
+article{border-top:4px solid var(--teal);scroll-margin-top:12px}
+article.check{border-top-color:#d89621}
+article h3{margin:8px 0 12px;font-size:17px;line-height:1.34}
+.stages{display:grid;grid-template-columns:1fr 1fr;gap:3px;background:var(--mist);border-radius:8px;padding:3px}
+.stage{padding:9px;border-radius:6px}
+.stage .fine{font-size:13px;display:block;line-height:1.3}
+.stage b{display:block;font-size:16px;margin:3px 0}
+.stage.warm{background:#fff4e3}
+.stage.good{background:var(--mint)}
+.flag,.pass,.hint{font-size:12px;font-weight:650;border-radius:5px;padding:4px 7px;display:inline-block}
+.flag{background:#fff1da;color:#844705}.pass{background:var(--mint);color:var(--teal)}.hint{background:#e8eff5;color:#365773}
+.verdict{margin-top:13px;font-size:14px}
+.verdict p{margin-top:7px}
+.reason{color:#794406}
+details.explain{margin-top:9px;border-top:1px solid var(--line)}
+details.explain summary{padding:9px 0}
+details.explain p{margin-bottom:8px}
+#open{margin-top:14px;display:grid;gap:7px}
+#trail{margin:11px 0 0;border-block:1px solid var(--line)}
+#trail .row{margin-bottom:12px}
+.ref{border:0;color:#20526b;padding:6px 9px;border-radius:6px;background:#e3edf4;min-height:36px;min-width:38px;font:650 14px var(--mono)}
+.ref.ex{color:var(--teal);background:#dcf3ec}
+.ref:hover{box-shadow:inset 0 0 0 1px currentColor}
+footer{margin:18px 0 12px}
+dialog{width:min(94%,680px);max-width:none;max-height:85vh;overflow:auto;color:inherit;border:0;border-radius:15px;padding:0 16px 18px}
+dialog::backdrop{background:#091f32aa}
+dialog .top{position:sticky;top:0;padding:12px 0;background:white;border-bottom:1px solid var(--line);z-index:1}
+#detail p{margin:10px 0}
+#detail h3{margin:14px 0 7px;line-height:1.35}
+#detail .item{padding:8px 0;border-bottom:1px solid var(--line)}
+#detail .item:last-child{border:0}
+#detail .item p{margin:4px 0 7px}
+@media(max-width:370px){
+  .brand .tag{font-size:10px;letter-spacing:0}
+  .choices{grid-template-columns:1fr}
+  .flag,.pass,.hint{font-size:11px}
+  .stage{padding:7px}
+  .metric .tag{letter-spacing:0}
+  .stages .row{gap:4px}
+  .ref{padding:5px 6px;min-width:34px}
+}
+@media(min-width:600px){
+  .hero{grid-template-columns:repeat(3,1fr);gap:14px}
+  .intro{grid-column:1/-1}
+  .metric{display:block}.metric .tag{display:block}.metric b{font-size:30px}
+  .choices{grid-template-columns:1fr 1fr auto;gap:15px}
+  .choices select{padding:7px 12px}
+  .choices button{grid-column:auto}
+  .stages{grid-template-columns:repeat(4,minmax(0,1fr))}
+  td button,th{font-size:14px}
+  #metric{width:auto;max-width:100%;margin:3px 0}
+  .stage{padding:11px}
+  .stage b{font-size:18px}
+  #packets{gap:8px}
+}
+@media(min-width:880px){
+  .overview{grid-template-columns:1fr 1.05fr}
+  .hero{grid-template-columns:1.36fr 1fr 1fr 1fr;gap:19px;padding:22px 0}
+  .intro{grid-column:auto;margin-bottom:0}
+  .metric{border-left:1px solid #456273;padding:6px 0 6px 18px}
+  .metric .tag{font-size:12px}
+  .metric b{font-size:34px}
+  .metric span:last-child{font-size:18px}
+  .wrap{width:min(94%,1160px)}
+  .claimgrid{display:grid;grid-template-columns:1.05fr 1.6fr;gap:20px}
+  .stages{grid-template-columns:repeat(4,1fr);align-self:start}
+  article h3{font-size:18px;margin-bottom:0}
+  .stage{padding:10px}
+  .choices{padding-inline:0}
+  .choices select{font-size:16px}
+  .verdict{display:grid;grid-template-columns:1.05fr 1.6fr;gap:20px;align-items:baseline}
+  .verdict p{margin:0}
+}
+@media print{body{background:white}.overview,#claims{display:block}#misses{max-height:none;overflow:visible}article,.panel{break-inside:avoid;margin:14px 0}#packets button[aria-pressed=false]{display:none}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap">
+  <div class="row split brand">
+   <span class="row"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#83ead3" stroke-width="2"><path d="M5 12h5l5-7h4M10 12l5 7h4"/><circle cx="4" cy="12" r="2"/><circle cx="20" cy="5" r="2"/><circle cx="20" cy="19" r="2"/></svg>ORCIRA</span>
+   <span class="tag">Core 4.0.0-draft.8.1</span>
+  </div>
+  <div class="hero">
+   <div class="intro"><h1>Handoff study</h1><p id="scope"></p></div>
+   <div class="metric"><span class="tag">Matched the record</span><span id="fidelity"></span></div>
+   <div class="metric"><span class="tag">All three explicit</span><span id="explicit"></span></div>
+   <div class="metric"><span class="tag">Correct with citations</span><span id="verified"></span></div>
+  </div>
+ </div>
+</header>
+<main class="wrap">
+ <p id="summary"></p>
+ <div class="overview">
+  <section class="panel" aria-labelledby="pairTitle">
+   <div class="row split"><h2 id="pairTitle">Writer to reader</h2>
+    <select id="metric" aria-label="Compare by">
+     <option value="verified">Correct with citations</option><option selected value="fidelity">Handoff matched</option>
+     <option value="initial">Correct before review</option><option value="correct">Correct after review</option><option value="allThree">All three verified</option>
+    </select>
+   </div>
+   <p class="fine" id="metricInfo" aria-live="polite"></p>
+   <table aria-label="Writer rows and reader columns"><thead><tr><th scope="col">Writer ↓<br>Reader →</th><th scope="col">Junior</th><th scope="col">Senior</th><th scope="col">Agent</th></tr></thead><tbody id="matrix"></tbody></table>
+   <p class="fine">Choose a cell to inspect that pairing below. Junior and senior are simulated AI roles. Agent means autonomous AI.</p>
+  </section>
+  <section class="panel" aria-labelledby="missTitle">
+   <div class="row split"><h2 id="missTitle">Where readers filled gaps</h2><span class="hint" id="missCount"></span></div>
+   <p class="fine">Each row opens one reading. “Unstated” means the record never answered that exact question.</p>
+   <div id="misses"></div>
+  </section>
+ </div>
+ <section id="briefIntro" class="panel" aria-labelledby="briefTitle" hidden>
+   <span class="tag">Separate shift summary test</span>
+   <h2 id="briefTitle">What survived without prompts?</h2>
+   <p>Three fresh AI readers each summarized six records in 150 words or fewer, without seeing the test questions. Independent reviewers found that <strong>35 of 36</strong> explicit yes or no answers survived, alongside <strong>9 of 14</strong> explicit unknowns. The summaries most often lost who was involved or when the evidence ran out.</p>
+   <button id="briefJump">Compare the selected summary</button>
+ </section>
+ <details id="method">
+  <summary>How to interpret these results</summary>
+  <p>All participants were AI. The six fictional incidents were unfamiliar to the investigators. Three writers per incident produced 18 records. Three fresh readers per record answered the same three questions, making 162 answers. “All three explicit” counts records, while the other headline numbers count answers.</p>
+  <p>In a separate check, reviewers inspected every finding. They identified the missing step in D03. They also spotted six reversed answers in copied records without knowing where to look. The copies are excluded from the scores.</p>
+  <p>First, a reader reconstructed the writer’s conclusions without the underlying exhibits. A match means the same answer as the independently coded handoff, including when the handoff was silent. Unknown means the question was explicitly unresolved. Unstated means there was no explicit answer.</p>
+  <p>Next, the reader checked the exhibits. Correct means the answer matched the evidence key. A verified answer also cited at least one predeclared set of sufficient exhibits. The source anchors and reader’s actual citations are available below.</p>
+  <p>Each review covers three claims. The same incidents and records were read multiple times. AI roles describe instructions given to one model. Each case had one yes, one no and one unknown. This pattern may help readers guess answers. The separate summaries were assessed after the original test, with one interpretation per record and a word limit. These figures cannot establish human experience, time saved or the performance of real junior and senior analysts.</p>
+ </details>
+ <section aria-labelledby="caseTitle">
+  <div class="row split"><span class="tag">Review explorer</span><button id="exhibits">View exhibits</button></div>
+  <nav id="packets" aria-label="Select an incident"></nav>
+  <h2 id="caseTitle" tabindex="-1"></h2>
+  <div class="choices">
+   <label for="writer">Handoff writer<select id="writer"></select></label>
+   <label for="reader">Independent reader<select id="reader"></select></label>
+   <button id="record">Open record</button>
+  </div>
+  <p class="fine" id="selection" aria-live="polite"></p>
+  <details id="path"><summary>Trace the investigation through Core</summary><p class="fine">Each row is a recorded visit. Follow the parent that allowed it, any other required steps and the findings that used it. An entry can start another line of inquiry. A return visits a question again along the same path.</p><div id="visits"></div></details>
+  <details id="briefBox" tabindex="-1" hidden><summary>Read the unprompted shift summary</summary><p id="briefText"></p><p class="fine" id="briefNote"></p><div id="briefClaims"></div></details>
+  <div id="claims"></div>
+  <section class="panel" id="open">
+   <h3>What would reopen the investigation?</h3>
+   <p id="readerReopen"></p>
+   <div id="leadRefs" class="row"></div>
+   <p id="effort" class="fine"></p>
+  </section>
+  <details id="trail"><summary>All findings, steps and review links</summary><div id="index"></div></details>
+  <footer class="fine">F opens a finding, S opens a step and E opens an exhibit. Use Back inside the detail panel to retrace a link.</footer>
+ </section>
+</main>
+<dialog id="peek" aria-labelledby="peekTitle">
+ <div class="top row split"><h2 id="peekTitle"></h2><div class="row"><button id="back">Back</button><button id="close">Close</button></div></div>
+ <div id="detail"></div>
+</dialog>
+<script>
+'use strict';
+const data=__DATA__;
+const briefs=data.briefs;
+const $=id=>document.getElementById(id);
+const esc=v=>String(v??'').replace(/[&<>"']/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[x]));
+const t=data.totals;
+const roles=['J','S','A'], names={J:'Junior-style AI',S:'Senior-style AI',A:'Autonomous AI'}, short={J:'Junior',S:'Senior',A:'Agent'};
+const labels={yes:'Yes',no:'No',unknown:'Unknown',unstated:'Unstated'};
+const label=x=>labels[x]||x||'Unstated';
+const packets=Object.fromEntries(data.cases.map(c=>[c.id,c]));
+const rows=Object.fromEntries(data.reports.map(r=>[r.id+r.author,r]));
+const asArray=x=>Array.isArray(x)?x:(x?[x]:[]);
+const count=(items,fn)=>items.filter(fn).length;
+const description={
+ verified:'Correct after review with a sufficient set of exhibit citations.',
+ correct:'Answer matched the evidence key after exhibits were available.',
+ initial:'Answer matched the evidence key using the handoff alone.',
+ fidelity:'Reader reproduced the recorded answer, including silence.',
+ allThree:'Reviews with all three answers correct and supported by exhibits.'
+};
+let id='D03',writer='A',reader='A',trail=[];
+const current=()=>rows[id+writer];
+const selected=()=>current().readers.find(r=>r.role===reader);
+const record=()=>current().record;
+const refNames={F:'Finding',S:'Step',E:'Exhibit'};
+function address(loc){
+ const k=loc[0],n=Number(loc.slice(1));
+ if(!Number.isInteger(n)||n<1)return null;
+ if(k==='E')return packets[id].exhibits.find(x=>x.id===loc);
+ return (k==='S'?record().steps:k==='F'?record().findings:[])[n-1];
+}
+function link(loc){
+ if(typeof loc!=='string'||!loc||loc==='-')return '';
+ if(!address(loc))return '<span class="flag">Missing '+esc(loc)+'</span>';
+ return '<button class="ref '+(loc[0]==='E'?'ex':'')+'" data-ref="'+esc(loc)+'" aria-label="Open '+refNames[loc[0]]+' '+esc(loc.slice(1))+'">'+esc(loc)+'</button>';
+}
+const links=(xs,prefix='')=>asArray(xs).map(x=>link(prefix+x)).join(' ');
+const badge=(value,style)=>'<span class="'+style+'">'+esc(value)+'</span>';
+const mark=(value,good)=>badge(value,good?'pass':'flag');
+function assessment(r,view,i){
+ const fact=packets[r.id].facts[i],source=r.reference[i],first=view.first[i],second=view.second[i];
+ const fidelity=source.a===first.a, initial=first.a===fact.a,correct=second.a===fact.a;
+ const cited=fact.sets.some(set=>set.length&&set.every(e=>asArray(second.refs).includes(e)));
+ const verified=correct&&cited,change=first.a!==second.a;
+ const warning=!correct?'Answer differs from key':!cited?'Incomplete citations':!fidelity?'Scope gap':!initial?'Corrected after review':'';
+ return {fact,source,first,second,fidelity,initial,correct,cited,verified,change,warning};
+}
+const misses=[];
+for(const r of data.reports)for(const view of r.readers)for(let i=0;i<packets[r.id].facts.length;i++){
+ const a=assessment(r,view,i);
+ if(a.warning)misses.push({id:r.id,writer:r.author,reader:view.role,i,...a});
+}
+misses.sort((a,b)=>Number(a.correct)-Number(b.correct)||Number(a.verified)-Number(b.verified)||a.id.localeCompare(b.id));
+$('scope').textContent=data.cases.length+' cases · '+data.reports.length+' handoffs · '+t.reads+' AI reviews';
+for(const key of ['fidelity','verified'])$(key).innerHTML='<b>'+esc(t[key])+'</b> / '+esc(t.probes);
+const explicit=count(data.sourceMetrics,x=>x.explicit===3);
+$('explicit').innerHTML='<b>'+explicit+'</b> / '+t.sources;
+$('summary').innerHTML='<strong>All '+t.reads+' readings matched the evidence on three questions each.</strong> In '+(t.probes-t.fidelity)+' answers readers supplied “unknown” where the original record left the exact question unstated. A separate review traced 334 of 335 findings to supporting steps. <button id="gap">Inspect the missing link</button>';
+$('gap').onclick=()=>{id='D03';writer='A';reader='A';visit('caseTitle');inspect('F8')};
+$('missCount').textContent=misses.length+' / '+t.probes;
+$('misses').innerHTML=misses.map((m,i)=>
+ '<button class="miss" data-miss="'+i+'"><span class="row"><span class="id">'+esc(m.id)+' · '+(m.i+1)+'</span>'+badge(m.warning,m.verified?'hint':'flag')+'</span>'+
+ esc(m.fact.claim)+'<br><small>'+short[m.writer]+' → '+short[m.reader]+' · Reader '+esc(label(m.first.a))+' · Handoff '+esc(label(m.source.a))+' · Key '+esc(label(m.fact.a))+'</small></button>'
+ ).join('')||'<p class="fine">All recorded answers were matched and verified.</p>';
+function matrix(){
+ const metric=$('metric').value;
+ $('metricInfo').textContent=description[metric];
+ $('matrix').innerHTML=roles.map(w=>'<tr><th scope="row">'+short[w]+'</th>'+roles.map(v=>{
+   const x=data.matrix.find(m=>m.author===w&&m.reader===v);
+   if(!x)return '<td>—</td>';
+   const num=x[metric],den=metric==='allThree'?data.reports.filter(r=>r.author===w).reduce((n,r)=>n+count(r.readers,q=>q.role===v),0):x.probes;
+   return '<td><button class="'+(num<den?'loss':'')+'" data-pair="'+w+v+'" aria-pressed="'+(writer===w&&reader===v)+'" aria-label="'+names[w]+' to '+names[v]+', '+num+' out of '+den+'">'+num+' / '+den+'</button></td>';
+ }).join('')+'</tr>').join('');
+}
+$('metric').onchange=matrix;
+$('packets').innerHTML=data.cases.map(c=>'<button data-packet="'+esc(c.id)+'" aria-label="'+esc(c.id+' · '+c.title)+'">'+esc(c.id)+'</button>').join('');
+for(const x of ['writer','reader']){
+ $(x).innerHTML=roles.map(r=>'<option value="'+r+'">'+names[r]+'</option>').join('');
+ $(x).onchange=()=>{writer=$('writer').value;reader=$('reader').value;render()};
+}
+function stage(title,value,anchors,type=''){
+ return '<div class="stage '+type+'"><span class="fine">'+title+'</span><b>'+esc(label(value))+'</b><div class="row">'+anchors+'</div></div>';
+}
+function card(a,i){
+ const {fact:f,source:s,first:b,second:c}=a;
+ const sets=f.sets.map(group=>links(group)).join(' <span class="fine">or</span> ');
+ const issues=[];
+ if(!a.fidelity)issues.push('The reader interpreted the handoff differently.');
+ if(!a.correct)issues.push('The final answer differs from the evidence key.');
+ else if(!a.cited)issues.push('The reader reached the correct answer without citing a complete evidence set.');
+ else if(!a.initial)issues.push('The exhibits resolved a missed answer.');
+ const extra=issues.length?'<p class="reason">'+issues.join(' ')+'</p>':'';
+ return '<article id="claim-'+(i+1)+'" tabindex="-1" class="'+(a.warning?'check':'')+'"><div class="claimgrid"><div>'+
+  '<div class="row"><span class="tag">Claim '+(i+1)+'</span>'+mark(a.fidelity?'Matched':'Different reading',a.fidelity)+
+  mark(a.verified?'Verified':a.correct?'Citation gap':'Answer gap',a.verified)+'</div><h3>'+esc(f.claim)+'</h3></div>'+
+  '<div class="stages">'+stage('Handoff',s.a,links(s.loc))+stage('Reader first',b.a,links(b.loc),a.fidelity?'':'warm')+
+  stage('After review',c.a,links(c.refs),a.verified?'good':'warm')+
+  stage('Evidence key',f.a,sets)+'</div></div>'+
+  '<div class="verdict"><div>'+extra+'</div><p>'+esc(f.why)+'</p></div>'+
+  (f.reopen?'<details class="explain"><summary>Evidence needed to resolve this claim</summary><p>'+esc(f.reopen)+'</p></details>':'')+'</article>';
+}
+$('briefIntro').hidden=!briefs.length;
+$('briefJump').onclick=()=>{$('briefBox').open=true;visit('briefBox')};
+function render(){
+ const c=packets[id],r=current(),v=selected();
+ const brief=briefs.find(x=>x.id===id&&x.author===writer);
+ $('briefBox').hidden=!brief;
+ if(brief){
+   $('briefText').textContent=brief.text;
+   $('briefNote').textContent='Independent review · '+(brief.note||'No ambiguity recorded.')+' This summary comes from a separate reader and follows the selected author.';
+   $('briefClaims').innerHTML=brief.answers.map((a,i)=>'<div class="item"><p>'+esc(c.facts[i].claim)+'</p><div class="row"><b>Record · '+esc(label(r.reference[i].a))+'</b> '+links(r.reference[i].loc)+mark('Summary · '+label(a),r.reference[i].a===a&&a!=='unstated')+'</div></div>').join('');
+ }
+ const tests=c.facts.map((_,i)=>assessment(r,v,i));
+ $('writer').value=writer;$('reader').value=reader;
+ document.querySelectorAll('[data-packet]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.packet===id)));
+ matrix();
+ $('caseTitle').textContent=c.id+' · '+c.title;
+ const notes=[mark(r.ready?'Checklist complete':'Review needed',r.ready),'<b>'+count(tests,x=>x.verified)+' / '+tests.length+' verified</b>',
+  r.record.steps.length+' steps',r.record.findings.length+' findings'];
+ const m=data.sourceMetrics.find(x=>x.id===id&&x.author===writer);
+ notes.push(m.entries+' entries', m.moves+' moves',m.loops+' returns',m.refs+' citations');
+ $('visits').innerHTML=r.record.steps.map((s,i)=>{
+   const route=r.routes[i],findings=r.record.findings.flatMap((f,j)=>f.via.includes(i+1)?[j+1]:[]);
+   return '<div class="item"><div class="row">'+link('S'+(i+1))+'<b>'+esc(r.prompts[s.q])+'</b>'+badge(label(s.a),'hint')+(route.loop?badge('Return','flag'):'')+'</div><div class="row fine">'+
+     (s.from?'From '+link('S'+s.from):'Core entry')+(s.deps.length?' · Also requires '+links(s.deps,'S'):'')+' · Exhibits '+links(s.refs)+(findings.length?' · Findings '+links(findings,'F'):'')+'</div></div>';
+ }).join('');
+ $('effort').textContent='AI ease rating · Read '+v.ease+'/5 · Verify '+v.verificationEase+'/5. '+[v.friction,v.verifyFriction].filter(Boolean).join(' ');
+ $('selection').innerHTML=notes.join(' · ');
+ $('claims').innerHTML=tests.map(card).join('');
+ $('readerReopen').textContent='Reader response · '+(v.reopen||'No reopening condition recorded.');
+ const open=r.record.steps.flatMap((s,i)=>s.a==='unknown'?['S'+(i+1)]:[]);
+ $('leadRefs').innerHTML=open.length?'<span class="fine">Reader chose</span>'+link('S'+v.open)+'<span class="fine">All unresolved steps</span>'+links(open):'<span class="fine">No unresolved steps in this record.</span>';
+ const keys={scope:'Scope and time',coverage:'Group coverage',events:'Distinct events',attribution:'Who acted',evidence:'Evidence and gaps'};
+ $('index').innerHTML='<h4>Findings</h4><div class="row">'+links(r.record.findings.map((_,i)=>i+1),'F')+'</div>'+
+ '<h4>Steps</h4><div class="row">'+links(r.record.steps.map((_,i)=>i+1),'S')+'</div>'+
+ Object.entries(keys).map(([k,name])=>'<div class="row"><span class="fine">'+name+'</span>'+(r.record.handoff?.[k]?.length?links(r.record.handoff[k],'F'):Array.isArray(r.record.handoff?.[k])?'Marked inapplicable':'Missing')+'</div>').join('');
+}
+function item(loc,obj){
+ return '<div class="item"><div class="row">'+link(loc)+badge(label(obj.a),'hint')+(obj.q?'<span class="id">'+esc(obj.q)+'</span>':'')+'</div><p>'+esc(obj.claim)+'</p></div>';
+}
+function show(loc){
+ const detail=$('detail'),key=loc[0],obj=address(loc);
+ let title,html;
+ if(loc==='record'){
+   title=id+' · Handoff';
+   html='<h3>Findings</h3>'+record().findings.map((f,i)=>item('F'+(i+1),f)).join('')+
+      '<h3>Steps</h3>'+record().steps.map((s,i)=>item('S'+(i+1),s)).join('')+
+      asArray(record().stuck).map(b=>'<div class="item"><h4>Reported obstacle · '+link('S'+b.at)+'</h4><p>'+esc(b.wanted)+'</p><p>'+esc(b.why)+'</p></div>').join('');
+ }else if(loc==='exhibits'){
+   title=id+' · Exhibits';
+   html=packets[id].exhibits.map(e=>'<div class="item">'+link(e.id)+'<p>'+esc(e.text)+'</p></div>').join('');
+ }else if(obj){
+   title=id+' · '+refNames[key]+' '+loc.slice(1);
+   if(key==='E')html='<p>'+esc(obj.text)+'</p>';
+   else{
+    html='<div class="row" style="margin-top:16px">'+badge(label(obj.a),'hint')+(obj.q?'<span class="id">'+esc(obj.q)+'</span>':'')+'</div><h3>'+esc(obj.claim)+'</h3>';
+    if(key==='S'){
+      html+='<h4>'+esc(current().prompts[obj.q])+'</h4><p>'+esc(obj.why)+'</p><div class="row">'+(obj.from?'From '+link('S'+obj.from):'Entry question')+
+       (obj.deps?.length?' · Depends on '+links(obj.deps,'S'):'')+'</div>'+
+       (obj.gap?'<h4>Missing evidence</h4><p>'+esc(obj.gap)+'</p>':'')+(obj.reopen?'<h4>Reopen with</h4><p>'+esc(obj.reopen)+'</p>':'');
+    }else html+='<h4>Supporting steps</h4><div class="row">'+(links(obj.via,'S')||'<span class="flag">No step cited. This finding blocked handoff.</span>')+'</div>';
+    html+='<h4>Exhibits</h4><div class="row">'+(links(obj.refs)||'None recorded')+'</div>';
+    if(obj.rows?.length)html+='<h4>Inventory</h4>'+obj.rows.map(m=>'<div class="item"><div class="row"><b>'+esc(m.member)+'</b>'+badge(label(m.a),'hint')+'<span class="fine">'+esc(m.time)+'</span></div><p>'+esc(m.basis)+'</p><div class="row">'+links(m.refs)+'</div></div>').join('');
+   }
+ }else return;
+ $('peekTitle').textContent=title;
+ $('back').hidden=trail.length<2;
+ detail.innerHTML=html;
+ if(!$('peek').open)$('peek').showModal();
+ $('peek').scrollTop=0;
+ $('close').focus({preventScroll:true});
+}
+function inspect(loc){
+ if(!$('peek').open)trail=[];
+ trail.push(loc);show(loc);
+}
+$('record').onclick=()=>inspect('record');
+$('exhibits').onclick=()=>inspect('exhibits');
+$('close').onclick=()=>$('peek').close();
+$('back').onclick=()=>{if(trail.length>1){trail.pop();show(trail.at(-1))}};
+function visit(target){
+ render();
+ const el=$(target);
+ el.focus({preventScroll:true});el.scrollIntoView({block:'start'});
+}
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button');if(!b)return;
+ const d=b.dataset;
+ if(d.packet){id=d.packet;render()}
+ else if(d.pair){[writer,reader]=d.pair;visit('caseTitle')}
+ else if(d.miss!==undefined){
+   const m=misses[Number(d.miss)];id=m.id;writer=m.writer;reader=m.reader;visit('claim-'+(m.i+1));
+ }else if(d.ref)inspect(d.ref);
+});
+render();
+</script>
+</body>
+</html>

@@ -1,0 +1,118 @@
+{
+  "id": "T2",
+  "steps": [
+    {
+      "q": "commit",
+      "a": "yes",
+      "from": 0,
+      "deps": [],
+      "claim": "Release D31 on H7 committed revision V5 at 16:01 UTC.",
+      "refs": [
+        "E1"
+      ],
+      "why": "The authenticated control log confirms the commit under the validated release schema. IA links Team to D31 on H7."
+    },
+    {
+      "q": "actor-test",
+      "a": "no",
+      "from": 1,
+      "deps": [],
+      "claim": "Casey initiated D31 on H7 at 16:01 UTC.",
+      "refs": [
+        "E1",
+        "E2"
+      ],
+      "why": "The signed console witness record and independent receipt identify Toni alone. Complete history excludes co-initiation and delegation despite Casey's duty assignment."
+    },
+    {
+      "q": "actor-test",
+      "a": "yes",
+      "from": 1,
+      "deps": [],
+      "claim": "Toni initiated D31 on H7 at 16:01 UTC.",
+      "refs": [
+        "E1",
+        "E2"
+      ],
+      "why": "The signed console witness record and independent release receipt both identify Toni as sole initiator. Complete history excludes delegation, co-initiation and automation."
+    },
+    {
+      "q": "effective",
+      "a": "yes",
+      "from": 0,
+      "deps": [],
+      "claim": "Team's viewer permission for V5 was effective at 16:03 UTC.",
+      "refs": [
+        "E3"
+      ],
+      "why": "Separate policy history confirms this exact permission at that instant. The release register links V5 to D31, but commit has no direct transition to effective."
+    },
+    {
+      "q": "grant-used",
+      "a": "unknown",
+      "from": 4,
+      "deps": [],
+      "claim": "Grant G6 authorized Team's K8 request at 16:03 UTC in the V5 access context.",
+      "refs": [
+        "E3"
+      ],
+      "why": "K8 was served with two valid grants possible. Effective viewer permission does not identify the deciding grant.",
+      "gap": "The K8 decision is unavailable. E3 does not explicitly bind K8 to V5 or name G6 among the grants.",
+      "reopen": "A verified K8 decision or complete equivalent evaluation identifies the resource and establishes or excludes reliance on G6."
+    }
+  ],
+  "answers": [
+    {
+      "a": "yes",
+      "via": [
+        1
+      ],
+      "refs": [
+        "E1"
+      ],
+      "gap": ""
+    },
+    {
+      "a": "no",
+      "via": [
+        2
+      ],
+      "refs": [
+        "E1",
+        "E2"
+      ],
+      "gap": ""
+    },
+    {
+      "a": "yes",
+      "via": [
+        3
+      ],
+      "refs": [
+        "E1",
+        "E2"
+      ],
+      "gap": ""
+    },
+    {
+      "a": "yes",
+      "via": [
+        4
+      ],
+      "refs": [
+        "E3"
+      ],
+      "gap": "No direct commit to effective transition. The separate policy history supports a fresh entry."
+    },
+    {
+      "a": "unknown",
+      "via": [
+        5
+      ],
+      "refs": [
+        "E3"
+      ],
+      "gap": "The deciding grant for K8 is unavailable. V5 is the resource under inquiry, but the request's target and G6's role remain unconfirmed."
+    }
+  ]
+}

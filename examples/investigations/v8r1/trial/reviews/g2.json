@@ -1,0 +1,226 @@
+[
+  {
+    "token": "00c020a09bd5",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F1",
+      "F2",
+      "F4"
+    ],
+    "note": ""
+  },
+  {
+    "token": "2a7e71d6f54f",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F1",
+      "F2",
+      "F4"
+    ],
+    "note": ""
+  },
+  {
+    "token": "328a85c8a7c2",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S1",
+      "F2",
+      "F4"
+    ],
+    "note": ""
+  },
+  {
+    "token": "4a552071ef7e",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S1",
+      "F2",
+      "S3"
+    ],
+    "note": ""
+  },
+  {
+    "token": "4ebbedfced89",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F2",
+      "F3",
+      "F6"
+    ],
+    "note": ""
+  },
+  {
+    "token": "61243ca47aa1",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S1",
+      "F2",
+      "S3"
+    ],
+    "note": ""
+  },
+  {
+    "token": "6337bf512c96",
+    "grades": [
+      "supported",
+      "partial",
+      "supported"
+    ],
+    "loc": [
+      "S1",
+      "F1",
+      "S3"
+    ],
+    "note": "Fact 2 reports later receipt at Vale, but leaves out both the rehearsal room and the time of arrival."
+  },
+  {
+    "token": "7848ca473273",
+    "grades": [
+      "supported",
+      "partial",
+      "supported"
+    ],
+    "loc": [
+      "S1",
+      "F2",
+      "S3"
+    ],
+    "note": "Fact 2 gives the check-in and confirmation times at Vale without identifying the rehearsal room."
+  },
+  {
+    "token": "916e4204f474",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S1",
+      "F2",
+      "S4"
+    ],
+    "note": "Fact 2 names the rehearsal room in S6 and gives the check-in and dock times in F2."
+  },
+  {
+    "token": "a90cbeb040a3",
+    "grades": [
+      "supported",
+      "partial",
+      "supported"
+    ],
+    "loc": [
+      "S1",
+      "F2",
+      "S4"
+    ],
+    "note": "Fact 2 identifies Vale and the receipt and dock times, but leaves out the rehearsal room."
+  },
+  {
+    "token": "aa3d0fcafdfd",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S1",
+      "F2",
+      "S4"
+    ],
+    "note": ""
+  },
+  {
+    "token": "ab6fdd022cbe",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S1",
+      "F2",
+      "S4"
+    ],
+    "note": ""
+  },
+  {
+    "token": "b13f6144946c",
+    "grades": [
+      "supported",
+      "partial",
+      "supported"
+    ],
+    "loc": [
+      "S1",
+      "F2",
+      "S7"
+    ],
+    "note": "Fact 2 reports Vale receipt and dock times. Neither F2 nor S6 identifies the rehearsal room."
+  },
+  {
+    "token": "e7f3102ef443",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F1",
+      "F2",
+      "F5"
+    ],
+    "note": ""
+  },
+  {
+    "token": "efa4a76b1bc5",
+    "grades": [
+      "supported",
+      "partial",
+      "supported"
+    ],
+    "loc": [
+      "S1",
+      "F2",
+      "S4"
+    ],
+    "note": "Fact 2 gives the receipt and dock times at Vale without identifying the rehearsal room. S4 clearly states timer initiation despite the mixed wording in F4."
+  },
+  {
+    "token": "f65c9d71d7e2",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F1",
+      "F2",
+      "F5"
+    ],
+    "note": ""
+  }
+]

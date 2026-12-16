@@ -1,0 +1,132 @@
+{
+  "id": "P7",
+  "title": "Ferry notice callbacks",
+  "alert": "At 14:12 UTC on 19 March, Quillhaven's portal flagged a saved edit to the callback number on its public ferry notices. The dispatchers thought it was a draft, but the 14:15 publication cycle has run and the East Pier crew are worried about calls going to the night desk.",
+  "sources": {
+    "B": {
+      "label": "Edit journal",
+      "text": "The 14:12 save by login quill4 created revision Q62. It assigns the night desk number to every notice in the Estuary set and the day desk number to every other notice."
+    },
+    "C": {
+      "label": "Public site history",
+      "text": "Revision Q61 set every public notice to the day desk number. The 14:15 cycle replaced Q61 with Q62 as the sole active public revision through 14:30 UTC."
+    },
+    "D": {
+      "label": "Route directory",
+      "text": "From 14:00 through 14:30 UTC, the Estuary set comprised three West Bank notices and two East Bank notices. East Pier was one of those two."
+    },
+    "E": {
+      "label": "Login register",
+      "text": "On 19 March, quill4 was the dispatch desk login. The night desk used quill7."
+    },
+    "F": {
+      "label": "Traffic summary",
+      "text": "From 14:15 to 14:30 UTC, visitors opened 21 public pages across ferry notices and bus schedules combined. The counter retained no page names or category breakdown."
+    }
+  },
+  "corrections": [
+    {
+      "id": "U",
+      "withdraws": [
+        "D"
+      ],
+      "text": "The route office supplied the operating schedule for 19 March in place of the winter schedule. From 14:00 through 14:30 UTC the Estuary set comprised only the three West Bank notices. Both East Bank notices, including East Pier, were outside the set."
+    },
+    {
+      "id": "V",
+      "withdraws": [
+        "C"
+      ],
+      "text": "The first history export was from the preview site. On the public site Q61 set every notice, including East Pier, to the day desk number. The 14:15 cycle left Q61 as the sole active revision throughout the cycle and through 14:30 UTC."
+    }
+  ],
+  "claims": [
+    "The dispatch desk login made the 14:12 save.",
+    "The saved revision assigned the night desk number to exactly five notices.",
+    "At 14:20 UTC the public East Pier notice was configured to show the night desk number.",
+    "The revision created at 14:12 was active on the public site at 14:20 UTC.",
+    "A visitor opened at least one public ferry notice between 14:15 and 14:30 UTC."
+  ],
+  "key": [
+    [
+      [
+        "y",
+        "B",
+        "E"
+      ],
+      [
+        "y",
+        "B",
+        "D"
+      ],
+      [
+        "y",
+        "B",
+        "C",
+        "D"
+      ],
+      [
+        "y",
+        "B",
+        "C"
+      ],
+      [
+        "u",
+        "F"
+      ]
+    ],
+    [
+      [
+        "y",
+        "B",
+        "E"
+      ],
+      [
+        "n",
+        "B",
+        "U"
+      ],
+      [
+        "n",
+        "B",
+        "C",
+        "U"
+      ],
+      [
+        "y",
+        "B",
+        "C"
+      ],
+      [
+        "u",
+        "F"
+      ]
+    ],
+    [
+      [
+        "y",
+        "B",
+        "E"
+      ],
+      [
+        "n",
+        "B",
+        "U"
+      ],
+      [
+        "n",
+        "V"
+      ],
+      [
+        "n",
+        "B",
+        "V"
+      ],
+      [
+        "u",
+        "F"
+      ]
+    ]
+  ],
+  "notes": "The set shrinks from five notices to three and excludes East Pier. The public history then establishes the day desk setting for every notice regardless of set membership. All 21 page opens could have been bus schedules."
+}

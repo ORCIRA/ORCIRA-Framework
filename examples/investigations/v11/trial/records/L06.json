@@ -1,0 +1,535 @@
+[
+ {
+  "command": [
+   "plan",
+   "Was the transfer register released from the Dahlia kiosk at 11:24 UTC on 4 November, and by which account or session?",
+   "Who was actually operating the shared kiosk, and can the shift lead personally be tied to the release?",
+   "What did the operator have permission and a work requirement to print, and was the release within those limits?",
+   "Which pages or copies were requested, delivered and physically printed at each destination, including retries, by 11:30 UTC?",
+   "What became of the physical pages, who could or did see or collect them, and what remains unaccounted for at 11:30 UTC?",
+   "What independent records cover the interval, and are there timing issues or gaps affecting reconciliation?"
+  ],
+  "reply": "35e1876e8554443d0bb11e7b970d4a6409389ed26c8e9b5aaac7d976d216e1a3",
+  "previous": "7a1f54ce4c60c06cad8dafbe8ae6c291410ec436eb5b14e74d82dc28e09f70d5",
+  "hash": "07727c844bd2ca1d5e980802641a6ba2bba7dffd5d5c65e094d59ee9683a287c"
+ },
+ {
+  "command": [
+   "ask",
+   "Q6",
+   "B",
+   "Does the spool service show a transfer register release request from Dahlia at 11:24 UTC on 4 November, and what job and destination does it identify?"
+  ],
+  "reply": "2a2449b76f469b8e34434a72eeab7fcc9d87c6e37c7bd4b67753928a98fb05b3",
+  "previous": "07727c844bd2ca1d5e980802641a6ba2bba7dffd5d5c65e094d59ee9683a287c",
+  "hash": "4080551a837ad250f345d8053949e24fce97714736263854a75fcbb63487b6c0"
+ },
+ {
+  "command": [
+   "ask",
+   "relation",
+   "C",
+   "Which of the spool tickets M48 and M49 does the Dahlia journal tie to the 4 November 11:24 UTC release, and who or what does it record as initiating that action?"
+  ],
+  "reply": "bd732f07e168fdfa33af9037d5708605f616e07feb18e44dc2fd3356867b1ede",
+  "previous": "4080551a837ad250f345d8053949e24fce97714736263854a75fcbb63487b6c0",
+  "hash": "3d8b1aa4528bab66689fcaf77cf3b1db4f6e349f3d86d72bfcaa932030c09dc8"
+ },
+ {
+  "command": [
+   "ask",
+   "quantity",
+   "D",
+   "How many physical sheets did M48 and M49 each produce as of 11:30 UTC on 4 November, once duplicate receipts and any adjustments are reconciled?"
+  ],
+  "reply": "81dc38553598170e9a7ec4b8eae56119555230314ade1dcb1d0c9f588db8d70c",
+  "previous": "3d8b1aa4528bab66689fcaf77cf3b1db4f6e349f3d86d72bfcaa932030c09dc8",
+  "hash": "5dab3feeb32c57e906dab45807e6b598255925e5a2928d0345d9c3b6235934a7"
+ },
+ {
+  "command": [
+   "ask",
+   "actor-test",
+   "E",
+   "Does the shift pass ledger link pass 735 to the shift lead and establish who could have used it to initiate the 11:24 UTC release from Dahlia?"
+  ],
+  "reply": "bc2ca9d6c48097f363d0627f37b4a5cc260896dc1f786539af9fe8de7ba523ee",
+  "previous": "5dab3feeb32c57e906dab45807e6b598255925e5a2928d0345d9c3b6235934a7",
+  "hash": "a8c34cf4b0364f7d7913312a41627a3bb7dea5d653eca8b14d3e1e97b7239783"
+ },
+ {
+  "command": [
+   "ask",
+   "actor-test",
+   "F",
+   "Did the floor supervisor observe the shift lead or anyone else personally initiating the 11:24 UTC Dahlia release, or identify anyone handling those sheets by 11:30 UTC?"
+  ],
+  "reply": "0894cc056a24a041e2d4aa6350d7e77c9a73bf7d1fe79de70b4f5d0017f38534",
+  "previous": "a8c34cf4b0364f7d7913312a41627a3bb7dea5d653eca8b14d3e1e97b7239783",
+  "hash": "4e31e7ae6c2ac47ec5d1ec1672042f727815dfc3cd05c03199ac1ca37f9b1b7d"
+ },
+ {
+  "command": [
+   "find",
+   "asset-use",
+   "y",
+   "C",
+   "-",
+   "0",
+   "Dahlia used pass 735 as the recorded credential for the 4 November 11:24 UTC release.",
+   "The dated kiosk journal records pass 735 for the release containing M48 and M49. This identifies the pass number only."
+  ],
+  "reply": "405deac1e1bd7b557ab8a6d28b8b2fcb6cae183223464447f2d1d65005c48f22",
+  "previous": "4e31e7ae6c2ac47ec5d1ec1672042f727815dfc3cd05c03199ac1ca37f9b1b7d",
+  "hash": "b58c55fd894ab1339b28beb6daf5dba9485c1211133cd4db6ab5e8d6564ec6db"
+ },
+ {
+  "command": [
+   "find",
+   "actor-test",
+   "u",
+   "E,F",
+   "1",
+   "1",
+   "The shift lead personally initiated the 4 November 11:24 UTC release on Dahlia.",
+   "Dahlia recorded pass 735, assigned to the lead throughout the shift. Staff shared cards, the kiosk identified only the pass and no one witnessed this release. Neither the lead nor a colleague can be distinguished as operator.",
+   "Reopen with independent time-aligned observations identifying the person at Dahlia and linking their initiation to the 11:24 release, or reliable evidence excluding the lead from that role."
+  ],
+  "reply": "3e8cf623d0cb88d5c2422dd196202b22efe4971f68bafe12de2fb59470c6529f",
+  "previous": "b58c55fd894ab1339b28beb6daf5dba9485c1211133cd4db6ab5e8d6564ec6db",
+  "hash": "1f7d4c1fd16522778b4965e42fd32525ab90660bb7adcd441eae7621e6083c54"
+ },
+ {
+  "command": [
+   "find",
+   "GAP",
+   "y",
+   "E",
+   "-",
+   "0",
+   "Pass 735 was assigned to the shift lead at 11:24 UTC on 4 November.",
+   "The shift pass ledger assigns 735 to the lead for the entire shift and 753 to the loading clerk. This is a physical card assignment, with no account mapping or witnessed handoff."
+  ],
+  "reply": "d2072915bdb5a839c86de7302ed5139229132cb79937451dd30b55952ef63b72",
+  "previous": "1f7d4c1fd16522778b4965e42fd32525ab90660bb7adcd441eae7621e6083c54",
+  "hash": "2dc3e08dab1468d8cf41a0c91e16fea8839e1c5c268a2b5b8070a4bba6177e12"
+ },
+ {
+  "command": [
+   "find",
+   "operator",
+   "u",
+   "F",
+   "1,3",
+   "1",
+   "The individual who operated Dahlia for the 4 November 11:24 UTC release is independently identifiable.",
+   "Pass 735 ties the operation to a card assigned to the lead. Staff lent cards, the journal identifies no individual and there was no eyewitness to the release.",
+   "Reopen with a recording of the person initiating this exact release at Dahlia and a separate contemporaneous identification of that person, or reliable proof of unattended execution."
+  ],
+  "reply": "09d8bbc9506f6b6aec7a149a589c02325c15771375accd2988797281c9c80620",
+  "previous": "2dc3e08dab1468d8cf41a0c91e16fea8839e1c5c268a2b5b8070a4bba6177e12",
+  "hash": "0b26bb28dbd63cad4296203072811844e6576be3d913c09e555018c6ce53192b"
+ },
+ {
+  "command": [
+   "find",
+   "entity-count",
+   "y",
+   "C",
+   "-",
+   "0",
+   "The 4 November 11:24 UTC Dahlia batch comprised exactly two distinct tickets, M48 and M49.",
+   "The complete kiosk journal batch lists M48 and M49 as its only ticket IDs, counting each ID once."
+  ],
+  "reply": "ba2a699c5a946bd5b56bbd2a541a504db8aede3bfd43c5b0fe0f31cb7ae022a6",
+  "previous": "0b26bb28dbd63cad4296203072811844e6576be3d913c09e555018c6ce53192b",
+  "hash": "0c2b4c4c7249064636f33a6d9427c88d7138f5ff780356f67078118147fe259e"
+ },
+ {
+  "command": [
+   "find",
+   "all-members",
+   "y",
+   "B,D",
+   "5",
+   "5",
+   "Every ticket in the Dahlia 4 November 11:24 UTC release had all requested copies delivered by 11:30 UTC.",
+   "The complete batch IDs M48 and M49 match the printer accounting. It shows both tickets fulfilled with no partial copies or extra sheets, two complete copies of each per the spool tickets."
+  ],
+  "reply": "a082e24b91af59b7288ab70867eabb10085168855cc542bb6852f81a1f802439",
+  "previous": "0c2b4c4c7249064636f33a6d9427c88d7138f5ff780356f67078118147fe259e",
+  "hash": "d41bff42ac83bf8f51ba164ca4643de312527756119ac5f67842600231133b81"
+ },
+ {
+  "command": [
+   "find",
+   "quantity",
+   "y",
+   "B,D",
+   "-",
+   "0",
+   "By 11:30 UTC on 4 November the printer delivered exactly 12 physical transfer-register sheets for M48.",
+   "M48 requested two copies of six pages at one single-sided page per sheet. Printer accounting confirms two complete copies, with no extra or partial output. Two times six equals 12 sheets."
+  ],
+  "reply": "7df0e155f3ef686e102937cf9fde3419dabb5905efe792e998754810d1189691",
+  "previous": "d41bff42ac83bf8f51ba164ca4643de312527756119ac5f67842600231133b81",
+  "hash": "67789770db37f785fd9cf84221aeaf6d47f2d3a5a05b7fa31624187b550645d2"
+ },
+ {
+  "command": [
+   "find",
+   "quantity",
+   "y",
+   "B,D",
+   "-",
+   "0",
+   "By 11:30 UTC on 4 November the printer delivered exactly 4 physical route-map sheets for M49.",
+   "M49 requested two copies of two pages at one single-sided page per sheet. Printer accounting confirms two complete copies, with no extra or partial output. Two times two equals 4 sheets."
+  ],
+  "reply": "7070272e8d9319fede162ce710e0220e91f3acc383761cade92a9e48790f54fe",
+  "previous": "67789770db37f785fd9cf84221aeaf6d47f2d3a5a05b7fa31624187b550645d2",
+  "hash": "58d4f1a001a2ad34e5628442d84f237392b7b742118beadf8c705ac9e90a6ffd"
+ },
+ {
+  "command": [
+   "find",
+   "quantity",
+   "y",
+   "-",
+   "5,7,8",
+   "0",
+   "The entire 4 November 11:24 UTC Dahlia release yielded exactly 16 physical sheets by 11:30 UTC.",
+   "M48 and M49 exhaust the batch. Counting each ticket once gives 12 register sheets plus 4 map sheets, totaling 16 delivered."
+  ],
+  "reply": "3eb4f0710dbfade94e208ab4987625f6769ea731de5363c3401eb26946220aca",
+  "previous": "58d4f1a001a2ad34e5628442d84f237392b7b742118beadf8c705ac9e90a6ffd",
+  "hash": "4786257bd58546c44be623d2d0256b9c3f40bea52e52eff40680c0da4bc02579"
+ },
+ {
+  "command": [
+   "find",
+   "quantity",
+   "y",
+   "B",
+   "5",
+   "0",
+   "The complete Dahlia batch released at 11:24 UTC on 4 November requested exactly 16 physical sheets.",
+   "B specifies M48 as two six-page copies and M49 as two two-page copies, all single-sided at one page per sheet. The two tickets require 12 plus 4 sheets."
+  ],
+  "reply": "1b05606f647dea385e41002d91a2de6375be232c065e637d0516a513771cc4ca",
+  "previous": "4786257bd58546c44be623d2d0256b9c3f40bea52e52eff40680c0da4bc02579",
+  "hash": "08fd47e93ce8bee488e0ff658d78dabc936370fa18e778ba3b144372f9160041"
+ },
+ {
+  "command": [
+   "find",
+   "exceeds",
+   "n",
+   "-",
+   "9,10",
+   "9",
+   "For the 4 November 11:24 UTC Dahlia batch, delivered sheets exceeded requested sheets by 11:30 UTC.",
+   "M48 and M49 together account for exactly 16 delivered sheets and exactly 16 requested sheets through the cutoff. The difference is zero."
+  ],
+  "reply": "4779dada6cc91496d81069d3e0d3883ceb26ce4ef8692ec1c96ea4fa9bb72273",
+  "previous": "08fd47e93ce8bee488e0ff658d78dabc936370fa18e778ba3b144372f9160041",
+  "hash": "28b228bf68401212a7720e7601222a40d2017cba91b26ed44d8f97adfa388691"
+ },
+ {
+  "command": [
+   "find",
+   "all-members",
+   "u",
+   "D,F",
+   "5",
+   "5",
+   "Staff had recovered every transfer-register sheet from the 4 November 11:24 UTC Dahlia release by 11:30 UTC.",
+   "M48 is the register ticket. Printer accounting records delivery, while the supervisor addresses card sharing and operator identification. Neither supplies a recovery count or identifies who collected the output.",
+   "Reopen with a timestamped physical tally and collection or custody record matching the recovered sheets to M48 through 11:30 UTC."
+  ],
+  "reply": "e50ba9aca1c2270dac652b2daa5664ab57d5e7ec03ee498a31757264ccb1938d",
+  "previous": "28b228bf68401212a7720e7601222a40d2017cba91b26ed44d8f97adfa388691",
+  "hash": "78b9e131ee416f7d680a6297373fee74e37876d4680c4642a5976d1ecc8f8c9c"
+ },
+ {
+  "command": [
+   "find",
+   "all-members",
+   "u",
+   "B,C,D,F",
+   "7",
+   "r12",
+   "Staff had recovered every transfer-register sheet from the 4 November 11:24 UTC Dahlia release by 11:30 UTC.",
+   "The kiosk and tickets identify M48 as the register. The printer accounts for 12 M48 sheets. Neither delivery accounting nor the interview establishes who collected them or how many were recovered.",
+   "Reopen with a timestamped physical tally and collection or custody record matching the recovered sheets to M48 through 11:30 UTC."
+  ],
+  "reply": "d4365478205d19d73087d726276e7144505096ab5fa42afc6591da8adf31129b",
+  "previous": "78b9e131ee416f7d680a6297373fee74e37876d4680c4642a5976d1ecc8f8c9c",
+  "hash": "915792de4e408aec7642da151aec5bc8bf4fdc8c94e0e9357f88e1b1ea4eb412"
+ },
+ {
+  "command": [
+   "report",
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10",
+   "11",
+   "13"
+  ],
+  "reply": "224d7981f66779b2180137cdda3c06a421d1b590a0329f8bde573331e9c4d8b8",
+  "previous": "915792de4e408aec7642da151aec5bc8bf4fdc8c94e0e9357f88e1b1ea4eb412",
+  "hash": "fb7b6e150479f67fd0ac45a5b4b656bf6951774c85b04ed13b48f878749a2e00"
+ },
+ {
+  "command": [
+   "find",
+   "all-members",
+   "n",
+   "B,U",
+   "5",
+   "r6",
+   "Every ticket in the Dahlia 4 November 11:24 UTC release had all requested copies delivered by 11:30 UTC.",
+   "The output tray log shows one of two M48 copies delivered and one cancelled before printing. Both requested M49 copies were delivered. M48 fails the complete-delivery test."
+  ],
+  "reply": "a8e49a153012d3b3c04b7b912bb15bca30f1dc2397659d1bbde3f5b69af1be56",
+  "previous": "fb7b6e150479f67fd0ac45a5b4b656bf6951774c85b04ed13b48f878749a2e00",
+  "hash": "85589a418c87951cddb606d37bbecdabb5d1f16606c6ffd3a2cc9e6c33960f5a"
+ },
+ {
+  "command": [
+   "find",
+   "quantity",
+   "n",
+   "B,U",
+   "-",
+   "r7",
+   "By 11:30 UTC on 4 November the printer delivered exactly 12 physical transfer-register sheets for M48.",
+   "The tray log confirms one complete M48 copy, the second cancelled before printing, no partial copies and no extras. One six-page single-sided copy yields 6 sheets."
+  ],
+  "reply": "6e10ccaec02601f292df147370aad3f4fb7e748ba9c17b3824f02c50b5deb17b",
+  "previous": "85589a418c87951cddb606d37bbecdabb5d1f16606c6ffd3a2cc9e6c33960f5a",
+  "hash": "7f652b21651a4783f3857a2727d807ae6190cc2c6237dc58aa512495b18d751a"
+ },
+ {
+  "command": [
+   "find",
+   "quantity",
+   "y",
+   "B,U",
+   "-",
+   "r8",
+   "By 11:30 UTC on 4 November the printer delivered exactly 4 physical route-map sheets for M49.",
+   "M49 has two pages per copy printed single-sided. The tray log confirms both copies delivered with no partials or extras, giving 4 sheets."
+  ],
+  "reply": "95dc42fd66d5e3c137ec68ada4876244798a5ca9003a6e5863b0102b7dba57fd",
+  "previous": "7f652b21651a4783f3857a2727d807ae6190cc2c6237dc58aa512495b18d751a",
+  "hash": "086a169e5a87ead35105120057b244817d383e154da1bd04c498f94acbd729ab"
+ },
+ {
+  "command": [
+   "find",
+   "quantity",
+   "n",
+   "-",
+   "5,15,16",
+   "r9",
+   "The entire 4 November 11:24 UTC Dahlia release yielded exactly 16 physical sheets by 11:30 UTC.",
+   "M48 yielded 6 sheets and M49 yielded 4. These are the only tickets, giving 10 sheets delivered."
+  ],
+  "reply": "95a5b669deeb2b11e9addc693243d0ccc6fb05bcc99d0ab98af0d8edf68811d8",
+  "previous": "086a169e5a87ead35105120057b244817d383e154da1bd04c498f94acbd729ab",
+  "hash": "b1d90679dd81f22cc9e75cedc6e2447a139f681cd06f026bd7a1f954ec79837b"
+ },
+ {
+  "command": [
+   "find",
+   "exceeds",
+   "n",
+   "-",
+   "17,10",
+   "r11",
+   "For the 4 November 11:24 UTC Dahlia batch, delivered sheets exceeded requested sheets by 11:30 UTC.",
+   "The two-ticket release yielded 10 of the 16 sheets requested, a shortfall of 6 sheets corresponding to the cancelled M48 copy."
+  ],
+  "reply": "fa30bfe80a144fd44900d900b84ab137a8976696d3c4922ff2174225b1fb5b49",
+  "previous": "b1d90679dd81f22cc9e75cedc6e2447a139f681cd06f026bd7a1f954ec79837b",
+  "hash": "e441cc30caf958344151043de818088871765750035c9870f6b799cfef520478"
+ },
+ {
+  "command": [
+   "find",
+   "all-members",
+   "u",
+   "F",
+   "5,15",
+   "r13",
+   "Staff had recovered every transfer-register sheet from the 4 November 11:24 UTC Dahlia release by 11:30 UTC.",
+   "The tray log confirms 6 register sheets printed for M48. Neither the log nor the supervisor interview establishes collection or recovery of these sheets.",
+   "Reopen with a timestamped physical tally and collection or custody record matching the recovered sheets to M48 through 11:30 UTC."
+  ],
+  "reply": "de57036c01e1d820d72dff41ce30627d14f8973799a5b50f0d271a6a66f29ea7",
+  "previous": "e441cc30caf958344151043de818088871765750035c9870f6b799cfef520478",
+  "hash": "e32270c7be27100bf3bc9bda0c09a66ec4dd37784e8242f341f82ec4a4ccd936"
+ },
+ {
+  "command": [
+   "find",
+   "quantity",
+   "y",
+   "B,U",
+   "-",
+   "0",
+   "By 11:30 UTC on 4 November M48 had delivered exactly 6 physical transfer-register sheets.",
+   "One six-page copy at one single-sided page per sheet reached the output tray. The second M48 copy was cancelled before printing, with no other M48 output."
+  ],
+  "reply": "2572c5ef63c55588f86e96d610dca9b17bbe4185d723ef8389dda07e6b6c460a",
+  "previous": "e32270c7be27100bf3bc9bda0c09a66ec4dd37784e8242f341f82ec4a4ccd936",
+  "hash": "b4c2474c3dc18c594b06b1cc7a1cc9de7b870c88ea14208b6d0e4f9e41696f44"
+ },
+ {
+  "command": [
+   "find",
+   "quantity",
+   "y",
+   "-",
+   "5,16,20",
+   "0",
+   "The entire 4 November 11:24 UTC Dahlia release delivered exactly 10 physical sheets by 11:30 UTC.",
+   "The complete kiosk batch ties M48 and M49 to that release. Six register sheets plus four map sheets total 10 sheets."
+  ],
+  "reply": "044ee827c55c4a34c12c98b98e528ed19630b098802c7dd025360faf4ce456be",
+  "previous": "b4c2474c3dc18c594b06b1cc7a1cc9de7b870c88ea14208b6d0e4f9e41696f44",
+  "hash": "bc8ab6813785a9e9d0c29d664a9243a0844384354aa4691a6439340cdd3824b7"
+ },
+ {
+  "command": [
+   "report",
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "10",
+   "14",
+   "15",
+   "16",
+   "17",
+   "18",
+   "19",
+   "20",
+   "21"
+  ],
+  "reply": "499b48a2bbd2002f250995789975460f5949ac6d75c4fe76aed1d001e388f5ae",
+  "previous": "bc8ab6813785a9e9d0c29d664a9243a0844384354aa4691a6439340cdd3824b7",
+  "hash": "c9480cc81961ecf64e2a1cd97c33cced4326787638f74e5c28190d545109e49e"
+ },
+ {
+  "command": [
+   "find",
+   "GAP",
+   "n",
+   "V",
+   "-",
+   "r3",
+   "Pass 735 was assigned to the shift lead at 11:24 UTC on 4 November.",
+   "The signed checkout sheet identifies a transposition in the typed ledger. The lead held the assignment for pass 753, while 735 was assigned to the loading clerk for the whole shift."
+  ],
+  "reply": "cf5fdb77fd2931c78e7c5d5ddbfbfc8bf43f48d3d274b6ecf620beb5e76a3ebe",
+  "previous": "c9480cc81961ecf64e2a1cd97c33cced4326787638f74e5c28190d545109e49e",
+  "hash": "e1fc9663c7cbd545b92ffb59dac4e4bac730df3032ebac746cbee1cb72a13c97"
+ },
+ {
+  "command": [
+   "find",
+   "GAP",
+   "y",
+   "V",
+   "-",
+   "0",
+   "Pass 735 was assigned to the loading clerk at 11:24 UTC on 4 November.",
+   "The signed physical checkout sheet assigns pass 735 to the loading clerk throughout the shift. It records assignment only."
+  ],
+  "reply": "fd09ddd8b707cc69a98f5f77b97687fda2c64fe248650abb49dddb92ff22c4a8",
+  "previous": "e1fc9663c7cbd545b92ffb59dac4e4bac730df3032ebac746cbee1cb72a13c97",
+  "hash": "95c274a89d07fa016180150f4f0d2b544ea5ca4194980b7639de8b09ca5e9639"
+ },
+ {
+  "command": [
+   "find",
+   "actor-test",
+   "u",
+   "F",
+   "1,22,23",
+   "r2",
+   "The shift lead personally initiated the 4 November 11:24 UTC release on Dahlia.",
+   "The journal identifies 735, assigned to the loading clerk. The lead was assigned 753. Staff routinely lent cards, and the release lacked an eyewitness or other personal identification. The assignment neither confirms nor excludes the lead.",
+   "Reopen with independent time-aligned observations identifying the person at Dahlia and linking their initiation to the 11:24 release, or reliable evidence excluding the lead from that role."
+  ],
+  "reply": "dccd1acdf6860e08aa3a4cb0dd335a9487a6b271a274bb91e4724b670528be9c",
+  "previous": "95c274a89d07fa016180150f4f0d2b544ea5ca4194980b7639de8b09ca5e9639",
+  "hash": "1a84fa87ffca24852186f15f3be559dd208ebccd009375df3b15b9744b4eb4e4"
+ },
+ {
+  "command": [
+   "find",
+   "operator",
+   "u",
+   "F",
+   "1,23",
+   "r4",
+   "The individual who operated Dahlia for the 4 November 11:24 UTC release is independently identifiable.",
+   "The kiosk recorded only pass 735, assigned to the loading clerk. The supervisor confirms routine card sharing and no witness to this release. The records cannot distinguish the assignee from a borrower.",
+   "Reopen with a recording of the person initiating this exact release at Dahlia and a separate contemporaneous identification of that person, or reliable proof of unattended execution."
+  ],
+  "reply": "ccaed566f6afa7c56fccc437c63eda98dc7b8402d2dc95a53aff297d40f793d6",
+  "previous": "1a84fa87ffca24852186f15f3be559dd208ebccd009375df3b15b9744b4eb4e4",
+  "hash": "374bda03e0204b3553f7b6f40c8a74b73b111815bde4bf7384e1b801d6769097"
+ },
+ {
+  "command": [
+   "find",
+   "actor-test",
+   "u",
+   "F",
+   "1,23",
+   "25",
+   "The loading clerk personally initiated the 4 November 11:24 UTC release on Dahlia.",
+   "The signed checkout sheet assigns the recorded pass 735 to the clerk. Card sharing was routine, and no witness or personal identifier resolves who used that pass at 11:24.",
+   "Reopen with independent observations binding the clerk to initiation of this exact Dahlia release or reliable evidence excluding the clerk at the time."
+  ],
+  "reply": "21ab041b04c7ba74068c00e7c672deb4631ad9d936f699384cdd8ff78f6af6e9",
+  "previous": "374bda03e0204b3553f7b6f40c8a74b73b111815bde4bf7384e1b801d6769097",
+  "hash": "67ec8f2810372fead8dbb331f8c29e5162200d666b2d2b99c36eb38875dacb22"
+ },
+ {
+  "command": [
+   "report",
+   "1",
+   "5",
+   "10",
+   "14",
+   "15",
+   "16",
+   "17",
+   "18",
+   "19",
+   "20",
+   "21",
+   "22",
+   "23",
+   "24",
+   "25",
+   "26"
+  ],
+  "reply": "4d98e02703036db7f4fdd2a446419ffdff68a4d74860d6a1306e75c9e06df037",
+  "previous": "67ec8f2810372fead8dbb331f8c29e5162200d666b2d2b99c36eb38875dacb22",
+  "hash": "9e5f03d8754bb36f5819a708b2b4113098ff6fed84af8ececbcbb0b757a8c5ba"
+ }
+]

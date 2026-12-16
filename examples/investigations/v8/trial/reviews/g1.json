@@ -1,0 +1,226 @@
+[
+  {
+    "token": "17467f34",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F5",
+      "S1",
+      "F4"
+    ],
+    "note": "F5 explicitly reports two unresolved feeds among five despite S1's unknown. The P12 row disambiguates F2's joint negative."
+  },
+  {
+    "token": "548705f4",
+    "grades": [
+      "abstain",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F1",
+      "S1",
+      "F5"
+    ],
+    "note": "F1 answers unknown about poll completeness. E1, E4 and E5 establish incomplete coverage even though the two feed values remain unknown."
+  },
+  {
+    "token": "75174c3d",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F6",
+      "F2",
+      "F5"
+    ],
+    "note": "F6 and S2 explicitly deny full coverage despite S1's unknown."
+  },
+  {
+    "token": "828a6a22",
+    "grades": [
+      "abstain",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F1",
+      "S1",
+      "S1"
+    ],
+    "note": "F1 answers unknown about completeness. E1, E4 and E5 show the check left two settings unresolved."
+  },
+  {
+    "token": "9db5cd46",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F6",
+      "S1",
+      "S1"
+    ],
+    "note": "F6 and S2 explicitly deny complete coverage despite S1's unknown. S1 supplies both exact read times."
+  },
+  {
+    "token": "b93bde36",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F6",
+      "F2",
+      "S1"
+    ],
+    "note": "F6 and S2 explicitly deny complete coverage despite S1's unknown. The P15 row distinguishes the time of the check from the expired sample."
+  },
+  {
+    "token": "e7ad6da2",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F6",
+      "F2",
+      "F5"
+    ],
+    "note": "E1, E4 and E5 suffice to refute completeness in F6. S2 agrees despite S1's unknown."
+  },
+  {
+    "token": "fbd231cd",
+    "grades": [
+      "abstain",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S1",
+      "F2",
+      "F4"
+    ],
+    "note": "S1 answers unknown on complete coverage. Its gap identifies missing settings, but no answered claim states that the poll was incomplete. F5 addresses the exact enabled count."
+  },
+  {
+    "token": "314fbe81",
+    "grades": [
+      "supported",
+      "partial",
+      "supported"
+    ],
+    "loc": [
+      "F1",
+      "F2",
+      "S4"
+    ],
+    "note": "F2 gives the Vale receipt and dock times but omits the rehearsal room. Only the cited exhibit supplies that location."
+  },
+  {
+    "token": "43c1c877",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F1",
+      "F2",
+      "S4"
+    ],
+    "note": ""
+  },
+  {
+    "token": "6ac06c69",
+    "grades": [
+      "supported",
+      "partial",
+      "supported"
+    ],
+    "loc": [
+      "S1",
+      "F1",
+      "S3"
+    ],
+    "note": "F1 confirms later receipt at Vale but leaves out the rehearsal room and the 14:54 deadline. E3 alone supplies both."
+  },
+  {
+    "token": "7216a5f5",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F1",
+      "S6",
+      "S4"
+    ],
+    "note": "S6 identifies the rehearsal room check-in for the tested meter. F2 explicitly dates that same check-in to 14:52 and the dock read to 14:54."
+  },
+  {
+    "token": "b4db3478",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F1",
+      "F2",
+      "S4"
+    ],
+    "note": ""
+  },
+  {
+    "token": "bc5c17a5",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F1",
+      "F2",
+      "S3"
+    ],
+    "note": ""
+  },
+  {
+    "token": "d034cc2f",
+    "grades": [
+      "supported",
+      "partial",
+      "supported"
+    ],
+    "loc": [
+      "F1",
+      "F2",
+      "S3"
+    ],
+    "note": "F2 establishes timely arrival at Vale but never specifies the rehearsal room. E3 alone supplies that location."
+  },
+  {
+    "token": "f08d1363",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F1",
+      "F2",
+      "F4"
+    ],
+    "note": ""
+  }
+]

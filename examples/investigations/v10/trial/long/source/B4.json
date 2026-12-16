@@ -1,0 +1,1322 @@
+[
+  {
+    "id": "Q129-yes-Q233",
+    "record": "At 09:28 UTC the validated audit for U23 recorded 3 session renewals in batch E731. The weekday ceiling for this account class is 4 per batch.",
+    "follow": "A planned reconnection requires a device wake. The independent device ledger records a wake reference against E731 and excludes periodic rotation.",
+    "verdict": "y",
+    "gate": "Require a testable explanation for the same account action, independent of whether its frequency fits the baseline.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q48-yes-Q6",
+    "record": "The document revision manifest carries the exact application and request identifiers at 09:45 UTC. Its entry identifies request R742 for application Map36.",
+    "follow": "Map36 recorded handler entry for R742 and its own response log shows a completed render for that request.",
+    "verdict": "y",
+    "gate": "Require the same application and request, with handler activity distinguishable from submission.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q100-yes-Q184",
+    "record": "At 09:10 UTC the native filesystem journal records file F753 on system D49. The record names “service worker allocation” as context. Its status code denotes local allocation.",
+    "follow": "A generated report requires a matching output digest. The service ledger lists the exact F753 digest as job 313 output, excluding an edited copy.",
+    "verdict": "y",
+    "gate": "Bind the original record to a validated local file instance and identify a test that separates competing explanations.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q101-no-Q233",
+    "record": "At 09:27 UTC the validated audit for U62 recorded 8 document signing requests in batch E764. The weekday ceiling for this account class is 3 per batch.",
+    "follow": "An automated batch requires a job number. The complete signing journal for E764 identifies separate interactive approvals with no batch parent.",
+    "verdict": "n",
+    "gate": "Require a testable explanation for the same account action, independent of whether its frequency fits the baseline.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q101-yes-Q233",
+    "record": "The verified batch E775 for U75 contains 2 document signing requests at 09:44 UTC. Comparable weekday batches for this role permit up to 5.",
+    "follow": "The bulk signing theory depends on a shared job. A job lists U75 under an account alias reused in two publishing directories.",
+    "verdict": "-",
+    "gate": "Require a testable explanation for the same account action, independent of whether its frequency fits the baseline.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q103-yes-Q159",
+    "record": "For flow F786 from W88 to N322 at 09:09 UTC, sender and receiver captures independently identify the same API call number 322.",
+    "follow": "A retry requires the prior invocation identifier. The request envelope for F786 repeats the unique invocation key and increments its attempt counter.",
+    "verdict": "y",
+    "gate": "Require a validated endpoint pair and flow and a falsifiable explanation beyond agreement on one field.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q104-yes-Q223",
+    "record": "At 09:26 UTC, the volume audit and commit receipt separately record the same network zone Z12 for operation O797 on volume V325 in tenant T12.",
+    "follow": "Regional replication requires a paired remote commit. The complete volume journal attributes O797 solely to a local resize with no paired transaction.",
+    "verdict": "n",
+    "gate": "Require a validated tenant resource operation and a falsifiable explanation beyond agreement on one field.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q105-yes-Q161",
+    "record": "Both sources identify mobile device D328 for delivery of M808 into mailbox B25 at 09:43 UTC. The observations come separately from the mailbox index and relay receipt.",
+    "follow": "A reconnect batch requires a preceding offline interval. The client history attached to M808 has a gap covering that period.",
+    "verdict": "u",
+    "gate": "Require a validated mailbox delivery and a falsifiable explanation beyond agreement on one field.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q106-yes-Q190",
+    "record": "For application A38 handling request R819 at 09:08 UTC, the handler and gateway journals independently identify the same package digest d331.",
+    "follow": "A release preview requires a build reference in the rendering trace. R819 carries build 331 and the ordinary browsing flag is clear.",
+    "verdict": "y",
+    "gate": "Require a validated application request and a falsifiable explanation beyond agreement on one field.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q107-yes-Q184",
+    "record": "At 09:25 UTC, the local inode journal and snapshot catalog separately record the same mail spool item M334 for file F830 on system D51.",
+    "follow": "An extracted attachment must match its enclosure. The original message digest differs from F830, which the editor identifies as a new draft.",
+    "verdict": "n",
+    "gate": "Require a validated local file instance and a falsifiable explanation beyond agreement on one field.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q108-yes-Q231",
+    "record": "Both sources identify parent process P337 for principal U64 signing in under event E841 at 09:42 UTC. The observations come separately from the account audit and receiving service.",
+    "follow": "A desktop sign-in requires a shell parent. The verified process chain for E841 starts at the user shell and excludes a background service.",
+    "verdict": "y",
+    "gate": "Require a validated account action and a falsifiable explanation beyond agreement on one field.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q109-yes-Q179",
+    "record": "At 09:07 UTC the original scheduler journal records PID 852 running on host H77. The record names “interactive login child” as context. Its status code denotes first CPU dispatch.",
+    "follow": "An interactive launch requires a foreground session. The console ledger ties PID 852 to a keystroke and excludes a service dispatch.",
+    "verdict": "y",
+    "gate": "Bind the original record to a validated running process instance and identify a test that separates competing explanations.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q110-yes-Q159",
+    "record": "The synchronized clock in the original receiver trace places flow F863 from W90 to N343 at 09:24 UTC. The “dataset response frame” record carries the documented code for frame receipt.",
+    "follow": "A bulk read requires at least 500 records. The receiver counted 470 on F863 before the final segment dropped out of accounting.",
+    "verdict": "u",
+    "gate": "Bind the original record to a validated endpoint pair and flow and identify a test that separates competing explanations.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q111-yes-Q223",
+    "record": "For operation O874 on volume V346 in tenant T14, the original storage journal timestamps the “second resize call” entry at 09:41 UTC. The documented field confirms committed update.",
+    "follow": "A repeated submission requires a common client reference. O874 and the earlier call carry the same unique reference despite separate server operation numbers.",
+    "verdict": "y",
+    "gate": "Bind the original record to a validated tenant resource operation and identify a test that separates competing explanations.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q112-yes-Q161",
+    "record": "At 09:06 UTC the original mailbox journal records delivery of M885 into mailbox B27. The record names “outbound relay L349” as context. Its status code denotes completed deposit.",
+    "follow": "An internal route requires a managed relay. The relay named L349 appears in two regions with independent mailbox and message numbering.",
+    "verdict": "-",
+    "gate": "Bind the original record to a validated mailbox delivery and identify a test that separates competing explanations.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q113-yes-Q190",
+    "record": "The synchronized clock in the original application trace places application A40 handling request R896 at 09:23 UTC. The “device status refresh” record carries the documented code for handler entry.",
+    "follow": "A reconnect refresh requires a prior disconnect. The complete client history for R896 shows uninterrupted connectivity and a periodic timer firing instead.",
+    "verdict": "n",
+    "gate": "Bind the original record to a validated application request and identify a test that separates competing explanations.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q114-yes-Q184",
+    "record": "For file F907 on system D53, the native filesystem journal timestamps the “package member creation” entry at 09:40 UTC. The documented field confirms local allocation.",
+    "follow": "A distributed package copy requires an exact digest match. F907 has a local digest, but the build catalog retains only the filename.",
+    "verdict": "u",
+    "gate": "Bind the original record to a validated local file instance and identify a test that separates competing explanations.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q115-no-Q233",
+    "record": "The verified batch E918 for U66 contains 14 child task authorizations at 09:05 UTC. Comparable weekday batches for this role permit up to 8.",
+    "follow": "A restarted task requires a preceding interruption. The child job ledger for E918 contains a gap immediately before dispatch.",
+    "verdict": "u",
+    "gate": "Require a testable explanation for the same account action, independent of whether its frequency fits the baseline.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q115-yes-Q233",
+    "record": "At 09:22 UTC the validated audit for U79 recorded 3 child task authorizations in batch E929. The weekday ceiling for this account class is 6 per batch.",
+    "follow": "A scheduled launch requires a timer dispatch. The task history for E929 identifies a user submission as the only trigger.",
+    "verdict": "n",
+    "gate": "Require a testable explanation for the same account action, independent of whether its frequency fits the baseline.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q116-yes-Q186",
+    "record": "Both sources identify worker identity svc364 for PID 940 running on host H92 at 09:39 UTC. The observations come separately from kernel accounting and the task supervisor.",
+    "follow": "A batch run requires a scheduler ticket. The ticket lists PID 940 on H92, a hostname shared by two independent worker pools.",
+    "verdict": "-",
+    "gate": "Require a validated running process instance and a falsifiable explanation beyond agreement on one field.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q117-yes-Q159",
+    "record": "For flow F951 from W16 to N367 at 09:04 UTC, sender and receiver captures independently identify the same issuer endpoint N367.",
+    "follow": "A renewal requires an active session. The issuer lists F951 under the same endpoint names in two independently numbered network partitions.",
+    "verdict": "-",
+    "gate": "Require a validated endpoint pair and flow and a falsifiable explanation beyond agreement on one field.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q118-yes-Q223",
+    "record": "At 09:21 UTC, the volume audit and commit receipt separately record the same read replica R29 for operation O962 on volume V370 in tenant T29.",
+    "follow": "A read maintenance update requires an active refresh lease. Lease history for O962 stops just before commit, leaving manual adjustment plausible.",
+    "verdict": "u",
+    "gate": "Require a validated tenant resource operation and a falsifiable explanation beyond agreement on one field.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q119-yes-Q161",
+    "record": "Both sources identify submission API call C373 for delivery of M973 into mailbox B42 at 09:38 UTC. The observations come separately from the mailbox index and relay receipt.",
+    "follow": "A scheduled digest requires a batch identifier. The submission receipt for M973 identifies batch 373 and excludes individual composition.",
+    "verdict": "y",
+    "gate": "Require a validated mailbox delivery and a falsifiable explanation beyond agreement on one field.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q120-yes-Q190",
+    "record": "For application A55 handling request R984 at 09:03 UTC, the handler and gateway journals independently identify the same upstream relay L376.",
+    "follow": "An internal relay would carry an office route tag. The tagged request R984 comes from a regional archive where application numbers restart per site.",
+    "verdict": "-",
+    "gate": "Require a validated application request and a falsifiable explanation beyond agreement on one field.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q121-yes-Q184",
+    "record": "At 09:20 UTC, the local inode journal and snapshot catalog separately record the same device wake marker W379 for file F995 on system D68.",
+    "follow": "A wake restoration requires a matching resume image. D68 appears on two devices in the image catalog and each lists file number F995.",
+    "verdict": "-",
+    "gate": "Require a validated local file instance and a falsifiable explanation beyond agreement on one field.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q122-yes-Q233",
+    "record": "Both sources identify shared document D382 for principal U81 signing in under event E1006 at 09:37 UTC. The observations come separately from the account audit and receiving service.",
+    "follow": "A workspace invitation must precede the sign-in. The invitation attached to E1006 was issued afterward, and the account had existing membership.",
+    "verdict": "n",
+    "gate": "Require a validated account action and a falsifiable explanation beyond agreement on one field.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q123-yes-Q193",
+    "record": "At 09:54 UTC the original scheduler journal records PID 1017 running on host H94. The record names “message spool reader” as context. Its status code denotes first CPU dispatch.",
+    "follow": "A delivery retry requires a prior failed attempt. The complete spool history for PID 1017 shows first delivery with no earlier attempts.",
+    "verdict": "n",
+    "gate": "Bind the original record to a validated running process instance and identify a test that separates competing explanations.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q124-yes-Q159",
+    "record": "The synchronized clock in the original receiver trace places flow F1028 from W18 to N388 at 09:19 UTC. The “worker service traffic” record carries the documented code for frame receipt.",
+    "follow": "The scheduled worker explanation requires a job dispatch. Complete F1028 attribution identifies an interactive client and excludes the scheduled worker.",
+    "verdict": "n",
+    "gate": "Bind the original record to a validated endpoint pair and flow and identify a test that separates competing explanations.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q125-yes-Q223",
+    "record": "For operation O1039 on volume V391 in tenant T31, the original storage journal timestamps the “federated operator session” entry at 09:36 UTC. The documented field confirms committed update.",
+    "follow": "An operator change requires a matching issuer entry. The issuer indexes O1039 by tenant nickname, shared by two separately numbered directories.",
+    "verdict": "-",
+    "gate": "Bind the original record to a validated tenant resource operation and identify a test that separates competing explanations.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q126-yes-Q161",
+    "record": "At 09:53 UTC the original mailbox journal records delivery of M1050 into mailbox B44. The record names “report attachment deposit” as context. Its status code denotes completed deposit.",
+    "follow": "An automated report requires a generator reference. The complete origin record for M1050 identifies a human draft and explicitly records manual submission.",
+    "verdict": "n",
+    "gate": "Bind the original record to a validated mailbox delivery and identify a test that separates competing explanations.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q127-yes-Q190",
+    "record": "The synchronized clock in the original application trace places application A57 handling request R1061 at 09:18 UTC. The “third catalog call” record carries the documented code for handler entry.",
+    "follow": "A retry would repeat the original invocation key. R1061 retains the method and parameters but lost that field during archival.",
+    "verdict": "u",
+    "gate": "Bind the original record to a validated application request and identify a test that separates competing explanations.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q128-yes-Q184",
+    "record": "For file F1072 on system D70, the native filesystem journal timestamps the “network sync write” entry at 09:35 UTC. The documented field confirms local allocation.",
+    "follow": "A synchronized copy requires a matching transfer receipt. The D70 journal links F1072 to the remote revision and excludes a local edit.",
+    "verdict": "y",
+    "gate": "Bind the original record to a validated local file instance and identify a test that separates competing explanations.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q130-yes-Q200",
+    "record": "For PID 1083 running on host H83 at 09:52 UTC, kernel accounting and the task supervisor independently identify the same binary digest d403.",
+    "follow": "The packaged build requires an exact signature match. PID 1083 has a measured digest, but the release ledger lost its signature table.",
+    "verdict": "u",
+    "gate": "Require a validated running process instance and a falsifiable explanation beyond agreement on one field.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q131-yes-Q159",
+    "record": "At 09:17 UTC, sender and receiver captures separately record the same mail relay sequence 406 for flow F1094 from W96 to N406.",
+    "follow": "A relay retry requires the same envelope and a prior deferral. F1094 carries both references and a second attempt marker.",
+    "verdict": "y",
+    "gate": "Require a validated endpoint pair and flow and a falsifiable explanation beyond agreement on one field.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q132-yes-Q223",
+    "record": "Both sources identify worker account S20 for operation O1105 on volume V409 in tenant T20 at 09:34 UTC. The observations come separately from the volume audit and commit receipt.",
+    "follow": "The automatic expansion rule requires a capacity alarm. The scheduler links O1105 to a threshold breach and records no manual override.",
+    "verdict": "y",
+    "gate": "Require a validated tenant resource operation and a falsifiable explanation beyond agreement on one field.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q133-yes-Q161",
+    "record": "For delivery of M1116 into mailbox B33 at 09:51 UTC, the mailbox index and relay receipt independently identify the same sender session S412.",
+    "follow": "The delegated sender explanation requires an issuer receipt. Session S412 has one under a mailbox alias allocated independently in each tenant.",
+    "verdict": "-",
+    "gate": "Require a validated mailbox delivery and a falsifiable explanation beyond agreement on one field.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q134-yes-Q190",
+    "record": "At 09:16 UTC, the handler and gateway journals separately record the same dataset partition P415 for application A46 handling request R1127.",
+    "follow": "Scheduled extraction requires a batch reference. The reader attached job 415 to R1127, and the interactive query ledger shows no matching submission.",
+    "verdict": "y",
+    "gate": "Require a validated application request and a falsifiable explanation beyond agreement on one field.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q135-yes-Q184",
+    "record": "Both sources identify export invocation C418 for file F1138 on system D59 at 09:33 UTC. The observations come separately from the local inode journal and snapshot catalog.",
+    "follow": "A generated export requires a completed invocation. C418 appears as complete in two service partitions that assign file numbers separately.",
+    "verdict": "-",
+    "gate": "Require a validated local file instance and a falsifiable explanation beyond agreement on one field.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q138-yes-Q159",
+    "record": "At 09:50 UTC the original receiver trace records flow F1149 from W72 to N421. The record names “package transfer receipt” as context. Its status code denotes frame receipt.",
+    "follow": "A mirror download requires a release digest. The catalog associates that digest with F1149 in a site export using overlapping endpoint labels.",
+    "verdict": "-",
+    "gate": "Bind the original record to a validated endpoint pair and flow and identify a test that separates competing explanations.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q139-yes-Q223",
+    "record": "The synchronized clock in the original storage journal places operation O1160 on volume V424 in tenant T85 at 09:15 UTC. The “notification queue transfer” record carries the documented code for committed update.",
+    "follow": "A notification replay requires a duplicate envelope. The complete queue history for O1160 contains one original envelope with a unique submission receipt.",
+    "verdict": "n",
+    "gate": "Bind the original record to a validated tenant resource operation and identify a test that separates competing explanations.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q141-yes-Q190",
+    "record": "For application A98 handling request R1171, the original application trace timestamps the “interactive session S427” entry at 09:32 UTC. The documented field confirms handler entry.",
+    "follow": "A federated request requires an issuer receipt. Session S427 has one in the partner directory, which reuses session numbers across applications.",
+    "verdict": "-",
+    "gate": "Bind the original record to a validated application request and identify a test that separates competing explanations.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q142-yes-Q184",
+    "record": "At 09:49 UTC the native filesystem journal records file F1182 on system D22. The record names “local reader open” as context. Its status code denotes local allocation.",
+    "follow": "A temporary cache copy must reside on the cache volume. The mount record for F1182 places it on the permanent project disk instead.",
+    "verdict": "n",
+    "gate": "Bind the original record to a validated local file instance and identify a test that separates competing explanations.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q143-no-Q233",
+    "record": "At 09:14 UTC the validated audit for U35 recorded 9 relay session renewals in batch E1193. The weekday ceiling for this account class is 4 per batch.",
+    "follow": "A route change requires a new relay assignment. The circuit record for E1193 confirms reassignment and rules out routine expiry.",
+    "verdict": "y",
+    "gate": "Require a testable explanation for the same account action, independent of whether its frequency fits the baseline.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q143-yes-Q233",
+    "record": "The verified batch E1204 for U48 contains 2 relay session renewals at 09:31 UTC. Comparable weekday batches for this role permit up to 3.",
+    "follow": "The routine expiry explanation requires an expired session. The original expiry timestamp attached to E1204 is unreadable after archival.",
+    "verdict": "u",
+    "gate": "Require a testable explanation for the same account action, independent of whether its frequency fits the baseline.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q15-yes-Q108",
+    "record": "The parent process index at 09:48 UTC matches the complete account and event keys for principal U61 and session creation E1215.",
+    "follow": "The receiving service names parent PID 120 for E1215. Independent process accounting on the same boot names PID 182 as its parent.",
+    "verdict": "n",
+    "gate": "Require an independently recorded detail comparable on the same account action.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q158-yes-Q185",
+    "record": "At 09:13 UTC, the account audit and receiving service separately record the same mail routing session S442 for principal U74 signing in under event E1226.",
+    "follow": "Mail relay authentication requires an issuer match. The relay receipt names U74 and S442, both locally allocated by two different directories.",
+    "verdict": "-",
+    "gate": "Require a validated account action and a falsifiable explanation beyond agreement on one field.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q16-yes-Q2",
+    "record": "The document converter allocation list at 09:30 UTC identifies reserved PID 1237 on host H87 during boot B445. All requested fields match the scoped host, boot and process identifiers.",
+    "follow": "The H87 reservation for PID 1237 survived until a collector restart. Dispatch accounting for that part of boot B445 is missing.",
+    "verdict": "u",
+    "gate": "Use the matching host, boot and process instance, distinguishing execution from reservation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q17-yes-Q3",
+    "record": "At 09:47 UTC, flow F1248 from kiosk K11 to service S448 appears in the routing change reservation with a precise match on the endpoint pair and connection number.",
+    "follow": "The network summary shows F1248 between K11 and S448. Two isolated sites recycle those endpoint labels and connection numbers.",
+    "verdict": "-",
+    "gate": "Bind the communication identifier and both endpoints within the same address namespace and interval.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q18-yes-Q4",
+    "record": "The transport routing header carries the exact tenant, resource and operation identifiers at 09:12 UTC. Its entry identifies operation O1259 on volume V451 in tenant T24.",
+    "follow": "The T24 control log marks O1259 cancelled before execution. Continuous revision records show V451 remained unchanged throughout the hour.",
+    "verdict": "n",
+    "gate": "Keep the tenant, resource and operation fixed when distinguishing execution from submission.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q19-yes-Q5",
+    "record": "The delegated mailbox submission log carries the exact message and final mailbox identifiers at 09:29 UTC. Its entry identifies message M1270 addressed to mailbox B37.",
+    "follow": "The receiving store issued a final rejection for M1270 before deposit. Complete B37 transaction history contains no other attempt.",
+    "verdict": "n",
+    "gate": "Require the exact message and destination mailbox, distinguishing relay acceptance from mailbox delivery.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q20-yes-Q6",
+    "record": "At 09:46 UTC, request R1281 for application Map50 appears in the overlapping session trace with a precise match on the application and request identifiers.",
+    "follow": "The front end cancelled R1281 before dispatch. Complete Map50 worker journals cover the hour and contain no corresponding invocation.",
+    "verdict": "n",
+    "gate": "Require the same application and request, with handler activity distinguishable from submission.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q21-yes-Q7",
+    "record": "The team share sync plan at 09:11 UTC identifies file F1292 destined for system D63. All requested fields match the scoped file identity and destination system.",
+    "follow": "The D63 volume journal lists F1292 as allocated locally. An independent snapshot includes the matching inode and content digest.",
+    "verdict": "y",
+    "gate": "Bind the exact file to the destination system and distinguish local presence from transfer intent.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q22-yes-Q115",
+    "record": "The child launch index at 09:28 UTC matches the complete account and event keys for principal U76 and execution approval E1303.",
+    "follow": "Verified E1303 authorized two child tasks. The weekday rule permits three per approval for this role and task class.",
+    "verdict": "y",
+    "gate": "Require validation of the account action and an applicable baseline for the same operation, population and conditions.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q23-yes-Q2",
+    "record": "At 09:45 UTC the parent process reservation log lists reserved PID 1314 on host H89 during boot B466. The original index confirms the complete host, boot and process identifiers.",
+    "follow": "The process timeline shows PID 1314 on H89. The inventory lists two machines with that hostname and the export omits boot identity.",
+    "verdict": "-",
+    "gate": "Use the matching host, boot and process instance, distinguishing execution from reservation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q235-yes-Q315",
+    "record": "The complete hourly ledger covers 09:00 to 10:00 UTC and places API resize O1325 on disk D469 in tenant T13 at 09:10. Duplicate entries resolve to copies.",
+    "follow": "For O1325, the API receipt and disk commit read 09:10:12 and 09:10:13 UTC. Both clocks have zero measured offset and ±0.5 seconds uncertainty. The tolerance is three seconds.",
+    "verdict": "y",
+    "gate": "Require two event-linked observations and a meaningful tolerance, accounting for clock offsets and uncertainty on both sides.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q236-yes-Q323",
+    "record": "Reconciled records from 09:00 through 10:00 UTC identify only relay delivery of M1336 to mailbox B26 at 09:27. Sequence numbers show no collection gaps.",
+    "follow": "The relay journal and separate mailbox receipt both link M1336 to the same unique final transfer on connection C472.",
+    "verdict": "y",
+    "gate": "Require a second named observation and a discriminator linking it to the scoped mailbox delivery.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q237-yes-Q345",
+    "record": "Continuous records for 09:00 to 10:00 UTC isolate device status request R1347 handled by app A39 at 09:44. Adjacent entries belong to separate subjects.",
+    "follow": "Device audit links status transition D475 to a different request. The complete handler trace marks R1347 as a read with no transition.",
+    "verdict": "n",
+    "gate": "Require a second named observation and a discriminator linking it to the scoped application request.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q238-yes-Q346",
+    "record": "The complete hourly ledger covers 09:00 to 10:00 UTC and places package file F1358 present on system D52 at 09:09. Duplicate entries resolve to copies.",
+    "follow": "A release inventory shows the same package filename under D52. Two labs share that machine alias and independently number packages.",
+    "verdict": "-",
+    "gate": "Require a second named observation and a discriminator linking it to the scoped local file instance.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q239-yes-Q379",
+    "record": "The verified record of principal U65 signing in under event E1369 at 09:26 UTC includes a second subject. The associated child launcher has identifier X481.",
+    "follow": "A separate launcher trace identifies E1369 and X481. Its initiation field is missing, leaving the distinction between initiator and observer unresolved.",
+    "verdict": "u",
+    "gate": "Specify the additional entity’s proposed role and an independent discriminator binding it to the account action.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q24-yes-Q3",
+    "record": "At 09:43 UTC, flow F1380 from kiosk K78 to service S484 appears in the document revision transfer plan with a precise match on the endpoint pair and connection number.",
+    "follow": "The K78 adapter rejected F1380 before transmission. Uninterrupted capture at S484 records no frames for the reserved connection.",
+    "verdict": "n",
+    "gate": "Bind the communication identifier and both endpoints within the same address namespace and interval.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q240-yes-Q348",
+    "record": "The verified record of PID 1391 running on host H91 at 09:08 UTC includes a second subject. The associated parent process has identifier X487.",
+    "follow": "Independent kernel accounting names X487 as the direct parent of PID 1391 on H91, with matching boot and start counters.",
+    "verdict": "y",
+    "gate": "Specify the additional entity’s proposed role and an independent discriminator binding it to the running process instance.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q241-yes-Q356",
+    "record": "At 09:25 UTC the audit for flow F1402 from W15 to N490 also names revision store X490 as a participant in this event.",
+    "follow": "The independent transfer record for F1402 names X490 as a catalog reference only. Its content originated at the primary store instead.",
+    "verdict": "n",
+    "gate": "Specify the additional entity’s proposed role and an independent discriminator binding it to the endpoint pair and flow.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q242-yes-Q322",
+    "record": "Source and destination journals agree at 09:42 UTC that export O1413 on tenant T28 volume V493 supplied input to reader L28. The receiving ledger confirms consumption.",
+    "follow": "The export journal and separate reader receipt for O1413 both carry dataset reference DS493, unique within T28 throughout the hour.",
+    "verdict": "y",
+    "gate": "Require two verified observations with a specified comparable identifier and a bounded namespace or mapping interval.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q243-yes-Q323",
+    "record": "At 09:07 UTC paired receipts establish that submission API C496 supplied message M1424 for deposit into mailbox B41. Both sides record the same directed handoff.",
+    "follow": "A separate campaign index associates M1424 with campaign K41, but its receipt lacks the batch key distinguishing a preview from the final mailing.",
+    "verdict": "u",
+    "gate": "Identify an independent observation testing a distinct relation to the mailbox delivery beyond the established dependency.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q244-yes-Q345",
+    "record": "Source and destination journals agree at 09:24 UTC that relay L499 supplied request R1435 handled by application A54. The receiving ledger confirms consumption.",
+    "follow": "A route summary associates R1435 with an office proxy named L499. Both branch networks use the same proxy alias and restart request counters daily.",
+    "verdict": "-",
+    "gate": "Identify an independent observation testing a distinct relation to the application request beyond the established dependency.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q246-yes-Q379",
+    "record": "At 09:41 UTC the audit for principal U67 signing in under event E1446 also names workspace editor X502 as a participant in this event.",
+    "follow": "The workspace journal independently identifies editor X502 as sponsor of the sign-in E1446 using the unique invitation redemption number.",
+    "verdict": "y",
+    "gate": "Specify the additional entity’s proposed role and an independent discriminator binding it to the account action.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q247-yes-Q348",
+    "record": "The verified record of PID 1457 running on host H80 at 09:06 UTC includes a second subject. The associated job controller has identifier X505.",
+    "follow": "An accounting export attributes PID 1457 to controller X505. Two execution pools reuse these numbers and the export groups them by hostname.",
+    "verdict": "-",
+    "gate": "Specify the additional entity’s proposed role and an independent discriminator binding it to the running process instance.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q248-yes-Q356",
+    "record": "At 09:23 UTC the audit for flow F1468 from W93 to N508 also names parent process X508 as a participant in this event.",
+    "follow": "Independent socket accounting links F1468 to the process family of X508. The creator field is missing, leaving direct ownership unresolved.",
+    "verdict": "u",
+    "gate": "Specify the additional entity’s proposed role and an independent discriminator binding it to the endpoint pair and flow.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q249-yes-Q329",
+    "record": "Continuous records for 09:00 to 10:00 UTC isolate federated update O1479 on share D511 in tenant T17 at 09:40. Adjacent entries belong to separate subjects.",
+    "follow": "For O1479, the issuer response and share update read 09:40:12 and 09:40:15 UTC. Both clocks have zero measured offset and ±0.5 seconds uncertainty. The tolerance is three seconds.",
+    "verdict": "u",
+    "gate": "Require two event-linked observations and a meaningful tolerance, accounting for clock offsets and uncertainty on both sides.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q25-yes-Q4",
+    "record": "At 09:05 UTC, operation O1490 on volume V514 in tenant T30 appears in the configuration submission register with a precise match on the tenant, resource and operation identifiers.",
+    "follow": "The service accepted O1490 for V514 in T30. A gap in the commit journal spans the entire remaining lifetime of the request.",
+    "verdict": "u",
+    "gate": "Keep the tenant, resource and operation fixed when distinguishing execution from submission.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q250-yes-Q323",
+    "record": "Reconciled records from 09:00 through 10:00 UTC identify only report M1501 deposited in mailbox B43 at 09:22. Sequence numbers show no collection gaps.",
+    "follow": "The mailbox access ledger associates preview P517 exclusively with another item. The immutable item key differs from the deposited M1501 key.",
+    "verdict": "n",
+    "gate": "Require a second named observation and a discriminator linking it to the scoped mailbox delivery.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q251-yes-Q345",
+    "record": "Continuous records for 09:00 to 10:00 UTC isolate catalog API request R1512 handled by app A56 at 09:39. Adjacent entries belong to separate subjects.",
+    "follow": "A separate listing service records catalog lookup L520 under the unique server span assigned to R1512 by A56.",
+    "verdict": "y",
+    "gate": "Require a second named observation and a discriminator linking it to the scoped application request.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q252-yes-Q346",
+    "record": "The complete hourly ledger covers 09:00 to 10:00 UTC and places sync file F1523 present on system D69 at 09:04. Duplicate entries resolve to copies.",
+    "follow": "The transfer catalog records a candidate revision for F1523 on D69. Its final digest is truncated, leaving two possible revisions.",
+    "verdict": "u",
+    "gate": "Require a second named observation and a discriminator linking it to the scoped local file instance.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q254-yes-Q348",
+    "record": "At 09:21 UTC the audit for PID 1534 running on host H82 also names team share X526 as a participant in this event.",
+    "follow": "The independent share ledger identifies X526 as mounted but idle. Complete process accounting attributes every read by PID 1534 to local storage.",
+    "verdict": "n",
+    "gate": "Specify the additional entity’s proposed role and an independent discriminator binding it to the running process instance.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q255-yes-Q356",
+    "record": "The verified record of flow F1545 from W95 to N529 at 09:38 UTC includes a second subject. The associated task controller has identifier X529.",
+    "follow": "A scheduler summary pairs X529 with transfer F1545. Its two constituent sites independently assign task numbers and endpoint names.",
+    "verdict": "-",
+    "gate": "Specify the additional entity’s proposed role and an independent discriminator binding it to the endpoint pair and flow.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q26-yes-Q5",
+    "record": "At 09:03 UTC the relay envelope lists message M1556 addressed to mailbox B19. The original index confirms the complete message and final mailbox identifiers.",
+    "follow": "The mailbox store committed M1556 to B19. A separate folder index assigns that exact message a local item number.",
+    "verdict": "y",
+    "gate": "Require the exact message and destination mailbox, distinguishing relay acceptance from mailbox delivery.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q260-yes-Q379",
+    "record": "The verified record of principal U32 signing in under event E1567 at 09:20 UTC includes a second subject. The associated delegated operator has identifier X535.",
+    "follow": "The delegated access register links X535 to E1567, but the role field distinguishing approving operator from observing operator is unreadable.",
+    "verdict": "u",
+    "gate": "Specify the additional entity’s proposed role and an independent discriminator binding it to the account action.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q262-yes-Q356",
+    "record": "At 09:37 UTC the audit for flow F1578 from W45 to N538 also names shared folder X538 as a participant in this event.",
+    "follow": "An independent synchronization receipt binds folder X538 to the payload of F1578 through a unique transfer manifest and matching digest.",
+    "verdict": "y",
+    "gate": "Specify the additional entity’s proposed role and an independent discriminator binding it to the endpoint pair and flow.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q263-yes-Q343",
+    "record": "The complete hourly ledger covers 09:00 to 10:00 UTC and places notification publish O1589 to queue D541 in tenant T58 at 09:54. Duplicate entries resolve to copies.",
+    "follow": "The publisher and queue receipts show O1589 two seconds apart against a three-second tolerance. Two regional issuers allocate these references independently and the export omits region.",
+    "verdict": "-",
+    "gate": "Require two event-linked observations and a meaningful tolerance, accounting for clock offsets and uncertainty on both sides.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q264-yes-Q323",
+    "record": "Reconciled records from 09:00 through 10:00 UTC identify only worker notification M1600 delivered to mailbox B71 at 09:19. Sequence numbers show no collection gaps.",
+    "follow": "A notification job archive names M1600 and B71 under the worker label. Both tenant directories allocate those same labels separately.",
+    "verdict": "-",
+    "gate": "Require a second named observation and a discriminator linking it to the scoped mailbox delivery.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q265-yes-Q345",
+    "record": "Continuous records for 09:00 to 10:00 UTC isolate sign-in request R1611 handled by app A84 at 09:36. Adjacent entries belong to separate subjects.",
+    "follow": "The independent session ledger records session S547 created by R1611, using the unique issuance reference returned by A84.",
+    "verdict": "y",
+    "gate": "Require a second named observation and a discriminator linking it to the scoped application request.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q266-yes-Q346",
+    "record": "The complete hourly ledger covers 09:00 to 10:00 UTC and places report file F1622 present on system D97 at 09:53. Duplicate entries resolve to copies.",
+    "follow": "The system ledger places reader event L550 on D97. Its file handle resolves exclusively to an earlier object with a different inode from F1622.",
+    "verdict": "n",
+    "gate": "Require a second named observation and a discriminator linking it to the scoped local file instance.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q267-yes-Q377",
+    "record": "The verified record of principal U21 signing in under event E1633 at 09:18 UTC includes a second subject. The associated relay gateway has identifier X553.",
+    "follow": "An archived relay receipt names X553 for a sign-in labeled E1633. The archive combines independent issuers and retains local numbers alone.",
+    "verdict": "-",
+    "gate": "Require two verified observations with a specified comparable identifier and a bounded namespace or mapping interval.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q269-yes-Q356",
+    "record": "At 09:35 UTC the audit for flow F1644 from W34 to N556 also names resumed session X556 as a participant in this event.",
+    "follow": "The independent session ledger lists X556 as a related predecessor. Its closed interval excludes F1644, which belongs to the replacement session.",
+    "verdict": "n",
+    "gate": "Specify the additional entity’s proposed role and an independent discriminator binding it to the endpoint pair and flow.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q27-yes-Q6",
+    "record": "The administrator request register at 09:52 UTC identifies request R1655 for application Map47. All requested fields match the scoped application and request identifiers.",
+    "follow": "Dispatch receipts place R1655 on the Map47 queue, but the receiving worker lost its local trace across the handoff.",
+    "verdict": "u",
+    "gate": "Require the same application and request, with handler activity distinguishable from submission.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q270-yes-Q350",
+    "record": "At 09:17 UTC paired receipts establish that package build K562 supplied the image for operation O1666 on tenant T60 volume V562. Both sides record the same directed handoff.",
+    "follow": "The build manifest for K562 lists package revision 18. The verified O1666 receipt lists revision 19 in the same immutable revision namespace.",
+    "verdict": "n",
+    "gate": "Require two verified observations with a specified comparable identifier and a bounded namespace or mapping interval.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q271-yes-Q323",
+    "record": "Source and destination journals agree at 09:34 UTC that relay L565 delivered message M1677 into mailbox B73. The receiving ledger confirms consumption.",
+    "follow": "The mailbox index and an independent relay ledger bind the final deposit of M1677 to retry number three by unique receipt.",
+    "verdict": "y",
+    "gate": "Identify an independent observation testing a distinct relation to the mailbox delivery beyond the established dependency.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q272-yes-Q345",
+    "record": "At 09:51 UTC paired receipts establish that worker W568 supplied request R1688 handled by application A86. Both sides record the same directed handoff.",
+    "follow": "The worker ledger identifies W568 as a forwarder of R1688. An independent origin stamp attributes composition to a different worker.",
+    "verdict": "n",
+    "gate": "Identify an independent observation testing a distinct relation to the application request beyond the established dependency.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q273-yes-Q346",
+    "record": "Source and destination journals agree at 09:16 UTC that session S571 authorized creation of local file F1699 on system D10. The receiving ledger confirms consumption.",
+    "follow": "The authorization registry lists session S571 approving a file with the same name. Two system pools reuse that session range and disk alias.",
+    "verdict": "-",
+    "gate": "Identify an independent observation testing a distinct relation to the local file instance beyond the established dependency.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q274-yes-Q379",
+    "record": "At 09:33 UTC the audit for principal U23 signing in under event E1710 also names console administrator X574 as a participant in this event.",
+    "follow": "A console report names X574 as sponsor of E1710. Both directory tenants number administrators and sign-in events from the same local sequence.",
+    "verdict": "-",
+    "gate": "Specify the additional entity’s proposed role and an independent discriminator binding it to the account action.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q275-yes-Q348",
+    "record": "The verified record of PID 1721 running on host H36 at 09:50 UTC includes a second subject. The associated transport adapter has identifier X577.",
+    "follow": "The independent adapter trace identifies X577 and PID 1721 during the same boot, but the byte counter lacks a direction field.",
+    "verdict": "u",
+    "gate": "Specify the additional entity’s proposed role and an independent discriminator binding it to the running process instance.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q276-yes-Q356",
+    "record": "At 09:15 UTC the audit for flow F1732 from W49 to N580 also names delegated operator X580 as a participant in this event.",
+    "follow": "The independent delegation register lists X580 as approver of F1732. Its unique approval reference appears in the sender connection record.",
+    "verdict": "y",
+    "gate": "Specify the additional entity’s proposed role and an independent discriminator binding it to the endpoint pair and flow.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q277-yes-Q357",
+    "record": "Continuous records for 09:00 to 10:00 UTC isolate endpoint transition O1743 on volume D583 in tenant T62 at 09:32. Adjacent entries belong to separate subjects.",
+    "follow": "For O1743, the endpoint notice and volume transition read 09:32:12 and 09:32:18 UTC. Both clocks have zero measured offset and ±0.5 seconds uncertainty. The tolerance is three seconds.",
+    "verdict": "n",
+    "gate": "Require two event-linked observations and a meaningful tolerance, accounting for clock offsets and uncertainty on both sides.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q278-yes-Q323",
+    "record": "The complete hourly ledger covers 09:00 to 10:00 UTC and places signed bulletin M1754 delivered to mailbox B75 at 09:49. Duplicate entries resolve to copies.",
+    "follow": "The bulletin registry assigns two editions to the campaign that produced M1754. The deposited attachment retains only the shared digest prefix.",
+    "verdict": "u",
+    "gate": "Require a second named observation and a discriminator linking it to the scoped mailbox delivery.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q28-yes-Q7",
+    "record": "At 09:14 UTC the reconnected session queue lists file F1765 destined for system D88. The original index confirms the complete file identity and destination system.",
+    "follow": "A snapshot lists F1765 under D88. The inventory combines two sites with overlapping disk aliases and volume-local file numbers.",
+    "verdict": "-",
+    "gate": "Bind the exact file to the destination system and distinguish local presence from transfer intent.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q280-yes-Q346",
+    "record": "Continuous records for 09:00 to 10:00 UTC isolate worker output F1776 present on system D12 at 09:31. Adjacent entries belong to separate subjects.",
+    "follow": "A worker manifest lists file F1776 on D12. The same file and disk labels occur in separate partitions of the job catalog.",
+    "verdict": "-",
+    "gate": "Require a second named observation and a discriminator linking it to the scoped local file instance.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q281-yes-Q379",
+    "record": "The verified record of principal U25 signing in under event E1787 at 09:48 UTC includes a second subject. The associated revision signer has identifier X595.",
+    "follow": "The independent revision journal shows X595 witnessed E1787. The exclusive author field on the associated revision identifies another principal.",
+    "verdict": "n",
+    "gate": "Specify the additional entity’s proposed role and an independent discriminator binding it to the account action.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q282-yes-Q348",
+    "record": "At 09:13 UTC the audit for PID 1798 running on host H38 also names configuration service X598 as a participant in this event.",
+    "follow": "The independent supervisor history binds X598 to the launch of PID 1798 using the unique dispatch number and boot identity.",
+    "verdict": "y",
+    "gate": "Specify the additional entity’s proposed role and an independent discriminator binding it to the running process instance.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q285-yes-Q323",
+    "record": "Source and destination journals agree at 09:30 UTC that delivery of M1809 into mailbox B51 triggered a device D601 wake notice. The receiving ledger confirms consumption.",
+    "follow": "The device receipt identifies notification M1809 on D601. An incomplete display journal leaves whether that wake notice produced a visible alert unresolved.",
+    "verdict": "u",
+    "gate": "Identify an independent observation testing a distinct relation to the mailbox delivery beyond the established dependency.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q286-yes-Q345",
+    "record": "At 09:47 UTC paired receipts establish that build K604 supplied the package used by application A64 handling request R1820. Both sides record the same directed handoff.",
+    "follow": "The package registry maps build K604 to a rendering job labeled R1820. Both regional catalogs issue these identifiers within local application namespaces.",
+    "verdict": "-",
+    "gate": "Identify an independent observation testing a distinct relation to the application request beyond the established dependency.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q287-yes-Q346",
+    "record": "Source and destination journals agree at 09:12 UTC that mail item M607 supplied the enclosure saved as file F1831 on system D77. The receiving ledger confirms consumption.",
+    "follow": "The independent extraction journal and volume map identify the exact second enclosure of M607 as F1831 using a unique member digest.",
+    "verdict": "y",
+    "gate": "Identify an independent observation testing a distinct relation to the local file instance beyond the established dependency.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q288-yes-Q379",
+    "record": "At 09:29 UTC the audit for principal U90 signing in under event E1842 also names parent process X610 as a participant in this event.",
+    "follow": "An ancestry report places X610 behind sign-in E1842. The report merges two directories with overlapping event numbers and host-local process identifiers.",
+    "verdict": "-",
+    "gate": "Specify the additional entity’s proposed role and an independent discriminator binding it to the account action.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q289-yes-Q348",
+    "record": "The verified record of PID 1853 running on host H14 at 09:46 UTC includes a second subject. The associated source document has identifier X613.",
+    "follow": "The separate document audit links X613 to PID 1853 during the same boot but omits the mode distinguishing read from write.",
+    "verdict": "u",
+    "gate": "Specify the additional entity’s proposed role and an independent discriminator binding it to the running process instance.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q29-yes-Q122",
+    "record": "The shared folder index at 09:11 UTC matches the complete account and event keys for principal U27 and workspace enrollment E1864.",
+    "follow": "The workspace register and independent directory audit assign E1864 to the same shared folder D616 under the same organization.",
+    "verdict": "y",
+    "gate": "Require an independently recorded detail comparable on the same account action.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q290-yes-Q356",
+    "record": "The verified record of flow F1875 from W40 to N619 at 09:28 UTC includes a second subject. The associated routing controller has identifier X619.",
+    "follow": "Independent routing history records X619 as an observer of F1875. The unique route decision belongs exclusively to a different controller.",
+    "verdict": "n",
+    "gate": "Specify the additional entity’s proposed role and an independent discriminator binding it to the endpoint pair and flow.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q297-yes-Q356",
+    "record": "At 09:45 UTC the audit for flow F1886 from W53 to N622 also names document mirror X622 as a participant in this event.",
+    "follow": "The mirror catalog attributes F1886 to X622 under the expected endpoint aliases. Both regional mirrors use the same alias and flow numbering scheme.",
+    "verdict": "-",
+    "gate": "Specify the additional entity’s proposed role and an independent discriminator binding it to the endpoint pair and flow.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q30-yes-Q2",
+    "record": "The scheduled task launch queue at 09:10 UTC identifies reserved PID 1897 on host H66 during boot B625. All requested fields match the scoped host, boot and process identifiers.",
+    "follow": "The H66 launcher released reservation 1897 before start. Complete scheduling history for boot B625 contains no execution under that PID.",
+    "verdict": "n",
+    "gate": "Use the matching host, boot and process instance, distinguishing execution from reservation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q301-yes-Q312",
+    "record": "Continuous records for 09:00 to 10:00 UTC isolate service principal U79 renewing session E1908 at 09:27. Adjacent entries belong to separate subjects.",
+    "follow": "For E1908, the service receipt and account renewal read 09:27:12 and 09:27:19 UTC. Both clocks have zero measured offset and ±0.5 seconds uncertainty. The tolerance is three seconds.",
+    "verdict": "n",
+    "gate": "Require two event-linked observations and a meaningful tolerance, accounting for clock offsets and uncertainty on both sides.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q302-yes-Q313",
+    "record": "The complete hourly ledger covers 09:00 to 10:00 UTC and places login helper PID 1919 running on host H92 at 09:44. Duplicate entries resolve to copies.",
+    "follow": "For PID 1919, the login receipt and helper dispatch read 09:44:12 and 09:44:13 UTC. Both clocks have zero measured offset and ±0.5 seconds uncertainty. The tolerance is three seconds.",
+    "verdict": "y",
+    "gate": "Require two event-linked observations and a meaningful tolerance, accounting for clock offsets and uncertainty on both sides.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q306-yes-Q363",
+    "record": "At 09:09 UTC paired receipts establish that API call C634 initiated flow F1930 from client W16 to service N634. Both sides record the same directed handoff.",
+    "follow": "The API and flow journals verify both ends of C634. The request carries trace key Z16, but the receiver retained only its prefix.",
+    "verdict": "u",
+    "gate": "Require two verified observations with a specified comparable identifier and a bounded namespace or mapping interval.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q307-yes-Q354",
+    "record": "Continuous records for 09:00 to 10:00 UTC isolate reader U29 authorizing dataset access E1941 at 09:26. Adjacent entries belong to separate subjects.",
+    "follow": "The reader and dataset receipts show E1941 two seconds apart against a three-second tolerance. Two regional issuers allocate these references independently and the export omits region.",
+    "verdict": "-",
+    "gate": "Require two event-linked observations and a meaningful tolerance, accounting for clock offsets and uncertainty on both sides.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q308-yes-Q355",
+    "record": "The complete hourly ledger covers 09:00 to 10:00 UTC and places API worker PID 1952 running on host H42 at 09:43. Duplicate entries resolve to copies.",
+    "follow": "For PID 1952, the worker dispatch and API invocation read 09:43:12 and 09:43:15 UTC. Both clocks have zero measured offset and ±0.5 seconds uncertainty. The tolerance is three seconds.",
+    "verdict": "u",
+    "gate": "Require two event-linked observations and a meaningful tolerance, accounting for clock offsets and uncertainty on both sides.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q31-yes-Q3",
+    "record": "At 09:08 UTC the parent worker socket request lists flow F1963 from kiosk K55 to service S643. The original index confirms the complete endpoint pair and connection number.",
+    "follow": "K55 recorded an outbound frame for F1963 and S643 logged receipt with the same sequence number and payload length.",
+    "verdict": "y",
+    "gate": "Bind the communication identifier and both endpoints within the same address namespace and interval.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q32-yes-Q4",
+    "record": "At 09:25 UTC, operation O1974 on volume V646 in tenant T68 appears in the source revision manifest with a precise match on the tenant, resource and operation identifiers.",
+    "follow": "A mirror lists O1974 against V646 under tenant alias T68. Both regional directories issue those three labels independently.",
+    "verdict": "-",
+    "gate": "Keep the tenant, resource and operation fixed when distinguishing execution from submission.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q33-yes-Q5",
+    "record": "At 09:42 UTC, message M1985 addressed to mailbox B81 appears in the routing policy evaluation with a precise match on the message and final mailbox identifiers.",
+    "follow": "An archive shows M1985 filed under B81. Two business units migrated those mailbox aliases with independent message numbering.",
+    "verdict": "-",
+    "gate": "Require the exact message and destination mailbox, distinguishing relay acceptance from mailbox delivery.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q34-yes-Q6",
+    "record": "At 09:07 UTC the transport envelope index lists request R1996 for application Map94. The original index confirms the complete application and request identifiers.",
+    "follow": "The renderer completed R1996 on a service called Map94. Two regions use that display name and assign request numbers locally.",
+    "verdict": "-",
+    "gate": "Require the same application and request, with handler activity distinguishable from submission.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q35-yes-Q7",
+    "record": "The administrator copy request carries the exact file identity and destination system at 09:24 UTC. Its entry identifies file F2007 destined for system D18.",
+    "follow": "The D18 staging receipt lists F2007, but the filesystem journal stopped before allocation and the next snapshot falls outside the hour.",
+    "verdict": "u",
+    "gate": "Bind the exact file to the destination system and distinguish local presence from transfer intent.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q37-yes-Q2",
+    "record": "At 09:41 UTC the shared folder synchronizer plan lists reserved PID 2018 on host H31 during boot B658. The original index confirms the complete host, boot and process identifiers.",
+    "follow": "Scheduler accounting on H31 attributes 658 milliseconds of CPU time to PID 2018 during B658, with an independent exit record.",
+    "verdict": "y",
+    "gate": "Use the matching host, boot and process instance, distinguishing execution from reservation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q38-yes-Q3",
+    "record": "The export job connection manifest carries the exact endpoint pair and connection number at 09:06 UTC. Its entry identifies flow F2029 from kiosk K44 to service S661.",
+    "follow": "An aggregated report lists F2029 from K44 to S661. Both campuses use identical endpoint names and site-local flow counters.",
+    "verdict": "-",
+    "gate": "Bind the communication identifier and both endpoints within the same address namespace and interval.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q39-yes-Q4",
+    "record": "The parent job request index at 09:23 UTC identifies operation O2040 on volume V664 in tenant T57. All requested fields match the scoped tenant, resource and operation identifiers.",
+    "follow": "The authoritative T57 journal records O2040 withdrawn while queued. All V664 revisions are accounted for with no corresponding operation.",
+    "verdict": "n",
+    "gate": "Keep the tenant, resource and operation fixed when distinguishing execution from submission.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q40-yes-Q5",
+    "record": "The attachment revision index at 09:40 UTC identifies message M2051 addressed to mailbox B70. All requested fields match the scoped message and final mailbox identifiers.",
+    "follow": "The relay accepted M2051 for B70. Mailbox recovery left the final deposit journal unreadable across the remaining retry interval.",
+    "verdict": "u",
+    "gate": "Require the exact message and destination mailbox, distinguishing relay acceptance from mailbox delivery.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q41-yes-Q6",
+    "record": "The configuration submission journal carries the exact application and request identifiers at 09:05 UTC. Its entry identifies request R2062 for application Map83.",
+    "follow": "Map83 recorded no worker entry for R2062 during uninterrupted service. The gateway recorded a final refusal before routing.",
+    "verdict": "n",
+    "gate": "Require the same application and request, with handler activity distinguishable from submission.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q42-yes-Q7",
+    "record": "At 09:22 UTC the transfer envelope lists file F2073 destined for system D96. The original index confirms the complete file identity and destination system.",
+    "follow": "A mounted volume on D96 contains F2073. The filesystem snapshot and transfer receipt identify the same bytes by digest.",
+    "verdict": "y",
+    "gate": "Bind the exact file to the destination system and distinguish local presence from transfer intent.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q44-yes-Q2",
+    "record": "The resumed session launch ticket carries the exact host, boot and process identifiers at 09:39 UTC. Its entry identifies reserved PID 2084 on host H20 during boot B676.",
+    "follow": "The combined task report names PID 2084 on H20. Both virtual machine pools issue the same hostnames and boot identifiers.",
+    "verdict": "-",
+    "gate": "Use the matching host, boot and process instance, distinguishing execution from reservation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q45-yes-Q3",
+    "record": "At 09:04 UTC the team workspace sync schedule lists flow F2095 from kiosk K33 to service S679. The original index confirms the complete endpoint pair and connection number.",
+    "follow": "K33 lists F2095 as queued for S679. Both the transmit counter and receiver capture have gaps covering its expiry.",
+    "verdict": "u",
+    "gate": "Bind the communication identifier and both endpoints within the same address namespace and interval.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q46-yes-Q4",
+    "record": "At 09:21 UTC, operation O2106 on volume V682 in tenant T46 appears in the child task queue with a precise match on the tenant, resource and operation identifiers.",
+    "follow": "The T46 volume journal shows O2106 committed against V682, with both revision numbers captured in the durable change index.",
+    "verdict": "y",
+    "gate": "Keep the tenant, resource and operation fixed when distinguishing execution from submission.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q47-yes-Q5",
+    "record": "At 09:38 UTC, message M2117 addressed to mailbox B59 appears in the parent mailer process trace with a precise match on the message and final mailbox identifiers.",
+    "follow": "B59 assigned M2117 a permanent item key. The separate delivery journal confirms a final deposit for that key.",
+    "verdict": "y",
+    "gate": "Require the exact message and destination mailbox, distinguishing relay acceptance from mailbox delivery.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q49-yes-Q7",
+    "record": "The storage policy manifest at 09:03 UTC identifies file F2128 destined for system D72. All requested fields match the scoped file identity and destination system.",
+    "follow": "The D72 opening snapshot lacks F2128. Continuous volume records show no creation or rename placing it there before 10:00 UTC.",
+    "verdict": "n",
+    "gate": "Bind the exact file to the destination system and distinguish local presence from transfer intent.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q50-yes-Q87",
+    "record": "The transport route index at 09:20 UTC matches the complete account and event keys for principal U85 and relay sign-in E2139.",
+    "follow": "The published sign-in ceiling applies to another region using the same gateway alias. The report lists U85 without its issuing directory.",
+    "verdict": "-",
+    "gate": "Require validation of the account action and an applicable baseline for the same operation, population and conditions.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q51-yes-Q2",
+    "record": "At 09:37 UTC the privileged task reservation lists reserved PID 2150 on host H98 during boot B694. The original index confirms the complete host, boot and process identifiers.",
+    "follow": "The boot B694 record on H98 ends after reservation of PID 2150, leaving no scheduling data for its possible runtime.",
+    "verdict": "u",
+    "gate": "Use the matching host, boot and process instance, distinguishing execution from reservation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q52-yes-Q3",
+    "record": "The reconnected session allocation index carries the exact endpoint pair and connection number at 09:54 UTC. Its entry identifies flow F2161 from kiosk K22 to service S697.",
+    "follow": "An independent S697 receipt confirms arrival of the frame K22 logged against F2161, including its unique frame number.",
+    "verdict": "y",
+    "gate": "Bind the communication identifier and both endpoints within the same address namespace and interval.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q53-yes-Q4",
+    "record": "The shared workspace change proposal at 09:19 UTC identifies operation O2172 on volume V700 in tenant T35. All requested fields match the scoped tenant, resource and operation identifiers.",
+    "follow": "A shared volume log lists O2172 against V700 in T35. Regional imports preserve local identifiers without their issuing regions.",
+    "verdict": "-",
+    "gate": "Keep the tenant, resource and operation fixed when distinguishing execution from submission.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q54-yes-Q5",
+    "record": "The notification job spool at 09:36 UTC identifies message M2183 addressed to mailbox B48. All requested fields match the scoped message and final mailbox identifiers.",
+    "follow": "M2183 expired in the relay queue. The complete B48 deposit index has no matching record or alternate delivery.",
+    "verdict": "n",
+    "gate": "Require the exact message and destination mailbox, distinguishing relay acceptance from mailbox delivery.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q55-yes-Q6",
+    "record": "The parent worker dispatch queue carries the exact application and request identifiers at 09:53 UTC. Its entry identifies request R2194 for application Map61.",
+    "follow": "The Map61 application journal shows R2194 entering the render handler and returning the worker’s own completion receipt.",
+    "verdict": "y",
+    "gate": "Require the same application and request, with handler activity distinguishable from submission.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q56-yes-Q7",
+    "record": "At 09:18 UTC the source revision catalog lists file F2205 destined for system D74. The original index confirms the complete file identity and destination system.",
+    "follow": "D74 received the transfer header for F2205. A missing journal segment covers the last opportunity for local storage.",
+    "verdict": "u",
+    "gate": "Bind the exact file to the destination system and distinguish local presence from transfer intent.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q57-yes-Q94",
+    "record": "The control console index at 09:35 UTC matches the complete account and event keys for principal U87 and role assignment E2216.",
+    "follow": "The console ledger for E2216 names operator J712. The corresponding independent directory event survives but lacks the operator field.",
+    "verdict": "u",
+    "gate": "Require an independently recorded detail comparable on the same account action.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q58-yes-Q2",
+    "record": "At 09:52 UTC, reserved PID 2227 on host H11 during boot B715 appears in the transport worker launch request with a precise match on the host, boot and process identifiers.",
+    "follow": "The H11 processor ledger attributes 715 scheduling ticks to PID 2227 during B715, corroborated by the boot journal.",
+    "verdict": "y",
+    "gate": "Use the matching host, boot and process instance, distinguishing execution from reservation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q59-yes-Q3",
+    "record": "The administrator channel reservation at 09:17 UTC identifies flow F2238 from kiosk K24 to service S718. All requested fields match the scoped endpoint pair and connection number.",
+    "follow": "The adapter journal shows F2238 expired in the K24 queue. Complete link accounting excludes any transmission to S718.",
+    "verdict": "n",
+    "gate": "Bind the communication identifier and both endpoints within the same address namespace and interval.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q60-yes-Q4",
+    "record": "At 09:34 UTC the concurrent session report lists operation O2249 on volume V721 in tenant T37. The original index confirms the complete tenant, resource and operation identifiers.",
+    "follow": "The T37 audit retains a pending entry for O2249 on V721. The journal segment containing its final status is unreadable.",
+    "verdict": "u",
+    "gate": "Keep the tenant, resource and operation fixed when distinguishing execution from submission.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q61-yes-Q5",
+    "record": "At 09:51 UTC the shared calendar invitation registry lists message M2260 addressed to mailbox B50. The original index confirms the complete message and final mailbox identifiers.",
+    "follow": "The routing ledger lists M2260 arriving at the B50 store. The final transaction page was lost before archival.",
+    "verdict": "u",
+    "gate": "Require the exact message and destination mailbox, distinguishing relay acceptance from mailbox delivery.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q62-yes-Q6",
+    "record": "The task launch manifest at 09:16 UTC identifies request R2271 for application Map63. All requested fields match the scoped application and request identifiers.",
+    "follow": "The worker ledger lists R2271 under Map63. The consolidated service directory contains two distinct deployments using that name and local request counters.",
+    "verdict": "-",
+    "gate": "Require the same application and request, with handler activity distinguishable from submission.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q63-yes-Q7",
+    "record": "At 09:33 UTC, file F2282 destined for system D76 appears in the parent exporter job plan with a precise match on the file identity and destination system.",
+    "follow": "The disk catalog pairs F2282 with D76 in an imported collection. Duplicate system aliases occur across two independently numbered sites.",
+    "verdict": "-",
+    "gate": "Bind the exact file to the destination system and distinguish local presence from transfer intent.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q64-yes-Q101",
+    "record": "The revision history index at 09:50 UTC matches the complete account and event keys for principal U89 and document signature E2293.",
+    "follow": "The verified signature E2293 covers six revisions. The published limit for this document class and signer group is two revisions per signature.",
+    "verdict": "n",
+    "gate": "Require validation of the account action and an applicable baseline for the same operation, population and conditions.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q65-yes-Q2",
+    "record": "The configuration agent allocation log carries the exact host, boot and process identifiers at 09:15 UTC. Its entry identifies reserved PID 2304 on host H13 during boot B736.",
+    "follow": "The H13 supervisor cancelled PID 2304 before launch. Continuous dispatch records exclude any runtime for that reservation during B736.",
+    "verdict": "n",
+    "gate": "Use the matching host, boot and process instance, distinguishing execution from reservation.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q66-yes-Q3",
+    "record": "At 09:32 UTC the transport channel assignment lists flow F2315 from kiosk K26 to service S739. The original index confirms the complete endpoint pair and connection number.",
+    "follow": "The K26 dispatch counter reset during F2315. The S739 receiver index lacks sequence numbers for the same period.",
+    "verdict": "u",
+    "gate": "Bind the communication identifier and both endpoints within the same address namespace and interval.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q67-yes-Q4",
+    "record": "At 09:49 UTC, operation O2326 on volume V742 in tenant T39 appears in the operator approval register with a precise match on the tenant, resource and operation identifiers.",
+    "follow": "The storage ledger names O2326 as the transaction that advanced V742 by one revision within tenant T39.",
+    "verdict": "y",
+    "gate": "Keep the tenant, resource and operation fixed when distinguishing execution from submission.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q68-yes-Q5",
+    "record": "At 09:14 UTC, message M2337 addressed to mailbox B52 appears in the duplicate session submission trace with a precise match on the message and final mailbox identifiers.",
+    "follow": "A folder index associates M2337 with B52. The archive merges local numbering from two independent mailbox directories under that alias.",
+    "verdict": "-",
+    "gate": "Require the exact message and destination mailbox, distinguishing relay acceptance from mailbox delivery.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q69-yes-Q6",
+    "record": "At 09:31 UTC the shared annotation history lists request R2348 for application Map65. The original index confirms the complete application and request identifiers.",
+    "follow": "Map65 acknowledged enqueueing R2348. Worker accounting missed the entire interval between the enqueue acknowledgment and the dispatch deadline.",
+    "verdict": "u",
+    "gate": "Require the same application and request, with handler activity distinguishable from submission.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q70-yes-Q7",
+    "record": "The scheduled export manifest carries the exact file identity and destination system at 09:48 UTC. Its entry identifies file F2359 destined for system D78.",
+    "follow": "The D78 transfer log records cancellation before file creation. Continuous inventory confirms F2359 remained absent from every mounted volume.",
+    "verdict": "n",
+    "gate": "Bind the exact file to the destination system and distinguish local presence from transfer intent.",
+    "judgment": "keep"
+  },
+  {
+    "id": "Q81-yes-Q207",
+    "record": "At 09:13 UTC the original scheduler journal records PID 2370 running on host H91. The record names “resume helper start” as context. Its status code denotes first CPU dispatch.",
+    "follow": "Automatic resume requires a wake signal. H91 stayed awake throughout boot and the launch record for PID 2370 names a manual trigger.",
+    "verdict": "n",
+    "gate": "Bind the original record to a validated running process instance and identify a test that separates competing explanations.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q84-yes-Q161",
+    "record": "The synchronized clock in the original mailbox journal places delivery of M2381 into mailbox B15 at 09:30 UTC. The “notifier account deposit” record carries the documented code for completed deposit.",
+    "follow": "A service notification requires a job receipt. The dedicated notifier ledger ties M2381 to job 757 with no interactive submission.",
+    "verdict": "y",
+    "gate": "Bind the original record to a validated mailbox delivery and identify a test that separates competing explanations.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q87-no-Q233",
+    "record": "The verified batch E2392 for U28 contains 11 gateway authentications at 09:47 UTC. Comparable weekday batches for this role permit up to 6.",
+    "follow": "The failover explanation requires a standby switch. Another gateway cluster uses the same U28 and E2392 labels in its status register.",
+    "verdict": "-",
+    "gate": "Require a testable explanation for the same account action, independent of whether its frequency fits the baseline.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q87-yes-Q233",
+    "record": "At 09:12 UTC the validated audit for U41 recorded 4 gateway authentications in batch E2403. The weekday ceiling for this account class is 6 per batch.",
+    "follow": "A scheduled rotation requires a recorded renewal interval. The gateway audit links E2403 to its rotation timer and excludes manual login.",
+    "verdict": "y",
+    "gate": "Require a testable explanation for the same account action, independent of whether its frequency fits the baseline.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q88-yes-Q234",
+    "record": "At 09:29 UTC, kernel accounting and the task supervisor separately record the same network peer node N766 for PID 2414 running on host H54.",
+    "follow": "A remote print job requires a spool receipt from N766. The receipt names PID 2414 and identifies a remote submission instead of local printing.",
+    "verdict": "y",
+    "gate": "Require a validated running process instance and a falsifiable explanation beyond agreement on one field.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q89-yes-Q159",
+    "record": "Both sources identify resume marker S769 for flow F2425 from W67 to N769 at 09:46 UTC. The observations come separately from sender and receiver captures.",
+    "follow": "A reconnect requires prior loss of service. The endpoint ledger for F2425 omits status samples immediately preceding the session.",
+    "verdict": "u",
+    "gate": "Require a validated endpoint pair and flow and a falsifiable explanation beyond agreement on one field.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q90-yes-Q223",
+    "record": "For operation O2436 on volume V772 in tenant T80 at 09:11 UTC, the volume audit and commit receipt independently identify the same source package digest d80.",
+    "follow": "The release manifest attributes O2436 to a signed package. Tenant aliases repeat across release regions, and the manifest names only the alias.",
+    "verdict": "-",
+    "gate": "Require a validated tenant resource operation and a falsifiable explanation beyond agreement on one field.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q91-yes-Q161",
+    "record": "At 09:28 UTC, the mailbox index and relay receipt separately record the same final relay L775 for delivery of M2447 into mailbox B93.",
+    "follow": "Duplicate delivery requires two distinct deposits. The complete B93 ledger has one M2447 transaction and a replay of its acknowledgment.",
+    "verdict": "n",
+    "gate": "Require a validated mailbox delivery and a falsifiable explanation beyond agreement on one field.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q92-yes-Q190",
+    "record": "Both sources identify service principal svc778 for application A17 handling request R2458 at 09:45 UTC. The observations come separately from the handler and gateway journals.",
+    "follow": "A nightly run requires a scheduled trigger. The execution ledger for R2458 records a manual submission and excludes a timer trigger.",
+    "verdict": "n",
+    "gate": "Require a validated application request and a falsifiable explanation beyond agreement on one field.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q93-yes-Q184",
+    "record": "For file F2469 on system D30 at 09:10 UTC, the local inode journal and snapshot catalog independently identify the same authenticated session S781.",
+    "follow": "A session export requires a matching creator entry. The ownership record for F2469 survives, but the creator field is unavailable.",
+    "verdict": "u",
+    "gate": "Require a validated local file instance and a falsifiable explanation beyond agreement on one field.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q94-yes-Q233",
+    "record": "At 09:27 UTC, the account audit and receiving service separately record the same admin console C784 for principal U43 signing in under event E2480.",
+    "follow": "A delegated sign-in requires a recorded sponsor. The account audit for E2480 identifies the console but its sponsorship field is unreadable.",
+    "verdict": "u",
+    "gate": "Require a validated account action and a falsifiable explanation beyond agreement on one field.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q95-yes-Q165",
+    "record": "For PID 2491 running on host H56, the original scheduler journal timestamps the “API polling task” entry at 09:44 UTC. The documented field confirms first CPU dispatch.",
+    "follow": "Scheduled polling requires three calls at fixed intervals. PID 2491 issued two calls before the invocation log stopped recording, leaving an interactive refresh plausible.",
+    "verdict": "u",
+    "gate": "Bind the original record to a validated running process instance and identify a test that separates competing explanations.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q96-yes-Q159",
+    "record": "At 09:09 UTC the original receiver trace records flow F2502 from W69 to N790. The record names “interoffice route transit” as context. Its status code denotes frame receipt.",
+    "follow": "A branch transfer requires traversal of the regional link. Complete per-flow accounting places F2502 entirely within the local segment.",
+    "verdict": "n",
+    "gate": "Bind the original record to a validated endpoint pair and flow and identify a test that separates competing explanations.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q97-yes-Q223",
+    "record": "The synchronized clock in the original storage journal places operation O2513 on volume V793 in tenant T82 at 09:26 UTC. The “storage endpoint transition” record carries the documented code for committed update.",
+    "follow": "A failover update requires a standby promotion. O2513 has a matching transition ticket, but its promotion field was lost during export.",
+    "verdict": "u",
+    "gate": "Bind the original record to a validated tenant resource operation and identify a test that separates competing explanations.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q98-yes-Q161",
+    "record": "For delivery of M2524 into mailbox B95, the original mailbox journal timestamps the “signed enclosure deposit” entry at 09:43 UTC. The documented field confirms completed deposit.",
+    "follow": "The published bulletin explanation requires a matching edition digest. M2524 includes the edition label but its attachment fingerprint was truncated.",
+    "verdict": "u",
+    "gate": "Bind the original record to a validated mailbox delivery and identify a test that separates competing explanations.",
+    "judgment": "narrow"
+  },
+  {
+    "id": "Q99-yes-Q190",
+    "record": "At 09:08 UTC the original application trace records application A19 handling request R2535. The record names “mail notification callback” as context. Its status code denotes handler entry.",
+    "follow": "The notification explanation depends on a matching delivery receipt. R2535 retains the callback address but the receipt index has a gap.",
+    "verdict": "u",
+    "gate": "Bind the original record to a validated application request and identify a test that separates competing explanations.",
+    "judgment": "narrow"
+  }
+]

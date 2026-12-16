@@ -1,0 +1,302 @@
+[
+  {
+    "id": "K01",
+    "participant": "B",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "locations": [
+      "S5",
+      "F8",
+      "F10"
+    ],
+    "note": ""
+  },
+  {
+    "id": "K02",
+    "participant": "B",
+    "grades": [
+      "supported",
+      "supported",
+      "partial"
+    ],
+    "locations": [
+      "F2+F3",
+      "F5",
+      "S10+F8"
+    ],
+    "note": "3 S10 addresses only U-404. F8 leaves the audience and revision of a separate retrieval unspecified."
+  },
+  {
+    "id": "K03",
+    "participant": "B",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "locations": [
+      "S5+S6+F2",
+      "F3+F5",
+      "S9"
+    ],
+    "note": "1 The response locates the render on the provider worker PREVIEW-6 and separately identifies the laptop launch in F6."
+  },
+  {
+    "id": "K04",
+    "participant": "B",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "locations": [
+      "S1+S2+F8",
+      "F3",
+      "F11"
+    ],
+    "note": "1 S1 identifies three complete lists, an error and a missing reply. S2 confirms incomplete coverage."
+  },
+  {
+    "id": "K05",
+    "participant": "B",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "locations": [
+      "S5",
+      "S8+F7",
+      "S3+F3"
+    ],
+    "note": "3 S3 and F3 assess partner storage through 16:15Z, the end of the receipt export interval."
+  },
+  {
+    "id": "K06",
+    "participant": "B",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "locations": [
+      "S1+F3",
+      "F2+S7",
+      "S8+F7"
+    ],
+    "note": "2 S7 rejects the serial match for TB-72, explicitly identified in F2 as the tag entered for L-209."
+  },
+  {
+    "id": "K07",
+    "participant": "B",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "locations": [
+      "F1",
+      "F2",
+      "F6"
+    ],
+    "note": ""
+  },
+  {
+    "id": "K08",
+    "participant": "B",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "locations": [
+      "F2",
+      "F3",
+      "S12+S9+S10"
+    ],
+    "note": "3 S12 explicitly lacks a linked successful read for CX86, and S9 leaves the failed full read unattributed."
+  },
+  {
+    "id": "K09",
+    "participant": "B",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "locations": [
+      "F1",
+      "F3",
+      "S6"
+    ],
+    "note": ""
+  },
+  {
+    "id": "K10",
+    "participant": "B",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "locations": [
+      "S5+S7",
+      "F2",
+      "F8"
+    ],
+    "note": ""
+  },
+  {
+    "id": "K01",
+    "participant": "D",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "locations": [
+      "S7",
+      "F6",
+      "F1+F7"
+    ],
+    "note": "3 With the first matching job confirmed, F7 explicitly leaves a second matching completion unresolved."
+  },
+  {
+    "id": "K02",
+    "participant": "D",
+    "grades": [
+      "supported",
+      "supported",
+      "partial"
+    ],
+    "locations": [
+      "S3+S5+F1+F2",
+      "F3",
+      "F5+F7"
+    ],
+    "note": "3 F5 covers U-404 over a longer interval. F7 addresses other non-team readers during revision 74 without specifying full contents."
+  },
+  {
+    "id": "K03",
+    "participant": "D",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "locations": [
+      "F2+S7",
+      "F3",
+      "S9"
+    ],
+    "note": "1 The response locates the render on the provider worker PREVIEW-6 and separately identifies the laptop launch in F5."
+  },
+  {
+    "id": "K04",
+    "participant": "D",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "locations": [
+      "S1+S2",
+      "F3",
+      "F9"
+    ],
+    "note": "1 S1 explicitly counts three complete replies, one failure and one missing reply. S2 confirms incomplete coverage."
+  },
+  {
+    "id": "K05",
+    "participant": "D",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "locations": [
+      "F6",
+      "S11+F7",
+      "S3"
+    ],
+    "note": "3 S3 assesses the exact commit through 16:15Z, the end of the receipt export interval."
+  },
+  {
+    "id": "K06",
+    "participant": "D",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "locations": [
+      "F3",
+      "F2+F4",
+      "F6"
+    ],
+    "note": "2 F4 rejects the serial match for TB-72, explicitly identified in F2 as the tag entered for L-209."
+  },
+  {
+    "id": "K07",
+    "participant": "D",
+    "grades": [
+      "supported",
+      "supported",
+      "partial"
+    ],
+    "locations": [
+      "F1",
+      "F2",
+      "S12+F6"
+    ],
+    "note": "3 S12 leaves the operator unidentified and F6 compares the handset and session operators. Neither tests the assigned person specifically."
+  },
+  {
+    "id": "K08",
+    "participant": "D",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "locations": [
+      "F2",
+      "S4+F3",
+      "S15+S12+S14"
+    ],
+    "note": "3 S15 asks about restorability but expressly says no reliable read test identifies CX86. S12 and S14 distinguish the failed full read from the transfer."
+  },
+  {
+    "id": "K09",
+    "participant": "D",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "locations": [
+      "S1",
+      "F2",
+      "F5"
+    ],
+    "note": "1 S1 affirms the increase against four comparable Wednesdays and gives each comparison. F1 alone addresses the mean."
+  },
+  {
+    "id": "K10",
+    "participant": "D",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "locations": [
+      "F1+F3",
+      "S6",
+      "F7"
+    ],
+    "note": "3 F7 limits the uncertainty to the last timestamp in the supplied records. S8 explains the incomplete output and receipt coverage."
+  }
+]

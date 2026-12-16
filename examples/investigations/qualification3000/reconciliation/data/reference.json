@@ -1,0 +1,536 @@
+{
+  "account": {
+    "disputed": 33,
+    "n": 100,
+    "proof": 61,
+    "verdict": 96
+  },
+  "agreement": {
+    "a_b": {
+      "agree": 1377,
+      "classes": {
+        "n": {
+          "actual": 511,
+          "f1": 100.0,
+          "precision": 100.0,
+          "predicted": 511,
+          "recall": 100.0,
+          "tp": 511
+        },
+        "u": {
+          "actual": 98,
+          "f1": 100.0,
+          "precision": 100.0,
+          "predicted": 98,
+          "recall": 100.0,
+          "tp": 98
+        },
+        "y": {
+          "actual": 768,
+          "f1": 100.0,
+          "precision": 100.0,
+          "predicted": 768,
+          "recall": 100.0,
+          "tp": 768
+        }
+      },
+      "kappa": 1.0,
+      "macro_f1": 100.0,
+      "matrix": {
+        "nn": 511,
+        "uu": 98,
+        "yy": 768
+      },
+      "n": 1377,
+      "pct": 100.0
+    },
+    "reference_a": {
+      "agree": 1369,
+      "classes": {
+        "n": {
+          "actual": 507,
+          "f1": 99.6071,
+          "precision": 99.2172,
+          "predicted": 511,
+          "recall": 100.0,
+          "tp": 507
+        },
+        "u": {
+          "actual": 104,
+          "f1": 96.0396,
+          "precision": 98.9796,
+          "predicted": 98,
+          "recall": 93.2692,
+          "tp": 97
+        },
+        "y": {
+          "actual": 766,
+          "f1": 99.7392,
+          "precision": 99.6094,
+          "predicted": 768,
+          "recall": 99.8695,
+          "tp": 765
+        }
+      },
+      "kappa": 0.989393,
+      "macro_f1": 98.462,
+      "matrix": {
+        "nn": 507,
+        "un": 4,
+        "uu": 97,
+        "uy": 3,
+        "yu": 1,
+        "yy": 765
+      },
+      "n": 1377,
+      "pct": 99.419
+    },
+    "reference_b": {
+      "agree": 1369,
+      "classes": {
+        "n": {
+          "actual": 507,
+          "f1": 99.6071,
+          "precision": 99.2172,
+          "predicted": 511,
+          "recall": 100.0,
+          "tp": 507
+        },
+        "u": {
+          "actual": 104,
+          "f1": 96.0396,
+          "precision": 98.9796,
+          "predicted": 98,
+          "recall": 93.2692,
+          "tp": 97
+        },
+        "y": {
+          "actual": 766,
+          "f1": 99.7392,
+          "precision": 99.6094,
+          "predicted": 768,
+          "recall": 99.8695,
+          "tp": 765
+        }
+      },
+      "kappa": 0.989393,
+      "macro_f1": 98.462,
+      "matrix": {
+        "nn": 507,
+        "un": 4,
+        "uu": 97,
+        "uy": 3,
+        "yu": 1,
+        "yy": 765
+      },
+      "n": 1377,
+      "pct": 99.419
+    }
+  },
+  "exclusions": {
+    "any_concern": 69,
+    "origin_and_reference": 19,
+    "origin_or_reference": 66,
+    "primary_misses": 39,
+    "review_accounts": 33,
+    "unchanged_roster": 100
+  },
+  "groups": {
+    "answer": {
+      "n": {
+        "accounts": 99,
+        "complete": 83,
+        "equal_case_pct": 95.8117,
+        "n": 507,
+        "proof": 485,
+        "proof_pct": 95.6607,
+        "unresolved": 13,
+        "verdict": 507,
+        "verdict_pct": 100.0
+      },
+      "u": {
+        "accounts": 55,
+        "complete": 37,
+        "equal_case_pct": 73.6364,
+        "n": 104,
+        "proof": 71,
+        "proof_pct": 68.2692,
+        "unresolved": 30,
+        "verdict": 97,
+        "verdict_pct": 93.2692
+      },
+      "y": {
+        "accounts": 100,
+        "complete": 82,
+        "equal_case_pct": 96.4086,
+        "n": 766,
+        "proof": 737,
+        "proof_pct": 96.2141,
+        "unresolved": 19,
+        "verdict": 765,
+        "verdict_pct": 99.8695
+      }
+    },
+    "author": {
+      "A": {
+        "accounts": 12,
+        "complete": 7,
+        "equal_case_pct": 93.1944,
+        "n": 165,
+        "proof": 153,
+        "proof_pct": 92.7273,
+        "unresolved": 8,
+        "verdict": 165,
+        "verdict_pct": 100.0
+      },
+      "B": {
+        "accounts": 13,
+        "complete": 10,
+        "equal_case_pct": 95.4701,
+        "n": 177,
+        "proof": 168,
+        "proof_pct": 94.9153,
+        "unresolved": 9,
+        "verdict": 171,
+        "verdict_pct": 96.6102
+      },
+      "C": {
+        "accounts": 10,
+        "complete": 7,
+        "equal_case_pct": 96.7222,
+        "n": 135,
+        "proof": 130,
+        "proof_pct": 96.2963,
+        "unresolved": 5,
+        "verdict": 135,
+        "verdict_pct": 100.0
+      },
+      "D": {
+        "accounts": 14,
+        "complete": 9,
+        "equal_case_pct": 94.0476,
+        "n": 195,
+        "proof": 183,
+        "proof_pct": 93.8462,
+        "unresolved": 9,
+        "verdict": 195,
+        "verdict_pct": 100.0
+      },
+      "E": {
+        "accounts": 13,
+        "complete": 8,
+        "equal_case_pct": 94.6154,
+        "n": 180,
+        "proof": 170,
+        "proof_pct": 94.4444,
+        "unresolved": 6,
+        "verdict": 180,
+        "verdict_pct": 100.0
+      },
+      "F": {
+        "accounts": 12,
+        "complete": 6,
+        "equal_case_pct": 94.0278,
+        "n": 162,
+        "proof": 152,
+        "proof_pct": 93.8272,
+        "unresolved": 6,
+        "verdict": 161,
+        "verdict_pct": 99.3827
+      },
+      "G": {
+        "accounts": 12,
+        "complete": 9,
+        "equal_case_pct": 96.9444,
+        "n": 165,
+        "proof": 159,
+        "proof_pct": 96.3636,
+        "unresolved": 4,
+        "verdict": 164,
+        "verdict_pct": 99.3939
+      },
+      "H": {
+        "accounts": 14,
+        "complete": 5,
+        "equal_case_pct": 89.6429,
+        "n": 198,
+        "proof": 178,
+        "proof_pct": 89.899,
+        "unresolved": 15,
+        "verdict": 198,
+        "verdict_pct": 100.0
+      }
+    },
+    "change": {
+      "changed": {
+        "accounts": 100,
+        "complete": 80,
+        "equal_case_pct": 92.2167,
+        "n": 262,
+        "proof": 241,
+        "proof_pct": 91.9847,
+        "unresolved": 15,
+        "verdict": 260,
+        "verdict_pct": 99.2366
+      },
+      "initial": {
+        "accounts": 100,
+        "complete": 78,
+        "equal_case_pct": 95.0167,
+        "n": 459,
+        "proof": 435,
+        "proof_pct": 94.7712,
+        "unresolved": 18,
+        "verdict": 457,
+        "verdict_pct": 99.5643
+      },
+      "stable_retired": {
+        "accounts": 100,
+        "complete": 93,
+        "equal_case_pct": 95.6667,
+        "n": 153,
+        "proof": 144,
+        "proof_pct": 94.1176,
+        "unresolved": 5,
+        "verdict": 153,
+        "verdict_pct": 100.0
+      },
+      "stable_surviving": {
+        "accounts": 100,
+        "complete": 79,
+        "equal_case_pct": 94.7821,
+        "n": 503,
+        "proof": 473,
+        "proof_pct": 94.0358,
+        "unresolved": 24,
+        "verdict": 499,
+        "verdict_pct": 99.2048
+      }
+    },
+    "initial_watch": {
+      "other": {
+        "accounts": 55,
+        "complete": 36,
+        "equal_case_pct": 94.6768,
+        "n": 759,
+        "proof": 715,
+        "proof_pct": 94.2029,
+        "unresolved": 36,
+        "verdict": 752,
+        "verdict_pct": 99.0777
+      },
+      "watched": {
+        "accounts": 45,
+        "complete": 25,
+        "equal_case_pct": 93.6173,
+        "n": 618,
+        "proof": 578,
+        "proof_pct": 93.5275,
+        "unresolved": 26,
+        "verdict": 617,
+        "verdict_pct": 99.8382
+      }
+    },
+    "opening": {
+      "a": {
+        "accounts": 100,
+        "complete": 65,
+        "equal_case_pct": 94.3833,
+        "n": 1122,
+        "proof": 1055,
+        "proof_pct": 94.0285,
+        "unresolved": 54,
+        "verdict": 1117,
+        "verdict_pct": 99.5544
+      },
+      "e": {
+        "accounts": 64,
+        "complete": 56,
+        "equal_case_pct": 92.7083,
+        "n": 255,
+        "proof": 238,
+        "proof_pct": 93.3333,
+        "unresolved": 8,
+        "verdict": 252,
+        "verdict_pct": 98.8235
+      }
+    },
+    "phase": {
+      "0": {
+        "accounts": 100,
+        "complete": 78,
+        "equal_case_pct": 95.0167,
+        "n": 459,
+        "proof": 435,
+        "proof_pct": 94.7712,
+        "unresolved": 18,
+        "verdict": 457,
+        "verdict_pct": 99.5643
+      },
+      "1": {
+        "accounts": 100,
+        "complete": 75,
+        "equal_case_pct": 94.4833,
+        "n": 459,
+        "proof": 432,
+        "proof_pct": 94.1176,
+        "unresolved": 19,
+        "verdict": 457,
+        "verdict_pct": 99.5643
+      },
+      "2": {
+        "accounts": 100,
+        "complete": 74,
+        "equal_case_pct": 93.1,
+        "n": 459,
+        "proof": 426,
+        "proof_pct": 92.8105,
+        "unresolved": 25,
+        "verdict": 455,
+        "verdict_pct": 99.1285
+      }
+    },
+    "proof": {
+      "joint": {
+        "accounts": 100,
+        "complete": 77,
+        "equal_case_pct": 94.1705,
+        "n": 785,
+        "proof": 738,
+        "proof_pct": 94.0127,
+        "unresolved": 27,
+        "verdict": 781,
+        "verdict_pct": 99.4904
+      },
+      "single_possible": {
+        "accounts": 92,
+        "complete": 72,
+        "equal_case_pct": 94.4863,
+        "n": 592,
+        "proof": 555,
+        "proof_pct": 93.75,
+        "unresolved": 35,
+        "verdict": 588,
+        "verdict_pct": 99.3243
+      }
+    }
+  },
+  "intervals": {
+    "other_and_watched": {
+      "blocks": 8,
+      "difference": {
+        "percentiles": [
+          -31.6537,
+          13.913
+        ],
+        "undefined": 0
+      },
+      "first": {
+        "percentiles": [
+          56.6038,
+          73.3333
+        ],
+        "undefined": 0
+      },
+      "second": {
+        "percentiles": [
+          37.5,
+          76.3158
+        ],
+        "undefined": 0
+      }
+    },
+    "state_and_case": {
+      "blocks": 8,
+      "difference": {
+        "percentiles": [
+          -41.1459,
+          -25.3957
+        ],
+        "undefined": 0
+      },
+      "first": {
+        "percentiles": [
+          92.4303,
+          95.2055
+        ],
+        "undefined": 0
+      },
+      "second": {
+        "percentiles": [
+          51.4286,
+          69.5652
+        ],
+        "undefined": 0
+      }
+    }
+  },
+  "ledger": "ca7adcd04174b67f21ae082222a3d48c1f9b353088fa31be2fb4fac5ac916890",
+  "objective": {
+    "disputed": 40,
+    "n": 459,
+    "proof": 407,
+    "verdict": 455
+  },
+  "overall": {
+    "accounts": 100,
+    "complete": 61,
+    "equal_case_pct": 94.2,
+    "n": 1377,
+    "proof": 1293,
+    "proof_pct": 93.8998,
+    "unresolved": 62,
+    "verdict": 1369,
+    "verdict_pct": 99.419
+  },
+  "referrals": {
+    "all": {
+      "changed_answer": 8,
+      "matched": 107,
+      "not_offered_changed_answer": 7,
+      "not_offered_matched": 0,
+      "not_offered_other_support": 20,
+      "not_offered_unresolved": 0,
+      "offered": 142,
+      "other_support": 43,
+      "primary_miss": 84,
+      "primary_miss_matched": 22,
+      "reviewed": 169,
+      "unresolved": 11
+    },
+    "determinate": {
+      "changed_answer": 1,
+      "matched": 33,
+      "not_offered_changed_answer": 0,
+      "not_offered_matched": 0,
+      "not_offered_other_support": 0,
+      "not_offered_unresolved": 0,
+      "offered": 65,
+      "other_support": 21,
+      "primary_miss": 51,
+      "primary_miss_matched": 19,
+      "reviewed": 65,
+      "unresolved": 10
+    },
+    "unknown": {
+      "changed_answer": 7,
+      "matched": 74,
+      "not_offered_changed_answer": 7,
+      "not_offered_matched": 0,
+      "not_offered_other_support": 20,
+      "not_offered_unresolved": 0,
+      "offered": 77,
+      "other_support": 22,
+      "primary_miss": 33,
+      "primary_miss_matched": 3,
+      "reviewed": 104,
+      "unresolved": 1
+    }
+  },
+  "state": {
+    "disputed": 57,
+    "n": 300,
+    "proof": 227,
+    "verdict": 292
+  }
+}

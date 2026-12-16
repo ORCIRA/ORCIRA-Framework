@@ -1,0 +1,56 @@
+{
+  "n": 100,
+  "held_identity": 65,
+  "lower": 9,
+  "provisional": 11,
+  "results": {
+    "first": {
+      "flagged": 83,
+      "tp": 62,
+      "fp": 21,
+      "fn": 3,
+      "tn": 14,
+      "sensitivity": 0.9538461538461539,
+      "precision": 0.7469879518072289,
+      "provisional": 8,
+      "lower": 7
+    },
+    "second": {
+      "flagged": 82,
+      "tp": 62,
+      "fp": 20,
+      "fn": 3,
+      "tn": 15,
+      "sensitivity": 0.9538461538461539,
+      "precision": 0.7560975609756098,
+      "provisional": 7,
+      "lower": 6
+    },
+    "either": {
+      "flagged": 86,
+      "tp": 63,
+      "fp": 23,
+      "fn": 2,
+      "tn": 12,
+      "sensitivity": 0.9692307692307692,
+      "precision": 0.7325581395348837,
+      "provisional": 8,
+      "lower": 7
+    },
+    "both": {
+      "flagged": 79,
+      "tp": 61,
+      "fp": 18,
+      "fn": 4,
+      "tn": 17,
+      "sensitivity": 0.9384615384615385,
+      "precision": 0.7721518987341772,
+      "provisional": 7,
+      "lower": 6
+    }
+  },
+  "commits": [
+    "36451a2ec95583f3dbf161d71aba6f1b9caf7d00b40ddabf2b071c0b10738e53",
+    "7956028cafa1ea40d45027f5892107a19889a1a4a5a9adda563d740fc96faeb8"
+  ]
+}

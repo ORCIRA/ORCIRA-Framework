@@ -1,0 +1,84 @@
+{
+  "id": "W5",
+  "steps": [
+    {
+      "q": "Q1", "a": "yes", "from": 0, "deps": [],
+      "claim": "S6 records P7 as the account running session U9 at 13:06 UTC.",
+      "refs": ["E7"],
+      "why": "S6 binds U9 to shared principal P7 from 13:02 to 13:07."
+    },
+    {
+      "q": "relation", "a": "yes", "from": 1, "deps": [],
+      "claim": "The session recorded for A5 is U9 in S6.",
+      "refs": ["E6", "E7"],
+      "why": "A5 names U9 directly and its 13:06 write falls within the audited U9 interval."
+    },
+    {
+      "q": "relation", "a": "no", "from": 2, "deps": [],
+      "claim": "A5 wrote a revision of the Birch object in S1.",
+      "refs": ["E1", "E2", "E3", "E4", "E5", "E6"],
+      "why": "S1 identifies O4. A5 wrote revision 2 of O8. The copy started a separate history and the renames moved the Birch name without changing either ID."
+    },
+    {
+      "q": "relation", "a": "yes", "from": 3, "deps": [],
+      "claim": "O8 revision 1 was copied from the object renamed Ash.",
+      "refs": ["E1", "E2", "E3", "E4"],
+      "why": "A2 explicitly copies O4 revision 6 in S1 to O8 revision 1. A3 identifies O4 as Ash. The copy record supplies direction beyond the matching H5 hashes."
+    },
+    {
+      "q": "commit", "a": "yes", "from": 0, "deps": [],
+      "claim": "A2 created O8 revision 1 in H9 at 13:03.",
+      "refs": ["E1", "E3"],
+      "why": "A2 records the completed copy with destination O8, revision 1 and hash H5."
+    },
+    {
+      "q": "operator", "a": "unknown", "from": 5, "deps": [],
+      "claim": "The human operator of A2 in H9 at 13:03 is identifiable.",
+      "refs": ["E3", "E7"],
+      "why": "A2 records shared principal P7 without an individual or session binding.",
+      "gap": "No person-specific evidence for A2.",
+      "reopen": "Independent evidence identifies the operator of A2 or establishes unattended execution."
+    },
+    {
+      "q": "commit", "a": "yes", "from": 0, "deps": [],
+      "claim": "A5 wrote O8 revision 2 in H9 at 13:06.",
+      "refs": ["E6"],
+      "why": "A5 records the completed write with object O8, revision 2 and hash H6."
+    },
+    {
+      "q": "operator", "a": "unknown", "from": 7, "deps": [2],
+      "claim": "The human operator of A5 in H9 at 13:06 is identifiable.",
+      "refs": ["E6", "E7"],
+      "why": "U9 ran as P7. S6 lists Ari and Dev as authorized and records no individual operator.",
+      "gap": "No individual is tied to the U9 write.",
+      "reopen": "Independent evidence identifies the operator of A5 or establishes unattended execution."
+    },
+    {
+      "q": "relation", "a": "unknown", "from": 4, "deps": [6, 8],
+      "claim": "The same person performed A2 and A5.",
+      "refs": ["E3", "E6", "E7"],
+      "why": "The shared account permits different operators. A2 has no recorded U9 link and neither operation has a person-specific identifier.",
+      "gap": "No discriminator establishes or excludes a common human operator.",
+      "reopen": "Independent operation-level records distinguish the same operator, different operators or unattended execution."
+    },
+    {
+      "q": "relation", "a": "yes", "from": 2, "deps": [1],
+      "claim": "A5 ran under the principal recorded for A2.",
+      "refs": ["E3", "E6", "E7"],
+      "why": "A2 names P7 directly. A5 names U9 and S6 maps U9 to P7 at 13:06."
+    },
+    {
+      "q": "relation", "a": "no", "from": 10, "deps": [2],
+      "claim": "The principal that renamed O8 to Birch also wrote O8 revision 2.",
+      "refs": ["E5", "E6", "E7"],
+      "why": "A4 names P2 for the rename. A5 identifies U9, which S6 binds to P7 for the write."
+    }
+  ],
+  "answers": [
+    {"a": "no", "via": [3], "refs": ["E1", "E2", "E3", "E4", "E5", "E6"], "gap": ""},
+    {"a": "yes", "via": [4], "refs": ["E1", "E2", "E3", "E4"], "gap": ""},
+    {"a": "unknown", "via": [6, 8, 9], "refs": ["E3", "E6", "E7"], "gap": "No independent evidence ties a human operator to both actions or distinguishes their operators."},
+    {"a": "yes", "via": [1, 2, 10], "refs": ["E3", "E6", "E7"], "gap": ""},
+    {"a": "no", "via": [1, 2, 11], "refs": ["E5", "E6", "E7"], "gap": ""}
+  ]
+}

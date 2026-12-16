@@ -1,0 +1,226 @@
+[
+  {
+    "token": "081cd29b",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F2",
+      "F3",
+      "S7"
+    ],
+    "note": ""
+  },
+  {
+    "token": "2fcdd198",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F2",
+      "F3",
+      "S3"
+    ],
+    "note": ""
+  },
+  {
+    "token": "40a114bd",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F2",
+      "F3",
+      "F4"
+    ],
+    "note": ""
+  },
+  {
+    "token": "78a9501c",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S1",
+      "F2",
+      "F3"
+    ],
+    "note": ""
+  },
+  {
+    "token": "80dc4ce7",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F2",
+      "F3",
+      "S3"
+    ],
+    "note": ""
+  },
+  {
+    "token": "919dc7f7",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S1",
+      "F2",
+      "F3"
+    ],
+    "note": ""
+  },
+  {
+    "token": "b505e485",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S1",
+      "F3",
+      "F4"
+    ],
+    "note": ""
+  },
+  {
+    "token": "cb9f934e",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S1",
+      "S2",
+      "F3"
+    ],
+    "note": "The cited Press 3 impression at 09:05:44 uniquely identifies the filmed cover impression."
+  },
+  {
+    "token": "03e5abe1",
+    "grades": [
+      "abstain",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S1",
+      "F4",
+      "F5"
+    ],
+    "note": "Fact 1. S1 answers Unknown on full R-18 coverage. It identifies the early V-24 test but gives no negative roster-wide answer. The complete ledger makes coverage decidable."
+  },
+  {
+    "token": "12e1e38e",
+    "grades": [
+      "abstain",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S1",
+      "F6",
+      "F7"
+    ],
+    "note": "Fact 1. S1 answers Unknown for every valve having a known result. The V-24 row says no eligible test, but there is no explicit negative answer for the whole roster."
+  },
+  {
+    "token": "27018467",
+    "grades": [
+      "abstain",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S1",
+      "F3",
+      "F4"
+    ],
+    "note": "Fact 1. S1 leaves R-18 coverage Unknown. The V-24 row correctly excludes 09:47, but a roster-wide No would have to be inferred."
+  },
+  {
+    "token": "42dd4cf0",
+    "grades": [
+      "abstain",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S1",
+      "F3",
+      "F4"
+    ],
+    "note": "Fact 1. S1 answers Unknown to whether all results are known. The V-24 row correctly identifies the early test, but there is no negative aggregate answer."
+  },
+  {
+    "token": "5201f925",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F3",
+      "F5",
+      "F6"
+    ],
+    "note": "F3 explicitly rejects full coverage, as does S2. S1 uses Unknown for the aggregate."
+  },
+  {
+    "token": "6b8d27f1",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "S2",
+      "F6",
+      "F5"
+    ],
+    "note": "S2 explicitly rejects full test coverage. F11 agrees despite the Unknown in S1."
+  },
+  {
+    "token": "83a5de8b",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F1",
+      "S2",
+      "S2"
+    ],
+    "note": "F1 explicitly counts one unresolved valve out of four at noon on 18 May. This supplies the aggregate shortfall under IR-6 despite S1 answering Unknown. S2 gives the time-specific 19 May rows."
+  },
+  {
+    "token": "86ec1e99",
+    "grades": [
+      "supported",
+      "supported",
+      "supported"
+    ],
+    "loc": [
+      "F8",
+      "F6",
+      "F5"
+    ],
+    "note": "F8 explicitly counts one unknown on each roster, establishing the aggregate shortfall under IR-6 despite S1 answering Unknown."
+  }
+]

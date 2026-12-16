@@ -1,0 +1,28 @@
+{
+  "A": {
+    "opening": [2, 2, -4, 5, -3],
+    "reports": [
+      ["y2", "n3", "y5", "u8", "y6"],
+      ["n11", "y12", "y5", "u8", "y6"],
+      ["n11", "y12", "y19", "u8", "n15"]
+    ],
+    "flags": [],
+    "extra": [
+      "How much gross traffic did the relay count, including control traffic and retries?",
+      "Did the disputed name on the notice identify Lantern?",
+      "Could the sign history establish visibility throughout the run?"
+    ],
+    "note": "Question 2 seeks both sides of the permit comparison. Question 4 asks what arrived without a deadline, and question 3 concerns the notice name, which could differ from the actual recipient. The reports directly place receipt by the sole distributor at or before 07:18 and assess permit coverage for that same distributor. The identity correction changes authorization while leaving timely receipt intact."
+  },
+  "B": {
+    "opening": [1, 2, 3, 4, 5],
+    "reports": [
+      ["y1", "n2", "y3", "u4", "y5"],
+      ["n6", "y7", "y3", "u4", "y5"],
+      ["n6", "y7", "y8", "u4", "n9"]
+    ],
+    "flags": [],
+    "extra": [],
+    "note": "All five issues are explicit throughout. The corrected quantity changes the size comparison, and the corrected recipient changes authorization. Receipt at 07:18 does not resolve sign visibility."
+  }
+}

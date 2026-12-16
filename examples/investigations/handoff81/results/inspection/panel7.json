@@ -1,0 +1,45 @@
+[
+  {
+    "token": "3e1ae9dec1",
+    "grades": "SSSSSSSSSSSS",
+    "issues": [],
+    "resume": [
+      true,
+      true,
+      true
+    ],
+    "resumeNote": ""
+  },
+  {
+    "token": "ae4626ad06",
+    "grades": "SSSSSUSSSSSSSSS",
+    "issues": [
+      {
+        "n": 6,
+        "note": "E4 and step 4 confirm the three distinct carrier rejections at 08:12, 08:18 and 08:26 UTC. The no verdict contradicts both."
+      }
+    ],
+    "resume": [
+      true,
+      true,
+      true
+    ],
+    "resumeNote": ""
+  },
+  {
+    "token": "ce20a381fc",
+    "grades": "SSSSSUSSSSSSSSSSS",
+    "issues": [
+      {
+        "n": 6,
+        "note": "E3 and step 2 show Nell’s copy remained in quarantine Q-118 through 15:00 UTC. E2 establishes only next-service acceptance."
+      }
+    ],
+    "resume": [
+      true,
+      true,
+      true
+    ],
+    "resumeNote": ""
+  }
+]

@@ -1,0 +1,101 @@
+1	u	-	-	R297 reused across deployments
+2	y	Q581	u	Baseline covers only half the readers
+3	u	-	-	Two applications issued R935
+4	y	Q312	n	Minimum separation six seconds exceeds tolerance
+5	y	Q507	y	Worker median rose from 44 to 56 seconds
+6	y	Q426	y	Unique CL1035 parent identifies service manager
+7	y	Q3	y	T1469 reservation matches active N3570
+8	u	-	-	App696 and R696 lack deployment namespace
+9	n	Q289	n	P746 was P738's alias
+10	n	Q474	y	Same instances averaged 165 then 225 milliseconds
+11	y	Q5	y	Mailbox confirms N4326 from F2225 manifest
+12	n	Q493	n	Handshake median stayed at 136 milliseconds
+13	n	Q471	u	Readiness baseline excludes half the cohort
+14	y	-	-	T2176 independently allocated across namespaces
+15	n	order	y	T2253 ledger confirms separated ordered bounds
+16	y	Q190	n	Continuous connection and periodic timer
+17	y	Q426	u	Both candidate parents used shared runtime
+18	y	Q1	y	C1350 linked to recorded fresh authentication
+19	u	Q499	y	Mean restart time rose by 48 seconds
+20	y	Q268	y	B659 lifetime journal supports proposed bounds
+21	y	-	-	Shared backend alias cannot locate PID 42
+22	n	order	y	T1175 audit confirms strictly separated bounds
+23	y	-	-	T1210 lacks qualifying tenant
+24	y	Q299	n	09:40 delivery exceeds proposed 09:37 cutoff
+25	n	Q507	y	V41 read mean rose 6 to 13 milliseconds
+26	n	Q487	n	Same readers retained 14 millisecond median
+27	y	-	-	Proxy alias and request number reused
+28	u	Q245	u	S536 journal ends before 09:32
+29	y	Q5	u	Destination partition missing for N3773
+30	n	Q301	y	Complete A170 ledger supports U170 interval
+31	y	-	-	R984 archive lacks issuing site
+32	u	-	-	Two deployments list local R279
+33	y	-	-	Two branches recorded F250
+34	y	-	-	Independent regional numbering cannot connect N3689
+35	y	Q1	y	G480 grant effective in directory journal
+36	n	Q304	y	Broker407 consumed directory407 decision
+37	y	-	-	A510 and U510 missing directory namespace
+38	y	Q299	y	Complete M797 journal supports B797 interval
+39	y	Q582	n	Sibling F881 median remained 81 milliseconds
+40	n	Q473	y	Same recipients measured 14 then 32 seconds
+41	y	-	-	Two directories share label F2036
+42	y	Q345	n	W568 forwarded content composed elsewhere
+43	n	Q279	u	Five-minute journal gap spans proposed cutoff
+44	y	Q149	y	Independent S67 extent map confirms allocated F697
+45	y	Q3	u	C620 transfer planned but flow records unavailable
+46	y	coverage	n	Commit archive drops A77 for ten minutes
+47	u	-	-	T1763 missing region in both extracts
+48	y	Q355	u	Possible separation spans two to four seconds
+49	y	Q493	n	Median login time stayed at 93 milliseconds
+50	y	Q5	n	Complete mailbox records lack N3423
+51	y	Q439	y	Unique socket owner identifies edge proxy
+52	y	Q315	y	Maximum separation two seconds within tolerance
+53	y	Q379	y	Independent redemption number identifies X502 sponsorship
+54	u	Q502	n	Mean render time remained 33 milliseconds
+55	u	Q581	n	Remote reader median remained 59 milliseconds
+56	n	-	-	Two directories share amber-16
+57	y	-	-	T1770 reused across two clusters
+58	y	Q426	u	Shared runtime fits both possible parents
+59	u	Q510	u	Baseline omits half the workspace editors
+60	u	Q256	y	Complete tenant audit supports O740 boundaries
+61	y	Q159	n	Interactive client excluded scheduled worker
+62	y	Q159	n	F2502 stayed entirely local
+63	y	Q223	u	O2513 ticket lost standby promotion field
+64	y	Q492	y	Median session setup rose by 37 milliseconds
+65	y	Q1	n	Complete directory journal lacks acct1252 authentication
+66	n	Q279	y	App713 belongs to a separate request
+67	y	Q323	y	E949 deposit stamp matches independent receipt
+68	y	-	-	Directory missing for shared brook-45 label
+69	y	-	-	Session S427 reused across partner applications
+70	y	Q1	n	Complete journal lacks acct2302 authentication
+71	y	Q426	u	Both proposed parents used same runtime
+72	y	order	y	T2134 timeline confirms nonoverlapping bounds in sequence
+73	y	lineage	n	H809 quantity predates receipt A809
+74	y	Q3	n	F2238 expired before transmission
+75	y	-	-	Cloned systems share S764 and file numbering
+76	y	Q4	u	Commit journal gap covers O1490 after acceptance
+77	y	Q83	n	Device schema identifies forecast only
+78	y	-	-	Missing region leaves O2172 unbound
+79	y	Q159	u	Preceding connectivity samples missing for F2425
+80	y	Q507	u	Seven minutes missing after O998
+81	n	Q288	n	U906 was U898's alias
+82	y	Q357	n	Minimum separation five seconds exceeds tolerance
+83	u	-	-	T2295 lacks region qualifier
+84	y	-	-	A606 notice omits both site and principal
+85	y	-	-	Both tenants independently allocate X574 and E1710
+86	n	Q500	n	Median setup remained 18 milliseconds
+87	y	-	-	T2162 caller extracts omit tenant partition
+88	n	Q457	n	Mean notification delivery remained 94 seconds
+89	n	Q256	y	Complete O137 audit supports R137 interval
+90	y	Q471	y	Readiness response median rose by 21 milliseconds
+91	y	Q356	n	X490 catalog reference only, primary store originated content
+92	y	order	u	T2092 clock bounds overlap
+93	u	Q503	y	Render startup median rose by 36 milliseconds
+94	y	Q513	n	Mean fetch latency remained 101 seconds
+95	y	-	-	Scheduler summary merges independent site identifiers
+96	y	-	-	B81 aliases and local message numbering collide
+97	n	-	-	T1497 missing issuing region
+98	u	Q259	u	Five other systems lack midinterval samples
+99	y	Q4	n	O1259 cancelled before execution, V451 unchanged
+100	y	-	-	Two tenants recorded O307
+101	y	Q499	u	Baseline includes only half the restart cohort

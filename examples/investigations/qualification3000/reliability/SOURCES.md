@@ -1,0 +1,36 @@
+# Public post-incident reports
+
+The source inventory covers all 30 reports screened for the last 25 slots. Report order here is unrelated to trial assignment. Public operator reports are the source of the facts. No report or paraphrase is distributed with the results.
+
+The [AWS post-event index](https://aws.amazon.com/premiumsupport/technology/pes/) supplied 18 entries. Twelve other links came from [CollectSEA](https://collectsea.com/dataset) (CollectSEA, version 2026.12.16, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). We used the index to locate primary reports and excluded advisories and illustrative scenarios. The index license does not cover the publishers’ articles. The dates below are catalog references, which may indicate publication instead of occurrence. The trial uses only historical facts reduced to anonymous, offline evidence. The source archive digest is recorded by the sampling check.
+
+* [AWS · 2011-04-21](https://aws.amazon.com/message/65648/)
+* [AWS · 2012-06-29](https://aws.amazon.com/message/67457/)
+* [AWS · 2012-10-22](https://aws.amazon.com/message/680342/)
+* [AWS · 2012-12-24](https://aws.amazon.com/message/680587/)
+* [AWS · 2013-12-17](https://aws.amazon.com/message/656481/)
+* [AWS · 2014-06-13](https://aws.amazon.com/message/65649/)
+* [AWS · 2014-08-07](https://aws.amazon.com/message/2329B7/)
+* [AWS · 2015-09-20](https://aws.amazon.com/message/5467D2/)
+* [AWS · 2016-06-04](https://aws.amazon.com/message/4372T8/)
+* [AWS · 2017-02-28](https://aws.amazon.com/message/41926/)
+* [AWS · 2018-11-22](https://aws.amazon.com/message/74876-2/)
+* [AWS · 2019-08-23](https://aws.amazon.com/message/56489/)
+* [AWS · 2020-11-25](https://aws.amazon.com/message/11201/)
+* [AWS · 2021-09-02](https://aws.amazon.com/message/17908/)
+* [AWS · 2021-12-07](https://aws.amazon.com/message/12721/)
+* [AWS · 2023-06-13](https://aws.amazon.com/message/061323/)
+* [AWS · 2024-07-30](https://aws.amazon.com/message/073024/)
+* [AWS · 2025-10-19](https://aws.amazon.com/message/101925/)
+* [Atlassian · 2022-04-05](https://www.atlassian.com/engineering/post-incident-review-april-2022-outage)
+* [Cloudflare · 2025-07-14](https://blog.cloudflare.com/cloudflare-1-1-1-1-incident-on-july-14-2025/)
+* [Cloudflare · 2025-11-18](https://blog.cloudflare.com/18-november-2025-outage/)
+* [Fastly · 2021-06-08](https://www.fastly.com/blog/summary-of-june-8-outage)
+* [GitHub · 2018-10-21](https://github.blog/2018-10-30-oct21-post-incident-analysis/)
+* [GitLab · 2017-01-31](https://about.gitlab.com/blog/postmortem-of-database-outage-of-january-31/)
+* [Google Cloud · 2024-05-24](https://cloud.google.com/blog/products/infrastructure/details-of-google-cloud-gcve-incident)
+* [Google Cloud · 2025-06-12](https://status.cloud.google.com/incidents/ow5i3PPK96RduMcb1SsW)
+* [Heroku · 2025-06-10](https://www.heroku.com/blog/summary-of-june-10-outage/)
+* [Meta Engineering · 2021-10-04](https://engineering.fb.com/2021/10/05/networking-traffic/outage-details/)
+* [Roblox · 2021-10-28](https://about.roblox.com/newsroom/2022/01/roblox-return-to-service-10-28-10-31-2021)
+* [Slack Engineering · 2021-01-04](https://slack.engineering/slacks-outage-on-january-4th-2021/)

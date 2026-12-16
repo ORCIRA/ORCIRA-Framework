@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>ORCIRA · Drafts 6 and 7 · Blind navigation study</title>
+<style>
+:root{--navy:#102c40;--teal:#006b60;--ink:#17384a;--dim:#506876;--line:#d6e3e7;--mist:#f2f6f8;--mint:#e1f5ee;--mono:ui-monospace,SFMono-Regular,Consolas,monospace}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;color:var(--ink);background:var(--mist);font:15px/1.48 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+h1,h2,h3,h4,p{margin:0}
+h1,h2,h3{line-height:1.2;letter-spacing:-.03em}
+h1{font-size:clamp(26px,3vw,38px)}h2{font-size:clamp(21px,2.3vw,28px)}h3{font-size:22px}
+button,summary{cursor:pointer;font:inherit;font-size:14px;font-weight:650;color:inherit}
+button{border-radius:8px;border:1px solid #bfd0d7;background:white;padding:9px 13px;min-height:44px;max-width:100%}
+button:hover,summary:hover{color:var(--teal);background:#ecf8f4}
+button[aria-pressed=true]{background:var(--accent,var(--teal));color:white;border-color:transparent}
+summary{padding:11px 0}details[open]>summary{color:var(--teal)}
+:focus-visible{outline:3px solid #2785c5;outline-offset:2px}
+.wrap{width:min(94%,1216px);margin:auto}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.split{justify-content:space-between}
+.tag,.id{font:600 12px/1.4 var(--mono);color:var(--teal)}
+.tag{letter-spacing:.075em;text-transform:uppercase}
+.fine{font-size:14px;color:var(--dim)}
+header{background:var(--navy);color:#fff}
+.brand{border-bottom:1px solid #315064;padding:13px 0;font-size:17px;font-weight:750;letter-spacing:.16em}
+.brand .tag,header .v7{color:#83ead3}
+.hero{display:grid;grid-template-columns:1.6fr 1fr 1.25fr;align-items:center;gap:20px;padding:24px 0 27px}
+.hero p{color:#c3d8e4;margin-top:6px;font-size:14px}
+.metric{padding-left:22px;border-left:1px solid #456273}
+.metric .tag{color:#c3d8e4;display:block}
+.figure{font-weight:680;line-height:1.3;font-size:clamp(22px,2.35vw,34px);letter-spacing:-.04em;margin-top:5px}
+.figure small{font-weight:500;font-size:.64em;letter-spacing:0}
+.arrow{color:#8baebf;font-weight:400;font-size:.75em}
+.figure>span{white-space:nowrap}
+#packets{display:grid;grid-template-columns:repeat(10,1fr);gap:6px;padding:20px 0}
+#packets button{padding:6px 0;font:650 14px var(--mono)}
+#note{margin-top:5px;max-width:92ch}
+#grades{margin:12px 0;border-block:1px solid var(--line)}
+.fact{padding:13px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:1fr auto auto;gap:14px;align-items:start}
+.fact p{margin:5px 0}
+.grade{text-align:center}
+.grade .fine{display:block;margin-bottom:5px}
+.columns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:16px}
+article{background:white;--accent:#27587a;border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:12px;padding:clamp(13px,1.6vw,22px)}
+#v7{--accent:var(--teal)}
+article h3{color:var(--accent)}
+.run-buttons{display:flex;gap:5px}
+.run-buttons button{width:44px;padding:6px}
+.stats{margin:13px 0 0;gap:5px 13px}
+.stats b{color:var(--ink)}
+h4{margin:20px 0 7px;font-size:16px}
+.jump, .ref{border:0;color:var(--teal);padding:4px 7px;border-radius:5px;background:#eaf4f4;min-height:30px;font-size:13px}
+.jump{background:#edf3fa;color:#25577b}
+.jump:hover,.ref:hover{box-shadow:inset 0 0 0 1px currentColor}
+.chip{display:inline-block;font-size:12px;line-height:1.4;font-weight:650;background:#e9eff3;color:#42596a;border-radius:5px;padding:3px 7px}
+.yes,.supported,.fresh{background:var(--mint);color:var(--teal)}
+.no{background:#e9f0fd;color:#285180}
+.partial,.unknown,.stuck{background:#fff3d7;color:#814c04}
+.flag,.wrong{background:#ffede8;color:#943722}
+.flagline{color:#943722;margin-top:5px;font-size:14px}
+.issue{background:#fff7e6;border-left:3px solid #e3b465;padding:10px 12px;margin:7px 0;border-radius:0 8px 8px 0}
+.issue p{font-size:14px;margin-top:5px;color:#63451c}
+.finding,.step{border-top:1px solid var(--line)}
+.finding{padding:10px 0}
+.finding p{margin:5px 0 7px}
+.support{gap:5px;font-size:13px;color:var(--dim)}
+.support .sep{margin-left:6px}
+.step summary{list-style:none;display:grid;grid-template-columns:auto 1fr auto;gap:9px;align-items:start;padding:12px 2px}
+.step summary::-webkit-details-marker{display:none}
+.step summary:after{content:'+';font-size:18px;color:var(--dim);font-weight:400}
+.step[open] summary:after{content:'−'}
+.step[open]{background:#f7fafb}
+.step:focus-within{box-shadow:inset 0 0 0 2px var(--teal);border-radius:6px}
+.number{background:var(--accent);color:white;width:27px;text-align:center;font:600 13px/27px var(--mono);border-radius:50%}
+.step .row{gap:5px;margin-bottom:5px}
+.step .fine{font-size:13px;font-weight:500}
+.reason{padding:0 10px 12px 38px;font-size:14px}
+.reason p{margin-bottom:8px}
+.reason .id{display:block;margin-bottom:4px}
+footer{margin:18px 0 36px}
+dialog{width:min(94%,680px);max-width:none;max-height:85vh;overflow:auto;color:inherit;border:0;border-radius:15px;padding:0 20px 15px}
+dialog::backdrop{background:#091f32aa}
+dialog .top{position:sticky;top:0;padding:14px 0;background:white;border-bottom:1px solid var(--line)}
+.exhibit{padding:12px;border-bottom:1px solid var(--line);scroll-margin-top:86px}
+.exhibit.pick{background:var(--mint);border-radius:8px}
+.exhibit b{display:block;margin-bottom:4px}
+.other{display:none}
+@media(max-width:940px){
+ .hero{grid-template-columns:1fr 1fr;gap:16px}
+ .intro{grid-column:1/-1}
+ .metric{padding:0;border:0}
+ .figure{font-size:26px}
+}
+@media(max-width:760px){
+ .columns{grid-template-columns:1fr}
+ #packets{grid-template-columns:repeat(5,1fr);padding:14px 0}
+ .other{display:inline-block}
+ .fact{grid-template-columns:1fr 1fr;gap:8px}
+ .fact>div:first-child{grid-column:1/-1}
+ .grade{text-align:left}
+ .grade .fine{display:inline;margin-right:4px}
+ .hero{padding:18px 0}
+ .figure{font-size:clamp(18px,4vw,25px)}
+ .metric .tag{font-size:11px;letter-spacing:0}
+}
+@media(max-width:460px){
+ .hero{grid-template-columns:1fr;gap:12px}
+ .figure{font-size:23px;margin-top:0}
+ .metric .tag{font-size:12px;letter-spacing:.055em}
+ .brand .tag{font-size:11px}
+ .run-buttons{width:100%}.run-buttons button{flex:1}
+ .reason{padding-left:6px}
+ .grade .fine{display:block}
+}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap">
+  <div class="row split brand">
+   <span class="row"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#83ead3" stroke-width="2"><path d="M5 12h5l5-7h4M10 12l5 7h4"/><circle cx="4" cy="12" r="2"/><circle cx="20" cy="5" r="2"/><circle cx="20" cy="19" r="2"/></svg>ORCIRA</span>
+   <span class="tag">Draft 6 → Draft 7</span>
+  </div>
+  <div class="hero">
+   <div class="intro"><h1>Blind navigation study</h1><p id="scope"></p></div>
+   <div class="metric"><span class="tag">Runs reporting a obstacle</span><div class="figure row" id="affected"></div></div>
+   <div class="metric"><span class="tag">Findings linked to exhibits</span><div class="figure row" id="linked"></div></div>
+  </div>
+ </div>
+</header>
+<main class="wrap">
+ <p class="fine" style="margin-top:16px">Both groups supported 115 of 120 reference claims. Draft 7 used 423 steps compared with 309 in draft 6. Select a packet, then switch investigators to compare their paths.</p>
+ <nav id="packets" aria-label="Choose evidence packet"></nav>
+ <div class="row split">
+  <h2 id="title" aria-live="polite"></h2>
+  <button id="evidence" aria-haspopup="dialog">View exhibits</button>
+ </div>
+ <p class="fine" id="note"></p>
+ <details id="grades"><summary>Reference grades</summary><div id="facts"></div></details>
+ <div class="columns">
+  <article id="v6" aria-label="Draft 6"></article>
+  <article id="v7" aria-label="Draft 7"></article>
+ </div>
+ <footer class="fine">A run counts once if the investigator reported any obstacle. A linked finding cites steps on an allowed path that include its exhibits. A separate review flags possible misuse of a question. Reference grades assess the claims separately.</footer>
+</main>
+<dialog id="peek" aria-labelledby="peek-title">
+ <div class="top row split"><h3 id="peek-title"></h3><form method="dialog"><button autofocus>Close</button></form></div>
+ <div id="exhibits"></div>
+</dialog>
+<script>
+const data = /*DATA*/;
+const $ = id => document.getElementById(id);
+const esc = value => String(value ?? '').replace(/[&<>"']/g,c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const versions = ['6','7'];
+const packets = Object.keys(data.evidence).sort();
+const chosen = Object.fromEntries(versions.map(v => [v,data.arms[v][0]]));
+let packet = packets[0];
+$('scope').textContent = packets.length+' synthetic packets · '+data.arms['6'].length+' investigators per draft';
+function metric(id,total){
+  $(id).innerHTML = versions.map(v => {
+    const s = data.summary[v];
+    return '<span class="v'+v+'" aria-label="Draft '+v+', '+s[id]+' of '+s[total]+'">'+s[id]+'<small> / '+s[total]+'</small></span>';
+  }).join('<span class="arrow" aria-hidden="true">→</span>');
+}
+metric('affected','runs');
+metric('linked','findings');
+function badge(value,kind=value){
+  return '<span class="chip '+esc(kind)+'">'+esc(value)+'</span>';
+}
+function refs(ids){
+  return (Array.isArray(ids) ? ids : [ids]).map(id =>
+    data.evidence[packet].exhibits.some(e => e.id===id) ?
+      '<button class="ref" data-ref="'+esc(id)+'" aria-haspopup="dialog" aria-label="Read exhibit '+esc(id)+'">'+esc(id)+'</button>' : badge(id,'flag')
+  ).join(' ');
+}
+function jump(v,n){
+  const steps = data.runs[chosen[v]][packet].steps;
+  if(!Number.isInteger(n) || n<1 || n>steps.length) return badge('Step '+n,'flag');
+  return '<button class="jump" data-step="'+v+'-'+n+'" aria-label="Go to draft '+v+' step '+n+'">Step '+n+'</button>';
+}
+const warning = text => text ? '<p class="flagline"><b>Flag</b> · '+esc(text)+'</p>' : '';
+function renderGrades(){
+  const facts = data.key[packet].facts;
+  $('grades').querySelector('summary').textContent = 'Reference grades · '+chosen['6']+' and '+chosen['7'];
+  $('facts').innerHTML = facts.map((f,i) => `
+    <div class="fact"><div>
+      <div class="row"><b>${esc(f.claim)}</b>${badge(f.outcome)}</div>
+      <p class="fine">${esc(f.rationale)}</p>${refs(f.exhibits)}
+    </div>
+    ${versions.map(v => `<div class="grade"><span class="fine">Draft ${v} · ${chosen[v]}</span>${badge(data.grades[chosen[v]][packet][i] ?? 'ungraded')}</div>`).join('')}
+    </div>`).join('');
+}
+function step(v,s,n,blocked){
+  return `<details class="step" id="step-${v}-${n}">
+    <summary><span class="number">${n}</span><span>
+      <span class="row"><span class="fine">${s.from ? 'From '+esc(s.from) : 'Entry'}</span>
+      ${badge(s.a)}${s.new ? badge('New edge','fresh') : ''}${blocked ? badge('Stuck','stuck') : ''}${s.flags || s.review ? badge('Flag','flag') : ''}</span>
+      <span class="id">${esc(s.q)}</span> · ${esc(s.claim)}
+    </span></summary>
+    <div class="reason"><span class="id">${esc(s.q)}</span>
+      <p><b>${esc(data.prompts[v][s.q])}</b></p>
+      <p>${esc(s.why)}</p>${warning(s.flags)}${warning(s.review)}
+      <div class="row support">${s.from ? 'Parent '+jump(v,s.from) : 'Entry'}
+      ${s.deps.length ? ' · Also uses '+s.deps.map(d => jump(v,d)).join(' ') : ''}</div>
+      <div class="row support">Exhibits ${refs(s.refs)}</div>
+    </div>
+  </details>`;
+}
+function finding(v,f){
+  return `<div class="finding">
+    <div class="row">${badge(f.a)}<span class="fine">${f.flags ? 'Unlinked' : 'Traceable'}</span></div>
+    <p>${esc(f.claim)}</p>
+    <div class="row support">${(f.via || []).map(n => jump(v,n)).join(' ')}
+      <span class="sep">Exhibits</span> ${refs(f.refs)}
+    </div>${warning(f.flags)}
+  </div>`;
+}
+function renderRun(v){
+  const who = chosen[v], run = data.runs[who][packet], s = run.summary, other = v==='6' ? '7' : '6';
+  const panel = $('v'+v);
+  panel.innerHTML = `
+    <div class="row split"><h3>Draft ${v}</h3>
+      <button class="other jump" data-other="${other}">Go to draft ${other}</button>
+      <div class="run-buttons" role="group" aria-label="Draft ${v} investigator">
+        ${Array.from(data.arms[v],a => `<button data-run="${a}" aria-label="Investigator ${a}" aria-pressed="${who===a}">${a}</button>`).join('')}
+      </div>
+    </div>
+    <div class="stats row fine">
+      <span><b>${s.visits}</b> steps</span>
+      <span><b>${s.linked} / ${s.findings}</b> linked</span>
+      ${badge(s.obstacles===0 ? 'No obstacles reported' : s.obstacles+' obstacle'+(s.obstacles===1?'':'s'),s.obstacles ? 'stuck' : 'supported')}
+      ${s.badSteps ? badge(s.badSteps+' flagged','flag') : ''}
+      ${s.newMoves ? badge(s.newMoves+' new edge use'+(s.newMoves===1?'':'s'),'fresh') : ''}
+    </div>
+    ${run.stuck.map(b => `<div class="issue">${jump(v,b.at)} <b>${esc(b.wanted)}</b><p>${esc(b.why)}</p></div>`).join('')}
+    ${run.steps.map((x,i)=>x.review?'<div class="issue">'+jump(v,i+1)+' <b>Review flag</b><p>'+esc(x.review)+'</p></div>':'').join('')}
+    <div class="row split"><h4>Findings</h4><button class="jump" data-step="${v}-1">Go to steps ↓</button></div>
+    ${run.findings.map(f => finding(v,f)).join('') || '<p class="fine">No findings recorded.</p>'}
+    <h4>Investigation steps</h4>
+    ${run.steps.map((s,i) => step(v,s,i+1,run.stuck.some(b => b.at===i+1))).join('')}
+    <button class="jump" data-other="${v}">↑ Back to investigator ${who}</button>`;
+}
+function renderPacket(){
+  for(const b of $('packets').children) b.setAttribute('aria-pressed',String(b.dataset.packet===packet));
+  $('title').textContent = packet+' · '+data.titles[packet];
+  $('note').textContent = data.notes[packet];
+  $('evidence').textContent = 'View exhibits ('+data.evidence[packet].exhibits.length+')';
+  renderGrades();
+  versions.forEach(renderRun);
+}
+function peek(id){
+  $('peek-title').textContent = packet+' · Exhibits';
+  $('exhibits').innerHTML = data.evidence[packet].exhibits.map(e =>
+    `<p class="exhibit ${e.id===id?'pick':''}"><b class="id">${esc(e.id)}</b>${esc(e.text)}</p>`
+  ).join('');
+  $('peek').showModal();
+  $('peek').scrollTop=0;
+  $('peek').querySelector('.pick')?.scrollIntoView({block:'nearest'});
+}
+$('packets').innerHTML = packets.map(k => `<button data-packet="${esc(k)}" title="${esc(data.titles[k])}">${esc(k)}</button>`).join('');
+document.addEventListener('click',e => {
+  const b = e.target.closest('button');
+  if(!b) return;
+  const d = b.dataset;
+  if(d.packet){
+    if(packet!==d.packet){packet=d.packet;renderPacket()}
+  }else if(d.run){
+    const v = b.closest('article').id.slice(1);
+    if(chosen[v]===d.run) return;
+    chosen[v]=d.run;
+    renderRun(v);
+    renderGrades();
+    $('v'+v).querySelector('[aria-pressed=true]').focus({preventScroll:true});
+  }else if(d.step){
+    const target=$('step-'+d.step);
+    target.open=true;
+    target.querySelector('summary').focus({preventScroll:true});
+    target.scrollIntoView({block:'center'});
+  }else if(d.other){
+    const panel=$('v'+d.other);
+    panel.querySelector('[aria-pressed=true]').focus({preventScroll:true});
+    panel.scrollIntoView({block:'start'});
+  }else if(d.ref || b.id==='evidence') peek(d.ref);
+});
+renderPacket();
+</script>
+</body>
+</html>

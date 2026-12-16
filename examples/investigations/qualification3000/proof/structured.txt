@@ -1,0 +1,1 @@
+For each proof record identify the specific fact or boundary that would be unproved without it. Move any record whose removal leaves the proof intact to context. State the gap for an unresolved finding.

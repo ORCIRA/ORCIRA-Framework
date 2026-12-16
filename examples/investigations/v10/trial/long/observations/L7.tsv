@@ -1,0 +1,100 @@
+1	u	-	-	Prior site missing, directories reuse references
+2	n	-	-	Single author, domains reuse mailbox and message identifiers
+3	y	-	-	Regions independently issue matching tenant and volume labels
+4	y	-	-	Daily aggregate spans four inboxes
+5	y	Q417	y	Unique writer instance identifies sync client
+6	y	-	-	Two volumes issued F178
+7	u	Q501	y	Same workspace members, delay rose 109 to 157s
+8	y	Q417	u	Both writers used shared runtime
+9	y	Q6	y	Map36 handler completed R742 render
+10	u	-	-	Cluster export omits host for reused PID
+11	n	-	-	Minimum separation nine seconds, region prefixes lost
+12	n	Q279	u	Inline handler, journal ends before cutoff
+13	y	Q7	u	Staging ties O1987, destination mount missing
+14	n	Q454	u	Transit gateway matched, later samples incomplete
+15	n	-	-	Render service launched, report pools forwarded copies
+16	u	Q245	u	Creator missing, journal gap spans proposed end
+17	y	Q323	u	Shared digest prefix cannot distinguish bulletin editions
+18	y	Q509	n	Fixed login cohort measured 82ms twice
+19	y	-	-	Pooled process numbers lack originating host
+20	y	Q190	y	Job 415 attached, no interactive submission
+21	y	Q439	n	Socket owner excludes edge proxy instance
+22	y	-	-	Installation names missing for reused reference
+23	u	Q253	u	Transaction key missing, gap spans interval end
+24	y	Q5	y	Permanent item key confirms final B59 deposit
+25	u	Q490	n	Grant reference missing, fetch time unchanged
+26	u	Q581	u	Writer unresolved, baseline covers half the cohort
+27	y	Q346	y	Unique member digest identifies second enclosure
+28	y	recoverable	n	Two required pages failed readback
+29	u	Q256	u	Replica digest missing, journal gap spans cutoff
+30	n	Q489	u	One gateway, baseline covers half the cohort
+31	y	Q276	u	Admin role active, unnamed client possibly duplicate
+32	u	Q456	u	Attachment signature missing, later time unit absent
+33	y	-	-	Two network partitions independently number F951
+34	y	-	-	Regions independently assigned O322
+35	y	-	-	Relay archive omits distinguishing issuer namespace
+36	y	-	-	Two realms issue T1119 without distinguishing qualifiers
+37	y	Q7	y	Indexed snapshot places F3150 on elm3150
+38	y	-	-	Two application namespaces independently assign R746
+39	y	Q348	u	Same boot, document access mode missing
+40	n	-	-	Single parent, branch-local flow numbers pooled
+41	y	Q489	n	Two gateways, unchanged 189ms negotiation time
+42	y	-	-	Clock exports omit tenant for reused T1868
+43	y	Q7	u	Manifest names elm3115, destination mount unexamined
+44	n	-	-	Only description changed, tenant aliases collide
+45	y	stage	y	T774 revision 3 dispatch receipt at 09:42
+46	y	-	-	Independent storage pools reuse catalog reference
+47	y	-	-	Overlapping directory events and host-local process identifiers
+48	y	Q305	n	All pages read, cache fetched from reader
+49	y	Q2	y	Scheduler confirms PID 3395 during B3395
+50	y	-	-	Regional issuers reuse E1941, region omitted
+51	n	Q302	y	Local authentication, complete journal confirms B821 bounds
+52	y	Q6	y	Archive handler completed linked request R4046
+53	n	Q256	u	Standard grant, journal gap spans proposed end
+54	y	Q2	n	Complete boot records exclude PID 4473 start
+55	y	Q322	y	Unique tenant dataset DS493 on both receipts
+56	n	-	-	Display name changed, deployments share application alias
+57	n	-	-	Same rule version, report includes forwarded copies
+58	y	-	-	Digests match, cloned systems reuse file identifiers
+59	y	Q503	n	Fixed render cohort measured 99ms twice
+60	n	-	-	Lease expired, tenant namespace missing
+61	y	Q248	y	Dispatcher ancestry, receipts distinguish worker808 and worker816
+62	y	commit	u	O662 prepared, final transaction page unreadable
+63	u	Q279	y	Digest missing, complete trace confirms App194 bounds
+64	n	Q261	n	Console parent, same run active at 09:46
+65	u	-	-	Writer certificate unavailable, deployment labels overlap
+66	y	Q7	y	Mounted D96 snapshot matches transfer digest
+67	y	Q268	n	Signed digest, matching boot entry after cutoff
+68	y	Q2	u	Launch receipt linked, host journal skips execution window
+69	y	-	-	Role export omits realm for reused principal
+70	u	Q279	n	Complete trace also places R922 on App930
+71	y	-	-	Two directories share oak-39
+72	y	Q224	n	Deposit identifies benefits envelope instead of E368
+73	y	order	y	Latest issuance 09:27:23 precedes earliest admission 09:27:24
+74	y	-	-	Three tenants reuse V58, tenant omitted
+75	y	Q4	n	Complete revision ledger lacks queued write W4144
+76	y	Q115	y	Two authorized tasks within three-task limit
+77	y	-	-	Service records belong to separate allocation namespaces
+78	u	Q506	u	Peer certificate unavailable, later samples incomplete
+79	y	Q425	u	Both identity services shared runtime
+80	y	-	-	Replica digest matches, tenant namespace omitted
+81	y	service-effect	u	Deposit delay increased, follow-up case denominator incomplete
+82	y	Q5	y	Provenance deposit reference matches B75 delivery journal
+83	u	-	-	Caller unresolved, two tenants recorded O189
+84	y	Q190	y	Build 331 present, ordinary browsing flag clear
+85	y	-	-	Sites reuse disk aliases and file numbers
+86	n	-	-	Console matched, two hosts share PID 314
+87	n	Q308	n	Single submission, same event continues beyond 09:28
+88	y	-	-	Two relay pools reuse unqualified queue references
+89	n	Q262	y	Single author, distinct edge727 and edge735 receipts
+90	n	-	-	Ordinary permissions, cloned systems share file numbering
+91	u	-	-	Routing header incomplete, domains reuse message labels
+92	y	-	-	Grants overlap, two realms share silver-40
+93	y	-	-	Cluster worker reference lacks host or run
+94	n	-	-	Owner alone signed, tenant aliases overlap
+95	y	Q5	u	Store arrival recorded, final transaction page lost
+96	n	-	-	Digests differ, site codes missing for reused flows
+97	y	-	-	Edge regions assign matching local numbers independently
+98	y	Q5	n	Relay expired, complete B48 index excludes deposit
+99	y	Q190	n	Manual submission explicitly excludes scheduled trigger
+100	n	Q492	n	One commit, unchanged 149s propagation delay

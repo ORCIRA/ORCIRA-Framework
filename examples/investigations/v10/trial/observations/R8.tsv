@@ -1,0 +1,118 @@
+1	u	received	y	D91 verifies T39 digest for revision 5
+2	u	Q507	u	Later readings merge three pools
+3	y	-	-	R74 resolves exclusively to M49 in B45
+4	u	-	-	Meter tracks a different generation removed yesterday
+5	y	-	-	J61 maps to another tenant's message
+6	u	Q2	u	Collector export page six unreadable
+7	y	use	u	Preview lacks version and completion records
+8	u	-	-	Separate tenant and unrelated service
+9	n	Q284	u	O72 missing timestamp straddles boundary
+10	n	coverage	n	J55 misses unchanged files without baseline
+11	n	Q245	u	Missing C8 offset leaves exclusion unsettled
+12	y	-	-	Training tenant and request UUIDs differ
+13	u	Q256	n	Corrected O78 time falls within window
+14	n	-	-	Volume UUID identifies unrelated training file
+15	y	Q2	n	Sampled export search found no P72 start
+16	u	member	u	Sole fallback X2 current attestation unreadable
+17	u	coverage	u	Retention and query limits unknown for K2
+18	u	-	-	Training archive excludes H4 and O12
+19	n	-	-	Retired test partition excludes S3
+20	u	Q12	y	U5 independently records LM19 insertion into GX8
+21	n	coverage	u	Conflicting clock offsets affect J81 start boundary
+22	u	Q506	n	Both C72 intervals delivered 240 MiB
+23	u	threshold	n	Ora checked only two distinct entries
+24	n	-	-	Different global message and mailbox identifiers
+25	u	reconciled	n	S6 identifies H47 and K2 excludes H43
+26	y	part-trace	u	Digest matches but creation journal missing
+27	n	relation	u	Obscured seals leave two possible crates
+28	n	-	-	Independent branch has no Atlas transactions
+29	u	custody	u	Mora receipt lacks distinguishing serial
+30	u	Q305	u	Reused producer number lacks boot identity
+31	u	Q14	y	C7 independently records HD29 on N8
+32	u	effective	n	Guest restrictions denied G7 listing via C6
+33	y	threshold	n	Leon signed three distinct worksheets only
+34	n	Q493	u	Later grouping loses P81 memory measurements
+35	u	reconciled	u	Copied timestamp unresolved and master partition missing
+36	y	Q258	u	R27 clock correction spans closing boundary
+37	n	lineage	u	B83 lost seal-status source reference
+38	y	submitted	u	Dispatch recorded but portal receipts unavailable
+39	y	part	u	Only outgoing manifest includes A41
+40	u	threshold	u	One verified signature with offline batch outstanding
+41	n	grant-used	n	R51 names G17 alone and excludes G73
+42	u	-	-	Separate Loom installation numbers requests independently
+43	u	Q10	u	J8 candidate lacks flow identifier
+44	y	-	-	P29 belongs to different physical machine
+45	n	Q508	n	Box7 lookup remained 21 ms
+46	u	actor-test	n	J87 automatic approval disabled manual approval
+47	n	sufficiency	n	C18 shared login fails required support
+48	u	inventory	y	Both recipients have definitive delivery outcomes
+49	n	-	-	R82 belongs to unrelated tenant installation
+50	u	Q493	u	Later export omits process and resident memory
+51	y	service-effect	y	London lag rose across matched 40-copy intervals
+52	n	coverage	n	A32 excludes T8 renames all hour
+53	y	Q1	y	D48 records P92 performing lookup A92R
+54	u	payload	y	Sage3 received 17 payload bytes on A32
+55	u	Q299	n	Signed BX8 delivery contradicts late exclusion
+56	n	-	-	South report explicitly excludes North context
+57	y	commit	y	VL1 confirms green commit before reversal
+58	n	relation	n	V12 checkpoints 84 and 89 differ
+59	n	relation	u	S3 lacks timezone and cutoff hour
+60	u	Q493	u	Later host totals omit P63 writes
+61	u	Q253	n	Calibrated A84 receipt falls inside register interval
+62	y	effective	u	Historical device restrictions and inheritance missing
+63	u	controller	u	Office badge does not identify console user
+64	n	custody	u	Slate receipt cannot distinguish N47 and N74
+65	y	-	-	Different organization, digest and vault
+66	u	order	y	Latest P14 precedes earliest K73
+67	y	commit	n	DL4 rejects OP64 edit before commit
+68	u	Q303	u	F82 ingestion delay spans closing cutoff
+69	n	Q253	n	A15 original UTC time contradicts early exclusion
+70	u	Q492	y	U32 median rose from 190 to 215 ms
+71	y	behavior	y	Node5 records committed T20 deletion separate from refresh
+72	n	Q509	n	Both R39 intervals averaged four milliseconds
+73	y	commit	y	J4 confirms French locale commit O22/C4
+74	u	-	-	Other tenant excludes both endpoints
+75	u	Q283	u	F23 clock corrections conflict across replicas
+76	y	Q303	u	R6 calibration missing near closing boundary
+77	u	-	-	J3 transaction log excludes J4 events
+78	n	actor-test	u	Shared editor and missing B14 authorship history
+79	y	artifact-risk	y	Two conversions reproduce stored annotation deletion
+80	n	-	-	West fleet shares no East trips
+81	u	use	y	U26 confirms P32 completed A46 import
+82	n	-	-	T55 resource has different global identifier
+83	y	-	-	T27 operation and destination differ
+84	n	delivery	n	V12 trace excludes revision 3 across routes
+85	n	Q279	u	R36 ingestion delay overlaps closing cutoff
+86	n	-	-	A1 records identify separately owned disk
+87	u	bytes	y	Authenticated acquisitions match on size and SHA-256
+88	u	relation	n	Different offsets in same broker epoch
+89	n	Q506	n	Both intervals show 32 ms median delay
+90	y	payload	y	D11 records 423 payload bytes on T16
+91	u	inventory	u	B response refers to earlier revision
+92	n	stable	u	Missing bin could conceal earlier qualifying interval
+93	n	order	n	D44 earliest bound follows latest L67
+94	n	Q13	n	F6 search finds only Catalog2 handling
+95	y	Q256	n	OP54 at 09:32 contradicts late exclusion
+96	u	threshold	u	One verified paragraph and unreadable final batch
+97	y	-	-	Prior month batch and digest differ
+98	n	Q303	n	F32 corrected time contradicts early exclusion
+99	n	asset-use	n	Sole C11 capture bound to T86
+100	u	-	-	West D28 concerns different account and count
+101	n	submitted	u	Gateway attempt lacks Forms acceptance evidence
+102	u	delivery	n	Complete D6 trace excludes L8 arrival
+103	n	-	-	Separate tenant owns unrelated packet and repository
+104	y	threshold	u	Three certified rows with delayed final batch
+105	n	service-effect	n	Both East intervals had two failures among 200
+106	n	payload	y	Hill8 received 423 payload bytes on T70
+107	n	Q8	u	G1 candidate omits required principal
+108	n	coverage	n	Dock5 traffic bypassed monitored interfaces for three minutes
+109	u	Q492	y	Matched lookup means rose from 18 to 24
+110	u	coverage	y	F3 audit verifies continuous capture and unrestricted lookup
+111	n	Q10	n	T3 search finds West9 traffic only
+112	u	approval	u	Vale appendix hides scope and effective dates
+113	y	use	y	U31 confirms P70 completed K10 conversion
+114	u	Q508	u	Six-minute gap undermines second refresh count
+115	n	Q12	u	B7 candidate lacks message identifier
+116	y	Q253	y	Historical division mappings support both classifications
+117	n	coverage	n	Lake2 excluded freight entrance throughout hour
+118	n	-	-	Training transaction T12 distinct from production visits

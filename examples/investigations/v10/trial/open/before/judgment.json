@@ -1,0 +1,112 @@
+{
+  "W1": [
+    [
+      "direct",
+      "E1 and E5 bound the sample. E2–E4 yield P7/B1/17 twice and P7/B2/17 once."
+    ],
+    [
+      "direct",
+      "E1, E3 and E4 distinguish the two event 17 records by boot B1 versus B2."
+    ],
+    [
+      "absent",
+      "No step tests a common submission. E5 says submission records were not retained."
+    ],
+    [
+      "direct",
+      "Steps 3 and 4 trace relay A’s 061 and relay B’s 095 to the same P7/B1/17 event."
+    ],
+    [
+      "direct",
+      "The complete I4 sample has only two event keys because 061 and 095 share P7/B1/17."
+    ]
+  ],
+  "W2": [
+    [
+      "absent",
+      "No cited step compares delivery contents. E7 says record identifiers are unavailable."
+    ],
+    [
+      "absent",
+      "No cited step totals D1 and D2 at 10:09, before C5 changed D2."
+    ],
+    [
+      "absent",
+      "No cited step totals D2 and D3 for L at East after C5 and before C6."
+    ],
+    [
+      "absent",
+      "No cited step totals East at close after C6 moved D3 to West."
+    ],
+    [
+      "absent",
+      "No cited step sums L’s 12 and 7 records. Step 1 only counts deliveries."
+    ]
+  ],
+  "W3": [
+    [
+      "direct",
+      "E1 and E4 give complete opening coverage from 11:10 to 11:14. The sole opening was earlier."
+    ],
+    [
+      "direct",
+      "E3 identifies J6 and E5 assigns it to Nia without verifying who presented it."
+    ],
+    [
+      "direct",
+      "E2 bounds the outage and E4 places the G1 opening at 11:08 inside it."
+    ],
+    [
+      "direct",
+      "E1 excludes failed attempts from G1 and its copies, so E4 leaves an attempt at 11:12 unresolved."
+    ],
+    [
+      "direct",
+      "E3 and E4 identify the same sequence 771 at 11:08. The 11:16 timestamp marks receipt only."
+    ]
+  ],
+  "W4": [
+    [
+      "direct",
+      "E1 requires client receipt. E6 confirms sending and explicitly lacks the C8 receipt log."
+    ],
+    [
+      "direct",
+      "E2–E4 link T2 to North, while T1 failed on a malformed date before pool selection."
+    ],
+    [
+      "direct",
+      "E1 and E4–E5 tie C4’s full receipt to retry B at 12:03:04, within the E2 outage."
+    ],
+    [
+      "absent",
+      "No cited step covers every failed client and operation. Step 9 only addresses C4 and A."
+    ],
+    [
+      "direct",
+      "Step 10 joins the T2 outage failure and T3 full receipt for C4 within I6 through steps 6 and 8."
+    ]
+  ],
+  "W5": [
+    [
+      "direct",
+      "S1 identifies O4 and A5 names O8. E1 preserves the distinct IDs through both renames."
+    ],
+    [
+      "partial",
+      "A2 and A3 link the copy and rename by O4, but their independent origins are unverified. S1 only establishes the earlier state."
+    ],
+    [
+      "direct",
+      "A2 names shared P7 and A5 names U9. S6 lacks individual attribution, leaving common authorship unresolved."
+    ],
+    [
+      "direct",
+      "A2 names P7 directly and S6 binds A5’s U9 session to P7 at 13:06."
+    ],
+    [
+      "direct",
+      "A4 names P2 for the rename and S6 binds the revision 2 write in U9 to P7."
+    ]
+  ]
+}

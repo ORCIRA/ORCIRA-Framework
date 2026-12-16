@@ -1,0 +1,30 @@
+{
+  "A": {
+    "opening": [-2, -4, 2, 3, -2],
+    "reports": [
+      ["Y1", "U8", "n4", "y5", "y6"],
+      ["Y1", "U8", "Y12", "n13", "n14"],
+      ["N15", "U8", "N19", "n20", "n21"]
+    ],
+    "flags": [],
+    "extra": [
+      "Which registrations referred to the same chassis after rebuilds?",
+      "Did the recorder cover the stencil desk for the full shift?",
+      "If TraceCut ran at the desk, when and under whose account did it run?"
+    ],
+    "note": "Opening 2 seeks the installed terminals and duplicates but leaves the raw record count and desk assignment implicit. Visits 1 and 15 count distinct registrations. Their bases specify one positive entry each, allowing the record counts to be recovered. Visit 8 addresses only the desk. The recorder outage and absence of surviving alternatives suggest uncertainty for the wider shop. Visit 4 states three terminals, which rules out two. Visits 12 and 19 both reject three, but only their bases distinguish two from one. I treated the desk installation findings as direct membership checks at the inventory instant."
+  },
+  "B": {
+    "opening": [1, 2, 3, 4, 5],
+    "reports": [
+      ["y1", "u3", "n4", "y5", "y6"],
+      ["y1", "u3", "y7", "n8", "n9"],
+      ["n10", "u11", "n12", "n13", "n14"]
+    ],
+    "flags": [],
+    "extra": [
+      "Did the application recorder cover all shop terminals throughout the shift, and did any alternative launch history survive?"
+    ],
+    "note": "Opening 3 seeks the complete set of physical terminals, which determines its size. Visits 3 and 11 explicitly leave the shop-wide launch unresolved. The underlying coverage check is a dependency, separate from the reported launch finding."
+  }
+}
